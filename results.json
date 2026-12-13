@@ -1,0 +1,128 @@
+{
+  "balanced_at_epsilon_0.05": "11/20",
+  "bounds": {
+    "1": [
+      "1/2",
+      "1/2"
+    ],
+    "1/2,1/2": [
+      "1/2",
+      "1"
+    ],
+    "1/3,1/3,1/3": [
+      "1/2",
+      "5/6"
+    ],
+    "2/5,3/10,3/10": [
+      "1/2",
+      "9/10"
+    ],
+    "4/5,1/10,1/10": [
+      "1/2",
+      "7/10"
+    ]
+  },
+  "calendar": {
+    "live_59": [
+      40,
+      45,
+      48
+    ],
+    "live_60": [
+      40,
+      45,
+      48
+    ],
+    "same_order": true,
+    "seen_rows": 59
+  },
+  "constructions": {
+    "eps": [
+      "0",
+      "1/20",
+      "1/4",
+      "1"
+    ],
+    "failed": 0,
+    "max_k": 4,
+    "n": 9,
+    "witnesses": 2976
+  },
+  "grid": {
+    "failed": 0,
+    "groups": 3016,
+    "independent_witnesses": 3016,
+    "max_k": 4,
+    "n": 12,
+    "tables": 33618
+  },
+  "illustrative_one_sided_p_75_of_100": 2.818141017102701e-07,
+  "light_models": {
+    "-1": {
+      "joint_long_red_blue": [
+        "1/8",
+        "3/8"
+      ],
+      "joint_short_red_blue": [
+        "3/8",
+        "1/8"
+      ],
+      "oracle": "3/4",
+      "red_marginal": "1/2",
+      "red_means_long": "1/4"
+    },
+    "-1/2": {
+      "joint_long_red_blue": [
+        "3/16",
+        "5/16"
+      ],
+      "joint_short_red_blue": [
+        "5/16",
+        "3/16"
+      ],
+      "oracle": "5/8",
+      "red_marginal": "1/2",
+      "red_means_long": "3/8"
+    },
+    "0": {
+      "joint_long_red_blue": [
+        "1/4",
+        "1/4"
+      ],
+      "joint_short_red_blue": [
+        "1/4",
+        "1/4"
+      ],
+      "oracle": "1/2",
+      "red_marginal": "1/2",
+      "red_means_long": "1/2"
+    },
+    "1": {
+      "joint_long_red_blue": [
+        "3/8",
+        "1/8"
+      ],
+      "joint_short_red_blue": [
+        "1/8",
+        "3/8"
+      ],
+      "oracle": "3/4",
+      "red_marginal": "1/2",
+      "red_means_long": "3/4"
+    },
+    "1/2": {
+      "joint_long_red_blue": [
+        "5/16",
+        "3/16"
+      ],
+      "joint_short_red_blue": [
+        "3/16",
+        "5/16"
+      ],
+      "oracle": "5/8",
+      "red_marginal": "1/2",
+      "red_means_long": "5/8"
+    }
+  },
+  "median_for_rate_1": 0.6931471806
+}
