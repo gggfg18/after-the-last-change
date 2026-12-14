@@ -7,6 +7,8 @@
 > **猜想与反例 · 2026-12-14**　[猜想原文](CONJECTURE.md)　·　[四态反例与复算](counterexample/README.md)　·　[下载研究稿](https://github.com/gggfg18/after-the-last-change/releases/tag/four-state-v1)
 >
 > 只看一次钟，判断过去了 0.1 秒还是 2 秒。要超越最佳两态钟，三个状态就足够把初始自由能预算降到下确界吗？新稿给出一个计算机辅助反例，得到 $b_\infty\le b_4<b_3$ 。证明未经同行评审。[原论文 v1.1 与下载](https://github.com/gggfg18/after-the-last-change/releases/tag/v1.1)
+>
+> **四态反例补篇**　[有理数参数与时间扰动证明](rational-clock/supplement.zh-CN.md)　·　[独立复核与程序](rational-clock/README.md)　·　[下载补篇原件](https://github.com/gggfg18/after-the-last-change/releases/tag/rational-clock-v1)
 
 假设宇宙中的最后一次变化是一个寄存器从 0 跳到 1。此后再无光传播，没有任何一只钟在走，也没有谁能更新记忆。
 
