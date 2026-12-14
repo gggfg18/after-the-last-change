@@ -4,9 +4,9 @@
 
 [中文全文](paper.zh-CN.md)　·　[排版 PDF](paper.pdf)　·　[下载离线交互版](https://github.com/gggfg18/after-the-last-change/releases/download/v1.1/After-the-Last-Change.html)　·　[English research note](English.md)　·　[计算结果](results.json)
 
-> **开放猜想 · 2026-12-14**　[多一个状态，何时能更准确地辨认时间？](CONJECTURE.md)
+> **猜想与反例 · 2026-12-14**　[猜想原文](CONJECTURE.md)　·　[四态反例与复算](counterexample/README.md)　·　[下载研究稿](https://github.com/gggfg18/after-the-last-change/releases/tag/four-state-v1)
 >
-> 只看一次钟，判断过去了 0.1 秒还是 2 秒。要超越最佳两态钟，三态钟所需的初始自由能下确界，与允许任意有限个状态时相同吗？猜想 $b_\infty = b_3$ 仍待证明。[原论文 v1.1 与下载](https://github.com/gggfg18/after-the-last-change/releases/tag/v1.1)
+> 只看一次钟，判断过去了 0.1 秒还是 2 秒。要超越最佳两态钟，三个状态就足够把初始自由能预算降到下确界吗？新稿给出一个计算机辅助反例，得到 $b_\infty\le b_4<b_3$ 。证明未经同行评审。[原论文 v1.1 与下载](https://github.com/gggfg18/after-the-last-change/releases/tag/v1.1)
 
 假设宇宙中的最后一次变化是一个寄存器从 0 跳到 1。此后再无光传播，没有任何一只钟在走，也没有谁能更新记忆。
 
