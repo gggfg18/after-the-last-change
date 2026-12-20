@@ -1,0 +1,10 @@
+2024-06-05 -30.6874000 ms
+2024-10-12 51.7805000 ms
+2025-01-01 37.5649000 ms
+2024-06-05 -30.6874000 ms
+2024-10-12 51.7805000 ms
+2025-01-01 37.5649000 ms
+max absolute series difference, microseconds 4.9000000
+largest tabulated C04 formal error, ms 0.2787000
+first and last C04 formal errors, ms 0.0238000 0.2139000
+PASS

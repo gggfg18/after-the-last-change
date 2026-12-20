@@ -1,0 +1,40 @@
+Two separate one-shot RC cells, 0.1 s / 2 s (nominal simulation only)
+* Times are seconds. Both cells charge from t=1ms to t=201ms.
+* The reset contact closes 1 ms after the designated endpoint sample.
+* A constant 10 megohm load represents the complete measurement input.
+* Total C includes fixture and probe. The controls are ideal, externally powered.
+.options reltol=1e-7 abstol=1e-13 vntol=1e-9
+.model contact SW(Ron=0.001 Roff=1e14 Vt=0.5 Vh=0.01)
+Vcharge ch 0 PULSE(0 1 1m 10n 10n 200m 4)
+Vrshort rs 0 PULSE(0 1 302m 10n 10n 200m 4)
+Vrlong rl 0 PULSE(0 1 2202m 10n 10n 200m 4)
+
+VsupplyS ps 0 3
+Rcs ps as 10k
+Scs as xs ch 0 contact
+Rds xs 0 680k
+Rms xs 0 10meg
+Cs xs 0 1u IC=0
+Srs xs bs rs 0 contact
+Rrs bs 0 10k
+
+VsupplyL pl 0 3
+Rcl pl al 10k
+Scl al xl ch 0 contact
+Rdl xl 0 680k
+Rml xl 0 10meg
+Cl xl 0 1u IC=0
+Srl xl bl rl 0 contact
+Rrl bl 0 10k
+
+.tran 20u 2.403 0 20u UIC
+.meas tran charged FIND v(xs) AT=0.201
+.meas tran short_v FIND v(xs) AT=0.301
+.meas tran long_v FIND v(xl) AT=2.201
+.meas tran reset_short FIND v(xs) AT=0.502
+.meas tran reset_long FIND v(xl) AT=2.402
+.meas tran charge_s INTEG i(VsupplyS) FROM=0 TO=0.503
+.meas tran charge_l INTEG i(VsupplyL) FROM=0 TO=2.403
+.meas tran source_s_uj PARAM='-3e6*charge_s'
+.meas tran source_l_uj PARAM='-3e6*charge_l'
+.end

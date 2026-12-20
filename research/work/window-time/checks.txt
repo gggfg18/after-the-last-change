@@ -1,0 +1,145 @@
+prefix-cost.py
+A1-A3 coherent paths=128 net=0.44419623 diagonal=0.39770962
+A1-A3 coherent paths=128 net=1.11299622 diagonal=1.27733256
+A1-A3 coherent paths=128 net=1.37072430 diagonal=1.61800571
+A3 cancellation gap=1e-03 ratio to leading term 1.2398542
+A3 cancellation gap=1e-04 ratio to leading term 1.0239951
+A3 cancellation gap=1e-05 ratio to leading term 1.0023996
+A3 same-sign n=8 net/(n D)=0.9917618
+A3 same-sign n=16 net/(n D)=0.9925804
+A3 same-sign n=32 net/(n D)=0.9929573
+A4-A5 h=0.00 positive-frequency Gram range 0.945291..1.054709 net/D=1.0026942
+A4-A5 h=0.40 positive-frequency Gram range 0.945546..1.054454 net/D=1.0028968
+A6-A7 tested intervals=40 largest normalized local value 1.976783
+A7 weighted L4 squared 6.790679 <= grouped 7.373126
+
+shifted-gates.py
+B1 compact bump symbol min 0.438679036, max noncommutativity 0.001772180
+B2 three-shift symbol zero at 2pi/3 verified
+B3 eps 0.00010, Hellinger^2 4.3565609e-14 <= 2.7319067e-09
+B3 eps 0.00030, Hellinger^2 3.9213977e-13 <= 2.4587947e-08
+B3 eps 0.00090, Hellinger^2 3.5305888e-12 <= 2.2131278e-07
+
+slow-pulses.py
+C1 t=0   4pi^2 V   horizon 9.71641643    modes 9.71641643
+C1 t=3   4pi^2 V   horizon 9.70328711    modes 9.70328711
+C1 t=19   4pi^2 V   horizon 9.69045726    modes 9.69045726
+C1 normalised response, w=(12,36,108,324) 0.636582 0.845750 0.887979 0.893892
+C2/C3 correlated windows t=0    D 0.00032258   HS^2 8.9157635e-06
+C2/C3 correlated windows t=32    D 0.00012080   HS^2 2.37719416e-06
+C2/C3 correlated windows t=128    D 0.00004478   HS^2 8.24224402e-07
+C4 scale 3   price 0.0272801984   signal proxy 0.6747516
+C4 scale 12   price 0.000375342707   signal proxy 0.1645124
+C4 scale 48   price 5.25065201e-06   signal proxy 0.04013696
+C5/C6 w=8    4pi w^2 E_end 2.240748  0.4191951
+C5/C6 w=32    4pi w^2 E_end 0.0001871257  1.076524e-06
+C5/C6 w=128    4pi w^2 E_end 7.728491e-19  3.420889e-25
+C5/C6 w=256    4pi w^2 E_end 2.186101e-36  6.396727e-46
+
+price-tests.py
+E dimension 3, auxiliary covariance floor 0.24779, D triangular lower 0
+E dimension 8, auxiliary covariance floor 0.24756, D triangular lower 0
+E dimension 25, auxiliary covariance floor 0.24757, D triangular lower 0
+E dimension 61, auxiliary covariance floor 0.24844, D triangular lower 0
+D variable profiles 5 cubic bounds OK
+D variable profiles 22 cubic bounds OK
+D variable profiles 180 cubic bounds OK
+E weighted cut test: 96 intervals verified
+
+phase-gates.py
+F1 exact colored perturbation loss 0.033177515 <= 0.49454889
+F1 exact colored perturbation loss 0.036744009 <= 0.49452241
+F3 gauge verified, cubic residual ratios 7.8357 7.9591
+F3-F4 seeded Gaussian register phase losses 0.0025279 0.0052891
+F4 Fourier phase residual and error tails passed
+
+count-pulses.py
+G2 B=0.01 L=10.429 U=0.0003869765 length=0.01393911
+G2 B=21 L=7.3844 U=0.739168 length=0.4900724
+G2 B=2000 L=2.828 U=10.01817 length=1.042994
+G3 B=0.05 P=0.0870267 R=7.60184 price/B=0.005080637 distance ratio>=0.0003943767
+G3 B=1 P=0.236227 R=18.9201 price/B=0.005080637 distance ratio>=0.0003943762
+G3 B=100 P=1.09647 R=80.4347 price/B=0.005080638 distance ratio>=0.0003943773
+G3 B=1e+05 P=10.9647 R=252.195 price/B=0.005080638 distance ratio>=0.0003943774
+G3 B=1e+09 P=236.227 R=1166.94 price/B=0.005080638 distance ratio>=0.0003943774
+G4 squared geometric separation 0.00047340..0.00049460
+G5 cubic integral ratios 0.01214365..0.9564688
+G5 B=1  r*sqrt(B)=9.272537  proxy=0.03387674
+G5 B=0.2  r*sqrt(B)=7.787864  proxy=0.0657926
+G5 B=0.01  r*sqrt(B)=6.263301  proxy=0.09590894
+G5 B=0.0004  r*sqrt(B)=5.737085  proxy=0.1031766
+G6-G8 geometric comparison rho 0.00678365  cost 1.21869905  compensated 0.15233739
+G9 shift 2    V 0.003481652   change -0.005307684   upper 0.02334599
+G9 shift 4    V 0.0001041987   change -0.0003663765   upper 0.006973191
+G9 shift 20    V 1.035047e-07   change -1.911743e-06   upper 0.0008911241
+G10 prefix costs matched.  distance 0.02270978  via hybrids 0.05013044
+G11-G12 weighted prefix bounds and 360 budget comparisons passed.
+
+thermal-map.py
+thermal age  0: Im W01 -0.39415819, total primitive 0.00000000, y cost 0.37336786
+thermal age 15: Im W01 -0.39415819, total primitive 0.00000000, y cost 0.41534123
+squeeze: 32 cells, HS^2 0.054671032, vacuum overlap 0.987357786, phase 0.000234515
+
+vanishing.py
+I1 stationary nonconstant H checked at 291 point pairs
+I2 discounted prefix max 7885.1804 mean 0.154164 <= 0.356977
+I5 Gaussian split lambda=0.1 conditional KL=8.7396e-05
+I5 Gaussian split lambda=0.01 conditional KL=8.2942e-07
+I5 Gaussian split lambda=0.001 conditional KL=8.2524e-09
+I5 Gaussian split lambda=0.0001 conditional KL=8.2482e-11
+I6 Fourier readout n=16 I=0.06778672 scalar=0.15144154
+I6 Fourier readout n=64 I=0.10674208 scalar=0.15144154
+I6 Fourier readout n=256 I=0.13661098 scalar=0.15144154
+I6 Fourier readout n=1024 I=0.14696602 scalar=0.15144154
+I6 Fourier readout n=4096 I=0.15015469 scalar=0.15144154
+I6 end-price coefficient 0.07605989 -> 2.356323e-12 versus raw 6.526646
+
+gap-kernel.py
+J2-J3 T=0.04 sign difference 0.00017910672, normalized 0.000452806
+J2-J3 T=0.35 sign difference 0.0001760169, normalized 0.0005427189
+J2-J3 T=1 sign difference 0.00010504565, normalized 0.0005094538
+J2-J3 T=4 sign difference 7.9123621e-06, normalized 0.0006748457
+J2-J3 T=9 sign difference 5.3173346e-08, normalized 0.0006815657
+J4 scales 2: eigenvalue 0.0890444, difference per scale 0.00016689
+J4 scales 5: eigenvalue 0.0893855, difference per scale 0.00031105
+J4 scales 9: eigenvalue 0.0894600, difference per scale 0.00035941
+J5 three conformal gaps matched
+
+gap-integrals.py
+gamma 0.10, decade factors for 2:1 and neighboring dates 6.30957 0.0630957
+gamma 0.25, decade factors for 2:1 and neighboring dates 3.16228 0.0316228
+gamma 0.50, decade factors for 2:1 and neighboring dates 1 0.01
+gamma 0.75, decade factors for 2:1 and neighboring dates 0.316228 0.00316228
+gamma 1.00, decade factors for 2:1 and neighboring dates 0.1 0.001
+critical integral 0.059758445278, Pinsker limsup 0.508821024636
+ten expansion times: 1.09166233964e-05 bits
+63 conformal interval identities and bounds verified
+78 nonconstant-rate pairs share the stationary field kernel
+
+net-rate.py
+L2 kernel derivative maximum 0.0978866733355096
+L4 power and critical ratios 0.28557598234962056 0.9548604126351584
+L5 geometric price ratio 1.04777158258547e-27
+
+pair-scale.py
+Scaled integrals for r=2 verified, including both critical powers.
+ln z 10 JE(2z)=0.00863369026 JE(z squared)=1.056375
+ln z 30 JE(2z)=0.00352426283 JE(z squared)=1.28859762
+ln z 100 JE(2z)=0.00114971723 JE(z squared)=1.35811969
+ln z 300 JE(2z)=0.00039319011 JE(z squared)=1.37700327
+128 window partitions, including steep monotone stairs, passed.
+Cross-block entropy by two methods passed, 12 finite matrices.
+
+quantum-past.py
+O filter paths 181 steps 4396
+O maxima kinetic, positive form, loss, distance, price 1 1 0.99706523 0.0894391058 1
+
+registry.py
+Preserved all previous 770 records without change.
+References verified: 1666 files: 357
+862 entries, search, routes and display checks passed.
+
+build.py
+Print margins [55, 24, 54, 68, 72, 99, 65, 125] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 4 expected 4
+A4 proof, PDF links and web interaction checks passed.

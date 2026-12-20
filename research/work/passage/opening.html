@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>宇宙有没有一个共同的现在？</title><style>@@CSS@@</style></head><body>
+<nav><a href="#p1">流逝</a><a href="#p2">六个事件</a><a href="#p6">回到猜想</a><a href="#p7">局部先后</a><a href="#p8">偏向有多大</a><a href="#p10">有限观察者</a><a href="#p11">离散宇宙</a><a href="#p13">时间场</a><a href="#p15">生成</a></nav>
+<section class="sheet" id="p1">
+<h1>宇宙有没有一个共同的“现在”？</h1>
+<p class="lead">假如最后一件事已经发生了，时间却还在流逝，那么，每过一秒，究竟有什么东西改变了？</p>
+<p>我最想先试一个很具体的答案。假如全宇宙真有一个“现在”，它从一批事件移到下一批，那么即使所有钟都停了，也仍有一件事在改变。昨天被选中的那一刻，今天已经不再被选中。</p>
+<div class="viz"><p class="cap">同一份历史，另外加上一个标记</p>
+<svg id="mark" viewBox="0 0 620 154" role="img" aria-label="左侧一条有方向的事件线，右侧相同事件线上标记现在"></svg>
+<label>把标记移到<input id="selected" type="range" min="1" max="5" value="3" step="1"><output id="markout"></output></label>
+<p class="note" id="markinfo" aria-live="polite"></p></div>
+<p>把这个想法推到相对论中，马上就碰到一个问题。要让地球和一颗遥远的恒星一起进入下一刻，至少得说得清，这里的某个事件和那里的某个事件，究竟谁先、谁后，或者算同时。</p>
+<blockquote>仅靠完全对称的平直时空，即便允许随机分配先后，也无法给所有事件排出一套既尊重因果、又不偏向任何惯性系的总次序。</blockquote>
+<p>这个结论只用六个事件就能证明。它不依赖某个观察者是否看得见这六件事，也不要求“现在”的边缘平整或连续。证明之后还得再问，时间的流逝是否一定需要这种全宇宙共同的更替。</p>
+<p class="cite">读前六页可以独立理解主论点。第 7 至 12 页给出更强的数学界限。第 13 至 16 页研究额外的场、事件生成和观测。全文取光速 c = 1。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>六个事件，三道判断题</h2>
+<p>在一张平面上画一个半径为 1 的圆。圆周上每隔 60 度放一个点。红色的三个事件发生在参考坐标时间 −0.6，蓝色的三个发生在 +0.6。这里的时间标记只为画图和计算距离服务。</p>
+<div class="viz"><p class="cap">俯视图　·　同号的红蓝两点正好相对</p>
+<svg id="hex" viewBox="0 0 620 244" role="img" aria-label="三个红色事件分别连向两个能及时收到因果信号的蓝色事件"></svg>
+<div class="controls" role="group" aria-label="查看哪一个红点的因果关系"><button type="button" data-edge="0" aria-pressed="true">看 A₁</button><button type="button" data-edge="1" aria-pressed="false">看 A₂</button><button type="button" data-edge="2" aria-pressed="false">看 A₃</button><button type="button" data-edge="3" aria-pressed="false">看全部</button></div>
+<p class="note" id="hexinfo" aria-live="polite"></p></div>
+<p>红蓝事件相隔 1.2 个时间单位。红点到邻近两个蓝点的距离都是 1，因而可以用低于光速的信号连过去。凡是尊重因果的排序，都必须把这个红点排在那两个蓝点之前。</p>
+<p>但红点到正对面的同号蓝点，距离是 2。连光也来不及从前者赶到后者。这一对事件叫作<strong>类空分离</strong>。有的惯性系认为红点更早，也有的认为蓝点更早。</p>
+<aside><strong>给候选的全宇宙时间表出三道题</strong><p>对每一组同号事件，问蓝点 Bᵢ 有没有可能排在红点 Aᵢ 之前，或跟它同时？把这两种情形都记作一次“反排”。</p></aside>
+<p>三道题分别看似都可以答“有”。先别决定哪一道，下一页把三道题放在一起。</p>
+<p class="note screen"><a href="Six-Events-Lab.html">亲手给六个点排一次先后</a>，看看能不能让两组蓝点都排到红点前面。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>为什么随机抽签也过不了这三道题</h2>
+<h3>第一步　每张时间表最多反排一组</h3>
+<p>假定第一组与第二组都反排。符号 ≼ 表示早于或同时，≺ 表示严格早于。沿着上一页的两条因果连线走一圈，就得到</p>
+<div class="eq">B₁ ≼ A₁ ≺ B₂ ≼ A₂ ≺ B₁ 。</div>
+<p>这意味着 B₁ 严格早于自己。任意两组都能构成同样的矛盾。记反排的组数为 N，任何尊重因果又前后一致的总排序都满足 N ≤ 1。</p>
+<h3>第二步　如果没有偏好，平均至少反排一组半</h3>
+<p>对每一组类空事件，都可以在某个惯性系里让两者同时发生。以它们的中点为原点，在空间里旋转半圈，正好交换两者。再变换回原坐标。这个操作保持时间方向，也保持全部时空间隔。</p>
+<p>如果抽签规则只依赖这些不变的结构，交换前后概率应相同。设某一组同时的概率为 p，则蓝点在前和红点在前的概率各为 (1−p)/2。把同时也算作反排，就有</p>
+<div class="eq">Pr(Bᵢ ≼ Aᵢ) = (1+p)/2 ≥ 1/2 。</div>
+<p>因此三组的反排数期望至少为 3/2。它们可以完全相关，计算没有用到独立性。可是一个始终不超过 1 的数，平均怎么可能达到 1.5？</p>
+<blockquote>矛盾说明这三项不能兼得。给全部事件排先后，严格尊重类时因果，以及在完整平直时空的所有保时向庞加莱对称下分布不变。</blockquote>
+<aside><strong>枚举核对</strong><p>将并列也算在内，共有 4,683 种不同的先后排法。只有 223 种尊重六条因果关系。若让第一组蓝点严格在前，只剩 9 种。再让任意一组蓝点在前，就剩 0 种。</p></aside>
+<p class="cite">所用空间维数至少为二。六个点是事后挑出来检验全局规则的，不能先把六点图交给规则当成额外的参照物。这里比较的是同一套规则对全时空的联合赋值，允许并列。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>动一动参考系，看看哪件事变了</h2>
+<p>取一对同号事件，把从红点指向蓝点的方向作为正方向。观察者沿这个方向运动，速度是光速的 u 倍。坐标时间差按洛伦兹变换变为</p>
+<div class="eq">Δt′ = (1.2 − 2u) / √(1−u²) 。</div>
+<div class="viz"><p class="cap">上方比较正对面的两个点，下方比较能单向传递信号的一组</p>
+<svg id="frame" viewBox="0 0 620 162" role="img" aria-label="同号点可以互换先后，邻近点的顺序始终相同"></svg>
+<label>速度占光速<input id="speed" type="range" min="-95" max="95" step="1" value="80"><output id="speedout"></output></label>
+<p class="note" id="speedinfo" aria-live="polite"></p></div>
+<p>邻近蓝点在这条轴上的位移投影只有 0.5，时间差变成 (1.2−0.5u)/√(1−u²)，永远为正。任何惯性系都承认红点有机会影响这个蓝点。</p>
+<h3>这个证明没有禁止宇宙有自己的参照系</h3>
+<p>选定一个惯性观察者，他就可以用自己的等时面排序。带着物质分布的宇宙还可能有自然的共动参考系。第 3 页排除的是在没有这种输入的对称时空里，让整个排序的概率分布仍然保留全部对称。</p>
+<p>还有一个更细的区别。一个观察者可以把所有事件分到许多张等时面里。哪一张叫今天，仍需给出一个事件或读数。哪一张正在成为现实，又多了一项主张。</p>
+<p class="cite">这里比较的是事件的坐标时间，已将光传播的延迟和坐标指派分开。接收照片的顺序，不能直接当作照片里两件事的发生顺序。</p>
+</section>

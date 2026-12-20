@@ -1,0 +1,652 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最后一次变化之后，时间还在流逝吗？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+
+h4{margin:14px 0 6px;font:600 17px/1.5 var(--sans);color:var(--accent)}
+.sheet .newhead{font:700 25.5px/1.38 var(--body);margin:0 0 19px;color:var(--ink)}
+.eq .root,.m .root{border-top:1px solid currentColor}
+.p17 .refnote{margin-top:24px}
+@media print{
+.p94 main,.p95 main,.p96 main,.p113 main{font-size:16.8px;line-height:1.78}
+.p12 main{line-height:1.73}
+.p94 p,.p95 p,.p96 p,.p113 p{margin-bottom:10px}
+.p95 th,.p95 td{padding:6px 8px}.p95 table{margin:11px 0 15px}
+.p96 .eq,.p94 .eq,.p95 .eq{margin:11px 0 12px;padding:10px 8px}
+.p17 li{padding:13px 0 13px 36px}
+.p17 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+}
+@media screen{
+.screenonly.bar{gap:10px 18px;padding:15px 18px}.bar a{white-space:nowrap}
+.sheet .newhead{font-size:clamp(21px,4vw,26px)}
+.sheet a:not(.cite a){text-decoration:underline;text-underline-offset:3px;text-decoration-color:#9fbdba}
+}
+@media print{.p113 main{font-size:16.2px;line-height:1.68}.p113 .eq{margin:8px 0;padding:7px}.p12 main{line-height:1.66}.p2 main{line-height:1.75}}
+@media print{.p12 main{font-size:16.7px;line-height:1.68}.p12 main p{margin-bottom:10px}}
+</style></head><body><nav class="screenonly bar" aria-label="章节导航"><a href="#part0">摘要</a><a href="#demo">红蓝灯</a><a href="#part94">绝对零度</a><a href="#qubit">量子钟实验</a><a href="#part113">流逝算变化吗</a><a href="#part12">结论</a><a href="#part13">附录</a><a href="#part15">文献</a></nav><section class="sheet p0" id="part0"><header><b>AFTER THE LAST CHANGE</b><span>研究论文　 /　 内审稿　v1.2</span></header><main><h1>最后一次变化之后，<br><span>时间还在流逝吗？</span></h1>
+<p class="subtitle"><strong>无变化区间的时长、记录与可辨识性</strong></p>
+<p class="eng"><em>After the Last Change: What Can Records Establish About Elapsed Time?</em></p>
+<p class="meta">研究论文 · 预印本 v1.2 内审稿 · 2026 年 12 月 13 日 · 未经同行评审</p>
+<h2 class="ab">摘要</h2>
+<p>如果宇宙中的每个原子都停下来，我们凭什么说时间仍在流逝？本文将这一问题加强为一项思想实验，假定所有能更新记录的物理过程都已停止。我们区分两种情形。若再无变化，且静止延长不影响既往记录的分布和读出方式，这些记录就无法区分各种延长。若世界随后恢复，结论取决于恢复规律。对于不记忆已等待时长的齐次跳跃模型，我们证明等待时长与恢复后的无时间戳记录独立。放宽这一条件，即使等待时长的分布和所有独立重复试验的灯色序列分布完全相同，已知规律的观察者判断一次停顿长短的最优正确率仍可从 50% 变到 100%。</p>
+<p>本文给出任意有限记录集合下该正确率的精确上下界，并区分知道规律的人能做到什么，以及只能读取日志的人能保证什么。若长短等可能，且已等待多久对未来联合分布的影响在总变差意义下至多为 0.05，则正确率至多为 55%。该界可以达到。另以两能级系统说明，能量分布相同，区分两个时刻的能力却可以不同。<strong>没有新记录，不能推出经过了零秒。给历史加上时长，也不能证明“现在”在客观地移动。</strong></p>
+<p class="keys"><strong>关键词</strong>　时间哲学、无变化时间、可辨识性、马尔可夫过程、部分识别</p>
+<h2>问题的起点</h2>
+<p>假设宇宙最后一次物理变化是一个寄存器从 0 跳到 1。甲说，时间到此为止。乙说，此后还延续了一亿年。丙说，此后永无终点。三人手中的记录都以 1 结尾。</p>
+<p>分歧在最后一笔之后。若要把“一亿年”当成一个物理判断，我们有权追问，哪一条记录、哪一条经过独立检验的定律，或者哪一种关于时空的承诺，排除了其他两种说法？</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>01</b>　/　22</span></footer></section><section class="sheet p1" id="part1"><header><b>AFTER THE LAST CHANGE</b><span>时间与证据　 /　 时间的可辨识性</span></header><main><h2><span class="num">01</span>先问哪一种差别消失了</h2>
+<p>“所有原子都停止运动”仍然太弱。即便理想化地固定每个原子的质心，光仍可能传播，能级叠加态的相对相位也可能改变。本文把问题推到一个极限。没有外界，物质与场没有可辨的内在演化，内部也没有能够依次读出的钟、记忆更新或观测记录。我们暂不把“已经过去多久”列为物质状态的一部分。这个选择会受到质疑，第 9 节将正面处理。</p>
+<h3>1.1　三种问题需要三种证据</h3>
+<table>
+<thead>
+<tr>
+<th>要判断的命题</th>
+<th>需要给出的依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两个时刻有先后</td>
+<td>什么使两个位置有别，什么定义较早与较晚</td>
+</tr>
+<tr>
+<td>两者间有确定时长</td>
+<td>哪条路径和哪种度量给出间隔，单位如何校准</td>
+</tr>
+<tr>
+<td>时间客观地流逝</td>
+<td>除了先后与间隔，何谓“现在”在向前推移</td>
+</tr>
+</tbody>
+</table>
+<p>给一张事件表中的所有间隔都乘二，先后顺序不变。即使给出了每段长度，整张表也没有指定哪一行是当下。所以下文的数学结果只处理记录能支持的时长判断。对流逝本身的解释还需要论证。<sup class="cite">[<a href="#ref1">1</a>–<a href="#ref2">2</a>]</sup></p>
+<h3>1.2　没有任何变化，与最后一次变化之后</h3>
+<p>想象一个从来就不变的世界。说“它从星期一静止到星期二”已经替它选好了两个日期。一个有过最后一次变化的世界稍有不同，至少有一个事件可以充当起点。再往前走一步，如果冻结后发生了新事件，我们还有机会用终点来检验某种恢复规律。伦德尔也区分了完全不变的世界和变化之间的空档。<sup class="cite">[<a href="#ref1">1</a>]</sup></p>
+<p>本文采用一条克制的证据标准。<strong>一个时长判断若要比竞争判断得到更多的记录支持，至少要指出在哪个允许的观察方案下，它们对记录给出了不同的概率。</strong> 理论仍可凭规律的统一性获得支持，世界也可能具有目前不可测的性质。这条标准只限制我们能从记录推出什么。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="660" height="153" viewBox="0 0 660 153" style="max-width:100%;height:auto;font-family:Segoe UI,Microsoft YaHei,sans-serif" role="img" aria-label="同一份记录的三种候选末端。虚线仅表示假设的延长，不代表观测。"><title>同一份记录的三种候选末端。虚线仅表示假设的延长，不代表观测。</title><rect x="0" y="0" width="660" height="153" fill="#f3f6f7"/><text x="175" y="21" text-anchor="middle" font-size="12" font-weight="600" fill="#14635e">共同记录</text><text x="301" y="21" text-anchor="middle" font-size="12" font-weight="600" fill="#bd462d">最后一次写入</text><text x="476" y="21" text-anchor="middle" font-size="12" font-weight="600" fill="#162f43">候选的时间延长</text><line x1="301" y1="28" x2="301" y2="140" stroke="#e5b3a5" stroke-width="1" stroke-dasharray="4 4"/><text x="18" y="53" text-anchor="start" font-size="13" font-weight="600" fill="#162f43">甲　终结</text><line x1="134" y1="49" x2="301" y2="49" stroke="#14635e" stroke-width="2"/><circle cx="143" cy="49" r="4" fill="#14635e"/><circle cx="173" cy="49" r="4" fill="#14635e"/><circle cx="187" cy="49" r="4" fill="#14635e"/><circle cx="240" cy="49" r="4" fill="#14635e"/><circle cx="255" cy="49" r="4" fill="#14635e"/><line x1="301" y1="42" x2="301" y2="56" stroke="#162f43" stroke-width="2"/><circle cx="301" cy="49" r="5" fill="#bd462d"/><text x="18" y="91" text-anchor="start" font-size="13" font-weight="600" fill="#162f43">乙　有限延长</text><line x1="134" y1="87" x2="301" y2="87" stroke="#14635e" stroke-width="2"/><circle cx="143" cy="87" r="4" fill="#14635e"/><circle cx="173" cy="87" r="4" fill="#14635e"/><circle cx="187" cy="87" r="4" fill="#14635e"/><circle cx="240" cy="87" r="4" fill="#14635e"/><circle cx="255" cy="87" r="4" fill="#14635e"/><line x1="301" y1="87" x2="505" y2="87" stroke="#8197a2" stroke-width="1.7" stroke-dasharray="4 4"/><line x1="505" y1="80" x2="505" y2="94" stroke="#162f43" stroke-width="2"/><circle cx="301" cy="87" r="5" fill="#bd462d"/><text x="18" y="129" text-anchor="start" font-size="13" font-weight="600" fill="#162f43">丙　无限延长</text><line x1="134" y1="125" x2="301" y2="125" stroke="#14635e" stroke-width="2"/><circle cx="143" cy="125" r="4" fill="#14635e"/><circle cx="173" cy="125" r="4" fill="#14635e"/><circle cx="187" cy="125" r="4" fill="#14635e"/><circle cx="240" cy="125" r="4" fill="#14635e"/><circle cx="255" cy="125" r="4" fill="#14635e"/><line x1="301" y1="125" x2="625" y2="125" stroke="#8197a2" stroke-width="1.7" stroke-dasharray="4 4"/><line x1="617" y1="120" x2="625" y2="125" stroke="#8197a2" stroke-width="1.5"/><line x1="617" y1="130" x2="625" y2="125" stroke="#8197a2" stroke-width="1.5"/><circle cx="301" cy="125" r="5" fill="#bd462d"/></svg><figcaption><b>图 1</b>　同一份记录的三种候选结尾。虚线表示假设的时间延长，长度不按比例。</figcaption></figure></main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>02</b>　/　22</span></footer></section><section class="sheet p2" id="part2"><header><b>AFTER THE LAST CHANGE</b><span>观测等价　 /　 时间的可辨识性</span></header><main><h2><span class="num">02</span>时间终结、零秒与无法辨识</h2>
+<p>设 <span class="m">M</span> 是一份完整的候选世界描述，<span class="m">ℰ</span> 是内部实际允许的观察方案集合。每个方案 <span class="m">e</span> 产生记录 <span class="m">R<sub>e</sub></span>，其分布记作 <span class="m">P<span class="script"><sup>e</sup><sub>M</sub></span></span>。不同模型使用同一记录空间。若一项操作需要一只继续走动的外部秒表，它就不属于完全冻结这个问题的观察集合。</p>
+<div class="eq eq"><span>M ∼ N　⇔　P<span class="script"><sup>e</sup><sub>M</sub></span> = P<span class="script"><sup>e</sup><sub>N</sub></span>　<span class="roman">for all</span>　e ∈ ℰ</span></div>
+<p>在目标量 <span class="m">g</span> 有定义的模型范围内，若它在每一对等价模型上都取相同值，就称它相对于这些观察<strong>可辨识</strong>。这借用了统计学的标准概念。<sup class="cite">[<a href="#ref3">3</a>]</sup> 注意“分布一样”强于“碰巧看到同一个结果”。</p>
+<h3>2.1　末端延长的引理</h3>
+<p>设一族候选历史共享截至最后事件的完整物理记录 <span class="m">H</span> 的分布。每一种允许的输出都只能从 <span class="m">H</span> 读出，读出规则在候选历史间相同。最后事件之后，任一候选延长都不改变上述条件。则任何两个这种延长都观测等价。</p>
+<p class="proof"><strong>证明。</strong> 设 <span class="m">K<sub>e</sub>(B<span class="roman">|</span> h)</span> 是给定记录 <span class="m">h</span> 后输出落在集合 <span class="m">B</span> 内的概率，允许随机读出。对每种延长 <span class="m">L</span> 都有</p>
+<div class="eq eq"><span>P<span class="script"><sup>e</sup><sub>L</sub></span>(B) = ∫ K<sub>e</sub>(B <span class="roman">|</span> h) dP<sub>H</sub>(h)</span></div>
+<p>右边没有 <span class="m">L</span>。因此任何只处理这些记录的计算，都不能使一个延长比另一个更受数据支持。若连读出者也不存在，这里比较的是历史所包含的记录，不假定末日之后还有人在做实验。证毕。</p>
+<h3>2.2　这条引理有多强？</h3>
+<p>它刻意保留了一个可能失败的前提。若某条有独立根据的全局边界条件要求不同终点对应不同的早期历史，那么 <span class="m">P<sub>H</sub></span> 可能随终点改变。若差别能保留到至少一种允许的读出结果中，早期记录就有鉴别力。引理没有证明所有世界都允许随意延长。</p>
+<p>还要区分三个答案。模型给定区间且长度为零，是一个数值答案。不同长度对每种允许的记录都给出相同分布，时长便不可辨识。若模型根本不包含末事件以后的时刻，那里没有一对端点可供求值，问题可能未定义。把后两种情形都填作 0 会抹掉重要差别。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>03</b>　/　22</span></footer></section><section class="sheet p3" id="part3"><header><b>AFTER THE LAST CHANGE</b><span>思想实验　 /　 时间的可辨识性</span></header><main><h2><span class="num">03</span>没人见过的那一年</h2>
+<p>舒梅克在 1969 年提出了一种特别有力的反驳。一个世界只有甲、乙、丙三区。甲每 3 年、乙每 4 年、丙每 5 年各冻结一年，周期起点对齐。局部冻结时，别处的钟可以测出时长。第 12、15、20 年，两区同时冻结，剩下的一区都能确认预测。第 60 年，三地按规律应当一起冻结。<sup class="cite">[<a href="#ref4">4</a>]</sup></p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="660" height="119" viewBox="0 0 660 119" style="max-width:100%;height:auto;font-family:Segoe UI,Microsoft YaHei,sans-serif" role="img" aria-label="第 49 至第 60 年。方块表示冻结，小圆点表示仍在运行。"><title>第 49 至第 60 年。方块表示冻结，小圆点表示仍在运行。</title><text x="112" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">49</text><text x="9" y="44" text-anchor="start" font-size="13" font-weight="400" fill="#162f43">甲区 / 3 年</text><circle cx="112" cy="40" r="3" fill="#bdcccf"/><text x="9" y="74" text-anchor="start" font-size="13" font-weight="400" fill="#162f43">乙区 / 4 年</text><circle cx="112" cy="70" r="3" fill="#bdcccf"/><text x="9" y="104" text-anchor="start" font-size="13" font-weight="400" fill="#162f43">丙区 / 5 年</text><circle cx="112" cy="100" r="3" fill="#bdcccf"/><text x="157" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">50</text><circle cx="157" cy="40" r="3" fill="#bdcccf"/><circle cx="157" cy="70" r="3" fill="#bdcccf"/><rect x="150" y="93" width="14" height="14" rx="1" fill="#14635e"/><text x="202" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">51</text><rect x="195" y="33" width="14" height="14" rx="1" fill="#14635e"/><circle cx="202" cy="70" r="3" fill="#bdcccf"/><circle cx="202" cy="100" r="3" fill="#bdcccf"/><text x="247" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">52</text><circle cx="247" cy="40" r="3" fill="#bdcccf"/><rect x="240" y="63" width="14" height="14" rx="1" fill="#14635e"/><circle cx="247" cy="100" r="3" fill="#bdcccf"/><text x="292" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">53</text><circle cx="292" cy="40" r="3" fill="#bdcccf"/><circle cx="292" cy="70" r="3" fill="#bdcccf"/><circle cx="292" cy="100" r="3" fill="#bdcccf"/><text x="337" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">54</text><rect x="330" y="33" width="14" height="14" rx="1" fill="#14635e"/><circle cx="337" cy="70" r="3" fill="#bdcccf"/><circle cx="337" cy="100" r="3" fill="#bdcccf"/><text x="382" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">55</text><circle cx="382" cy="40" r="3" fill="#bdcccf"/><circle cx="382" cy="70" r="3" fill="#bdcccf"/><rect x="375" y="93" width="14" height="14" rx="1" fill="#14635e"/><text x="427" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">56</text><circle cx="427" cy="40" r="3" fill="#bdcccf"/><rect x="420" y="63" width="14" height="14" rx="1" fill="#14635e"/><circle cx="427" cy="100" r="3" fill="#bdcccf"/><text x="472" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">57</text><rect x="465" y="33" width="14" height="14" rx="1" fill="#14635e"/><circle cx="472" cy="70" r="3" fill="#bdcccf"/><circle cx="472" cy="100" r="3" fill="#bdcccf"/><text x="517" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">58</text><circle cx="517" cy="40" r="3" fill="#bdcccf"/><circle cx="517" cy="70" r="3" fill="#bdcccf"/><circle cx="517" cy="100" r="3" fill="#bdcccf"/><text x="562" y="18" text-anchor="middle" font-size="13" font-weight="400" fill="#162f43">59</text><circle cx="562" cy="40" r="3" fill="#bdcccf"/><circle cx="562" cy="70" r="3" fill="#bdcccf"/><circle cx="562" cy="100" r="3" fill="#bdcccf"/><rect x="589" width="36" height="116" fill="#fbe9df"/><text x="607" y="18" text-anchor="middle" font-size="13" font-weight="600" fill="#bd462d">60</text><rect x="600" y="33" width="14" height="14" rx="1" fill="#bd462d"/><rect x="600" y="63" width="14" height="14" rx="1" fill="#bd462d"/><rect x="600" y="93" width="14" height="14" rx="1" fill="#bd462d"/><text x="9" y="18" text-anchor="start" font-size="12" font-weight="600" fill="#162f43">模型年份</text></svg><figcaption><b>图 2</b>　一个周期的最后 12 年。方块表示冻结，圆点表示运行。第 60 年没有写入者。</figcaption></figure><h3>3.1　两套日历留下同一份日志</h3>
+<p>考虑两种解释。第一种沿用这三条周期律。第二种重复前 59 年的安排，跳过全部冻结的那一年。舒梅克本人讨论过这个替代解释。每个至少有一区运行的年份由当地人记录三地开停状况，保留行序，去掉研究者的年号。</p>
+<table>
+<thead>
+<tr>
+<th>地区</th>
+<th style="text-align:right">60 年模型的本地计数</th>
+<th style="text-align:right">59 年模型的本地计数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲区</td>
+<td style="text-align:right">60 − 20 = 40</td>
+<td style="text-align:right">59 − 19 = 40</td>
+</tr>
+<tr>
+<td>乙区</td>
+<td style="text-align:right">60 − 15 = 45</td>
+<td style="text-align:right">59 − 14 = 45</td>
+</tr>
+<tr>
+<td>丙区</td>
+<td style="text-align:right">60 − 12 = 48</td>
+<td style="text-align:right">59 − 11 = 48</td>
+</tr>
+</tbody>
+</table>
+<p>两份日志连顺序也相同。唯一被删除的行恰好没有执笔人。重复任意多轮，差别依然不会出现在这种日志里。这个演算假设没有老化、时钟漂移或其他跨越冻结的痕迹。</p>
+<h3>3.2　没有鉴别力的记录，仍有解释价值</h3>
+<p>为什么还可以相信第 60 年？三条周期律反复预测了局部冻结，假定它们在重合时仍成立，就有理由推断全域冻结。若两套日历均事先指定且给同一日志概率 1，该日志的似然比就是 1。舒梅克还提出更强的版本，冻结前的迟缓期能预示冻结时长，且各地冻结可部分重叠。若已有这种校准，日志就多了证据，否认重叠可能需要另设例外。<sup class="cite">[<a href="#ref4">4</a>]</sup></p>
+<p>科里什质疑各区域共享同一种时间流逝的预设。贝诺夫斯基则追问，若恰好经过一年能触发解冻，时间在因果解释中承担了什么角色。<sup class="cite">[<a href="#ref5">5</a>–<a href="#ref6">6</a>]</sup> 后一个问题把我们带到了恢复发生的那一刻。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>04</b>　/　22</span></footer></section><section class="sheet p4" id="part4"><header><b>AFTER THE LAST CHANGE</b><span>恢复机制　 /　 时间的可辨识性</span></header><main><h2><span class="num">04</span>相同的状态为什么会重新启动？</h2>
+<h3>4.1　决定论模型的限制</h3>
+<p>设完整状态满足自治方程 <span class="m">ẋ = F(x)</span>，且初值问题有唯一的前向解。若状态在一个非零区间内保持 <span class="m">x<sub>0</sub></span>，就有 <span class="m">F(x<sub>0</sub>) = 0</span>。常值解已经满足同一初值，唯一性排除了稍后自行离开的解。<sup class="cite">[<a href="#ref7">7</a>]</sup> 从这个推论得到的是“这套规律不允许这样的恢复”。时间是否还存在，方程并没有回答。</p>
+<p>去掉唯一性就有反例。对 <span class="m">ẋ = 2√<span class="root"><span class="roman">|</span>x<span class="roman">|</span></span></span>，任意 <span class="m">a ≥ 0</span> 都容许一条轨迹，它在 <span class="m">t &lt; 0</span> 时等于 <span class="m">−t<sup>2</sup></span>，在 <span class="m">0 ≤ t ≤ a</span> 时等于零，此后等于 <span class="m">(t−a)<sup>2</sup></span>。逐段求导可见两处连接点的导数都是零。方程允许停顿，却没有选定停多久。</p>
+<h3>4.2　随机恢复可以没有倒计时</h3>
+<p>每次从相同的已知状态进入静止段。记首次离开前的等待为 <span class="m">T &gt; 0</span>，假定几乎必然有限。<span class="m">R</span> 是离开时的标记及其后按同一规则产生的记录，无入场时间戳，也无固定的外部截止时刻。记 <span class="m">S(s) = P(T &gt; s)</span>。要求在已等到任意时刻后，剩余等待和出口记录仍服从最初的联合规律。具体说，对所有满足 <span class="m">S(s) &gt; 0</span> 的 <span class="m">s ≥ 0</span>、任意 <span class="m">u ≥ 0</span> 和记录集合 <span class="m">B</span>，要求以下<strong>联合无记忆条件</strong>成立。</p>
+<div class="eq eq1"><span>P(T &gt; s + u, R ∈ B <span class="roman">|</span> T &gt; s) = P(T &gt; u, R ∈ B)</span><span class="tag">(1)</span></div>
+<p><strong>命题 1。</strong> 在式（1）下，<span class="m">T</span> 服从指数分布，且与 <span class="m">R</span> 独立。</p>
+<p class="proof"><strong>证明。</strong> 取 <span class="m">B</span> 为全空间，得到 <span class="m">S(s+u) = S(s)S(u)</span>。若某个有限正点的生存概率为零，其一半处也必为零。反复二等分会与 <span class="m">S(0) = 1</span> 和右连续性矛盾。于是 <span class="m">−<span class="roman">log</span> S</span> 非负、单调且可加，故 <span class="m">S(s) = e<sup>−λs</sup></span>，由有限退出得 <span class="m">λ &gt; 0</span>。再取 <span class="m">u = 0</span>，得到 <span class="m">P(T &gt; s, R ∈ B) = S(s)P(R ∈ B)</span>。半直线生成等待时间的事件族，独立性成立。证毕。</p>
+<p>这是齐次连续时间马尔可夫链从固定的非吸收态出发时的熟知性质。<sup class="cite">[<a href="#ref8">8</a>]</sup> 它解释了一个容易遗漏的可能性。相同状态可以给出相同的瞬时退出率，仍在随机时刻离开。<strong>单有指数等待分布却推不出式（1）。</strong></p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>05</b>　/　22</span></footer></section><section class="sheet p5" id="part5"><header><b>AFTER THE LAST CHANGE</b><span>概率反例　 /　 时间的可辨识性</span></header><main><h2><span class="num">05</span>第一盏灯能告诉我们什么？</h2>
+<p>设世界恢复时首先亮起红灯或蓝灯。停顿内部没有指针和写入操作。我们只读取第一盏灯，后续记录若存在，假定给定灯色后不再依赖等待时长。</p>
+<h3>5.1　保持等待分布不变，只改颜色与时间的关联</h3>
+<p>令 <span class="m">T</span> 服从速率为 <span class="m">λ</span> 的指数分布。取 <span class="m">U = 1−e<sup>−λT</sup></span>，则 <span class="m">U</span> 在 0 到 1 上均匀分布。以中位数 <span class="m">m = (<span class="roman">log</span> 2)/λ</span> 为界，超出为长，否则为短。两类等可能。规定红灯概率为</p>
+<div class="eq eq2"><span>q<sub>α</sub>(u) = P(R = <span class="roman">red</span> <span class="roman">|</span> U = u) = ½ + α(u − ½),　<span class="roman">|</span>α<span class="roman">|</span> ≤ 1</span><span class="tag">(2)</span></div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="660" height="145" viewBox="0 0 660 145" style="max-width:100%;height:auto;font-family:Segoe UI,Microsoft YaHei,sans-serif" role="img" aria-label="红灯概率对时长分位数的三条曲线，均值都为二分之一。"><title>红灯概率对时长分位数的三条曲线，均值都为二分之一。</title><text x="121" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#162f43">反向关联   α = −1</text><line x1="43" y1="121" x2="200" y2="121" stroke="#dce5e7" stroke-width="1"/><text x="37" y="125" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">0</text><line x1="43" y1="81.5" x2="200" y2="81.5" stroke="#dce5e7" stroke-width="1" stroke-dasharray="4 4"/><text x="37" y="85.5" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">½</text><line x1="43" y1="42" x2="200" y2="42" stroke="#dce5e7" stroke-width="1"/><text x="37" y="46" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">1</text><line x1="43" y1="42" x2="43" y2="121" stroke="#c4d2d5" stroke-width="1"/><line x1="121.5" y1="121" x2="121.5" y2="42" stroke="#8c9ca6" stroke-width="1" stroke-dasharray="4 4"/><line x1="43" y1="42.0" x2="200" y2="121.0" stroke="#bd462d" stroke-width="2.9"/><circle cx="82.25" cy="61.75" r="3.9" fill="#bd462d"/><circle cx="160.75" cy="101.25" r="3.9" fill="#bd462d"/><text x="82.25" y="139" text-anchor="middle" font-size="12" font-weight="400" fill="#162f43">短</text><text x="160.75" y="139" text-anchor="middle" font-size="12" font-weight="400" fill="#162f43">长</text><text x="340" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#162f43">无关联   α = 0</text><line x1="262" y1="121" x2="419" y2="121" stroke="#dce5e7" stroke-width="1"/><text x="256" y="125" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">0</text><line x1="262" y1="81.5" x2="419" y2="81.5" stroke="#dce5e7" stroke-width="1" stroke-dasharray="4 4"/><text x="256" y="85.5" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">½</text><line x1="262" y1="42" x2="419" y2="42" stroke="#dce5e7" stroke-width="1"/><text x="256" y="46" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">1</text><line x1="262" y1="42" x2="262" y2="121" stroke="#c4d2d5" stroke-width="1"/><line x1="340.5" y1="121" x2="340.5" y2="42" stroke="#8c9ca6" stroke-width="1" stroke-dasharray="4 4"/><line x1="262" y1="81.5" x2="419" y2="81.5" stroke="#bd462d" stroke-width="2.9"/><circle cx="301.25" cy="81.5" r="3.9" fill="#bd462d"/><circle cx="379.75" cy="81.5" r="3.9" fill="#bd462d"/><text x="301.25" y="139" text-anchor="middle" font-size="12" font-weight="400" fill="#162f43">短</text><text x="379.75" y="139" text-anchor="middle" font-size="12" font-weight="400" fill="#162f43">长</text><text x="559" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#162f43">正向关联   α = 1</text><line x1="481" y1="121" x2="638" y2="121" stroke="#dce5e7" stroke-width="1"/><text x="475" y="125" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">0</text><line x1="481" y1="81.5" x2="638" y2="81.5" stroke="#dce5e7" stroke-width="1" stroke-dasharray="4 4"/><text x="475" y="85.5" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">½</text><line x1="481" y1="42" x2="638" y2="42" stroke="#dce5e7" stroke-width="1"/><text x="475" y="46" text-anchor="end" font-size="12" font-weight="400" fill="#162f43">1</text><line x1="481" y1="42" x2="481" y2="121" stroke="#c4d2d5" stroke-width="1"/><line x1="559.5" y1="121" x2="559.5" y2="42" stroke="#8c9ca6" stroke-width="1" stroke-dasharray="4 4"/><line x1="481" y1="121.0" x2="638" y2="42.0" stroke="#bd462d" stroke-width="2.9"/><circle cx="520.25" cy="101.25" r="3.9" fill="#bd462d"/><circle cx="598.75" cy="61.75" r="3.9" fill="#bd462d"/><text x="520.25" y="139" text-anchor="middle" font-size="12" font-weight="400" fill="#162f43">短</text><text x="598.75" y="139" text-anchor="middle" font-size="12" font-weight="400" fill="#162f43">长</text></svg><figcaption><b>图 3</b>　横轴为等待时长的分位数，纵轴为红灯概率。圆点给出每半区间的平均值。</figcaption></figure><p>在整个单位区间上取平均，红灯率恒为 1/2。只在前半区间和后半区间上取平均，红灯率分别为 <span class="m">1/2−α/4</span> 和 <span class="m">1/2+α/4</span>。于是得到下表。</p>
+<table>
+<thead>
+<tr>
+<th>规律</th>
+<th style="text-align:right">短等待后亮红灯</th>
+<th style="text-align:right">长等待后亮红灯</th>
+<th style="text-align:right">只看颜色的最优正确率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>反向关联，α = −1</td>
+<td style="text-align:right">75%</td>
+<td style="text-align:right">25%</td>
+<td style="text-align:right">75%</td>
+</tr>
+<tr>
+<td>无关联，α = 0</td>
+<td style="text-align:right">50%</td>
+<td style="text-align:right">50%</td>
+<td style="text-align:right">50%</td>
+</tr>
+<tr>
+<td>正向关联，α = 1</td>
+<td style="text-align:right">25%</td>
+<td style="text-align:right">75%</td>
+<td style="text-align:right">75%</td>
+</tr>
+</tbody>
+</table>
+<p>若知道规律，按关联方向判断，最优正确率是 <span class="m">1/2+<span class="roman">|</span>α<span class="roman">|</span>/4</span>。若只拿到相互独立的重复灯色记录，任一指定的 <span class="m">n</span> 色序列在每个模型中的概率都是 <span class="m">2<sup>−n</sup></span>。仅凭这份日志，连该把红灯解释成长还是短都无法学到。</p>
+<h3>5.2　时间信息从哪里来？</h3>
+<p>式（2）把等待年龄与出口连在一起，属于可用半马尔可夫核描述的情形。<sup class="cite">[<a href="#ref9">9</a>]</sup> 若 α 非零，只考察等到某一时刻仍未恢复的轮次，红灯概率会随筛选时刻而变，式（1）失效。把年龄算进完整状态，状态便一直在变。若把它看成直接依赖历史的规律，就必须另行论证这种规律为何合理。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>06</b>　/　22</span></footer></section><aside class="screenonly demo" id="demo" aria-labelledby="demotitle">
+<style>
+.demo{font:normal 16px/1.7 var(--sans);margin:18px auto;background:#fff;max-width:min(210mm,100%);border-top:4px solid #08625e;padding:clamp(20px,5vw,44px) clamp(20px,6vw,66px)}
+.demo .intro{font-size:13px;letter-spacing:.9px;color:var(--accent);font-weight:600}
+.demo h2{font:700 clamp(22px,5vw,26px)/1.5 var(--body);margin:5px 0 9px}
+.demo p{text-align:left;margin-bottom:12px}.demo .quiet{font-size:14px;color:#425d69}
+.demo .kind,.demo .pick{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.demo button{background:#f4f8f8;border:1px solid #c2d2d3;color:var(--ink);font:600 14px/1.5 var(--sans);padding:8px 13px;cursor:pointer;border-radius:5px}
+.demo button[aria-pressed=true]{background:#124357;color:#fff;border-color:#124357}
+.demo button:focus-visible,.demo input:focus-visible{outline:3px solid #a8412c;outline-offset:4px}
+.demo .sline{display:flex;justify-content:space-between;align-items:baseline}
+.demo .sline output{font:700 22px/1.4 Georgia;color:var(--accent)}
+.demo input{width:100%;accent-color:var(--accent);height:26px;margin:3px 0;cursor:pointer}
+.demo .pick{margin:0 0 20px;justify-content:space-between}
+.demo .barrow{display:grid;grid-template-columns:8em minmax(40px,1fr) 4.3em;line-height:1.8;gap:10px;margin:10px 0;align-items:center;font-size:14.2px}
+.demo .track{background:#255d86;display:block;height:13px;overflow:hidden;border-radius:2px}
+.demo .track i{display:block;height:100%;background:#bd492f}
+.demo .barrow b{text-align:right;font-variant-numeric:tabular-nums}
+.demo .ind{border-top:1px solid var(--rule);padding-top:12px}
+.demo .red{color:#a63824}.demo .blue{color:#1e5277}
+.demo .nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}
+.demo .nums div{background:#eff6f5;padding:12px 16px;font-size:14px}
+.demo .nums b{display:block;font:500 29px/1.4 Georgia;color:var(--accent)}
+.demo details{font-size:14px;color:var(--secondary);margin-top:12px}
+.demo details p{margin-top:6px}.demo summary{cursor:pointer;color:var(--accent)}
+@media(max-width:550px){.demo .barrow{font-size:13px;grid-template-columns:7em minmax(35px,1fr) 3.7em;gap:6px}.demo .nums div{padding:12px 8px;font-size:12px}.demo .nums b{font-size:25px}.demo button{padding:7px 9px;font-size:13px}}
+</style>
+<div class="intro">交互演算　/　第 5 节与附录 A</div>
+<h2 id="demotitle">同一份灯色日志，能读出多少时间信息？</h2>
+<p class="quiet">每次停顿都有一半机会超过中位时长。切换规律或拖动滑块，观察哪些概率发生了变化。所有读数都是模型的理论值。</p>
+<div class="kind" role="group" aria-label="选择恢复规律">
+<button type="button" data-mode="linear" aria-pressed="true">线性规律 · 第 5 节</button>
+<button type="button" data-mode="step" aria-pressed="false">阶跃规律 · 附录 B</button>
+</div>
+<p id="law" class="quiet">红灯概率随等待时长的分位数线性变化。</p>
+<div class="sline"><label for="slope">关联方向与强度 <span id="coef">α</span></label><output id="signed" for="slope">+1.0</output></div>
+<input type="range" min="-10" max="10" step="1" value="10" id="slope">
+<div class="pick"><button type="button" data-set="-10">反向</button><button type="button" data-set="0">无关联</button><button type="button" data-set="10">正向</button></div>
+<div class="quiet"><b class="red">红色</b> 和 <b class="blue">蓝色</b> 分别表示两种灯色。右侧标出红灯率。</div>
+<div class="barrow"><span>短等待后</span><span class="track"><i id="shbar" style="width:25%"></i></span><b id="shpct">25%</b></div>
+<div class="barrow"><span>长等待后</span><span class="track"><i id="lgbar" style="width:75%"></i></span><b id="lgpct">75%</b></div>
+<div class="barrow ind"><strong>只保留灯色</strong><span class="track"><i style="width:50%"></i></span><b>50%</b></div>
+<div aria-live="polite" aria-atomic="true">
+<div class="nums"><div>始终红判长、蓝判短<b id="naive">75%</b></div><div>知道规律后最优判断<b id="opt">75%</b></div></div>
+<p id="ruling">红灯更常出现在长等待后。见红判长、见蓝判短最有利。</p>
+<p class="quiet" id="tol"></p>
+</div>
+<button type="button" id="case55">查看附录的 55% 算例</button>
+<details><summary>为什么两种规律的上限不同？</summary>
+<p>令 u 为等待时长的分位数。线性规律取 ½ + α(u − ½)，平均到长短两组后，红灯率为 ½ ± α/4。阶跃规律在长组直接取 ½ + β/2，在短组取 ½ − β/2。β = 1 时，红灯恰好等于长等待这个事件。</p>
+<p>在指数等待下，已经等待 s 之后，剩余等待 W 的分布不变。将 W 与 W + s 对应的红灯概率相减，取绝对值后再对 W 求平均，就得到式（4）中的总变差距离。线性规律的结果为 |α|(1 − exp(−λs))/2，上确界为 |α|/2。阶跃规律的上确界是 |β|/2，详见附录 B。</p>
+</details>
+<noscript>此处展示的是 α = 1 时的静态结果。交互计算需要启用 JavaScript。正文和证明可直接阅读。</noscript>
+<script>
+(function(){
+ const root=document.getElementById('demo');
+ const get=name=>root.querySelector('#'+name);
+ const slider=get('slope');
+ const modes=[...root.querySelectorAll('[data-mode]')];
+ let step=false;
+ const pct=x=>Number((x*100).toFixed(1))+'%';
+ function show(){
+   const a=Number(slider.value)/10, gain=a/(step?2:4);
+   const signed=(a>0?'+':a<0?'−':'')+Math.abs(a).toFixed(1);
+   get('coef').textContent=step?'β':'α';
+   get('signed').textContent=signed;
+   slider.setAttribute('aria-valuetext',signed);
+   get('law').textContent=step?'红灯概率只在跨过中位时长时改变，长短两组各取一个固定值。':'红灯概率随等待时长的分位数线性变化。';
+   modes.forEach(x=>x.setAttribute('aria-pressed',String((x.dataset.mode==='step')===step)));
+   for(const [key,x] of [['sh',.5-gain],['lg',.5+gain]]){
+     get(key+'bar').style.width=pct(x);
+     get(key+'pct').textContent=pct(x);
+   }
+   get('naive').textContent=pct(.5+gain);
+   get('opt').textContent=pct(.5+Math.abs(gain));
+   get('ruling').textContent=a>0?'红灯更常出现在长等待后。见红判长、见蓝判短最有利。':a<0?'红灯更常出现在短等待后。调转判法才能获得右边的成绩。':'长短两组的灯色分布相同。任何只读灯色的判法都只有一半机会答对。';
+   get('tol').textContent='式（4）中的最大偏差 Δ = '+(Math.abs(a)/2).toFixed(2)+'。按式（5），正确率至多为 '+pct(.5+Math.abs(a)/2)+'。'+(step||!a?'当前规律达到了上限。':'当前规律只用到上限所允许的一半增益。');
+ }
+ modes.forEach(x=>x.addEventListener('click',()=>{step=x.dataset.mode==='step';show()}));
+ root.querySelectorAll('[data-set]').forEach(x=>x.addEventListener('click',()=>{slider.value=x.dataset.set;show()}));
+ get('case55').addEventListener('click',()=>{step=true;slider.value='1';show()});
+ slider.addEventListener('input',show);
+ show();
+})();
+</script>
+</aside>
+<section class="sheet p6" id="part6"><header><b>AFTER THE LAST CHANGE</b><span>数学结果　 /　 时间的可辨识性</span></header><main><h2><span class="num">06</span>已知两边的比例，能把长短猜准到什么程度？</h2>
+<p>灯色一半对一半是特例。现在让 <span class="m">R</span> 取值于有限集合 <span class="m">ℛ</span>，记其分布为 <span class="m">π</span>。本节起用 <span class="m">H</span> 表示长等待事件，记 <span class="m">P(H) = b</span>。允许所有满足这两份边缘分布的联合规律 <span class="m">J</span>。若完整的等待分布已给定，阈值也已固定，此设定仍然适用。先按联合表抽取长短与记录，再在相应一侧依原分布抽取时长即可。概率为零的一侧可略去。</p>
+<p>令 <span class="m">A<sup>*</sup>(J)</span> 表示知道联合规律、却只能看到本次记录的观察者所能达到的最高正确率。判为长的记录集合记为 <span class="m">B</span>。对同一记录随机混用两个判断无法超过其中较优者。<sup class="cite">[<a href="#ref10">10</a>]</sup></p>
+<h3>命题 2　有限记录的精确可达范围</h3>
+<div class="eq eq3"><span><span class="roman">max</span>(b, 1 − b)　≤　A<sup>∗</sup>(J)　≤　1 − <span class="limits"><span class="roman">min</span><small>B ⊆ ℛ</small></span> <span class="roman">|</span>π(B) − b<span class="roman">|</span></span><span class="tag">(3)</span></div>
+<p>上下端点及其间每个数都可达到。这里改变的是联合规律，观察者在每个规律下分别作最优判断。</p>
+<p class="proof"><strong>下界。</strong> 总猜多数类就有左端的成绩。取记录与长短独立的联合表，任何记录都不改变长短概率，故下界可达。</p>
+<p><strong>上界。</strong> 令 <span class="m">D</span> 为“记录落入 <span class="m">B</span>”。判断错误恰在 <span class="m">D</span> 与 <span class="m">H</span> 中仅一个发生时出现，故</p>
+<div class="eq eq"><span>P(D △ H) = P(D) + P(H) − 2P(D ∩ H) ≥ <span class="roman">|</span>π(B) − b<span class="roman">|</span></span></div>
+<p>取使差值最小的 <span class="m">B</span>。若 <span class="m">π(B) ≤ b</span>，把该集合的概率质量全部分到长类，再从外面补足。若 <span class="m">π(B) &gt; b</span>，只从集合内部取够长类所需的质量。可在一个记录值内拆分概率。这样两个事件一个包含另一个，等号成立，且每列总量不变。</p>
+<p><strong>中间值。</strong> 将独立表与达到上界的表连续混合，边缘保持不变。最优正确率是有限个线性函数的最大值，因而连续。由介值定理，区间内每个正确率都可达。证毕。</p>
+<p>这一步使用了固定边缘分布的经典配对思想。<sup class="cite">[<a href="#ref11">11</a>–<a href="#ref12">12</a>]</sup> 式（3）针对的是二分类正确率。如果恢复规律只略微偏离式（1），上界可能进一步降低。附录 A、B 给出精确结果。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>07</b>　/　22</span></footer></section><section class="sheet p7" id="part7"><header><b>AFTER THE LAST CHANGE</b><span>判断与学习　 /　 时间的可辨识性</span></header><main><h2><span class="num">07</span>知道规律的人与只有日志的人</h2>
+<h3>7.1　同样的记录频率，可能有多大差别？</h3>
+<p>设长短各占一半。式（3）的右端只需找出一组记录，使它们的概率和尽可能接近一半。例如三种记录的概率为 40%、30%、30%。最接近的是 40% 或 60%。即使把它们与时长尽量配对，仍有至少 10% 的判断必错。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="660" height="150" viewBox="0 0 660 150" style="max-width:100%;height:auto;font-family:Segoe UI,Microsoft YaHei,sans-serif" role="img" aria-label="五种记录的可达准确率区间，长短各占一半。"><title>五种记录的可达准确率区间，长短各占一半。</title><line x1="148.0" y1="18" x2="148.0" y2="146" stroke="#dce6e6" stroke-width="1"/><text x="148.0" y="12" text-anchor="middle" font-size="11" font-weight="400" fill="#162f43">50%</text><line x1="229.0" y1="18" x2="229.0" y2="146" stroke="#dce6e6" stroke-width="1"/><text x="229.0" y="12" text-anchor="middle" font-size="11" font-weight="400" fill="#162f43">60%</text><line x1="310.0" y1="18" x2="310.0" y2="146" stroke="#dce6e6" stroke-width="1"/><text x="310.0" y="12" text-anchor="middle" font-size="11" font-weight="400" fill="#162f43">70%</text><line x1="391.0" y1="18" x2="391.0" y2="146" stroke="#dce6e6" stroke-width="1"/><text x="391.0" y="12" text-anchor="middle" font-size="11" font-weight="400" fill="#162f43">80%</text><line x1="472.0" y1="18" x2="472.0" y2="146" stroke="#dce6e6" stroke-width="1"/><text x="472.0" y="12" text-anchor="middle" font-size="11" font-weight="400" fill="#162f43">90%</text><line x1="553.0" y1="18" x2="553.0" y2="146" stroke="#dce6e6" stroke-width="1"/><text x="553.0" y="12" text-anchor="middle" font-size="11" font-weight="400" fill="#162f43">100%</text><text x="5" y="36" text-anchor="start" font-size="12" font-weight="400" fill="#162f43">唯一读数</text><line x1="148" y1="32" x2="148.0" y2="32" stroke="#14635e" stroke-width="4"/><circle cx="148" cy="32" r="4" fill="#162f43"/><circle cx="148.0" cy="32" r="4.5" fill="#bd462d"/><text x="648" y="36" text-anchor="end" font-size="13" font-weight="600" fill="#162f43">50%</text><text x="5" y="62" text-anchor="start" font-size="12" font-weight="400" fill="#162f43">两种等可能</text><line x1="148" y1="58" x2="553.0" y2="58" stroke="#14635e" stroke-width="4"/><circle cx="148" cy="58" r="4" fill="#162f43"/><circle cx="553.0" cy="58" r="4.5" fill="#bd462d"/><text x="648" y="62" text-anchor="end" font-size="13" font-weight="600" fill="#162f43">100%</text><text x="5" y="88" text-anchor="start" font-size="12" font-weight="400" fill="#162f43">40 / 30 / 30</text><line x1="148" y1="84" x2="472.0" y2="84" stroke="#14635e" stroke-width="4"/><circle cx="148" cy="84" r="4" fill="#162f43"/><circle cx="472.0" cy="84" r="4.5" fill="#bd462d"/><text x="648" y="88" text-anchor="end" font-size="13" font-weight="600" fill="#162f43">90%</text><text x="5" y="114" text-anchor="start" font-size="12" font-weight="400" fill="#162f43">三种等可能</text><line x1="148" y1="110" x2="418.00000000000006" y2="110" stroke="#14635e" stroke-width="4"/><circle cx="148" cy="110" r="4" fill="#162f43"/><circle cx="418.00000000000006" cy="110" r="4.5" fill="#bd462d"/><text x="648" y="114" text-anchor="end" font-size="13" font-weight="600" fill="#162f43">83.33%</text><text x="5" y="140" text-anchor="start" font-size="12" font-weight="400" fill="#162f43">80 / 10 / 10</text><line x1="148" y1="136" x2="310.0" y2="136" stroke="#14635e" stroke-width="4"/><circle cx="148" cy="136" r="4" fill="#162f43"/><circle cx="310.0" cy="136" r="4.5" fill="#bd462d"/><text x="648" y="140" text-anchor="end" font-size="13" font-weight="600" fill="#162f43">70%</text></svg><figcaption><b>图 4</b>　按各记录所占百分比列出可达区间。长短各占一半。第三行的上界为 90%。</figcaption></figure>
+<p>两色各半时，若规定当且仅当等待超过中位数才亮红灯，上界 100% 就能达到。这条阶跃规律比第 5 节的线性模型更强，所以两个上限不同。</p>
+<h3>7.2　无标签数据的保证</h3>
+<p><strong>推论。</strong> 若只有未配对的两份边缘分布，训练样本与待判断样本独立同分布，且允许上述全部联合规律，则任何学习方法在最坏情况下都不能保证超过多数类正确率。即使给无限多条无标签记录，结论也不变。</p>
+<p>证明只需考虑独立表。在该表下，本次长短与全部输入独立。总猜多数类恰可达到这个保证。对于红蓝灯，考虑更苛刻的情形，已知 α 只可能为 +1 或 −1。两种情形分别有 75% 的最优正确率，但任一固定判法在二者下的正确率之和都是 1。即使排除了独立表，仍然无法保证超过 50%。</p>
+<p>可辨识性问的是，给定记录的分布，能否唯一确定规律的某个性质。分类正确率问的是，指定了规律，能把一次等待的长短猜得多准。即使能分出长短，也未必能报出秒数。在式（2）中，换成任何正的 <span class="m">λ</span>，灯色与长短的联合表都不变，而中位秒数可以任意改变。<strong>能知道比中位数久，离知道恰好一亿年，还差一把有单位的尺。</strong></p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>08</b>　/　22</span></footer></section><section class="sheet p8" id="part8"><header><b>AFTER THE LAST CHANGE</b><span>校准与外推　 /　 时间的可辨识性</span></header><main><h2><span class="num">08</span>怎样取得独立证据？</h2>
+<h3>8.1　留出一只外部钟，再把它拿走</h3>
+<p>可以在局部系统中检验第 5 节的规律。每轮从相同入口状态开始，用独立参考钟测量首个出口时长，另存灯色。先用校准批次定下中位数与判断方向，再冻结判法，在独立测试批次上公布全部配对记录。要报告漏检、超时、时钟精度及温度漂移，长等待样本尤其不能因结束得晚而被删掉。</p>
+<p>举例来说，假定阈值恰好平分总体，各轮测试相互独立，零假设规定灯色与长短独立。给定事先选定的判法，每轮命中概率便是 1/2。预先约定在 100 次判断后做一次单侧检验，至少命中 75 次的概率为</p>
+<div class="eq eq"><span>2<sup>−100</sup> <span class="limits sum"><small>100</small>∑<small>k = 75</small></span> <span class="big">(</span><span class="frac choose"><span>100</span><span>k</span></span><span class="big">)</span> ≈ 2.81814 × 10<sup>−7</sup></span></div>
+<p>75 次是演算示例。校准样本的中位数未必平分测试总体。若单轮命中概率偏离 1/2、各轮相互依赖，或用测试数据挑选判法，就不能直接套用这个数。即使检验成功，隐藏的振荡器、环境记忆和年龄依赖的物理规律也都可能解释结果。</p>
+<h3>8.2　局部结论能推广多远？</h3>
+<p>记校准与目标条件下长短和灯色的联合分布为 <span class="m">P,Q</span>。若有独立理由保证总变差距离 <span class="m">d<sub class="roman">TV</sub>(P, Q) ≤ ε</span>，则同一判法的两个正确率相差至多 <span class="m">ε</span>，因为“判断正确”就是一个事件。<sup class="cite">[<a href="#ref10">10</a>]</sup> 若校准总体正确率为 75%，距离上限为 0.05，目标正确率至少为 70%。这是总体条件界，不含样本估计误差。</p>
+<p>关键在于能否证明这个距离上限。只比较两地的灯色，式（2）中 α 取相反端点时，两份颜色分布的距离为零，按红灯判长却会从 75% 跌至 25%。完全冻结的宇宙无法保留外部参考钟。将局部校准搬到全局，需要额外的自然律承诺。</p>
+<h3>8.3　观察如何结束也会改变答案</h3>
+<p>已知速率的泊松钟在固定时窗 <span class="m">t</span> 内一次也没跳，概率为 <span class="m">e<sup>−λt</sup></span>，沉默本身带有信息。若改成等首次跳动才结束，每轮都只数到一次。普雷赫等人研究持续观测下从跳跃序列估计总时长的问题。<sup class="cite">[<a href="#ref13">13</a>]</sup> 本文固定退出事件，追问它之前的等待。两种实验提供的数据不同。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>09</b>　/　22</span></footer></section><section class="sheet p9" id="part9"><header><b>AFTER THE LAST CHANGE</b><span>物理假设　 /　 时间的可辨识性</span></header><main><h2><span class="num">09</span>把“没有变化”推到极限</h2>
+<h3>9.1　恢复规律会不会偷偷放进一只钟？</h3>
+<p>会有这个风险。设两段历史的当前状态在所有方面都一样。若只因已经等了不同的时长，下一件事的条件概率便不同，那么它们至少在对未来的预测上有别。坚持以预测未来所需的全部信息定义“完整状态”，就要把这一差别记入状态。第 5 节的反例在这个强定义下不再是完全不变的世界。</p>
+<p>反过来，若只要求局部物质属性不变，允许规律直接依赖一段历史的长度，反例便有意义。这种选择能让持续时间参与因果解释，却不能再用这条规律独立证明时间必然存在。式（1）与式（2）分别展示了接受哪一条前提会付出什么代价。<sup class="cite">[<a href="#ref4">4</a>, <a href="#ref6">6</a>]</sup></p>
+<h3>9.2　绝对零度能提供这种静止吗？</h3>
+<p>在频率固定的量子谐振子模型中，热平衡平均能量在温度趋近 0 K 时趋向零点能 <span class="m">ℏω/2</span>。若哈密顿量不显含时间，孤立系统的能量本征态只随时间积累整体相位。对系统本身的测量无法分辨这个相位。位置测量仍可能有非零方差。这样的方差不能自动提供一串可读的滴答，高能定态也可以有不随时间改变的位置分布。<sup class="cite">[<a href="#ref16">16</a>–<a href="#ref17">17</a>]</sup></p>
+<p>此外，佩奇和伍特斯展示，整体定态可以包含内部时钟读数与其他子系统之间的关联。莫雷瓦等人用光子偏振演示了这类结构。<sup class="cite">[<a href="#ref18">18</a>–<a href="#ref19">19</a>]</sup> 所以，“整体定态”仍不足以保证内部没有时间记录。绝对零度、可观测量分布平稳、没有任何能计时的差别，是三个要分别论证的命题。</p>
+<h3>9.3　把停顿写成一个参数会不会循环论证？</h3>
+<p>若先写下 <span class="m">T</span>，再以公式中出现了 <span class="m">T</span> 为由宣称时间存在，确实循环。设想把一部电影的同一帧重复一万遍。放映机数得出重复次数，因为它还在走。若把放映机也放进画面，让它同样静止，谁还在数帧？本文让候选模型先给出时长，再问删去标签和外部钟以后，哪些数据能迫使我们保留这个数。若答案为空，我们获得的是证据界限。若答案包括一种可检验的恢复规律，我们就找到了这套时间假设需要承担的经验风险。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>10</b>　/　22</span></footer></section><section class="sheet p94" id="part94"><header><b>AFTER THE LAST CHANGE</b><span>绝对零度　 /　 时间的可辨识性</span></header><main><h3 class="newhead"><span class="num">9.4</span>物体究竟能不能冷到绝对零度？</h3>
+<p>设想给一个只有两个能级的系统制冷。两个能级均非简并，能隙固定为 <span class="m">E &gt; 0</span>。若它处于正温度的热平衡态，测到高能级的概率为</p>
+<div class="eq eq"><span>p<sub class="roman">th</sub>(T) = 1 / [1 + <span class="roman">exp</span>(E / (k<sub class="roman">B</sub>T))]</span></div>
+<p>这里的 <span class="m">T</span> 表示绝对温度，<span class="m">k<sub class="roman">B</sub></span> 是玻尔兹曼常数。温度越低，激发越罕见。任意正温度下，这个概率都大于零。温度趋向 0 K 时，它趋于零，系统趋向基态。</p>
+<p>这个例子只有一个基态。若最低能量对应好几个互相正交的状态，固定有限维哈密顿量下的正则热平衡态在零温极限会等权混合这些基态。零温只要求热平衡系统离开基态子空间的概率消失，未必选定其中的一个纯态。</p>
+<p>写出这个极限，并没有说明为什么不能一步把激发概率置零。要回答后一个问题，必须把制冷机也算进去。</p>
+<h4>把制冷机算进来</h4>
+<p>取有限维的目标和制冷机，后者包括所有辅助系统。假设起初它与待冷却的系统互不相关，两边的密度矩阵都满秩，即每个非零方向都有正权重。有限能级系统的正温热平衡态就满足这个条件。允许任意联合酉演化，不挑选成功的轮次。<sup class="cite">[<a href="#ref23">23</a>–<a href="#ref24">24</a>]</sup></p>
+<p>演化前的联合态满秩，酉演化保持其全部特征值。演化后，若目标的激发概率恰为零，那么“目标在激发态，制冷机处于任意状态”这一整个非空子空间的权重都必须为零。这与满秩矛盾。<strong>所以在这些条件下，无法保证把目标精确冷却到基态。</strong></p>
+<p>反过来，若一开始就有一个同样的系统处于纯基态，交换两个系统的状态即可。代价在那份预备好的纯态。挑出测量结果为基态的样本，也改变了原来要求每次成功的任务。<sup class="cite">[<a href="#ref24">24</a>]</sup></p>
+<h4>有限时间够不够？</h4>
+<p>上述证明限于有限维。更一般的制冷理论还考察可接触的热浴、可用功和操作速率。在常规热浴模型中，若有限时间内可接触的热浴体积及最坏情形的耗功均有限，就无法从正温精确冷却到 0 K。有些理想协议能把时间和平均能耗都压到有限值，却要求控制复杂度无界。<sup class="cite">[<a href="#ref23">23</a>, <a href="#ref25">25</a>]</sup> 只问制冷机开了多久，会漏掉它要能操控多少个能级。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>11</b>　/　22</span></footer></section><section class="sheet p95" id="part95"><header><b>AFTER THE LAST CHANGE</b><span>两能级系统　 /　 时间的可辨识性</span></header><main><h3 class="newhead"><span class="num">9.5</span>测到同样的能量，哪一个能当钟？</h3>
+<p>现在暂时把制冷的困难放在一边。即使能把系统放进基态，也要先问一句，怎样才算它在计时？</p>
+<p>给实验者两种等可能的选择。系统或者刚制备好，或者已自由演化半个相对相位周期。实验者知道制备方法，有固定的相位参照，只能对收到的一个系统做一次测量。能否比抛硬币更准地判断是哪一种？</p>
+<h4>同样的能量分布，两种准备方法</h4>
+<p>用 <span class="m">p</span> 表示测到高能级的概率。甲以概率 <span class="m">1−p</span> 制备低能级、以概率 <span class="m">p</span> 制备高能级，丢弃制备记录。乙制备两能级的纯叠加态，振幅大小分别为 <span class="m">√<span class="root">1−p</span></span> 和 <span class="m">√<span class="root">p</span></span>，初始相对相位为零。两者都在固定的哈密顿量下自由演化。<sup class="cite">[<a href="#ref26">26</a>]</sup></p>
+<p>只测能量，甲乙无论等多久都给出相同的概率。现在改测两个能级的等幅同相叠加态，记命中为“＋”。经过时间 <span class="m">t</span>，乙的相对相位转过 <span class="m">θ = Et/ℏ</span>。将两个振幅相加后取模平方，并计入测量态的归一化，得到</p>
+<div class="eq eq"><span>P<sub>A</sub>(+) = ½,　P<sub>B</sub>(+ <span class="roman">|</span> t) = ½ + √<span class="root">p(1−p)</span> <span class="roman">cos</span> θ</span></div>
+<p>下标 A、B 分别代表甲、乙。取 <span class="m">p = 1/4</span>，两者测到高能级的机会都为 25%。相位测量却给出下表。</p>
+<table>
+<thead>
+<tr>
+<th>制备方法</th>
+<th style="text-align:right">刚制备好时命中“＋”</th>
+<th style="text-align:right">半个周期后命中“＋”</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲　随机混合</td>
+<td style="text-align:right">50.0%</td>
+<td style="text-align:right">50.0%</td>
+</tr>
+<tr>
+<td>乙　相干叠加</td>
+<td style="text-align:right">93.3%</td>
+<td style="text-align:right">6.7%</td>
+</tr>
+</tbody>
+</table>
+<p>看到“＋”就猜刚刚制备，反之猜已过半周期。用乙能猜对约 93.3%。甲的整个密度矩阵始终相同，任何固定的单次测量都只能猜对一半。甲在这里可以是正温热平衡态。乙具有相干性，不能凭能量分布就给它套上甲的平衡温度。</p>
+<p><strong>同一张能量统计表，容得下这两种完全不同的计时能力。</strong> 实验用到了外部制备和相位参照。把这些条件一并撤走，不能照搬这个正确率。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>12</b>　/　22</span></footer></section><aside id="qubit" class="screenonly demo" aria-labelledby="qtitle">
+<style>
+#qubit .qcontrols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:17px 0 8px}
+#qubit .qcontrols input{display:block;min-width:0;height:32px}
+#qubit .qcontrols label{font-size:15px}
+#qubit .qpresets{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:17px}
+#qubit .qpresets button{flex:1 1 0;min-width:54px;padding:8px 4px}
+#qubit table{table-layout:fixed;font-variant-numeric:tabular-nums;margin:12px 0}
+#qubit th,#qubit td{width:32%;text-align:right;padding:9px 10px;vertical-align:middle}
+#qubit th:first-child,#qubit td:first-child{width:36%;text-align:left}
+#qubit td:not(:first-child){font-family:Georgia,var(--math);font-size:19px;color:var(--ink)}
+#qubit td:last-child{color:var(--accent);font-weight:700}
+#qubit .qscale{display:block;height:5px;margin-top:5px;border-radius:2px;overflow:hidden;background:#dce7e7}
+#qubit .qscale i{display:block;height:100%;background:#517488}
+#qubit td:last-child .qscale i{background:var(--accent)}
+#qubit .qnote{border-left:3px solid var(--accent);background:#eff6f5;padding:10px 13px;margin:13px 0}
+#qubit details p{overflow-wrap:anywhere}
+@media(max-width:550px){
+#qubit .qcontrols{grid-template-columns:minmax(0,1fr);gap:6px}
+#qubit th,#qubit td{padding:7px 4px;font-size:13px}
+#qubit td:not(:first-child){font-size:16px}
+}
+</style>
+<div class="intro">交互演算　/　两能级系统</div>
+<h2 id="qtitle">能量分布相同，哪一个能当钟？</h2>
+<p class="quiet">A（甲）用随机混合制备，B（乙）用纯态叠加制备。测量能量时，两者都以概率 p 测得高能级。保持 p 不变，调节相位 θ，看看换一种测量能读到什么。</p>
+<div class="qcontrols">
+<div>
+<div class="sline"><label for="qp">激发概率 p</label><output id="qpval" for="qp">25.0%</output></div>
+<input type="range" id="qp" min="0" max="50" step="1" value="25">
+</div>
+<div>
+<div class="sline"><label for="qphase">相对相位 θ</label><output id="qangle" for="qphase">0°</output></div>
+<input type="range" id="qphase" min="0" max="360" step="1" value="0">
+</div>
+</div>
+<div class="qpresets" role="group" aria-label="快速选择相位">
+<button type="button" data-qdeg="0" aria-pressed="true">0°</button>
+<button type="button" data-qdeg="90" aria-pressed="false">90°</button>
+<button type="button" data-qdeg="180" aria-pressed="false">180°</button>
+<button type="button" data-qdeg="270" aria-pressed="false">270°</button>
+</div>
+<table aria-label="当前读数和两种相位的最优区分正确率">
+<thead><tr><th scope="col">测量任务</th><th scope="col">A 混合态</th><th scope="col">B 纯态</th></tr></thead>
+<tbody>
+<tr><td>测得 |+⟩ 的概率</td>
+<td>50.0%<span class="qscale" aria-hidden="true"><i style="width:50%"></i></span></td>
+<td><output id="qread" for="qp qphase">93.3%</output><span class="qscale" aria-hidden="true"><i id="qreadbar" style="width:93.3%"></i></span></td></tr>
+<tr><td>区分 0° 与 180° 的最优正确率</td>
+<td>50.0%<span class="qscale" aria-hidden="true"><i style="width:50%"></i></span></td>
+<td><output id="qbest" for="qp">93.3%</output><span class="qscale" aria-hidden="true"><i id="qbestbar" style="width:93.3%"></i></span></td></tr>
+</tbody>
+</table>
+<p class="quiet">第一行随当前相位计算。第二行另做一次判断，已知 0° 和 180° 各有一半机会出现，只测一次。拖动 θ 不会改变这两个候选相位。</p>
+<p class="qnote" id="qhint">把相位从 0° 调到 180°，B 的读数会从 93.3% 降到 6.7%。A 的读数始终为 50.0%。</p>
+<p class="quiet">读出相位需要稳定的相位参照。相位每转一圈就会重复，单次读数无法数出经过了几圈。p 只给出激发概率，不能据此给两个系统指定同一温度。</p>
+<details><summary>读数和最优正确率怎样算？</summary>
+<p>取 |+⟩ = (|0⟩ + |1⟩)/√2。A 以概率 1−p 和 p 分别制备在两个能量本征态上。B 的态为 √(1−p)|0⟩ + e<sup>−iθ</sup>√p |1⟩。</p>
+<p>令 c = √[p(1−p)]。测得 |+⟩ 的概率在 A 中恒为 ½，在 B 中为 ½ + c cos θ。对 0° 与 180° 等先验的二选一，B 的两个密度矩阵之差在正负叠加基上有特征值 ±2c。测得 |+⟩ 就猜 0°，否则猜 180°，达到最优正确率 ½ + c。A 的两种候选态相同，正确率至多为 ½。</p>
+</details>
+<noscript>当前显示 p 为 25.0%、θ 为 0° 的示例。启用 JavaScript 后可调节参数。</noscript>
+<script>
+(() => {
+  const panel = document.getElementById('qubit');
+  const q = id => panel.querySelector('#' + id);
+  const pop = q('qp'), phase = q('qphase');
+  const presets = panel.querySelectorAll('[data-qdeg]');
+  const pct = v => (100 * v).toFixed(1) + '%';
+  function renderQubit() {
+    const p = Number(pop.value) / 100, deg = Number(phase.value);
+    const c = Math.sqrt(p * (1 - p));
+    const read = .5 + c * Math.cos(deg * Math.PI / 180);
+    q('qpval').textContent = pct(p);
+    q('qangle').textContent = deg + '°';
+    pop.setAttribute('aria-valuetext', pct(p));
+    phase.setAttribute('aria-valuetext', deg + ' 度');
+    presets.forEach(btn => btn.setAttribute('aria-pressed', String(Number(btn.dataset.qdeg) === deg % 360)));
+    for (const [id, value] of [['qread', read], ['qbest', .5 + c]]) {
+      q(id).textContent = pct(value);
+      q(id + 'bar').style.width = pct(value);
+    }
+    q('qhint').textContent = p === 0
+      ? '当 p 为零时，两者都处于基态。此时没有可读的相对相位，两种任务的结果都固定在 50.0%。'
+      : deg % 180 === 90
+      ? '在这个角度，两者测得 |+⟩ 的概率恰好相同。试试 0° 和 180°，再看它们能否区分。'
+      : '把相位从 0° 调到 180°，B 的读数会从 ' + pct(.5 + c) + ' 降到 ' + pct(.5 - c) + '。A 的读数始终为 50.0%。';
+  }
+  for (const el of [pop, phase]) el.addEventListener('input', renderQubit);
+  presets.forEach(btn => btn.addEventListener('click', () => {
+    phase.value = btn.dataset.qdeg;
+    renderQubit();
+  }));
+  renderQubit();
+})();
+</script>
+</aside>
+<section class="sheet p96" id="part96"><header><b>AFTER THE LAST CHANGE</b><span>测量与推断　 /　 时间的可辨识性</span></header><main><h3 class="newhead"><span class="num">9.6</span>连续一千次都测到基态，能证明什么？</h3>
+<p>上节的两种制备是两个极端。对一般的两能级态，在能量基底下，把密度矩阵的非对角元记作 <span class="m">z</span>。对角元是 <span class="m">1−p</span> 和 <span class="m">p</span>。矩阵半正定要求行列式非负，因而 <span class="m"><span class="roman">|</span>z<span class="roman">|</span><sup>2</sup> ≤ p(1−p)</span>。</p>
+<h4>从能量读数给计时能力划一条上界</h4>
+<p>经过半个周期，非对角元变号，对角元不变。两个候选态之差的特征值是 <span class="m">2<span class="roman">|</span>z<span class="roman">|</span></span> 和 <span class="m">−2<span class="roman">|</span>z<span class="roman">|</span></span>。把判为“刚制备好”的测量结果合并为一个效应算符，它在这两个特征方向的对角元都在 0 和 1 之间。等先验下，正确率比一半多出的部分，等于该算符与两态之差乘积的迹的一半。<sup class="cite">[<a href="#ref27">27</a>]</sup></p>
+<p>取正特征方向的投影便能使增益最大。于是，单次判断的最优正确率满足</p>
+<div class="eq eq"><span>A<sup>∗</sup> = ½ + <span class="roman">|</span>z<span class="roman">|</span> ≤ ½ + √<span class="root">p(1−p)</span></span></div>
+<p>甲达到 50%，乙达到右端。若确知 <span class="m">p = 0</span>，两者合一，这个系统本身无法区分两个候选时刻。量子谐振子的基态即使有零点能和非零的位置方差，位置分布也不会自行给出一串读数。<sup class="cite">[<a href="#ref17">17</a>, <a href="#ref28">28</a>]</sup></p>
+<h4>一千个零和精确的零</h4>
+<p>设每轮都独立制备同一个态，测量无误，事先固定测量 1,000 次。若真实激发概率为 <span class="m">p</span>，全都没有测到激发的概率是 <span class="m">(1−p)<sup>1000</sup></span>。让它等于 0.05，得到激发概率的单侧 95% 置信上限</p>
+<div class="eq eq"><span>p<sub class="roman">up</sub> = 1 − 0.05<sup>1/1000</sup> ≈ 0.002991</span></div>
+<p>上限小于 1/2，前式右端在零到上限之间单调递增。代入得同一制备方法下新样本的计时正确率上限约 <strong>55.46%</strong>。95% 指按这一规则重复抽样时，区间覆盖真值的比例至少为 95%。一千个零仍不能证明 <span class="m">p = 0</span>。漏检或制备漂移会影响推断。</p>
+<p>真实低温实验也要说明测量对象。德普纳等人在原子云膨胀实验中报告了相当于38 皮开尔文（上偏差 6、下偏差 7 皮开尔文）的内动能尺度。这个数描述原子云扩散得多慢，不能用来认定整台装置的热平衡温度，更不能证明时间在实验中放慢了。<sup class="cite">[<a href="#ref29">29</a>]</sup></p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>13</b>　/　22</span></footer></section><section class="sheet p10" id="part10"><header><b>AFTER THE LAST CHANGE</b><span>时空几何　 /　 时间的可辨识性</span></header><main><h2><span class="num">10</span>两幅相同的宇宙，凭什么算作两个时刻？</h2>
+<h3>10.1　支持独立时间的最强理由</h3>
+<p>一条均匀直线上，各点附近的几何可以处处一样。它们仍能彼此相距一米。时间实在论者可以同样主张，两个时刻在物质内容上毫无差别，却在先后及间隔关系上有别。只要承认这些关系具有独立实在性，“两幅图完全一样”就没有证明它们是同一时刻。<sup class="cite">[<a href="#ref2">2</a>]</sup></p>
+<p>这并非只能依赖想象。在宇宙学常数为零的经典广义相对论中，闵可夫斯基时空可以是真空解。固有时是理想钟沿指定类时路径应读出的时长。取惯性坐标，令 <span class="m">c</span> 表示光速，固有时微元满足下式。<sup class="cite">[<a href="#ref14">14</a>–<a href="#ref15">15</a>]</sup></p>
+<div class="eq eq"><span>dτ² = dt² − <span class="frac"><span>dx² + dy² + dz²</span><span>c²</span></span></span></div>
+<p>沿未来指向且空间坐标固定的类时路径，有 <span class="m">dτ = dt</span>。即使不真的放入一只钟，几何也对给定端点和路径赋予固有时。度量对时间平移不变，绝不意味着所有时间位置在数学上合并成一点。</p>
+<h3>10.2　哪两点，哪一条路？</h3>
+<p>让我们给这个回答一次更严的检验。在空的平直时空中标一个参考点 <span class="m">O</span>，把时间坐标原点选在这里。在同一惯性系内，取 <span class="m">L &gt; 0</span>，比较仅保留 <span class="m">t &lt; L</span> 的区域和完整的时空。前者从 <span class="m">O</span> 出发的未来类时路径，其固有时上确界为有限的 <span class="m">L</span>。因为 <span class="m">dτ ≤ dt</span>，而空间静止的路径能任意逼近该值。后者则没有这一上界。</p>
+<p>两者确实有几何差异，换坐标也消不掉。可若没有物理过程选定截断面，为什么偏要在那儿截断？要求采用最大延拓会排除这种人为截断。这是一条理论选择，还要说明它在所研究的世界里为何适用。这里比较的是可延拓的几何片段，未声称真空中发生过最后一次物质变化。</p>
+<p><strong>承认几何间隔，是支持无物质变化仍有时间结构的有力理由。它仍没有单独解释，此刻为何轮到某一点成为“现在”。</strong></p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>14</b>　/　22</span></footer></section><section class="sheet p11" id="part11"><header><b>AFTER THE LAST CHANGE</b><span>时间哲学　 /　 时间的可辨识性</span></header><main><h2><span class="num">11</span>“现在”移动算不算一种变化？</h2>
+<p>设甲早于乙。物质事实始终相同，但在甲，“现在是甲”为真，在乙则为假。迪西在 2026 年对无变化时间的讨论指出，如果要求一切事实都完全不变，那么即使空时空中哪些时点正在发生、哪些已经过去，也会构成困难。<sup class="cite">[<a href="#ref20">20</a>]</sup></p>
+<p>这里必须把两个版本的“没有变化”分开。只要求物质性质不变，甲与乙可以在时间关系上不同。若进一步要求一切带有时态的真理也相同，并且承认“哪一刻客观地是现在”会变化，那么流逝早已被前提排除。这套论证能揭示两种承诺的冲突，却没有证明停止原子运动就能停止时间。</p>
+<h3>11.1　一个对称性检验</h3>
+<p>有人在北京说“这里是北京”，另一个人在上海说同一句话。真假不同，不要求一个客观的“这里”从北京移到上海。同样，若“现在”只是指向发言所在时刻，那么“现在是甲”在两处的真假差异，可以由评价位置解释。</p>
+<p>这种类比也有代价。它已经允许存在两个时间位置，所以不能拿来证明时间能独立存在。它只表明，<strong>从两个不同的时刻，推到某个东西在它们之间移动，还需要一个论证。</strong> 普赖斯分开检验了当下、方向与流逝。诺顿则提醒，现有物理理论未捕捉到流逝，不足以把流逝归为错觉。<sup class="cite">[<a href="#ref21">21</a>–<a href="#ref22">22</a>]</sup></p>
+<h3>11.2　证据允许我们走多远？</h3>
+<p>如果一段额外时长既不改变全部允许记录的概率，也不受独立几何条件或其他经检验规律的约束，我主张在经验报告中省去它。这是一条关于如何报告证据的原则。若再主张一切经验上等价的延长都是同一个世界，就必须为额外的同一性原则辩护。</p>
+<p>说“时间每秒流逝一秒”，只是把一段时长与自身相比。若另引一只钟，所得比值可以描述两只钟的相对速率。无论取哪一种读法，都还欠一个说明，何种观测会让“当下在移动”这句话落空。若有人提出能独立检验、而且只容许某一种延长的理论，或者找到我们遗漏的时长相关记录，就应重新评估该时长。若问题是客观流逝，还要补上这条理论如何区分“有一段时间”和“有一个移动的当下”。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>15</b>　/　22</span></footer></section><section class="sheet p113" id="part113"><header><b>AFTER THE LAST CHANGE</b><span>流逝与变化　 /　 时间的可辨识性</span></header><main><h3 class="newhead"><span class="num">11.3</span>最后一件事，怎么会成为过去？</h3>
+<p>让我们回到那个寄存器。它刚从 0 跳到 1。把所有人、所有钟、所有还能发出信号的装置都从以后的故事里拿走。现在试着接着说一句话。</p>
+<p><strong>“那次写入曾经是现在，后来成了过去。”</strong></p>
+<p>从“现在”到“过去”，究竟是谁变了？寄存器还是 1。也没有谁在回忆它。如果这句话说出了世界本身新增的一项事实，那么即使物质完全不动，至少有一项事实仍在改变。此时我们可以保留“最后一次物质变化”，却不能再叫它“最后一次变化”。</p>
+<p>这条推理最容易误入循环的地方在“后来”二字。我们已借这个词引入了另一个时刻。它能检验两项主张能否同时成立，却不能证明实际存在那个时刻。只承认时间有先后和长度的人，完全可以在一张固定的时空图上指出两处位置，不再假定有个“现在”逐点经过。<sup class="cite">[<a href="#ref2">2</a>, <a href="#ref20">20</a>–<a href="#ref22">22</a>]</sup></p>
+<h4>没有人时，写入还会成为过去吗？</h4>
+<p>认为即使从来没有意识，事情也会客观地成为过去，可以是一种关于时间的实在论。若主张只有心灵才能把经验组织成一个流动的现在，才要进一步讨论这种流逝感在何种意义上依赖心灵。即便如此，也还没有说整个世界依赖心灵。<sup class="cite">[<a href="#ref22">22</a>, <a href="#ref30">30</a>]</sup></p>
+<p>因此，我愿意把开头的直觉保留成一个有条件的判断。<strong>若所谓流逝就是“哪一刻是现在”这一客观事实不断更替，流逝本身就算一种变化。</strong> 至于有没有这种更替，不能靠给时间下定义来裁决。</p>
+<p>这里也不必假定时间像河水一样，相对于另一条时间轴向前流动。若真要追问第二条时间轴走得多快，原问题便会再次出现。主张客观更替的人可以把更替看成基本事实，代价是得说明引入它究竟解释了什么。</p>
+<h4>物理学能从哪里接手？</h4>
+<p>第 5 节的正向规律给出一个检验。用外部钟筛选等待超过 <span class="m">s</span> 的轮次，由式（2）取相应区间的平均，得到</p>
+<div class="eq eq"><span>P(R = <span class="roman">red</span> <span class="roman">|</span> T &gt; s) = ½ + ½(1 − e<sup>−λs</sup>),　s ≥ 0</span></div>
+<p>起点的红灯概率是 50%，等过中位数的轮次中则为 75%。冻结中的人没有这只外部钟，无法自行判断是否已等过中位数。</p>
+<p>在入口按同一联合分布抽好等待时长和颜色，再筛去过早结束的轮次，也会得到 75%。若要把差异归因于“时间本身在变”，还得找到一种实验，使两种说法给出不同预测。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>16</b>　/　22</span></footer></section><section class="sheet p12" id="part12"><header><b>AFTER THE LAST CHANGE</b><span>讨论与结论　 /　 时间的可辨识性</span></header><main><h2><span class="num">12</span>核验、限制与结论</h2>
+<h3>12.1　可复算的部分</h3>
+<p>沿用 <a href="https://github.com/gggfg18/after-the-last-change/tree/v1.1">v1.1 配套程序</a> 核对第 3、5 至 7 节及附录。第 9 节新增的量子判别与置信上限由该节公式直接计算。把一张两行联合概率表放大 12 倍，限定每格为非负整数，列数从 1 到 4，列有标签且每列总量为正。逐个枚举列和与长类总数，再对所有分配计算每列较大值之和。和除以 12 就是最优正确率。</p>
+<table>
+<thead>
+<tr>
+<th>核验项目</th>
+<th style="text-align:right">结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>枚举的两行联合表</td>
+<td style="text-align:right">33,618 张</td>
+</tr>
+<tr>
+<td>不同的列和与长类总数组合</td>
+<td style="text-align:right">3,016 组</td>
+</tr>
+<tr>
+<td>枚举最大值与式（3）右端不符</td>
+<td style="text-align:right">0 组</td>
+</tr>
+<tr>
+<td>另行构造并核对的独立表</td>
+<td style="text-align:right">3,016 张</td>
+</tr>
+</tbody>
+</table>
+<p>独立表可能需要分母 144，不能要求它一定出现在分母 12 的网格中。程序因此单独核验下端点。对附录 B，另取分母为 9 的边缘概率和四种误差上限，核对了 2,976 张构造表及其总变差，均符合公式。程序还在原始时间轴上做数值积分，交叉检查第 5 节。有限计算用于核验例子，一般结论由证明承担。</p>
+<h3>12.2　结论的适用范围</h3>
+<p>本文没有观测到宇宙冻结，也没有构造满足现实全部物理定律的全域暂停过程。红蓝灯是区分假设的概率模型。它假设入口相同、退出可定义、各轮可独立重复。没有重复宇宙可供抽样，尤其不能把表中的正确率说成“时间存在的概率”。</p>
+<h3>12.3　回到最后一个 1</h3>
+<p>若写下 1 之后又亮了一盏灯，我们还能追问灯色与时长的关系。若那真是最后一笔，连这盏灯也没有。说“此后恰好又过了一亿年”的人，需要指出这个数字的根据。说“所以时间也在这里结束”的人，需要指出为什么没有新事实就不能有新的时刻。</p>
+<p class="cl"><strong>我接受物质毫无变化而时空仍有几何结构的可能性。若“现在”真的在更替，世界就仍有一项事实在变。仅凭最后一个 1，我们既无从断言时间终结，也无从断言此后又过了一亿年。</strong></p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>17</b>　/　22</span></footer></section><section class="sheet p13" id="part13"><header><b>AFTER THE LAST CHANGE</b><span>近似无记忆性　 /　 时间的可辨识性</span></header><main><h2><span class="num">A</span>如果只留下一点痕迹</h2>
+<p>第 4 节的条件是严格的。若已经等了多久只能略微改变未来的概率，能否仍然借助一个巧妙的解码器把长短猜得很准？本附录讨论只能读到一条出口记录的情形。这里比较同一模型在不同等待年龄下的预测，第 8 节比较的则是两个不同环境。</p>
+<h3>A.1　给“略微”一个可以检验的定义</h3>
+<p>沿用第 4 节的 <span class="m">T,R</span>。把刚开始时剩余等待和最终记录的联合分布记为 <span class="m">Q<sub>0</sub></span>。已经等了 <span class="m">s</span> 仍未恢复时，记相应的预测为 <span class="m">Q<sub>s</sub></span>。令</p>
+<div class="eq eq4"><span>Q<sub>s</sub> = ℒ(T − s, R <span class="roman">|</span> T &gt; s),　Δ = <span class="limits"><span class="roman">sup</span><small>s ≥ 0, S(s) &gt; 0</small></span> d<sub class="roman">TV</sub>(Q<sub>s</sub>, Q<sub>0</sub>)</span><span class="tag">(4)</span></div>
+<p>总变差距离是对所有事件取两种概率之差的绝对值的上确界。<sup class="cite">[<a href="#ref10">10</a>]</sup> 所以 <span class="m">Δ ≤ ε</span> 意味着无论已等多久，任一关于剩余等待和出口记录的事件，其概率最多改变 <span class="m">ε</span>。取 <span class="m">ε = 0</span> 就回到式（1）。这比要求灯色的总体频率不变强得多。</p>
+<h3>A.2　长短各半时的精确关系</h3>
+<p>假设存在阈值 <span class="m">m</span> 使 <span class="m">P(T &gt; m) = 1/2</span>。等待时长若在中位数处有正概率，未必能这样平分。记 <span class="m">R</span> 的总体分布为 <span class="m">π</span>，长等待条件下的记录分布为 <span class="m">ν</span>。仍用记录集合 <span class="m">B</span> 表示判为长的情形。正确率等于一半加上 <span class="m">ν(B)−π(B)</span>，因为基准判法总猜短，改判的收益恰是集合内长与短的概率之差。对所有集合取最大值得</p>
+<div class="eq eq5"><span>A<sup>∗</sup>(J) − ½ = d<sub class="roman">TV</sub>(ν, π) ≤ Δ</span><span class="tag">(5)</span></div>
+<p>最后一步只需在式（4）取 <span class="m">s = m</span>，并限定为仅涉及记录的事件。于是，若 <span class="m">Δ ≤ 0.05</span>，再好的单次判断也至多有 55% 正确率。这里的 0.05 是对规律的假设，不能只靠一份没有时长标签的灯色日志确认。反过来，若独立校准能把真实正确率的下限推到 65%，那么同一模型中的 <span class="m">Δ</span> 至少是 0.15。这个判断可以用来排除一整类近似无记忆的模型。</p>
+<p><strong>界能达到。</strong> 取指数等待，长时红灯率 55%，短时红灯率 45%。总体仍有一半红灯。红判长、蓝判短恰好猜对 55%。附录 B 证明这个例子确实对所有等待年龄都满足条件，包括对剩余时长和灯色的联合检验。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>18</b>　/　22</span></footer></section><section class="sheet p14" id="part14"><header><b>AFTER THE LAST CHANGE</b><span>受限最优判断　 /　 时间的可辨识性</span></header><main><h2><span class="num">B</span>给定误差上限时的最优判断</h2>
+<p>设 <span class="m">T</span> 有给定的指数分布，<span class="m">H</span> 为 <span class="m">T &gt; m</span>，其中 <span class="m">m &gt; 0</span> 且 <span class="m">P(H) = b</span>。固定有限记录的分布 <span class="m">π</span>，只允许满足 <span class="m">Δ ≤ ε</span> 的联合规律，其中 <span class="m">0 ≤ ε ≤ 1</span>。对每个判长集合 <span class="m">B</span>，令 <span class="m">p = π(B)</span>。</p>
+<h3>命题 3　受限条件下的精确上界</h3>
+<div class="eq eq6"><span><span class="limits"><span class="roman">max</span><small>J</small></span> A<sup>∗</sup>(J) = 1 − b + <span class="limits"><span class="roman">max</span><small>B ⊆ ℛ</small></span> [2 <span class="roman">min</span>{p, b, b(p + ε)} − p]</span><span class="tag">(6)</span></div>
+<p><strong>必要性。</strong> 记 <span class="m">x</span> 为等待长且记录落在 <span class="m">B</span> 的概率。该判法的正确率为 <span class="m">1−b+2x−p</span>。显然 <span class="m">x</span> 至多为 <span class="m">p</span> 和 <span class="m">b</span> 中较小者。再由式（4）取 <span class="m">s = m</span>，长等待下记录落入 <span class="m">B</span> 的概率 <span class="m">x/b</span> 至多为 <span class="m">p+ε</span>。这就给出右端的三个限制。</p>
+<p><strong>构造。</strong> 对固定的 <span class="m">B</span>，令 <span class="m">x</span> 等于三个上限中最小的一个，必有 <span class="m">x ≥ bp</span>。从 <span class="m">B</span> 中按各列原有比例抽出质量 <span class="m">x</span>，从补集中同样抽出 <span class="m">b−x</span>，合成联合表的长行，余量为短行。总概率为零的组略去。两行分别归一化为 <span class="m">ν</span> 与 <span class="m">μ</span>。长行归一化后相对 <span class="m">π</span> 只在 <span class="m">B</span> 内增加质量，因此它和 <span class="m">π</span> 的总变差距离恰为 <span class="m">x/b−p</span>。</p>
+<p><strong>核验所有等待年龄。</strong> 先抽取 <span class="m">T</span>。若 <span class="m">T &gt; m</span>，按 <span class="m">ν</span> 抽取记录，否则按 <span class="m">μ</span> 抽取。剩余等待 <span class="m">W</span> 在任一年龄条件下仍服从原指数分布。比较 <span class="m">Q<sub>s</sub></span> 与 <span class="m">Q<sub>0</sub></span> 时，给定同一个 <span class="m">W</span>，记录规律只在 <span class="m">W ≤ m &lt; W+s</span> 时不同。对这段区间上的共同密度积分得</p>
+<div class="eq eq"><span>d<sub class="roman">TV</sub>(Q<sub>s</sub>, Q<sub>0</sub>) = P(W ≤ m &lt; W + s) d<sub class="roman">TV</sub>(ν, μ)</span></div>
+<p>当 <span class="m">s ≥ m</span>，前一因子达到 <span class="m">1−b</span>。由于 <span class="m">π = bν+(1−b)μ</span>，上式的上确界正是 <span class="m">ν</span> 与 <span class="m">π</span> 的总变差距离，至多为 <span class="m">ε</span>。对使右端最大的集合使用此构造，式（6）得证。</p>
+<p>取 <span class="m">ε = 0</span> 得多数类正确率，取 <span class="m">ε = 1</span> 得式（3）的上界。长短等可能时，式（6）等于式（3）的上界与 <span class="m">1/2+ε</span> 中较小者。独立规律始终可行。把它与上界构造连续混合，等待分布不变，给定尚未退出的混合权重也不变。总变差的凸性保证不越界。因此两端之间的每个正确率都可以达到。</p>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>19</b>　/　22</span></footer></section><section class="sheet p15" id="part15"><header><b>AFTER THE LAST CHANGE</b><span>文献索引　 /　 时间的可辨识性</span></header><main><h2>参考文献</h2>
+<ol>
+<li id="ref1"><span class="refno">01</span>Bede Rundle (2009). <a href="https://doi.org/10.1093/acprof:oso/9780199575114.003.0011">Time and Change</a>. Time, Space, and Metaphysics, ch. 11, 231–253. Oxford University Press.</li>
+<li id="ref2"><span class="refno">02</span>Nina Emery, Ned Markosian &amp; Meghan Sullivan (2025). <a href="https://plato.stanford.edu/entries/time/">Time</a>. Stanford Encyclopedia of Philosophy, §§2, 5, 8.</li>
+<li id="ref3"><span class="refno">03</span>Thomas J. Rothenberg (1971). <a href="https://doi.org/10.2307/1913267">Identification in Parametric Models</a>. Econometrica 39(3), 577–591. See §2.</li>
+<li id="ref4"><span class="refno">04</span>Sydney Shoemaker (1969). <a href="https://www.jstor.org/stable/2023892">Time Without Change</a>. The Journal of Philosophy 66(12), 363–381. See pp. 369–375, 378–381.</li>
+<li id="ref5"><span class="refno">05</span>Denis Corish (2009). <a href="https://doi.org/10.1017/S0031819109000199">Could Time be Change?</a> Philosophy 84(2), 219–232.</li>
+<li id="ref6"><span class="refno">06</span>Jiri Benovsky (2012). <a href="https://doi.org/10.1007/s11406-012-9365-6">The Causal Efficiency of the Passage of Time</a>. Philosophia 40, 763–769.</li>
+<li id="ref7"><span class="refno">07</span>Peter J. Olver. <a href="https://www-users.cse.umn.edu/~olver/ln_/odq.pdf#page=17">Nonlinear Ordinary Differential Equations</a>. University of Minnesota, Proposition 3.6.</li>
+<li id="ref8"><span class="refno">08</span>James W. Pitman (2003). <a href="https://www.stat.berkeley.edu/~pitman/s205s03/lecture8.pdf">Finite State Continuous Time Markov Chain</a>. UC Berkeley, Stat 205B, Lecture 6. Notes by Bo Li.</li>
+<li id="ref9"><span class="refno">09</span>Robert G. Gallager (2011). <a href="https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/39a87732501aeba518cb3cc47e7e3541_MIT6_262S11_chap06.pdf">Markov Processes with Countable State Spaces</a>. MIT OpenCourseWare, 6.262 Discrete Stochastic Processes, §6.8.</li>
+<li id="ref10"><span class="refno">10</span>Yury Polyanskiy &amp; Yihong Wu. <a href="https://people.lids.mit.edu/yp/homepage/data/itbook-export.pdf#page=147">Information Theory</a>. Prepublication version, §7.3, Total variation and Hellinger distance in hypothesis testing, pp. 122–125.</li>
+<li id="ref11"><span class="refno">11</span>Yanqin Fan &amp; Andrew J. Patton (2014). <a href="https://doi.org/10.1146/annurev-economics-080213-041221">Copulas in Econometrics</a>. Annual Review of Economics 6, 179–200. See §3.1.</li>
+</ol>
+<div class="refnote">文献标题可直接打开出处。第 1–6 项涉及时间哲学与可辨识性，第 7–12 项提供数学背景，第 13–19 项涉及计时与物理，第 20–22 项讨论时间流逝。</div></main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>20</b>　/　22</span></footer></section><section class="sheet p16" id="part16"><header><b>AFTER THE LAST CHANGE</b><span>文献索引　 /　 时间的可辨识性</span></header><main><h2>参考文献（续）</h2>
+<ol start="12">
+<li id="ref12"><span class="refno">12</span>Mladen Kovačević, Ivan Stanojević &amp; Vojin Šenk (2015). <a href="https://doi.org/10.1016/j.ic.2015.04.003">On the entropy of couplings</a>. Information and Computation 242, 369–382.</li>
+<li id="ref13"><span class="refno">13</span>Kacper Prech et al. (2025). <a href="https://doi.org/10.1103/rpls-mp8z">Optimal Time Estimation and the Clock Uncertainty Relation for Stochastic Processes</a>. Physical Review X 15, 031068.</li>
+<li id="ref14"><span class="refno">14</span>David Tong. <a href="https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html">General Relativity</a>. University of Cambridge, §4.2, Minkowski Space.</li>
+<li id="ref15"><span class="refno">15</span>William H. Kinney. <a href="https://www.acsu.buffalo.edu/~whkinney/SpecialRelativityBootCamp/">Special Relativity Boot Camp</a>. University at Buffalo, §2.3, The Invariant Length and Proper Time.</li>
+<li id="ref16"><span class="refno">16</span>MIT Department of Physics (2012). <a href="https://web.mit.edu/Physics/refs/generals/P1Fall12Sol.pdf#page=4">Harmonic oscillator in thermal equilibrium</a>. Fall 2012, Group II, problem 2.</li>
+<li id="ref17"><span class="refno">17</span>Richard Fitzpatrick. <a href="https://farside.ph.utexas.edu/teaching/qmech/qmech.pdf#page=60">Quantum Mechanics</a>. University of Texas at Austin, §4.12, Stationary States.</li>
+<li id="ref18"><span class="refno">18</span>Don N. Page &amp; William K. Wootters (1983). <a href="https://doi.org/10.1103/PhysRevD.27.2885">Evolution without evolution: Dynamics described by stationary observables</a>. Physical Review D 27, 2885–2892.</li>
+<li id="ref19"><span class="refno">19</span>Ekaterina Moreva et al. (2014). <a href="https://doi.org/10.1103/PhysRevA.89.052122">Time from quantum entanglement: An experimental illustration</a>. Physical Review A 89, 052122.</li>
+<li id="ref20"><span class="refno">20</span>Daniel Deasy (2026). <a href="https://doi.org/10.3390/philosophies11030067">Time Is Change</a>. Philosophies 11(3), 67. See §3.</li>
+<li id="ref21"><span class="refno">21</span>Huw Price (2011). <a href="https://doi.org/10.1093/oxfordhb/9780199298204.003.0010">The Flow of Time</a>. The Oxford Handbook of Philosophy of Time, 276–311. Oxford University Press.</li>
+<li id="ref22"><span class="refno">22</span>John D. Norton (2010). <a href="https://sites.pitt.edu/~jdnorton/papers/Time_passes_final.pdf">Time Really Passes</a>. Humana.Mente 4(13), 23–34.</li>
+</ol>
+</main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>21</b>　/　22</span></footer></section><section class="sheet p17" id="part17"><header><b>AFTER THE LAST CHANGE</b><span>文献索引　 /　 时间的可辨识性</span></header><main><h2>参考文献（续）</h2>
+<ol start="23">
+<li id="ref23"><span class="refno">23</span>Lluís Masanes &amp; Jonathan Oppenheim (2017). <a href="https://doi.org/10.1038/ncomms14538">A general derivation and quantification of the third law of thermodynamics</a>. Nature Communications 8, 14538.</li>
+<li id="ref24"><span class="refno">24</span>Francesco Ticozzi &amp; Lorenza Viola (2014). <a href="https://doi.org/10.1038/srep05192">Quantum resources for purification and cooling: fundamental limits and opportunities</a>. Scientific Reports 4, 5192.</li>
+<li id="ref25"><span class="refno">25</span>Philip Taranto et al. (2023). <a href="https://doi.org/10.1103/PRXQuantum.4.010332">Landauer Versus Nernst: What is the True Cost of Cooling a Quantum System?</a> PRX Quantum 4, 010332.</li>
+<li id="ref26"><span class="refno">26</span>Matteo Lostaglio, Kamil Korzekwa, David Jennings &amp; Terry Rudolph (2015). <a href="https://doi.org/10.1103/PhysRevX.5.021001">Quantum Coherence, Time-Translation Symmetry, and Thermodynamics</a>. Physical Review X 5, 021001.</li>
+<li id="ref27"><span class="refno">27</span>John Watrous (2018). <a href="https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=136">The Theory of Quantum Information</a>. Cambridge University Press, §3.1, Theorem 3.4, Holevo–Helstrom theorem.</li>
+<li id="ref28"><span class="refno">28</span>MIT OpenCourseWare (2012). <a href="https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/7290342f83e64ea532f20aa0c8d9a63a_MIT22_51F12_Ch9.pdf#page=6">Harmonic Oscillator</a>. 22.51 Quantum Theory of Radiation Interactions, chapter 9, pp. 5–6 of the chapter notes.</li>
+<li id="ref29"><span class="refno">29</span>Christian Deppner et al. (2021). <a href="https://doi.org/10.1103/PhysRevLett.127.100401">Collective-Mode Enhanced Matter-Wave Optics</a>. Physical Review Letters 127, 100401.</li>
+<li id="ref30"><span class="refno">30</span>Paul Guyer &amp; Rolf-Peter Horstmann (2026). <a href="https://plato.stanford.edu/entries/idealism/">Idealism</a>. Stanford Encyclopedia of Philosophy, introductory distinctions.</li>
+</ol>
+<h3>研究与写作说明</h3>
+<p>研究问题由提问者提出。文献检索、形式化、写作、代码与核验由生成式 AI 协助完成。38 皮开尔文的报告值引自文献 <sup class="cite">[<a href="#ref29">29</a>]</sup>。本文的判断正确率和置信上限均为理论算例。本文没有采集新实验数据，尚未经同行评审。</p>
+<div class="refnote">修订说明　v1.2 新增第 9.4 至 9.6 节和第 11.3 节。第 23–25 项讨论制冷的物理代价，第 26–29 项涉及相干性、量子判别和低温实验，第 30 项讨论唯心主义的不同含义。文中的一千次测量为假设算例。</div></main><footer><span>最后一次变化之后，时间还在流逝吗？</span><span><b>22</b>　/　22</span></footer></section></body></html>

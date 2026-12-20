@@ -1,0 +1,108 @@
+<aside id="island">
+<style>
+#island{max-width:850px;margin:18px auto;color:#e2eee8;background:#123c40;font-family:'Microsoft YaHei',sans-serif;line-height:1.75;border-top:5px solid #edbd7d}
+#island>div{padding:clamp(20px,5vw,42px)}
+#island header{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px;letter-spacing:1px;color:#9dd3c4;margin-bottom:22px}
+#island h1{color:#fff9ee;font-family:inherit;line-height:1.32;border:none;margin:0;font-size:clamp(25px,4vw,36px)}
+#island .story{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#0c3035;padding:15px 12px;border-radius:4px;margin:20px 0 10px}
+#island figure{margin:0;min-width:0;text-align:center;font-size:14px}
+#island figure svg{width:100%;height:auto;max-height:154px}
+#island figcaption{color:#eefbf5}
+#island .line{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:20px}
+#island h2{margin:0;font-family:inherit;color:inherit;font-size:20px;border-color:#eeb978}
+#island output{font-size:17px;color:#eeb978}
+#island input{accent-color:#f2c17b;width:100%;min-height:28px;margin:0}
+#island .result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#island .result span{border-bottom:1px solid #548380;padding:0 0 10px;font-size:15px}
+#island strong{font-size:clamp(26px,4.1vw,37px);line-height:1.25;display:block;font-variant-numeric:tabular-nums;color:#83ddc5}
+#island .result span+span strong{color:#ffc685}
+#island .chart{display:block;width:100%;height:auto;margin-bottom:12px}
+#island small{display:block;font-size:14px;color:#badcd5}
+#island a{color:#ffda9d;font-size:14px}
+#island nav{margin-top:18px;display:flex;gap:0 1.3em;flex-wrap:wrap}
+@media(max-width:500px){#island figure{font-size:12px}#island .story{gap:6px;padding:13px 5px}#island .result span{font-size:13px}#island small{font-size:13px}}
+#island #choice{display:flex;gap:7px;margin:0 0 22px}
+#choice button{padding:8px 15px;background:transparent;color:#cde7e2;border:1px solid #64928a;font:inherit;font-size:14px;cursor:pointer;border-radius:4px}
+#choice [aria-pressed=true]{background:#e0eee6;color:#143d40;border-color:#e0eee6}
+#island .key{display:flex;align-items:center;gap:7px;color:#cee3dc;font-size:14px;margin:5px 0}
+#island i{display:inline-block;height:3px;width:21px;background:#83ddc5}
+#island i+i{background:#ffc685;margin-left:8px}
+@media(max-width:500px){#island .key{font-size:12px}#choice button{padding:7px 11px}#island .chart text,#island #logaxis{font-size:19px}#island #universe .result span{font-size:12px}}
+@media print{#island{display:none}}
+#island #choice{flex-wrap:wrap}#island .result{margin:11px 0}#island .result strong{padding-top:5px}#island .chart text{font-family:'Microsoft YaHei',sans-serif}#island .bottom{border-top:1px solid #548380;padding-top:14px;margin-top:16px}#island a:hover{color:white} #island .center{padding:4px 0 6px}#island .line{margin-top:15px}#island .line h2{font-size:18px}
+
+#island #paths{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+#paths button{border:1px solid #669792;background:transparent;color:inherit;border-radius:4px;cursor:pointer;padding:6px 12px;font:inherit;font-size:14px}
+#paths button:before{content:'';display:inline-block;background:var(--x);height:9px;width:9px;border-radius:50%;margin-right:6px}
+#paths button[aria-pressed=true]{border-color:var(--x);box-shadow:inset 0 -2px var(--x)}
+#island h1+small{margin:16px 0 18px}
+#island .chart{margin:15px 0 0}
+#island .chart text{fill:#bbd8d0;font-size:15px}
+#island #paths button[aria-pressed=false]:hover{background:#245558}
+#island .result{margin-bottom:16px}
+@media(max-width:500px){#island .chart text{font-size:20px}#paths button{font-size:13px;padding:5px 7px}}
+</style>
+<div><header><span>最后一次变化之后　 /　 50</span><span>本地研究稿 · 交互推演</span></header>
+<h1>如果宇宙真的安静了下来</h1>
+<small>它离停止还有多久？试着把反应释放的能量交给光子，再让光子的引力改变空间。也可以检查一份号称永不反转的记录。若想直接拿掉时间参数，跳到<a href="#CF63">第 32 页的无钟证明</a>。</small>
+<div id="choice"><button aria-pressed="true">三种宇宙结局</button><button aria-pressed="false">一位记录的代价</button></div>
+<div id="world">
+<div id="paths"><button style="--x:#ff9886" aria-pressed="false">坍缩</button><button style="--x:#83ddc5" aria-pressed="true">渐近静态</button><button style="--x:#ffc685" aria-pressed="false">膨胀</button></div>
+<svg class="chart" viewBox="0 0 590 306" role="img" aria-label="三条历史的宇宙尺度随共动固有时变化。半数转化时刻对齐为零。">
+<g stroke="#366163" stroke-width="1"><path d="M48 53H568M48 122H568M48 191H568M48 260H568"/><path stroke-dasharray="5 6" d="M189.82 28V260"/></g>
+<g text-anchor="end"><text x="34" y="58">3</text><text x="34" y="127">2</text><text x="34" y="196">1</text><text x="34" y="266">0</text></g>
+<g text-anchor="middle"><text x="48" y="286">−3</text><text x="190" y="286">0</text><text x="332" y="286">3</text><text x="474" y="286">6</text><text x="568" y="286">8</text></g>
+<text x="8" y="22">尺度 a</text><text x="190" y="22" text-anchor="middle">转化一半</text><text x="567" y="22" text-anchor="end">共动固有时 t →</text>
+<g id="graphs" fill="none" stroke-linejoin="round" stroke-linecap="round"><path stroke="#ff9886"/><path stroke="#83ddc5"/><path stroke="#ffc685"/></g>
+<path stroke="#e6f2ed" stroke-dasharray="4 4" id="marker"/><circle id="dot" stroke="#163d3c" stroke-width="2" r="7"/>
+</svg>
+<div class="line"><label for="day">拖动日期，观察所选曲线</label><output id="clockval"></output></div>
+<input type="range" id="day" min="-3" max="8" step=".01" value="3.5">
+<div class="result" aria-live="polite"><span>相对初始静态半径<strong id="scaleval"></strong></span><span>尚未转化的比例<strong id="leftval"></strong></span></div>
+<small id="interpret"></small>
+<small class="bottom">三条曲线取相同的反应律 η = 1，κ = 2。半数转化时，半径倒数相对中间解偏移 +0.005、0、−0.005，速度由各自的过去决定。三份初值不同。图仅显示有限区间，止于尺度 0.25、时刻 8 或尺度 3.3。使用无量纲单位和连续分布，未拟合现实宇宙。</small>
+</div>
+<div id="record" hidden>
+<h2>确认一次，究竟动了什么？</h2>
+<small>同一标志在两天单独抽查时，成功率从 a 上升到 b。现在只在后一天真的读取，并要求所有成功分支在一整段未来等待中复查都成功。</small>
+<div class="line"><label for="pa">早一天的成功率 a</label><output id="oa"></output></div><input type="range" min="0" max="99" value="20" id="pa">
+<div class="line"><label for="pb">晚一天的成功率 b</label><output id="ob"></output></div><input type="range" min="1" max="100" value="80" id="pb">
+<svg class="chart" viewBox="0 0 590 122" role="img" aria-label="两次成功率的增长对应对完整状态的最低扰动">
+<g fill="#0b2b31"><rect x="57" y="8" width="520" height="25"/><rect x="57" y="47" width="520" height="25"/><rect x="57" y="86" width="520" height="25"/></g>
+<text x="15" y="27">a</text><text x="15" y="66">b</text><text x="3" y="105">b−a</text>
+<rect id="ba" x="57" y="8" height="25" fill="#83ddc5"/><rect id="bb" x="57" y="47" height="25" fill="#83ddc5"/><rect id="bg" x="57" y="47" height="25" fill="#ffc685"/><rect id="bc" x="57" y="86" height="25" fill="#ffc685"/>
+</svg>
+<div class="result" aria-live="polite"><span>成功率增加<strong id="growth"></strong></span><span>全态迹距离至少<strong id="dist"></strong></span></div>
+<small>迹距离为零表示两态完全相同，为一表示能完美区分。这个下界比较读取前与忽略结果后的完整状态。只要增长，保持全态不受扰动与保证记录绝不反转便不能兼得。</small>
+<small class="bottom">条件见 CF23–27。读取前后的演化使用同一个能量有下界的自治总哈密顿量和同一判定方式，允许调用读取操作。没有假定静止宇宙里有实验员。</small>
+</div>
+<nav><a href="#CF09">全史重现</a><a href="#CF23">记录扰动</a><a href="#CF31">同一平均律</a><a href="#CF48">宇宙三解</a><a href="#CF59">第一颗光子</a><a href="#CF66">无钟证明</a><a href="#CF73">原题</a><a href="Proof-Register-v50.html">总清单 ↗</a></nav>
+</div>
+<script>
+(()=>{
+const d=__DATA__, el=id=>document.getElementById(id),btns=s=>[...document.querySelectorAll('#'+s+' button')],paths=[...document.querySelectorAll('#graphs path')];
+const X=t=>48+520*(t+3)/11,Y=a=>260-a*69,txt=(s,v)=>el(s).textContent=v;
+let i=1;
+const meaning=['倒数略大，空间转入收缩。物质在每个正规时刻都还在转化。尺度趋于零时曲率发散，共动固有时有限。','这条解的尺度一直增大，趋近 1.224745。反应和膨胀越来越慢，在任何有限日期仍未停住。','倒数略小，空间持续膨胀，反应越来越难发生。即使有无限长的未来，仍有一部分物质用不完。'];
+paths.forEach((p,j)=>p.setAttribute('d',d[j].map(([t,a],k)=>(k?'L':'M')+X(t).toFixed(3)+' '+Y(a).toFixed(3)).join(' ')));
+function show(){
+ const t=+el('day').value,v=d[i],j=Math.max(1,v.findIndex(q=>q[0]>=t)),l=v[j-1],r=v[j],alpha=(t-l[0])/(r[0]-l[0]),a=l[1]+alpha*(r[1]-l[1]),z=l[2]+alpha*(r[2]-l[2]);
+ el('dot').setAttribute('cx',X(t));el('dot').setAttribute('cy',Y(a));el('dot').setAttribute('fill',paths[i].getAttribute('stroke'));el('marker').setAttribute('d','M'+X(t)+' 32V260');
+ txt('scaleval',a.toFixed(4));txt('leftval',((1-z)*100).toFixed(z>.999?5:2)+'%');txt('clockval','t = '+t.toFixed(2));
+}
+function choose(j){
+ i=j;btns('paths').forEach((b,k)=>{b.setAttribute('aria-pressed',i===k);paths[k].setAttribute('opacity',i===k?1:.53);paths[k].setAttribute('stroke-width',i===k?4:2.5)});
+ el('day').max=Math.floor(d[i].at(-1)[0]*100)/100;el('day').value=Math.min(+el('day').value,+el('day').max);txt('interpret',meaning[i]);show()
+}
+btns('choice').forEach((b,k)=>b.onclick=()=>{btns('choice').forEach((a,j)=>a.setAttribute('aria-pressed',k===j));el('world').hidden=!!k;el('record').hidden=!k});
+btns('paths').forEach((b,k)=>b.onclick=()=>choose(k));el('day').oninput=show;choose(1);
+function memory(e){
+ let a=+el('pa').value,b=+el('pb').value;
+ if(a>=b){if(e.target.id==='pa')el('pb').value=b=a+1;else el('pa').value=a=b-1;}
+ txt('oa',a+'%');txt('ob',b+'%');txt('growth',(b-a)+' 个百分点');txt('dist',((b-a)/100).toFixed(2));
+ for(const [id,n] of [['ba',a],['bb',b],['bg',b-a],['bc',b-a]])el(id).setAttribute('width',5.2*n);
+ el('bg').setAttribute('x',57+5.2*a)
+}
+el('pa').oninput=el('pb').oninput=memory;memory();
+})();
+</script></aside>

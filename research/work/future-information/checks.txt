@@ -1,0 +1,120 @@
+worldline.py
+A3 双向相对熵 0.12781640, 0.25463051，长窗斜率 0.05104162
+A4 真空方差 0.5981929909，符号乘积均值 [-0.00915265 -0.0089504  -0.00718884 -0.00541505 -0.00242389]
+E3/E4 h=0.8, γ=0.25，放大后误差 [0.00248563 0.00257212 0.0025976  0.00259998]
+E3/E4 h=0.8, γ=0.5，放大后误差 [0.00508188 0.00514357 0.00514169 0.0051321 ]
+E3/E4 h=0.0, γ=0.6，放大后误差 [0.00590737 0.00599301 0.00601478 0.00602024]
+E5 b=1.0，两转换中心的最大相关差 0.003076721
+E5 b=2.0，两转换中心的最大相关差 1.7347235e-18
+E5 b=3.25，两转换中心的最大相关差 0.0065112741
+E1 单位方向投影的经验八阶矩 93.60107
+
+patch-cost.py
+B3-B5 finite measurement checks 240
+d=   64  mean|L|<=0.643709  p0=0.0935095  err<=0.0411903  I>=3.816517  S=3.321408
+d=  256  mean|L|<=0.655260  p0=0.0242449  err<=0.0102992  I>=5.430735  S=4.707325
+d= 4096  mean|L|<=0.658911  p0=0.0015328  err<=0.000643706  I>=8.307039  S=7.479889
+d=65536  mean|L|<=0.659140  p0=0.0000959  err<=4.02316e-05  I>=11.089461  S=10.252478
+B11 one randomized reader, lower bounds [0.42028, 0.73368, 2.46411, 18.19954, 167.0077]
+
+phase-spectrum.py
+C2,C6 ET=0.1 I/(ET)=0.6296878 I/H=0.446428
+C2,C6 ET=0.01 I/(ET)=0.6359426 I/H=0.296055
+C2,C6 ET=0.001 I/(ET)=0.6365522 I/H=0.220914
+C2,C6 ET=1e-05 I/(ET)=0.6366191 I/H=0.146438
+C3 nonuniform spectrum m=8 error=0.00083407 bound=0.00332396 I=2.071965
+C6 d=3 second moment=1.6666667 directional KL=0.3123985
+C6 d=6 second moment=1.8333333 directional KL=0.3964600
+C6 d=10 second moment=1.9000000 directional KL=0.3985447
+C7 first 10 cycles: partial E[hits]=7.980 information bound=0.963350
+C7 first 100 cycles: partial E[hits]=95.803 information bound=1.465920
+C7 first 10000 cycles: partial E[hits]=9991.212 information bound=1.575019
+
+bath-ledger.py
+D3-D4  finite affinity 0.5469463, path vs constant 0.8759247
+D5  gamma=1, no sampled light through day 512: 0.0217590
+D5  gamma=2, no sampled light through day 512: 0.5699265
+D6  heat exchanged 1.6875431, entropy production 0.7650329
+D6  first-light MI 0.2517139 nat, guaranteed-target hits 0.0647263
+D6  log tail scores, exponent 1: [-0.9933, -1.0, -1.0, -1.0]
+D6  log tail scores, exponent 2: [3.0067, 24.0, 80.0, 288.0]
+D7  zero marginal KL, joint KL 3.4657359 nat
+
+cosmic-source.py
+gamma=1  t  H  R_event  area  density  E_ball  int(H-h)^2
+      0 1.5000000 0.75787216 7.21774887 0.26857397 0.48971158 0.00000000
+      9 1.0500000 0.95608661 11.48693963 0.13160124 0.48177062 0.22500000
+     99 1.0050000 0.99507319 12.44285135 0.12056285 0.49758491 0.24750000
+    999 1.0005000 0.99950075 12.55382618 0.11948560 0.49975087 0.24975000
+ 999999 1.0000005 0.99999950 12.56635805 0.11936633 0.49999975 0.24999975
+gamma=0.5  t  H  R_event  area  density  E_ball  int(H-h)^2
+      0 1.5000000 0.71500235 6.42428496 0.26857397 0.41122066 0.00000000
+      9 1.1581139 0.86807845 9.46951676 0.16009727 0.43868165 0.57564627
+     99 1.0500000 0.95259404 11.40316956 0.13160124 0.47651018 1.15129255
+    999 1.0158114 0.98444225 12.17840336 0.12317074 0.49222866 1.72693882
+ 999999 1.0005000 0.99950025 12.55381367 0.11948560 0.49975013 3.45387764
+F4  int(H-h) to t=20: 0.196349519
+F5 p=1  int(H-h)^2 by valley n=4,8,12,16: [9.29884965e-10 4.77683609e-17 1.45107670e-23 8.99237689e-30]
+   log slopes after removing powers (r=1,2): [ 9.55315487e-04 -1.00012424e+00]
+F5 p=2  int(H-h)^2 by valley n=4,8,12,16: [2.52926456e-08 8.89480249e-13 1.56067607e-16 5.37082935e-20]
+   log slopes after removing powers (r=1,2): [ 0.50138467 -0.49723066]
+F5 p=3  int(H-h)^2 by valley n=4,8,12,16: [1.34762316e-05 2.55058046e-07 2.39646390e-08 4.41623509e-09]
+   log slopes after removing powers (r=1,2): [1.00138467 0.00276934]
+F5 p=3.5  int(H-h)^2 by valley n=4,8,12,16: [0.00031185 0.00013658 0.00029696 0.00126636]
+   log slopes after removing powers (r=1,2): [1.25138467 0.25276934]
+F5 p=5  int(H-h)^2 by valley n=4,8,12,16: [3.86429081e+00 2.09724834e+04 5.65050335e+08 2.98589029e+13]
+   log slopes after removing powers (r=1,2): [2.00138467 1.00276934]
+F5 critical p=3 normalized by (64*pi^3/25)/(n*pi)^6: [0.8098202  0.89739105 0.94658655 0.96389628]
+
+probe-energy.py
+G1 H=0.15 start=0.0 injected/(g^2 c+)=0.92829781
+G1 H=0.65 start=2.0 injected/(g^2 c+)=0.73065046
+G1 H=1.10 start=4.0 injected/(g^2 c+)=0.59560121
+G2 sharp covariance threshold: D2=0.53574331 Holder=0.53574331
+G2-G4 h=-0.23 D=0.0676882 D2=0.1198506 Holder=0.2759233
+G2-G4 h=+0.00 D=0.0601910 D2=0.1053053 Holder=0.3065188
+G2-G4 h=+0.31 D=0.1356014 D2=0.2164985 Holder=0.3103304
+G2-G4 h=-0.23 D=0.0423766 D2=0.0811628 Holder=0.5989205
+G2-G4 h=+0.00 D=0.0804691 D2=0.1385381 Holder=0.6080707
+G2-G4 h=+0.31 D=0.0647024 D2=0.1225865 Holder=0.6239703
+G4 h=-0.30 first-hit mass=0.01408807 min(w/r)=0.466014
+G4 h=+0.00 first-hit mass=0.01409446 min(w/r)=0.466014
+G4 h=+0.32 first-hit mass=0.01408713 min(w/r)=0.466014
+G5 finite erasure MI=0.21742686 G6 lower=0.03237217
+G5 m=   4 single=0.140456 tail=0.498406
+G5 m=  16 single=0.111915 tail=1.400567
+G5 m=  64 single=0.103089 tail=5.000417
+G5 m= 256 single=0.100779 tail=19.400341
+G5 m=1024 single=0.100195 tail=77.000320
+G7-G8 gamma=0.25 scaled derivative 0.0022557..0.0030033 freeze 0.0009917..0.0010375
+G7-G8 gamma=0.50 scaled derivative 0.0036311..0.0051675 freeze 0.0018269..0.0018816
+G7-G8 gamma=0.75 scaled derivative 0.0043959..0.0072371 freeze 0.0026373..0.0026742
+G7 integral gamma=0.25 log(B)=32 value=23843.66
+G7 integral gamma=0.50 log(B)=32 value=34
+G7 integral gamma=0.75 log(B)=32 value=3.999105
+
+adaptive.py
+Energy prefix cross sum 0.000850325 <= 0.011092326
+Gaussian pair 0.000 TV^2 0.000000000 <= overlap loss 0.000000000 <= 0.000000000
+Gaussian pair 0.005 TV^2 0.000000023 <= overlap loss 0.000006388 <= 0.000006388
+Gaussian pair 0.210 TV^2 0.000036245 <= overlap loss 0.010258182 <= 0.010288560
+Gaussian pair 0.600 TV^2 0.000235016 <= overlap loss 0.070871650 <= 0.072349703
+Dyadic information 0.03915704 <= 0.12099760
+Dyadic information 0.65953523 <= 2.56250000
+Dyadic information 5.54517744 <= 16.00000000
+Weighted cuts 255, largest ratio 1.98999403 <= 4*pi
+
+oscillation.py
+Walsh n=32 minimum success 0.015071792 >= 0.001436391, MI 0.000054787
+Radices [128, 128] n=16384 offsets=4 carries=22272 min |Re amplitude| 0.014107300
+Radices [8, 16, 32] n=4096 offsets=4 carries=13248 min |Re amplitude| 0.009120878
+
+registry.py
+Preserved all previous 711 records without change.
+References verified: 1452 files: 340
+770 entries, search, routes and display checks passed.
+
+build.py
+Print margins [114, 42, 107, 101, 68, 53, 101, 97] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 0 expected 0
+A4 proof, PDF links and web interaction checks passed.

@@ -1,0 +1,22 @@
+{
+  "min_states_supported": 3,
+  "curve": [
+    {
+      "states": 1,
+      "model_success_cap": "0.5",
+      "tail_upper": "1.542060359868117523861585962976185133345472617367084561E-910"
+    },
+    {
+      "states": 2,
+      "model_success_cap": "0.91289818902301034370723053340955787890114606",
+      "tail_upper": "4.305325661647051848753059237718665988349792678345410181E-26"
+    },
+    {
+      "states": 3,
+      "model_success_cap": "0.976878629138620850221023504221627314084968865",
+      "tail_upper": "0.9999999999999998883355599658050507135285961725846915597"
+    }
+  ],
+  "source": "emulated",
+  "note": "Exploratory, fixed sample, fixed rule, model-dependent 97.5% one-sided bound. Sequentially test n from 1, stop at first non-rejection. Not a new pre-registered endpoint."
+}

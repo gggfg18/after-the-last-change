@@ -1,0 +1,148 @@
+<aside id="island">
+<style>
+#island{max-width:850px;margin:18px auto;color:#e2eee8;background:#123c40;font-family:'Microsoft YaHei',sans-serif;line-height:1.75;border-top:5px solid #edbd7d}
+#island>div{padding:clamp(20px,5vw,42px)}
+#island header{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px;letter-spacing:1px;color:#9dd3c4;margin-bottom:22px}
+#island h1{color:#fff9ee;font-family:inherit;line-height:1.32;border:none;margin:0;font-size:clamp(25px,4vw,36px)}
+#island .story{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#0c3035;padding:15px 12px;border-radius:4px;margin:20px 0 10px}
+#island figure{margin:0;min-width:0;text-align:center;font-size:14px}
+#island figure svg{width:100%;height:auto;max-height:154px}
+#island figcaption{color:#eefbf5}
+#island .line{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:20px}
+#island h2{margin:0;font-family:inherit;color:inherit;font-size:20px;border-color:#eeb978}
+#island output{font-size:17px;color:#eeb978}
+#island input{accent-color:#f2c17b;width:100%;min-height:28px;margin:0}
+#island .result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#island .result span{border-bottom:1px solid #548380;padding:0 0 10px;font-size:15px}
+#island strong{font-size:clamp(26px,4.1vw,37px);line-height:1.25;display:block;font-variant-numeric:tabular-nums;color:#83ddc5}
+#island .result span+span strong{color:#ffc685}
+#island .chart{display:block;width:100%;height:auto;margin-bottom:12px}
+#island small{display:block;font-size:14px;color:#badcd5}
+#island a{color:#ffda9d;font-size:14px}
+#island nav{margin-top:18px;display:flex;gap:0 1.3em;flex-wrap:wrap}
+@media(max-width:500px){#island figure{font-size:12px}#island .story{gap:6px;padding:13px 5px}#island .result span{font-size:13px}#island small{font-size:13px}}
+#island #choice{display:flex;gap:7px;margin:0 0 22px}
+#choice button{padding:8px 15px;background:transparent;color:#cde7e2;border:1px solid #64928a;font:inherit;font-size:14px;cursor:pointer;border-radius:4px}
+#choice [aria-pressed=true]{background:#e0eee6;color:#143d40;border-color:#e0eee6}
+#island .key{display:flex;align-items:center;gap:7px;color:#cee3dc;font-size:14px;margin:5px 0}
+#island i{display:inline-block;height:3px;width:21px;background:#83ddc5}
+#island i+i{background:#ffc685;margin-left:8px}
+@media(max-width:500px){#island .key{font-size:12px}#choice button{padding:7px 11px}#island .chart text,#island #logaxis{font-size:19px}#island #universe .result span{font-size:12px}}
+@media print{#island{display:none}}
+</style>
+<div>
+<header><span>最后一次变化之后　/　第 48 版</span><span>物质、时间与最后的光</span></header>
+<div id="choice"><button aria-controls="universe" aria-pressed="true">01　最后的光</button><button aria-controls="isle" aria-pressed="false">02　内部记录</button></div>
+<div id="universe">
+<h1>最后一束光到了。<br>你怎么知道它是最后一束？</h1>
+<p>设想一个越胀越快的宇宙。整个空间每单位时间平均发出一条消息。一个事先选定的地点几乎肯定只能收到有限条，但接收者无法在有限时间内确信消息已经收完。</p>
+<div class="line"><h2>如果现在宣布结束</h2><output id="date" for="when"></output></div>
+<label for="when"><small>把时间向右推。每向右移动一格刻度，日期变成原来的两倍。</small></label>
+<input id="when" type="range" min="0" max="900" step="1" value="300" aria-label="选择宣布收信结束的模型日期">
+<div class="key"><i></i>计入在途的光<i></i>只算今后才发的光</div>
+<svg class="chart" viewBox="0 0 640 236" role="img" aria-label="收信结束的误判概率与只考虑未来发射时的对照">
+<g stroke="#4b7575" stroke-width="1"><path d="M60 22H608 M60 77H608 M60 132H608 M60 187H608"/></g>
+<g fill="#beded7" font-size="16" text-anchor="end"><text x="51" y="28">45%</text><text x="51" y="83">30%</text><text x="51" y="138">15%</text><text x="51" y="193">0%</text></g>
+<g id="logaxis" fill="#beded7" font-size="16" text-anchor="middle"></g>
+<path id="fillLight" fill="#8fdcc5" opacity=".12"/>
+<path id="trueLight" stroke="#83ddc5" fill="none" stroke-width="3.5"/>
+<path id="lateLight" stroke="#ffc685" fill="none" stroke-width="3.5"/>
+<path id="vert" stroke="#f0ebce" stroke-dasharray="4 4"/>
+<circle id="ct" r="5" fill="#83ddc5" stroke="#10353d" stroke-width="2"/><circle id="cl" r="5" fill="#ffc685" stroke="#10353d" stroke-width="2"/>
+</svg>
+<div class="result" aria-live="polite"><span>以后仍会收到消息<strong id="more"></strong></span><span>漏算在途信号时的估计<strong id="later"></strong></span></div>
+<p id="textlight"></p>
+<small>取空间为单位三维环面，尺度因子 a(t) = t²。从日期 2 起，发射在时间和共动空间中均匀、独立。光按最短路径首次到达。日期是模型单位。图中只有收信人此前确实收到的消息可用。</small>
+<nav><a href="#NT01">从头读证明</a><a href="#NT61">因果边界</a><a href="#NT66">膨胀与视界</a><a href="#NT72">最后到达时间</a><a href="#NT73">为什么不能确认</a><a href="Proof-Register-v48.html">研究清单</a></nav>
+</div>
+<div id="isle" hidden>
+<h1>看不出变化以后，谁还能留下一条记录？</h1>
+<p>把两种物质排成一圈。金色的那一段逐渐缩小，直到远看整圈都成了绿色。现在只在一个位置保留一位记录。剩下的金色小岛经过这里时，这一位还有机会改变。</p>
+<div class="story">
+<figure><svg viewBox="0 0 180 148" data-ring="0" role="img" aria-label="初期，金色占据大部分位置"></svg><figcaption>大块区域缩小</figcaption></figure>
+<figure><svg viewBox="0 0 180 148" data-ring="1" role="img" aria-label="只有少量金色位置，记录仍为零"></svg><figcaption>还剩局部活动</figcaption></figure>
+<figure><svg viewBox="0 0 180 148" data-ring="2" role="img" aria-label="金色小岛来到标记处，一次可能的结果为一"></svg><figcaption>记录可能翻转</figcaption></figure>
+</div>
+<small>三幅图是可能经历的阶段。菱形是固定位置，中央显示保留的那一位。只有小岛恰缩到一格、又处在这个位置，标记才会重新随机取值。</small>
+<div class="line"><h2>再等多久，会留下差别？</h2><output id="scaled" for="elapsed"></output></div>
+<label for="elapsed"><small>从宏观占比消失、物质分布已接近平衡时算起。拖动改变等待长度。</small></label>
+<input id="elapsed" type="range" min="0" max="400" value="100" step="1" aria-label="等待时间除以环长平方">
+<svg class="chart" viewBox="0 0 640 220" role="img" aria-label="蓝绿色曲线表示至少重抽过一次的概率，金色是末位与初值不同的概率">
+<g stroke="#4b7575" stroke-width="1"><path d="M60 20H618 M60 100H618 M60 180H618"/></g>
+<g fill="#beded7" font-size="16" text-anchor="end"><text x="51" y="26">100%</text><text x="51" y="106">50%</text><text x="51" y="186">0%</text></g>
+<g fill="#beded7" font-size="16" text-anchor="middle"><text x="60" y="205">0</text><text x="199.5" y="205">1</text><text x="339" y="205">2</text><text x="478.5" y="205">3</text><text x="618" y="205">4</text></g>
+<path id="refresh" stroke="#83ddc5" fill="none" stroke-width="3.5"/><path id="change" stroke="#ffc685" fill="none" stroke-width="3.5"/>
+<path id="where" stroke="#f0ebce" stroke-dasharray="4 4"/>
+<circle id="pa" r="5" fill="#83ddc5" stroke="#10353d" stroke-width="2"/>
+<circle id="pb" r="5" fill="#ffc685" stroke="#10353d" stroke-width="2"/>
+</svg>
+<div class="result" aria-live="polite"><span>至少被触发过一次<strong id="a"></strong></span><span>最终读数与起初不同<strong id="b"></strong></span></div>
+<p id="explain"></p>
+<small>这里取下降率 2/3、上升率 1/3，标记速率为任一固定正数。横轴 u 表示微观等待时间除以格数 N 的平方。曲线是大环极限的概率，初值已知。单看一个没有初始参照的公平位，不能据此报时。</small>
+<nav><a href="#NT01">阅读全文</a><a href="#NT04">能彻底停止吗</a><a href="#NT19">输入耗尽</a><a href="#NT42">概率公式</a><a href="#NT49">边界条件</a><a href="Proof-Register-v48.html">研究清单</a><a href="Scale-Return-v47a.html">上篇</a></nav>
+</div>
+</div>
+<script>
+(()=>{
+const data=__MODEL__,e=id=>document.getElementById(id),f=x=>x.toFixed(3);
+document.querySelectorAll('#island [data-ring]').forEach(svg=>{
+ const j=+svg.dataset.ring
+ let parts=[]
+ for(let k=0;k<40;k++){
+  const th=k*Math.PI/20,hot=j===0?k>=6&&k<=37:j===1?(k>=10&&k<=11):k===0;
+  parts.push('<circle cx="'+f(90+55*Math.sin(th))+'" cy="'+f(77-55*Math.cos(th))+'" r="3.48" fill="'+(hot?'#ffc685':'#72d5bc')+'"/>')
+ }
+ parts.push('<path d="M90 4 l6 6 -6 6 -6 -6 Z" fill="'+(j===2?'#ffc685':'#fffbe7')+'"/><text x="90" y="90" font-size="39" fill="'+(j===2?'#ffc685':'#eefbf5')+'" text-anchor="middle">'+(j===2?'1':'0')+'</text>')
+ svg.innerHTML=parts.join('')
+})
+function X(i){return 60+558*i/400}
+function Y(i,k){return 180-(1-data[i])*160/k}
+for(let k of [1,2]){
+ e(k===1?'refresh':'change').setAttribute('d',data.map((s,i)=>(i?'L':'M')+f(X(i))+' '+f(Y(i,k))).join(' '))
+}
+function render(){
+ const i=+e('elapsed').value
+ e('where').setAttribute('d','M'+X(i)+' 20v160')
+ for(let k of [1,2]){
+  const id=k===1?'a':'b'
+  e('p'+id).setAttribute('cx',X(i));e('p'+id).setAttribute('cy',Y(i,k))
+  e(id).textContent=((1-data[i])*100/k).toFixed(2)+'%'
+ }
+ e('scaled').textContent='u = '+(i/100).toFixed(2)
+ e('explain').textContent=i===0?'此时标记还保留着初值。':'标记即使被触发过，也有一半机会最终显示原值。若只在最后看一眼，约有 '+((1-data[i])*50).toFixed(2)+'% 的样本会留下可以直接认出的差别。'
+}
+e('elapsed').oninput=render;render()
+const buttons=[...document.querySelectorAll('#choice button')]
+function tab(b){
+ buttons.forEach(q=>{e(q.getAttribute('aria-controls')).hidden=q!==b;q.setAttribute('aria-pressed',String(q===b))})
+}
+buttons.forEach(q=>q.onclick=()=>tab(q))
+if(location.hash==='#isle')tab(buttons[1])
+const time=i=>2*Math.pow(2,i/100),cx=i=>60+548*i/900,cy=v=>187-v*165/.45
+function probs(i){
+ let T=time(i),A=4*Math.PI/3*(1.5/T-(1.5+3*Math.log(T/2))/T**2-2/T**3),B=2*Math.PI/(3*T*T)
+ return [-Math.expm1(-A),-Math.expm1(-B)]
+}
+const axis=[],curves=[[],[]]
+for(let i=0;i<=900;i++){
+ if(i%100===0)axis.push('<text x="'+cx(i)+'" y="216">'+Math.round(time(i))+'</text>')
+ let r=probs(i)
+ r.forEach((v,k)=>curves[k].push(f(cx(i))+' '+f(cy(v))))
+}
+e('logaxis').innerHTML=axis.join('')
+e('trueLight').setAttribute('d','M'+curves[0].join(' L'))
+e('lateLight').setAttribute('d','M'+curves[1].join(' L'))
+e('fillLight').setAttribute('d','M'+curves[0].join(' L')+' L'+curves[1].reverse().join(' L')+'Z')
+const percent=x=>(x*100).toFixed(x<.001?4:2)+'%'
+function light(){
+ const i=Number(e('when').value),r=probs(i)
+ e('date').textContent='T = '+Number(time(i).toFixed(2))
+ e('vert').setAttribute('d','M'+f(cx(i))+' 22v165')
+ r.forEach((v,k)=>{const el=e(k?'cl':'ct');el.setAttribute('cx',cx(i));el.setAttribute('cy',cy(v))})
+ e('more').textContent=percent(r[0]);e('later').textContent=percent(r[1])
+ e('textlight').textContent=(i===0?'在这个模型里，消息刚开始发出，所以还没有来自更早的光。':'预计此后到达的消息中，约有 '+(100*(1-1/(3*time(i)-3-6*Math.log(time(i)/2)-4/time(i)))).toFixed(1)+'% 来自现在已经发出的光。')+' 无论已经安静多久，仍然不能保证从此再无消息。'
+}
+e('when').oninput=light;light()
+})()
+</script>
+</aside>

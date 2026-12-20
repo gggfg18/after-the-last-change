@@ -1,0 +1,69 @@
+{
+  "accuracy": "0.955322265625",
+  "by_label": {
+    "long": {
+      "correct": 1924,
+      "max_elapsed_s": "2.000234100",
+      "min_elapsed_s": "2.000000000",
+      "n": 2013
+    },
+    "short": {
+      "correct": 1989,
+      "max_elapsed_s": "0.100005200",
+      "min_elapsed_s": "0.100000000",
+      "n": 2083
+    }
+  },
+  "caveats": [
+    "Data provenance, prior registration, label fairness and blinding require an external audit.",
+    "Shared snapshot times require both candidate times fixed independently of paths and labels. Conditional on those times all paths and labels are independent.",
+    "The 0.91 null is for iid trials, or conditional success <=0.91 per trial given prior history and shared schedule.",
+    "A rejection concerns the tested model under its assumptions, not a unique number of internal states.",
+    "No energy consumption, free energy threshold or cosmological conclusion is inferred."
+  ],
+  "correct": 3913,
+  "csv_sha256": "44157a7043cc6d74e4206389b6f94b87d2486e40901b83ed6644244e96e3a391",
+  "external_hash_checked": true,
+  "family": "Bonferroni: two one-sided binomial tests, family alpha 0.05",
+  "n": 4096,
+  "plan_sha256": "80a7f520c9df83c253b619f5d29443cfdd72a5a8a6551c24e6073087aae3b070",
+  "schema": "final-state-v1",
+  "source": "emulated",
+  "source_definition": "Wall-clock timed software Markov simulation, not a hardware energy measurement",
+  "state_counts": {
+    "A": 1563,
+    "B": 515,
+    "C": 2018
+  },
+  "tail_semantics": "Enclosures of P(Bin(n,null_upper)>=correct). Use p_upper for decisions.",
+  "tests": {
+    "over_91": {
+      "alpha": "0.025",
+      "critical_successes": 3764,
+      "decision": "reject_under_protocol",
+      "null_upper": "0.91",
+      "p_lower": "6.569748406987432886787311454099185217301086217371982634E-29",
+      "p_upper": "6.569748406987432886787311454099185217301086217371984515E-29",
+      "reject": true
+    },
+    "two_state": {
+      "alpha": "0.025",
+      "critical_successes": 3775,
+      "decision": "reject_under_protocol",
+      "null_upper": "0.912898189023010343707230533409557878901146059144746663",
+      "p_lower": "4.305325661647051848753059237718665988349784587960297540E-26",
+      "p_upper": "4.305325661647051848753059237718665988349784587960301105E-26",
+      "reject": true
+    }
+  },
+  "windows_s": {
+    "long": [
+      "1.99",
+      "2.01"
+    ],
+    "short": [
+      "0.09",
+      "0.11"
+    ]
+  }
+}

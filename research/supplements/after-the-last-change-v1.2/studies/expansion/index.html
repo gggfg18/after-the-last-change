@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>宇宙膨胀，能把温度降到零吗？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+
+.sheet .eq{padding:12px 15px;margin:16px 0 18px}
+.sheet h2{margin:0 0 20px;font-size:26px}
+.sheet h3{font-size:18px}
+.sheet h1{font-size:clamp(29px,5vw,36px);margin:4px 0 8px}
+.subtitle{font:600 19px/1.5 var(--sans);color:var(--accent)}
+.meta{font:13px/1.7 var(--sans);color:var(--secondary);border-bottom:1px solid var(--rule);padding:0 0 14px;margin:0 0 17px}
+.chain{display:flex;align-items:center;gap:0;background:#f3f7f7;padding:16px 6%;margin:14px 0 22px}
+.chain div{text-align:center;flex:1 0 16%;padding:7px 0;font:600 15px/1.5 var(--sans);border:1.5px solid var(--accent);background:white;color:var(--accent)}
+.chain div:first-child{color:white;background:var(--accent)}.chain div span{display:block;font:600 17px/1.6 var(--sans)}
+.chain b{width:16%;height:2px;position:relative;background:var(--accent)}
+.chain b:before{display:block;content:'热路';position:absolute;top:-23px;width:100%;color:#506e75;text-align:center;font:12px/1.4 var(--sans)}
+.sheet:last-child ol{font:13px/1.41 var(--sans);list-style:decimal;padding-left:22px}
+.sheet:last-child ol li{padding:4px 0 4px 5px}.sheet:last-child li::marker{color:var(--red)}
+.sheet:last-child main>p:last-child{margin-top:12px;color:var(--secondary);font:13px/1.55 var(--sans)}
+.sheet .highlight{background:#eef6f5;border-left:3px solid var(--accent);padding:12px 14px;line-height:1.65}
+.sheet table td,.sheet table th{padding:7px 9px}
+.sheet .mathword{font-style:normal}
+@media print{
+.sheet main{font-size:16.8px;line-height:1.79}
+.sheet.n1 main,.sheet.n2 main,.sheet.n3 main{font-size:16.55px;line-height:1.73}
+.n1 .chain{margin:10px 0 14px;padding:12px 6%}.n1 .eq,.n2 .eq,.n3 .eq{margin:11px 0 12px}
+.sheet.n5 main{font-size:16.2px;line-height:1.67}
+.sheet.n4 main{font-size:16.55px;line-height:1.70}
+.n5 main h3{margin:14px 0 6px}
+.n5 main p{margin-bottom:10px}
+.n5 .eq{font-size:19px;margin:10px 0 12px;padding:9px 10px}
+}
+@media screen{
+.bar{gap:9px;padding:15px}.bar a{white-space:nowrap}
+.sheet .eq{font-size:clamp(15px,3vw,20px);overflow:auto}
+.sheet:last-child ol{font-size:14px;line-height:1.6}.sheet:last-child ol li{padding:9px 0 9px 5px}
+@media(max-width:550px){.sheet h2{font-size:23px}.sheet h3{font-size:17px}.sheet table td,.sheet table th{padding:7px 4px}.chain b{width:13%}.chain b:before{font-size:11px}.chain div{min-width:0}.chain div span{font-size:14px}.chain{padding:14px 4%}}
+}
+
+@media print{
+.sheet.n1 main,.sheet.n2 main,.sheet.n3 main{font-size:17.15px;line-height:1.86}
+.sheet.n1 main,.sheet.n3 main{font-size:16.8px;line-height:1.76}
+.sheet.n2 main{font-size:16.85px;line-height:1.78}
+.sheet.n4 main{font-size:16.25px;line-height:1.64}
+.sheet.n4 h3{margin:11px 0 6px;font-size:17px}
+.sheet.n4 p{margin-bottom:9px}
+.sheet.n4 .highlight{padding:9px 12px}
+.sheet.n4 ol{font-size:13.4px;line-height:1.4}
+}
+</style></head><body><nav class="screenonly bar" aria-label="目录"><a href="#n1">膨胀与光速</a><a href="#n2">热交换</a><a href="#n3">最后一颗光子</a><a href="#cosmolab">交互演算</a><a href="#n4">制冷极限</a></nav><section class="sheet n1" id="n1"><header><b>AFTER THE LAST CHANGE</b><span>膨胀与光速　 /　 研究补篇</span></header><main><h1>宇宙膨胀，能把温度降到零吗？</h1>
+<p class="subtitle"><strong>光速、热交换与最后一颗可接收的光子</strong></p>
+<p class="meta">《最后一次变化之后，时间还在流逝吗？》研究补篇二　·　2026 年 12 月 13 日　·　讨论稿</p>
+<p>设想只留下均匀分布的背景光，再让空间不断膨胀。光子始终以光速从当地经过。有没有可能，温度还没降到零，一台等着测温的仪器却已经收到了它能收到的最后一颗背景光子？</p>
+<p><strong>在下文的点粒子模型中，这种情况确实可能发生。</strong> 即使没有未来事件视界，也能出现这个结果。它取决于膨胀怎样稀释光子，以及仪器能够接收多大范围的信号。</p>
+<h3>膨胀有多快，要先说两地相距多远</h3>
+<p>在空间平直、均匀且各向同性的模型中，两地的共动坐标间距 χ 固定，尺度因子为 a。同一时刻的物理距离为 D = aχ。对时间求导即得哈勃关系。<sup class="cite"><a href="#ref1">[1,</a> <a href="#ref2">2]</a></sup></p>
+<div class="eq"><span>H = (da/dt) / a,　v<sub class="mathword">rec</sub> = H D</span></div>
+<p>膨胀率 H 表示单位时间内距离增加的比例。举例取 H = 70 千米／秒／百万秒差距，只计算宇宙膨胀这一项。取整后的结果如下。</p>
+<table>
+<thead>
+<tr>
+<th>同一时刻的物理距离</th>
+<th style="text-align:right">退行率</th>
+<th style="text-align:right">相当于光速</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 亿光年</td>
+<td style="text-align:right">约 2,150 千米／秒</td>
+<td style="text-align:right">0.0072 倍</td>
+</tr>
+<tr>
+<td>约 140 亿光年</td>
+<td style="text-align:right">约 30 万千米／秒</td>
+<td style="text-align:right">约 1 倍</td>
+</tr>
+<tr>
+<td>约 280 亿光年</td>
+<td style="text-align:right">约 60 万千米／秒</td>
+<td style="text-align:right">约 2 倍</td>
+</tr>
+</tbody>
+</table>
+<p>只有在 D = c/H 处，退行率恰好等于光速。对一束向我们飞来的光，物理距离的变化率为 HD − c。即使起初这个值为正，随着 H 改变，光仍可能在以后转为接近并最终到达。判断能否到达，需要知道以后的膨胀史。<sup class="cite"><a href="#ref2">[2]</a></sup></p>
+<p class="highlight"><strong>这里没有一个以光速向外推进的宇宙边缘。</strong> 超光速退行描述遥远两地间距离的增长。光在当地仍以光速传播。</p>
+</main><footer><span>宇宙膨胀，能把温度降到零吗？</span><span><b>01</b>　/　04</span></footer></section><section class="sheet n2" id="n2"><header><b>AFTER THE LAST CHANGE</b><span>热退耦　 /　 研究补篇</span></header><main><h2><span class="num">01</span>热交换来不及，会发生什么？</h2>
+<p>先看一个极端情形。宇宙中原本有一群服从黑体分布的光子，后来它们自由传播，无新的发射、吸收或加热。在膨胀过程中，光子的波长随尺度因子成比例伸长，每颗光子的能量反比于尺度因子，整条光谱仍保持黑体形状。<sup class="cite"><a href="#ref3">[3]</a></sup></p>
+<div class="eq"><span>T<sub>γ</sub>(t) = T₀ a₀ / a(t) = T₀ <span class="mathword">exp</span>[−∫<sub>t₀</sub><sup>t</sup> H(t′) dt′]</span></div>
+<p>这给出一种无需把热量传到远处冷源的降温机制。只要初温为正，且从起点到考察时刻的累计膨胀有限，光谱温度就严格大于零。若尺度因子在无限未来持续增大而无上界，这部分背景辐射才在极限中趋近零温。</p>
+<p>今天的宇宙微波背景温度约 2.725 K。若尺度因子增至今天的十倍，同一群背景光子的温度约为 0.2725 K。这个数不代表恒星、气体和实验仪器的共同温度。<sup class="cite"><a href="#ref3">[3]</a></sup></p>
+<h3>加入气体，比较两种速率</h3>
+<p>令 Γ 表示气体借助散射消除温差的有效速率，H 表示膨胀率。两者单位相同。一种简化的能量平衡模型只保留均匀稀薄单原子气体的绝热冷却与同辐射的换热，忽略气体对光谱的反馈。<sup class="cite"><a href="#ref4">[4,</a> <a href="#ref5">5]</a></sup></p>
+<div class="eq"><span>dT<sub>g</sub>/dt = −2H T<sub>g</sub> + Γ (T<sub>γ</sub> − T<sub>g</sub>)</span></div>
+<p>气体密度随体积增大而按 a⁻³ 下降。单原子理想气体绝热演化时，温度正比于密度的三分之二次方，故第一项给出 a⁻² 的降温规律。第二项则把气温拉向辐射温度。</p>
+<table>
+<thead>
+<tr>
+<th>相同初温，尺度因子变为两倍</th>
+<th style="text-align:right">辐射温度</th>
+<th style="text-align:right">气体温度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>换热很快，Γ 远大于 H</td>
+<td style="text-align:right">初温的 1/2</td>
+<td style="text-align:right">接近初温的 1/2</td>
+</tr>
+<tr>
+<td>完全脱耦，Γ = 0</td>
+<td style="text-align:right">初温的 1/2</td>
+<td style="text-align:right">初温的 1/4</td>
+</tr>
+</tbody>
+</table>
+<p class="highlight"><strong>热交换跟不上时，气体甚至可以冷得更快。</strong> 在早期宇宙，康普顿散射效率下降后，气体与背景辐射就曾经历热退耦。上表把换热强度取到两个极端，以便看清方向。恒星加热、结构形成和其他能源都不在表内。<sup class="cite"><a href="#ref5">[5]</a></sup></p>
+</main><footer><span>宇宙膨胀，能把温度降到零吗？</span><span><b>02</b>　/　04</span></footer></section><section class="sheet n3" id="n3"><header><b>AFTER THE LAST CHANGE</b><span>光程与观测　 /　 研究补篇</span></header><main><h2><span class="num">02</span>还有光能到达，为什么会等不到？</h2>
+<p>考虑一个刻意简化的未来。取 x = t/t₀，从 x = 1 开始，假设尺度因子一直按 a/a₀ = xᵖ 增长，p 为正常数。这是一组用来比较的假想宇宙，不能直接当成对真实宇宙未来的预测。</p>
+<h3>光能跨越的距离</h3>
+<p>当地光速为 c，光每秒能跨越的共动坐标距离是 c/a。以 ct₀/a₀ 为单位，从现在到无限未来能走过的共动光程为</p>
+<div class="eq"><span>L = ∫<sub>1</sub><sup>∞</sup> x<sup>−p</sup> dx</span></div>
+<p>当 p &gt; 1，积分为 1/(p−1)，存在未来事件视界。当 p ≤ 1，积分发散，任意有限共动距离外现在发来的光，原则上都能在将来的某个时刻到达。<sup class="cite"><a href="#ref2">[2]</a></sup></p>
+<h3>仪器能接收的光子</h3>
+<p>取一台中心随宇宙流运动、物理面积 A 固定的小型理想计数器。只统计从正面入射的原有背景光子。把它们视为各向同性的自由点粒子流，数密度 n 降为初值的 x⁻³ᵖ 倍。方向落在入射半球的概率和入射角余弦的半球平均值均为 1/2，故平均到达率 R = Acn/4。<sup class="cite"><a href="#ref3">[3]</a></sup></p>
+<div class="eq"><span>𝔼[N<sub class="mathword">future</sub>] = R₀ t₀ ∫<sub>1</sub><sup>∞</sup> x<sup>−3p</sup> dx</span></div>
+<p>只要 p &gt; 1/3，未来计数的期望就有限，等于 R₀t₀/(3p−1)。计数非负，故无限多次到达的概率为零，无须假定各次到达相互独立。如果至少来过一颗，就几乎必然有最后一颗。反过来，期望发散也不能保证会来无限多颗。</p>
+<p class="highlight"><strong>取 p = 1/2。</strong> 此时没有未来事件视界，仪器未来的平均总计数却只有 2R₀t₀。每个有限时刻，背景光的温度仍大于零。单凭平均到达率，无法判断仪器能否当场认出最后一颗。如果事先知道到达总数，数到那一颗就能认出来。</p>
+<p>这里只统计一个接收面上的入射事件。波长接近或超过接收面尺度时，点粒子计数未必能代表实际读数，还需考虑波动和仪器响应。由此推不出一切观测终将停止。</p>
+</main><footer><span>宇宙膨胀，能把温度降到零吗？</span><span><b>03</b>　/　04</span></footer></section><aside class="screenonly" id="cosmolab" aria-labelledby="cosTitle">
+<style>
+#cosmolab{--ct:#09645e;--cr:#a8412c;--ca:#244f75;--ci:#172f42;--cq:#415f6d;--cl:#c1d0d2;font:15px/1.7 var(--sans,sans-serif);font-variant-numeric:tabular-nums;color:var(--ci);background:#fff;max-width:min(210mm,100%);margin:18px auto;border-top:4px solid var(--ct);padding:clamp(20px,5vw,42px) clamp(16px,6vw,66px)}
+#cosmolab .ck{color:var(--ct);font-size:13px;letter-spacing:1px;font-weight:600}
+#cosmolab h2{font:700 clamp(21px,4vw,26px)/1.4 var(--body,serif);margin:6px 0 11px}
+#cosmolab p{font-size:14px;color:var(--cq);text-align:left;overflow-wrap:anywhere;margin:0 0 12px}
+#cosmolab .cline{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+#cosmolab .cline output{font:700 22px/1.45 Georgia,serif;color:var(--ct)}
+#cosmolab #cosPower{display:block;width:100%;height:30px;cursor:pointer;accent-color:var(--ct);margin:0 0 7px}
+#cosmolab .copts{display:flex;gap:7px;margin:0 0 16px}
+#cosmolab button{min-width:0;flex:1;padding:8px 2px;color:var(--ci);font:600 15px/1.5 var(--sans,sans-serif);cursor:pointer;border-radius:5px;border:1px solid var(--cl);background:#f4f8f8}
+#cosmolab button[aria-pressed=true]{background:#174559;border-color:#174559;color:#fff}
+#cosmolab :is(button,input):focus-visible{outline:3px solid var(--cr);outline-offset:3px}
+#cosmolab .clegend{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;font-weight:600;margin:8px 0}
+#cosmolab .clegend span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+#cosmolab .clegend span:before{display:inline-block;content:"";width:19px;border-top:3px solid}
+#cosmolab .ca{color:var(--ca)}#cosmolab .ct{color:var(--ct)}#cosmolab .cr{color:var(--cr)}
+#cosmolab .clegend .cr:before{border-top-style:dashed}
+#cosmolab .clegend .ca:before{border-top-style:dotted}
+#cosmolab .clegend i{font:normal 15px/1.2 var(--math,serif)}
+#cosmolab .clegend sub,#cosmolab .clegend sup{font-size:75%;line-height:0}
+#cosmolab .cplot{position:relative;margin:16px 10px 31px 43px;height:clamp(185px,34vw,245px);color:var(--cq);font:12px/1 var(--sans,sans-serif)}
+#cosmolab .cplot svg{width:100%;height:100%;display:block;overflow:visible}
+#cosmolab .cplot path{fill:none;vector-effect:non-scaling-stroke}
+#cosmolab .cplot span{position:absolute;white-space:nowrap}
+#cosmolab .cy{right:calc(100% + 7px);transform:translateY(-50%)}
+#cosmolab .cx{bottom:-16px;transform:translateX(-50%)}
+#cosmolab .cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:9px 0 17px}
+#cosmolab .cgrid>div{padding:11px 14px;background:#eff6f5;min-width:0;font-size:14px}
+#cosmolab .cgrid>div.cr{background:#fcf3ee}
+#cosmolab .cgrid output{display:block;font:500 clamp(19px,4vw,27px)/1.5 Georgia,serif;font-variant-numeric:tabular-nums}
+#cosmolab .cinf>div{background:#f3f6f8}
+#cosmolab .cinf output{color:var(--ci);font:600 17px/1.75 var(--sans,sans-serif)}
+#cosmolab .cinf small{display:block;color:var(--cq);font-size:13px;line-height:1.55}
+#cosmolab #cosVerdict{padding:10px 13px;border-left:3px solid var(--ct);background:#eef6f5;color:var(--ci)}
+#cosmolab details{font-size:14px;color:var(--cq)}#cosmolab summary{cursor:pointer;color:var(--ct)}
+#cosmolab details p{margin:8px 0 0}
+@media(max-width:500px){
+#cosmolab .cgrid{gap:6px}#cosmolab .cgrid>div{font-size:13px;padding:9px 7px}
+#cosmolab .clegend{font-size:13px;gap:5px 11px}#cosmolab .cinf small{font-size:12px}
+}
+</style>
+<div class="ck">交互演算　/　幂律膨胀</div>
+<h2 id="cosTitle">宇宙越膨胀，还能收到多少光子？</h2>
+<p>从参考时刻 t₀ 开始，令 x = t/t₀。假设空间平直，尺度因子按固定幂律增长。这里按自由点粒子计算初始黑体光子的到达率。调节指数 p，比较三条曲线。</p>
+<div class="cline"><label for="cosPower">膨胀指数 p</label><output id="cosPowerValue" for="cosPower">0.50</output></div>
+<input type="range" id="cosPower" min="0.2" max="1.8" step="0.01" value="0.5">
+<div class="copts" role="group" aria-label="选择精确的膨胀指数">
+<button type="button" data-cpower="0.5" aria-pressed="true">1/2</button>
+<button type="button" data-cpower="2/3" aria-pressed="false">2/3</button>
+<button type="button" data-cpower="1" aria-pressed="false">1</button>
+<button type="button" data-cpower="1.5" aria-pressed="false">1.5</button>
+</div>
+<div class="clegend">
+<span class="ca">尺度 <i>a/a₀ = x<sup>p</sup></i></span>
+<span class="ct">温度 <i>T/T₀ = x<sup>−p</sup></i></span>
+<span class="cr">到达率 <i>R/R₀ = x<sup>−3p</sup></i></span>
+</div>
+<div class="cplot" role="img" aria-label="横轴从 1 到 10，纵轴为对数比值。点线为尺度，实线为光子温度，虚线为到达率。">
+<svg aria-hidden="true" viewBox="0 0 450 210" preserveAspectRatio="none">
+<path stroke="#d6e2e4" d="M0 5H450M0 105H450M0 155H450M0 205H450M0 5V205M50 5V205M150 5V205M250 5V205M350 5V205M450 5V205"/>
+<path stroke="#9cb0ba" d="M0 55H450"/>
+<path id="cosCurveA" stroke="#244f75" stroke-width="2.8" stroke-dasharray="1 5" stroke-linecap="round" d="M0 55.000 L10 54.010 L20 53.173 L30 52.449 L40 51.809 L50 51.237 L60 50.720 L70 50.247 L80 49.813 L90 49.411 L100 49.036 L110 48.686 L120 48.357 L130 48.046 L140 47.753 L150 47.474 L160 47.209 L170 46.957 L180 46.716 L190 46.484 L200 46.263 L210 46.050 L220 45.845 L230 45.648 L240 45.457 L250 45.273 L260 45.095 L270 44.923 L280 44.756 L290 44.594 L300 44.436 L310 44.283 L320 44.135 L330 43.990 L340 43.849 L350 43.711 L360 43.577 L370 43.447 L380 43.319 L390 43.194 L400 43.072 L410 42.953 L420 42.836 L430 42.722 L440 42.610 L450 42.500"/>
+<path id="cosCurveT" stroke="#09645e" stroke-width="2.6" d="M0 55.000 L10 55.990 L20 56.827 L30 57.551 L40 58.191 L50 58.763 L60 59.280 L70 59.753 L80 60.187 L90 60.589 L100 60.964 L110 61.314 L120 61.643 L130 61.954 L140 62.247 L150 62.526 L160 62.791 L170 63.043 L180 63.284 L190 63.516 L200 63.737 L210 63.950 L220 64.155 L230 64.352 L240 64.543 L250 64.727 L260 64.905 L270 65.077 L280 65.244 L290 65.406 L300 65.564 L310 65.717 L320 65.865 L330 66.010 L340 66.151 L350 66.289 L360 66.423 L370 66.553 L380 66.681 L390 66.806 L400 66.928 L410 67.047 L420 67.164 L430 67.278 L440 67.390 L450 67.500"/>
+<path id="cosCurveR" stroke="#a8412c" stroke-width="2.6" stroke-dasharray="7 4" d="M0 55.000 L10 57.969 L20 60.480 L30 62.654 L40 64.573 L50 66.289 L60 67.841 L70 69.258 L80 70.562 L90 71.768 L100 72.892 L110 73.943 L120 74.930 L130 75.861 L140 76.742 L150 77.577 L160 78.372 L170 79.129 L180 79.853 L190 80.547 L200 81.211 L210 81.850 L220 82.465 L230 83.057 L240 83.629 L250 84.181 L260 84.715 L270 85.232 L280 85.733 L290 86.219 L300 86.691 L310 87.150 L320 87.596 L330 88.031 L340 88.454 L350 88.866 L360 89.268 L370 89.660 L380 90.044 L390 90.418 L400 90.784 L410 91.142 L420 91.492 L430 91.835 L440 92.171 L450 92.500"/>
+</svg>
+<span class="cy" style="top:2.381%">10²</span><span class="cy" style="top:26.190%">1</span>
+<span class="cy" style="top:50%">10⁻²</span><span class="cy" style="top:73.810%">10⁻⁴</span>
+<span class="cy" style="top:97.619%">10⁻⁶</span>
+<span class="cx" style="left:0">1</span><span class="cx" style="left:11.111%">2</span>
+<span class="cx" style="left:33.333%">4</span><span class="cx" style="left:55.556%">6</span>
+<span class="cx" style="left:77.778%">8</span><span class="cx" style="left:100%">10</span>
+</div>
+<p>横轴为时间比 x，纵轴为相对初值的比值。纵轴每下降一大格，数值缩小到原来的百分之一。</p>
+<strong>当 x = 10 时</strong>
+<div class="cgrid">
+<div class="ct">光子温度比<output id="cosTemp" for="cosPower">31.6228%</output></div>
+<div class="cr">光子到达率比<output id="cosRate" for="cosPower">3.1623%</output></div>
+</div>
+<strong>若从 x = 1 起一直按同一规律膨胀</strong>
+<div class="cgrid cinf">
+<div>未来共动光程<output id="cosPath" for="cosPower">发散</output><small id="cosHorizon">没有未来事件视界</small></div>
+<div>未来期望计数<output id="cosCount" for="cosPower">2.0000</output><small>固定物理面积的理想探测器</small></div>
+</div>
+<p>光程以 ct₀/a₀ 为单位，计数以 R₀t₀ 为单位。R₀ 是参考时刻的光子到达率。</p>
+<p id="cosVerdict" aria-live="polite">从现在发出的光可以跨越任意大的共动距离，但探测器预期接收的光子总数有限。</p>
+<details><summary>为什么两个积分的临界值不同？</summary>
+<p>光沿径向走过的共动距离以 ct₀/a₀ 为单位。对 x 从 1 到无穷积分，∫ x<sup>−p</sup> dx 在 p &gt; 1 时等于 1/(p − 1)，其余情形发散。有限的未来共动光程意味着存在未来事件视界。</p>
+<p>光子数密度随体积增大而按 a<sup>−3</sup> 下降。在各向同性辐射中，随宇宙共动、有效物理面积固定且全频段响应的理想探测器，到达率与数密度成正比。以 R₀t₀ 为计数单位，∫ x<sup>−3p</sup> dx 在 p &gt; 1/3 时等于 1/(3p − 1)，其余情形发散。</p>
+<p>温度只描述这群光子的光谱。单凭平均到达率，无法判断能否当场认出最后一颗光子。波长接近或超过接收面尺度时，实际读数还取决于波动和仪器响应。</p>
+</details>
+<noscript>当前为 p = 1/2 的静态结果。启用 JavaScript 后可以选择其他指数。</noscript>
+<script>
+(() => {
+  const root = document.getElementById('cosmolab');
+  const get = id => root.querySelector('#cos' + id);
+  const slider = get('Power');
+  const presets = root.querySelectorAll('[data-cpower]');
+  const exponent = value => value === '2/3' ? 2/3 : Number(value);
+  function render(p) {
+    const label = p === 2/3 ? '2/3' : p.toFixed(2);
+    get('PowerValue').textContent = label;
+    slider.setAttribute('aria-valuetext', label);
+    presets.forEach(b => b.setAttribute('aria-pressed', String(exponent(b.dataset.cpower) === p)));
+    for (const [name, k] of [['A',p],['T',-p],['R',-3*p]]) {
+      const d = Array.from({length:181}, (_,i) =>
+        (i ? 'L' : 'M') + (2.5*i) + ' ' + (55-25*k*Math.log10(1+i/20)).toFixed(3));
+      get('Curve'+name).setAttribute('d', d.join(' '));
+    }
+    get('Temp').textContent = (100*Math.pow(10,-p)).toFixed(4)+'%';
+    get('Rate').textContent = (100*Math.pow(10,-3*p)).toFixed(4)+'%';
+    const finitePath = p > 1, finiteCount = p > 1/3;
+    get('Path').textContent = finitePath ? (1/(p-1)).toFixed(4) : '发散';
+    get('Horizon').textContent = finitePath ? '存在未来事件视界' : '没有未来事件视界';
+    get('Count').textContent = finiteCount ? (1/(3*p-1)).toFixed(4) : '发散';
+    const msg = finitePath ? '从现在发出的光可以走过的共动距离有上限，探测器预期接收的光子总数也有限。'
+      : finiteCount ? '从现在发出的光可以跨越任意大的共动距离，但探测器预期接收的光子总数有限。'
+      : '光子的到达率一直下降，累积的期望计数仍会无限增加。未来共动光程也没有上限。';
+    if (get('Verdict').textContent !== msg) get('Verdict').textContent = msg;
+  }
+  slider.addEventListener('input', () => render(Number(slider.value)));
+  presets.forEach(b => b.addEventListener('click', () => {
+    const p = exponent(b.dataset.cpower);
+    slider.value = p.toFixed(2);
+    render(p);
+  }));
+  render(Number(slider.value));
+})();
+</script>
+</aside>
+<section class="sheet n4" id="n4"><header><b>AFTER THE LAST CHANGE</b><span>制冷极限　 /　 研究补篇</span></header><main><h2><span class="num">03</span>哪种限制与绝对零度有关？</h2>
+<p>现在做一个反向检验。把宇宙膨胀从方程中拿走，令 H = 0。若制冷仍然受到限制，那么膨胀就不是这种限制的必要条件。</p>
+<h3>静态实验室里的反例</h3>
+<p>取一个两能级目标和一台有限维制冷机。初态是两份有限能级、正温热平衡态的直积。所有联合能级都带有正的概率权重，联合密度矩阵满秩。把所有辅助装置纳入系统，允许任意整体酉演化，要求无条件成功。<sup class="cite"><a href="#ref6">[6]</a></sup></p>
+<p>酉演化保持全部特征值。若目标终于精确处于基态，所有含目标激发的联合方向都将具有零权重，与满秩矛盾。这个证明不含哈勃参数，也没有假定能量传输必须慢于某个指定速度。</p>
+<h3>传播速度仍然有用</h3>
+<p>在更大的环境中，有限时间能接触多大范围的热浴，就成了重要问题。Masanes 和 Oppenheim 用局部信息传播速度限制热浴的可用尺度，再结合供功速率和热浴性质推导制冷下界。光速可作宽松上界，材料里的有效传播速度可能小得多。<sup class="cite"><a href="#ref7">[7]</a></sup></p>
+<p>例如，一个局域操作需要时间 τ，在三维空间中以有效速度 v 传播。它能直接调动的环境体积尺度至多按 (vτ)³ 增长。即使远处有无穷多可用资源，只要操作时间有限，就不能把它们全算进来。这个限制在静态空间里也成立。</p>
+<p class="highlight"><strong>膨胀可以同时降低背景光的温度和可接收的信号量。</strong> 在这个意义上，低温和难观测确实有一个共同原因。但实验室制冷的不可达性可以独立成立。上一篇从一处零温推及全体的证明，也只适用于满足严格传热条件的连通区域。</p>
+<h3>参考资料</h3>
+<ol>
+<li id="ref1">NASA. <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/">Hubble Constant and Tension</a>. 退行率、距离与哈勃常数。</li>
+<li id="ref2">T. M. Davis &amp; C. H. Lineweaver. <a href="https://arxiv.org/abs/astro-ph/0310808">Expanding Confusion</a>. §3.3，哈勃球与宇宙学视界。</li>
+<li id="ref3">J. J. Condon &amp; S. M. Ransom. <a href="https://www.cv.nrao.edu/~sransom/web/Ch2.html">Essential Radio Astronomy, §2</a>. 黑体光子数密度与温度的演化。</li>
+<li id="ref4">M. Trodden &amp; S. M. Carroll. <a href="https://ned.ipac.caltech.edu/level5/Sept03/Trodden/Trodden4_2.html">Introduction to Cosmology, §4.2</a>. 反应速率与退耦。</li>
+<li id="ref5">J. R. Pritchard &amp; S. R. Furlanetto (2007). <a href="https://academic.oup.com/mnras/article/376/4/1680/1015882">21-cm fluctuations from inhomogeneous X-ray heating before reionization</a>. MNRAS 376, 1680.</li>
+<li id="ref6">F. Ticozzi &amp; L. Viola (2014). <a href="https://www.nature.com/articles/srep05192">Quantum resources for purification and cooling</a>. Scientific Reports 4, 5192.</li>
+<li id="ref7">L. Masanes &amp; J. Oppenheim (2017). <a href="https://www.nature.com/articles/ncomms14538">A general derivation and quantification of the third law of thermodynamics</a>. Nature Communications 8, 14538，式（12）与（13）。</li>
+</ol>
+<p>本文为 AI 辅助的理论讨论稿，未经同行评审。幂律算例为模型推导，未使用新观测数据。</p>
+</main><footer><span>宇宙膨胀，能把温度降到零吗？</span><span><b>04</b>　/　04</span></footer></section></body></html>

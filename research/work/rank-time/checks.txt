@@ -1,0 +1,42 @@
+torsion_test.py
+B2/B3/B7: ranks 9,9,9,3; 6 x 16 presymplectic pairings vanish
+B4-B6: 12 torsion jets and boosts, invertibility control, 3 widths passed
+B8: 15 Kasner samples through rank drop; joint field error decreases to zero
+
+matter_test.py
+D1-D5 exact forms: sources, torsion, curvature, Nieh-Yan, response OK
+D6-D7 y endpoints -0.0079151 +0.0151921, theta 0.62441967, p -0.03703704, |y|=4.879e-19
+D8-D9 y saved 0.000548737, blank 0, reversal residual 1.597e-17
+
+scalar_test.py
+E1-E3: exact S^3 exterior algebra; 12 off-shell and 9 on-shell jets
+All torsion, curvature, connection, flux and 756 action variations passed
+
+bounce_test.py
+E4-E6/G3: 51 age checks, 4 scalar calibrations; phi(pi^2/6)=1.423902469, phi(+)=1.574518985, gap=0.150616515
+F2: parallel transport and log(a Gamma) bound at 93 points including reversals and stops
+F4/F6: 6 dyadic threshold checks; recompressed ages and 9 derivative scales passed
+G2/G4: 4 compact-window approximations; reverse scalar C1 obstruction at phi(1) exceeds 0.07490
+
+place_test.py
+I3 B=2.26912019 max sampled k=6 height=0.394784 slope=0.306515
+I4 k=2 scaled radial jets 1.4729e-02 3.8453e-03 9.4680e-04 3.7662e-04
+I4 k=4 scaled radial jets 2.8547e-01 1.8468e-02 5.0063e-03 2.1477e-03
+I4 k=6 scaled radial jets 4.8526e+01 5.5897e+00 4.7524e-01 9.8632e-02
+I5-I7 transverse Taylor remainder max error 6.239e-14
+I8 j^-2 cube-root partial sums 9.5836 21.5602 45.5544 j^-6 last scaled gain 2.4414e-04
+
+registry.py
+Preserved all previous 2018 records without change.
+References verified: 3035 files: 508
+All categories passed.
+All chapter links passed.
+Rendered chapters 299 math 51920
+2091 entries, search, routes and display checks passed.
+
+build.py
+Print margins [51, 145, 198, 119, 159, 198, 198, 198] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 1 expected 1
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Time-Direction-v31-Proofs 34 pages

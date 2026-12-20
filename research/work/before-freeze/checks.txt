@@ -1,0 +1,45 @@
+front_test.py
+date= -2  no nuc=0.9820138  site unreacted=0.9991286  max delay given first=0.4075217
+date=  0  no nuc=0.8807971  site unreacted=0.9936428  max delay given first=0.1200858
+date=  2  no nuc=0.5000000  site unreacted=0.9567809  max delay given first=0.0350481
+date=  5  no nuc=0.0474259  site unreacted=0.6050836  max delay given first=0.0191821
+date=  9  no nuc=0.0009111  site unreacted=0.0446539  max delay given first=0.0183315
+date= 13  no nuc=0.0000167  site unreacted=0.0009097  max delay given first=0.0183159
+date= 20  no nuc=0.0000000  site unreacted=0.0000008  max delay given first=0.0183156
+BF03–12: static source, energy, entropy, timing, volume, two cone integrals and discarded nuclei verified.
+
+entry_test.py
+p=0.00, M(65536)=65536.0000000 V=65536.0000000, last dyadic variance=32768.0000000
+p=0.50, M(65536)=510.5415986 V=11.6675782, last dyadic variance=0.6931396
+p=0.75, M(65536)=60.5588367 V=2.6045629, last dyadic variance=0.0032360
+p=1.00, M(65536)=11.6675782 V=1.6449188, last dyadic variance=0.0000153
+p=1.25, M(65536)=4.3451123 V=1.3414872, last dyadic variance=0.0000001
+BF13–22: uniformization, KL inequality, thinning, Gumbel endpoint, density special cases and partial sums checked.
+
+order_test.py
+K=4 pct fair=50.00000  feedback.55=55.00000
+K=10 pct fair=27.34375  feedback.55=34.93823
+K=256 pct fair=5.00145  feedback.55=18.44647
+K=1024 pct fair=2.49522  feedback.55=18.18285
+K=2048 pct fair=1.76374  feedback.55=18.18182
+BF23-32: finite race forward law, binomial anti-concentration, stationary parity and level projection exact tests passed.
+
+jump_test.py
+coupling=0.0  survival(4000)=1.000000
+coupling=0.2  survival(4000)=0.000000
+coupling=1.0  survival(4000)=0.000000
+coupling=3.0  survival(4000)=0.000000
+BF33–42: trace identity, equal-energy irreversible jump, scalar label and kernel criterion checked; no finite grid tests the QFT premise.
+
+history_test.py
+independent future blocks=4 gap sd=1.41421 P(gap=0)=0.2734375, paired gap=0
+independent future blocks=16 gap sd=2.82843 P(gap=0)=0.1399499, paired gap=0
+independent future blocks=64 gap sd=5.65685 P(gap=0)=0.0703861, paired gap=0
+independent future blocks=256 gap sd=11.31371 P(gap=0)=0.0352446, paired gap=0
+independent future blocks=1024 gap sd=22.62742 P(gap=0)=0.0176288, paired gap=0
+BF43–58: product semigroup, projections, harmonic normalization, conditional variance and pairing checked.
+
+build.py
+Section heights [723, 678, 759, 776, 805, 866, 711, 806, 736, 779, 702, 806, 798, 755, 838, 741, 769, 734, 746, 672, 708, 766, 776, 692, 737, 788, 748, 801, 773, 829]
+Pages 30
+Verified proof pages, register entries, formula layout, anchors.

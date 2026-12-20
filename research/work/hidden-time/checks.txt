@@ -1,0 +1,67 @@
+heat_proof.py
+A3-A4: 96 finite coordinate changes and coupled Hessians, 288 strict/null/indefinite Schur tests
+A4: maximum sampled absolute quadratic coefficient error 1.007e-09
+
+transport.py
+B6-B7: equatorial E_q/q for small and rejected amplitudes 1.99715767, -0.84232711
+B3-B5: scaled memory for monotone history 0.87938029, signed cancellation <1e-11
+B5-B7/B10: contraction and expansion, 36 pressure, energy, entropy, damping and bulk symbol tests
+B8-B9: 184 full symbols, 15 modes each, maximum sampled speed 0.55970597
+
+kinetics.py
+C2: 200 great circles, left-invariant directions and phases
+C3: 10 independent pressure derivative and density comparisons
+C4-C5: 26 radial tilts times 4 phase harmonics, all zero within 3e-13
+C5-C7: 8 shell stress tests; entropy, parity and spectral invariants at 15 moving states
+C8-C9: 36 four-filter ages, including pure even and pure odd angular branches
+largest Fourier coefficient modulus at s=20: 0.6791732
+largest Fourier coefficient modulus at s=200: 0.001120634
+largest Fourier coefficient modulus at s=2000: 8.639982e-05
+largest Fourier coefficient modulus at s=20000: 2.442949e-06
+
+collisions.py
+D2-D3: incoming and outgoing angles, moments and bounded transforms 216
+D4: 77 independent spectral moments, 35 Boltzmann transform equations
+D5: 6 strict entropy-production checks, last relative-entropy coefficient 3.0008357
+D6-D7: compound Poisson semigroup and unit shift upper bound at 300 = 0.0923765
+D8-D10: full past exposure 0.088271396205, M2(0) 0.984828048959, 5 interval recoveries
+
+spectrum_start.py
+E1-E2: 15 spectra and 60 boosted 3-moment checks
+E3-E4: 15 delayed branches, 60 post-launch entropy and rate samples, 300 strong collision equations
+E5-E7: weighted Cauchy bounds, 4 cut tilts and 80 log responses
+E8: 32 logarithmic initial seeds, t=3, p=1 limit 0, p=2 limit 0.716531311
+
+photons.py
+F1-F4: 240 field states, Hodge signs, duality rotations, individual and total stresses, Gram ranks
+F2, F7: 29 rescaled evolution tests and equality cases in the round-sphere bound
+F6, F8: 180 contractions in shifted frames and 180 Maxwell principal spectra
+
+internal_response.py
+G1-G3 k=0.7 quartic coefficient 0.0008506940014 predicted 0.0008506944444
+G1-G3 k=1.5 quartic coefficient 0.003906247909 predicted 0.00390625
+G1-G3 k=3 quartic coefficient 0.01562499076 predicted 0.015625
+G2: 80 off-constraint derivative identities and 750 on-solution energy checks
+G6: 192 scaled lower-solution ratios; no nonunique ODE selection
+G9 P=0.07 max normalized speed, time and conformal-time error 2.959e-10
+G9 P=0.3 max normalized speed, time and conformal-time error 1.528e-11
+G9 P=0.55 max normalized speed, time and conformal-time error 4.331e-12
+
+static_world.py
+H2 weighted index form 144 including equality on round S3
+H4 magnetic product exact stress and null contractions 605
+
+registry.py
+Preserved all previous 1632 records without change.
+References verified: 2648 files: 466
+All categories passed.
+All chapter links passed.
+Rendered chapters 257 math 46157
+1704 entries, search, routes and display checks passed.
+
+build.py
+Print margins [123, 40, 128, 89, 109, 141, 154, 134] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 5 expected 5
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Hidden-Time-v26-Proofs 36 pages

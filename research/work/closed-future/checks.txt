@@ -1,0 +1,74 @@
+two-ledgers.py
+A1/A2 TV, Schmidt, overlap: exact rational checks including equality.
+A3-A5 finite prefix projections, order of limits, folded eigenvalues: exact.
+A6 c in [0.466274578955049170557324775, 0.466274578955049170557324776]
+A6 uniform-late optimum 1-c^2 in [0.782588017020291617146147812, 0.782588017020291617146147813]
+A7/A8 Riesz: 19683 distinct modes, exact Fourier squares, moments and push-forwards.
+A8 p,q,r,s=1/10,2/5,1/5,3/10. Uniform-late optimum in [0.813035206808116646858459125, 0.813035206808116646858459126]
+A8 accessible on average: 9/10 branch guarantee: 3/10
+
+smooth-flow.py
+B3/B7 n=1 cylinders=11 b=3 finite_H=0.0000000 finite_hit=1.0000000
+B3/B7 n=2 cylinders=64 b=5 finite_H=0.0000000 finite_hit=1.0000000
+B3/B7 n=3 cylinders=373 b=8 finite_H=0.0000000 finite_hit=1.0000000
+B3/B7 n=4 cylinders=2174 b=10 finite_H=0.0000000 finite_hit=1.0000000
+B3/B7 n=5 cylinders=12671 b=13 finite_H=0.0000000 finite_hit=1.0000000
+B3/B7 n=6 cylinders=73852 b=15 finite_H=0.0000797 finite_hit=0.9999724
+B2-B11 checks passed, gamma=0.292893218813, bits/turn=2.543106606327
+
+record-front.py
+C2-C5, C7, C9-C11, C13 finite checks passed.
+
+branch-stream.py
+D5 n=8 b=1 decoder probability 0.16259766
+D3, D5, D8, D9, D11, D12, D14 finite checks passed.
+
+no-advance.py
+E1-5 finite projections: 32. Equal-mass delays 0 and 1, joint clearance .5 then 1.
+E6-8 lag 0  threshold 3.141592654  scores at 75%, 100%  0.90884528 1.00000000
+E6-8 lag 1  threshold 2.141592654  scores at 75%, 100%  0.92801975 1.00000000
+E6-8 lag 2  threshold 1.641592654  scores at 75%, 100%  0.93742104 1.00000000
+E6-8 lag 3  threshold 1.338817016  scores at 75%, 100%  0.94336527 1.00000000
+E6-8 lag 5  threshold 0.987135237  scores at 75%, 100%  0.95083283 1.00000000
+E6-8 lag 9  threshold 0.657553491  scores at 75%, 100%  0.95891653 1.00000000
+E11 maximal singular directions, strictly increasing budgets: 30 samples.
+E12 lag=0, variance 0.083333333, quadratic error ratio 0.999998
+E12 lag=1, variance 0.058003037, quadratic error ratio 1.002095
+E12 lag=2, variance 0.043227031, quadratic error ratio 1.004236
+E12 lag=4, variance 0.028073698, quadratic error ratio 1.008897
+
+hilbert-edge.py
+F1/F9 Airy constants [ 5.8916615 10.3009871 13.9109391]
+N, gap; N*gap; two-term prediction; three residuals after subtracting 4L and dividing by W
+   2 2.1415926536 4.2831853 3.2669295 [ 8.01061 16.35085]
+   3 1.6415926536 4.9247780 3.9939221 [ 7.55633 15.60377 23.65121]
+   4 1.3388170159 5.3552681 4.4426488 [ 7.40197 15.35779 23.31362]
+   5 1.1346602238 5.6733011 4.7663024 [ 7.31982 15.22007 23.12033]
+   8 0.7872992868 6.2983943 5.3991181 [ 7.19174 14.97543 22.74669]
+  10 0.6575534915 6.5755349 5.6820245 [ 7.14025 14.8636  22.56375]
+  16 0.4452523689 7.1240379 6.2505378 [ 7.03901 14.62597 22.1612 ]
+  32 0.2457544786 7.8641433 7.0381638 [ 6.89882 14.27761 21.55772]
+  64 0.1335382628 8.5464488 7.7821892 [ 6.76861 13.94988 20.9879 ]
+ 128 0.0717975875 9.1900912 8.4941884 [ 6.65018 13.65375 20.47495]
+ 256 0.0383102077 9.8074132 9.1814863 [ 6.54421 13.3913  20.02237]
+ 512 0.0203247559 10.4062750 9.8490470 [ 6.45022 13.16034 19.62543]
+1024 0.0107340985 10.9917168 10.5004084 [ 6.36715 12.95722 19.27702]
+1600 0.0071019602 11.3631363 10.9124691 [ 6.31884 12.83936 19.07501]
+F2-3 Gaussian, FFT errors 0.0002341 0.0012955, shift -1
+F2-3 Gaussian, FFT errors 0.0000000 0.0029507, shift 0
+F2-3 Gaussian, FFT errors 0.0002341 0.0012955, shift 1
+F2-3 Gaussian, FFT errors 0.0000016 0.0000023, shift 3
+F6 folded interpolation weights, 5005 grid checks with 101 aliases.
+
+registry.py
+Preserved all previous 1176 records without change.
+References verified: 2185 files: 418
+1244 entries, search, routes and display checks passed.
+
+build.py
+Print margins [34, 59, 40, 44, 40, 27, 72, 74] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 4 expected 4
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [0.8846153846153846, 0]
+Closed-Future-v20-Proofs 38 pages
+Hilbert-Edge-v20 5 pages

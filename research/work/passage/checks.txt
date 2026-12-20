@@ -1,0 +1,50 @@
+order.py
+Six-event order types: 4683 causal: 223 strict: 48 max reversals 1
+Frequencies (number of levels,reversals) [((2, 0), 1), ((3, 0), 12), ((3, 1), 3), ((4, 0), 48), ((4, 1), 15), ((5, 0), 72), ((5, 1), 24), ((6, 0), 36), ((6, 1), 12)]
+Sharp finite error tradeoff verified for 101 rational mixtures.
+Boosted ball intersection checks 35 max residual 7.105427357601002e-15
+Canonical 5-point posets 357 ordered extension pairs 165815
+All 5151 write/flip/readout parameter pairs passed.
+
+field-clock.py
+P(X) at double root, time kinetic coefficient 1.011500001
+sech profile, invariant kinetic ratio W/F 0.54080000
+parabola max background equations residual 0.000e+00
+parabola k 0.6 D(final) 1.8032786885 max ratio error 1.554e-15 max inverse error 2.093e-10
+parabola k 2.3 D(final) 1.8032786885 max ratio error 1.332e-15 max inverse error 2.135e-10
+parabola k 5.0 D(final) 1.8032786885 max ratio error 8.882e-16 max inverse error 2.143e-10
+slow max background equations residual 4.441e-16
+slow k 0.6 D(final) 0.8343769934 max ratio error 7.772e-16 max inverse error 5.736e-09
+slow k 2.3 D(final) 0.8343769934 max ratio error 9.992e-16 max inverse error 5.736e-09
+slow k 5.0 D(final) 0.8343769934 max ratio error 6.661e-16 max inverse error 5.736e-09
+slow profile, integral t*phi_dot^2 = 0.858740201745
+Cauchy bound from 1200 intervals 0.705546017363
+n=100, unit-increment lower bound for t_n=t0 exp(n^2) 3.28434219, exp(n^3) 1.30195086
+n=1000, unit-increment lower bound for t_n=t0 exp(n^2) 4.43563267, exp(n^3) 1.30495082
+n=10000, unit-increment lower bound for t_n=t0 exp(n^2) 5.58692520, exp(n^3) 1.30525082
+n=100000, unit-increment lower bound for t_n=t0 exp(n^2) 6.73821775, exp(n^3) 1.30528082
+unit-area smooth bump, width 0.16 squared norm 1.28966905
+unit-area smooth bump, width 0.08 squared norm 1.12662244
+unit-area smooth bump, width 0.04 squared norm 1.05956113
+
+sprinkled.py
+beta=0.10 chi=0.20067070 TV by quadrature=0.10000000000
+beta=0.30 chi=0.61903921 TV by quadrature=0.30000000000
+beta=0.60 chi=1.38629436 TV by quadrature=0.60000000000
+beta=0.80 chi=2.19722458 TV by quadrature=0.80000000000
+beta=0.90 chi=2.94443898 TV by quadrature=0.90000000000
+Geometry pairs=7500, diamond witnesses=1753, screen vectors=7500
+Tetrahedron: 720 admissible strict orders, max bad=1. Two-pair admissible total preorders=13
+rho=1.0 beta=0.6 R=60 eps=0.1 p_bound=7.5114e-06 lower_bound=0.4999887329
+rho=1.0 beta=0.6 R=120 eps=0.05 p_bound=5.8985e-05 lower_bound=0.5499085729
+rho=1.0 beta=0.6 R=1000 eps=0.01 p_bound=9.8585e-76 lower_bound=0.5900000000
+Regular polygon witnesses: N=3,4,8,17,64,123. Common spacelike length 1.75.
+
+lab.py
+Lab passed. 64 order combinations, 101 probability choices, 5 widths, 223 weak orders.
+One blue first leaves [9, 4]
+
+build.py
+Print margins [158, 180, 54, 169, 117, 174, 133, 124, 176, 156, 152, 184, 189, 201, 169, 163, 154, 144, 184, 57] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 13 expected 13
+A4 proof, PDF links and web interaction checks passed.

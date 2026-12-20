@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>停住以后，方程还允许什么 · 最后一次变化之后</title><style>@@CSS@@</style></head><body>
+<nav><a href="#p1">分岔</a><a href="#p2">结论</a><a href="#p3">方程</a><a href="#p4">记录</a><a href="#p5">累计</a><a href="#p6">静止</a><a href="#p7">路径</a><a href="#p8">概率</a><a href="Proof-Register-v32.html">研究索引 ↗</a></nav>
+<section class="sheet" id="p1">
+<h1>如果全宇宙都停了，谁敢说它不会再动？</h1>
+<p class="lead">假设你拿到了宇宙截至今天的全部资料。哪怕某个角落里只发生过一次极小的变化，资料里也一笔不漏。能不能凭它证明，从今天起，宇宙再也不会发生任何事？</p>
+<p>我把这个问题放进一套允许时间方向消失的引力方程，固定同一段过去，让方程自己限制以后还能发生什么。</p>
+<div class="viz"><p class="cap">01　同一段过去之后，比较三种完整未来</p><svg role="img" aria-label="同一段过去之后，比较三种完整未来" id="branch" viewBox="0 0 570 177"></svg><label>选择未来的编号<input type="range" id="choice" min="1" max="3" value="3" step="1"><output id="choiceout"></output></label><p class="note" aria-live="polite" id="branchinfo"></p></div>
+<h3>最容易看漏的是第三条路</h3>
+<p>往后的世界里，找不到一条能走出正固有时的路径。沿停住的方向累积起来始终是零。偏偏还有一个物质场，它的取值反复变化。分别在峰顶和谷底给它拍一张数学上的“快照”，两张确实不同。这里没有假定宇宙里还有相机。</p>
+<blockquote>就算宇宙已经失去了通常的时间方向，仍可能有下一件不同的事。</blockquote>
+<p>更棘手的是，把你手里的资料再补全一段，哪怕补得再长，只要停在某个有限截面，这三条路仍然都可以走。</p>
+<p class="cite">第 32 版　CZ01、CZ03、CZ05、CZ41、CZ42、CZ58。图示三种允许的结局，不表示它们各占三分之一。全文讨论一个数学模型，未经独立同行评审。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>原来的猜想，究竟证明到了哪一步？</h2>
+<p class="lead">“宇宙连变化的可能性都失去以后，时间还有什么意义？”这句话里有个特别重的条件。必须把同一套规律允许的所有未来都查一遍。</p>
+<table><tr><th>要判断的事</th><th>这一版能给出的答案</th></tr>
+<tr><td>能否再动</td><td>能。给定任一已有解到有限截面的全部过去，总能接出一份重新出现类时方向、往后固有时无上限的完整历史。</td></tr>
+<tr><td>是否必然再动</td><td>若说的是普通类时活动，不一定。另一份同样不能再延拓的历史，可以从此永久没有类时方向。</td></tr>
+<tr><td>还能有差别吗</td><td>能。即使沿核的时间长度为零，物质场与联络的相对方向仍能改变。若所有地点终于都完全不变，反而可以给它接上新的一段。</td></tr>
+<tr><td>能否留下证据</td><td>这套方程不保证稍后完整的宇宙资料可以还原停带中发生过什么。两段不同经历可以留下相同的后续资料。</td></tr>
+<tr><td>客观流逝呢</td><td>要先说明什么物理结构算作流逝，以及没有任何区别的两个标签还算不算两件事。方程没有替我们规定这一点。</td></tr></table>
+<blockquote>这套模型排除了“到某一刻，从此一切变化都不再可能”。那个假设里的宇宙，在这里根本到不了。</blockquote>
+<h3>这句话有多大的适用范围？</h3>
+<p>模型里有引力和一个无质量标量场，空间闭合，各层空间距离保持正定。四标架可以退化，这超出了普通广义相对论。解必须光滑，还要检查它能不能在同一规律下继续延伸。没有假定真实宇宙会进入这种状态。</p>
+<p class="cite">CZ02、CZ04、CZ08、CZ39、CZ49、CZ65、CZ68。绝对零度、热寂、类时方向消失各有不同条件。本版没有从前两者推导出第三者。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>上一版有没有悄悄筛掉答案？</h2>
+<p class="lead">上一版有个限制。先找一串时间方向正常的宇宙，让它们越来越接近想研究的宇宙。只有能这样逼近的解，才进入当时的分类。</p>
+<p>这次把限制撤了，直接看原方程。结果多出两项自由度，一项出现在描述方向如何比较的联络里，另一项出现在物质场的辅助向量里。它们在正常区域必须为零，到了停带却能一起变化。</p>
+<div class="viz"><p class="cap">02　额外场的两项贡献始终相抵</p><svg role="img" aria-label="额外场的两项贡献始终相抵" id="extra" viewBox="0 0 570 177"></svg><label>同时调整两项的强度<input type="range" id="strength" min="0" max="100" value="80" step="1"><output id="strengthout"></output></label><p class="note" aria-live="polite" id="extrainfo"></p></div>
+<h3>为什么它们不能拦住未来的重启？</h3>
+<p>在决定两者大小关系的那条约束中，一项带负号，另一项带正号。把它们按同一比例一起缩小，原来的等式照旧成立。其他方程也逐项核对过了。已经发生的那部分可以原封不动，往后才开始缩小。</p>
+<p>还得排除停带里突然冒出引力波的可能。把曲率和标量的变化与已知解逐点比较，可以给差异的平方和找到上界。共同过去给出的差异为零，沿方程走下去仍是零。</p>
+<blockquote>旧限制确实删掉了一些物理场的历史。撤掉它后，恢复活动的可能依然在。</blockquote>
+<p class="cite">CZ14、CZ16、CZ35、CZ39、CZ40。参见 <a href="https://arxiv.org/abs/1803.06147">Kaul 的退化引力与物质耦合</a> 和 <a href="https://arxiv.org/abs/gr-qc/9710041">Einstein–Bianchi 演化系统</a>。本版另证零集上的比较与全局分类。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>假如只让你看后来的一切</h2>
+<p class="lead">宇宙有过两种不同的经历。我们把后来每一处的场、每一条能由它们算出的关系都交给你。你能分清先前发生的是哪一种吗？</p>
+<p>挑一个停带，让物质场的方向和引力场给出的轴形成一个角。把角度改一改，就能让两份经历在同一处留下不同的关系值。随后把它们接回完全相同的后段。</p>
+<div class="viz"><p class="cap">03　保留同一份后段资料，更换早段方向</p><svg role="img" aria-label="保留同一份后段资料，更换早段方向" id="record" viewBox="0 0 570 177"></svg><label>调整早段角度<input type="range" id="early" min="0" max="90" value="90" step="1"><output id="earlyout"></output></label><p class="note" aria-live="polite" id="recordinfo"></p></div>
+<h3>有关系标记，和有一份记忆</h3>
+<p>假定某台理想机器能从后段全部资料精确恢复早段角度。那么两份输入完全相同，机器却必须各自答出不同的角度。它总有一次会错。即便把只有暂时意义、还能继续延拓的解都扔掉，反例依然成立。</p>
+<blockquote>即使后来找不到足够的证据，也不能断言当时什么都没发生。</blockquote>
+<p>这里的机器只是用来做反证。没有向宇宙里加进一套相机、供电和存储器。换一种允许物质之间传递记录的相互作用，结论要重新检查。</p>
+<p class="cite">CZ44、CZ45、CZ48、CZ49、CZ50。图中选取相对方向构成的无量纲比值。能给出确定的数学差别，仍不保证有观察者能把它读出来。</p>
+</section>
+<section class="sheet" id="p5">
+<h2>无限次以后，还能剩下多少时间？</h2>
+<p class="lead">第一次恢复活动，积累一个单位。第二次积累四分之一，第三次九分之一，第四次十六分之一。每一次恢复都比上一次短，中间有一整段完全停住。</p>
+<div class="eq">1 ＋ 1/4 ＋ 1/9 ＋ 1/16 ＋ … ＝ π² / 6</div>
+<div class="viz"><p class="cap">04　每次都有一点增量，全部加起来仍有上界</p><svg role="img" aria-label="每次都有一点增量，全部加起来仍有上界" id="total" viewBox="0 0 570 177"></svg><label>取前多少段<input type="range" id="pulses" min="1" max="100" value="25" step="1"><output id="pulsesout"></output></label><p class="note" aria-live="polite" id="totalinfo"></p></div>
+<h3>为什么不能直接再接一段？</h3>
+<p>累计量有上限，本身还说明不了什么。关键在每次停住时，累积的速度都回到零。假如能接上一个光滑的新区域，从里面走出来的路，就得在有限的路径参数内穿过所有这些停顿。</p>
+<p>在这个例子里，第 j 次穿越所需的参数宽度至少是某个固定正数除以 j。把这些宽度全部加起来却没有上限。这就和一条能走到新区域的有限参数路径矛盾了。证明允许路径中途绕行或折返。</p>
+<blockquote>后继可以无限多，活动的总增量仍然有限。这里找不到最后一次活动。</blockquote>
+<p class="cite">CZ21、CZ22、CZ23、CZ42。图上求和的是各个正规分支里的累计量。中间一旦失去类时方向，就不能称它为一只钟全程走过的固有时。</p>
+</section>
+<section class="sheet" id="p6">
+<h2>让最后一点变化也消失，会怎样？</h2>
+<p class="lead">回到第三条路。我们让空间几何和主标量都固定住，只留一个辅助向量反复改变大小。只要把这个向量和独立联络计入完整物理资料，结局就会变得很不一样。</p>
+<div class="viz"><p class="cap">05　几何与标量场都停在原值，另一项读数仍在变</p><svg role="img" aria-label="几何与标量场都停在原值，另一项读数仍在变" id="phase" viewBox="0 0 570 177"></svg><label>移动到一个不同的位置<input type="range" id="turn" min="0" max="360" value="90" step="1"><output id="turnout"></output></label><p class="note" aria-live="polite" id="phaseinfo"></p></div>
+<h3>先让振荡一直持续</h3>
+<p>试图给这份宇宙接上一块新区域，任何通向边界的路都得一遍遍经过峰和谷。到了同一个边界点，这个数却得有唯一极限。两个要求相互矛盾，因而这份历史确实已经不能再延拓。</p>
+<h3>再让全部资料都保持原样</h3>
+<p>这时那段无穷长的标签可以单调压进有限的半开区间。沿停止方向所有场都不再更新，压缩也没有改变资料。越过区间的右端，再接上相同的一段，仍满足方程。还可以往后恢复一般的活动。</p>
+<blockquote>恰恰是那个一直在变的量，挡住了延拓。把它也停掉，出口反倒打开了。</blockquote>
+<p class="cite">CZ53、CZ54、CZ55、CZ58、CZ65，另见 DG42。这里没有把无穷多个时间标签解释成无穷秒。</p>
+</section>
+<section class="sheet" id="p7">
+<h2>盯着每个地方看，也可能漏掉一条路</h2>
+<p class="lead">上页的振荡在各处同步。现在让它随地点变化。每个固定地点的数值都永远没有极限。这样就一定接不下去了吗？</p>
+<p>在球面上安排一个一直移动的位置。别处照常振荡，沿着这个位置一路过去，振幅却始终恰好为零。每个地点都检查过，仍然漏掉了这条路。</p>
+<div class="viz"><p class="cap">06　固定位置上下振荡，移动路径可以绕过</p><svg role="img" aria-label="固定位置上下振荡，移动路径可以绕过" id="ray" viewBox="0 0 570 177"></svg><label>沿曲线移动到标签<input type="range" id="travel" min="2" max="42" value="18" step="1"><output id="travelout"></output></label><p class="note" aria-live="polite" id="rayinfo"></p></div>
+<h3>这条路能让我们知道什么？</h3>
+<p>允许新区域继续降秩时，有一个完整判据。找一条逃出所有有限区域的嵌入路径，选好参数，沿它平行移动一组内部标架，检查路径上的四标架取值和两项物质资料能否平滑接过去。能做到就有延拓，做不到则必须排查所有其他路径。</p>
+<p>在这个特例里，即使要求保留三个独立空间方向，也能用另一种坐标补上出口。反过来，若空间上足够近的两点在所有晚期都保持相近的读数，这种躲过振荡的方式就行不通。</p>
+<blockquote>用固定位置检验整个世界的终结，容易漏掉正在移动的出口。</blockquote>
+<p class="cite">CZ60、CZ63、CZ64、CZ66、CZ67。路径是对延拓的数学检验，允许它并不类时，没有让观察者在没有时间方向的区域旅行。</p>
+</section>
+<section class="sheet" id="p8">
+<h2>到底哪种未来更可能？</h2>
+<p class="lead">三种结局都能和你手里的有限记录完全相同。即使再加一个要求，让每一小片可能历史都有机会出现，答案也没有唯一确定。</p>
+<p>第一份概率律从每一类有限精度的邻域里，挑出最终一直活动的历史。第二份也逐一挑，但全挑永久失去类时方向的历史。给这两列样本各自分配递减的正权重，分别得到两套选择。</p>
+<div class="viz"><p class="cap">07　给同一批可能结局重新分配权重</p><svg role="img" aria-label="给同一批可能结局重新分配权重" id="weight" viewBox="0 0 570 177"></svg><label>第一份概率律的权重<input type="range" id="mix" min="0" max="100" value="30" step="1"><output id="mixout"></output></label><p class="note" aria-live="polite" id="weightinfo"></p></div>
+<h3>这次还有哪道题没有解决？</h3>
+<p>现在知道，在这套方程里，“今天起连变化的可能性都没有”无法成立。要把问题放回真实宇宙，仍缺少证据证明这种退化结构会实际出现、该保留哪些变量，以及有没有一条更深的规律选定未来。</p>
+<p>再往前一步，假如某个理论真的容许一切区别彻底消失，把所有相同的标签并成一个事件，还是保留它们的先后，这也要由那个理论说明。无记录并不能替我们做这个决定。</p>
+<blockquote>从“我没法知道后来过了多久”，推不到“后来根本不存在”。</blockquote>
+<p class="cite">CZ05、CZ06、CZ07、CZ08。互动图里的分配只演示数学上的自由。它没有给出宇宙发生哪种结局的实测概率。</p>
+</section>

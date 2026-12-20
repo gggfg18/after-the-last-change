@@ -1,0 +1,89 @@
+basins.py
+720 graphs independently classified.
+1400 suffix inequalities checked.
+Cross-method max abs error 2.2272517163912653e-11
+x=    1.000  A 0.000000000 B 1.000000000 C 0.000000000   active=[0.0000000000, 1.0000000000]
+x=    3.162  A 0.339198380 B 0.463419173 C 0.197382447   active=[0.1703271533, 0.6777615390]
+x=   10.000  A 0.428006060 B 0.514200316 C 0.057793625   active=[0.4113602526, 0.5741339706]
+x=   31.623  A 0.461472693 B 0.521480444 C 0.017046863   active=[0.4884991252, 0.5387580438]
+x=  100.000  A 0.472547691 B 0.522177258 C 0.005275051   active=[0.5117337131, 0.5274759368]
+x=  316.228  A 0.476097139 B 0.522246118 C 0.001656743   active=[0.5189431432, 0.5239052410]
+x= 1000.000  A 0.477224245 B 0.522252979 C 0.000522776   active=[0.5212084730, 0.5227759938]
+x= 3162.278  A 0.477581132 B 0.522253664 C 0.000165203   active=[0.5219233621, 0.5224188916]
+x=10000.000  A 0.477694037 B 0.522253733 C 0.000052231   active=[0.5221492821, 0.5223059658]
+x=31622.777  A 0.477729745 B 0.522253740 C 0.000016516   active=[0.5222207095, 0.5222702556]
+x=100000.000  A 0.477741037 B 0.522253740 C 0.000005223   active=[0.5222432953, 0.5222589630]
+a 0.5 scaled survival [1.51672143 1.8324399  1.95469616 1.99657249 2.01018242] scaled p_B [0.80875774 0.91672623 0.9702591  0.99019609 0.9968576 ]
+a 0.8 scaled survival [2.07916832 2.84088751 3.15234585 3.26124102 3.29689246] scaled p_B [0.82355631 0.91903307 0.97053313 0.99022521 0.99686057]
+a 1.3 scaled survival [3.89480755 6.73094437 8.02733579 8.49438078 8.64813176] scaled p_B [0.84742875 0.92285671 0.97098912 0.99027374 0.99686552]
+
+certificate.py
+Forward L1 error <= 1.2624e-21, tail <= 2.0031e-16 (decimal display)
+Exact lower and upper numerators 5222537404463 5222537404464 denominator 10000000000000
+
+event.py
+Star exit laws, 120 exact binomial comparisons, 2700 conditional score potentials checked.
+
+dissipation.py
+800 derivative and edge inequalities checked
+Dissipation of the weakening ring 1.0306547333886582
+10000 steps, <=10% errors, >=95% joint probability; entropy at least 5400.045225
+
+reset.py
+B3: 5460 gap strings, 299592 endpoint strings, exact worst work, max mean error 1.11e-16
+B2: cooling mean work 0.3699450236, integral T*sigma 0.4534129829, identity error 9.10e-14
+B4: 65805 scan subsets, 9 full epochs, V+=8.78222656, mean absolute heat bound=0.99804688
+All numerical checks passed.
+
+entropy.py
+p=2 mode integrals: P=0.261799387799, J=0.523598775598
+p=2 window: energy=0.4935625000, SLSQP error=6.33e-15
+p=2 B=1 joint / standalone=1.0000000
+p=2 B=2 joint / standalone=1.1836685
+p=2 B=5 joint / standalone=2.0444891
+p=2 dyadic block ratios=[1.       0.5      0.999994 0.499994]
+p=4 mode integrals: P=0.164493406685, J=0.219324542246
+p=4 window: energy=0.8224150578, SLSQP error=8.88e-16
+p=4 B=1 joint / standalone=1.0000000
+p=4 B=2 joint / standalone=1.1611831
+p=4 B=5 joint / standalone=1.4843723
+p=4 dyadic block ratios=[1.       0.793701 0.999994 0.499994]
+SWAP: success=0.780000, Wmin=5.8860614245, SLSQP error=1.24e-14
+All numerical checks passed.
+
+photons.py
+A  count laws: 60 cases, max error/bound=0.947806
+A  prefix=100, last mode=109, hard energy/budget=0.740817452, union bound=0.029702970
+A  thermal bounds: 1200 evaluations, all passed
+B  L=1, hbar=k_B=1, target error p=0.01
+   T           V(partial)     tail <=       lower E      trial E <=    upper E
+     0        1.418145359     1.24e-05       0.179177        7.67492        8.50098
+  0.01        1.418145359     1.24e-05       0.179177        7.67492        8.52804
+   0.5        1.420981508     1.24e-05       0.562902        7.69027        9.85396
+     1        1.450410331     1.25e-05         1.1258        7.84953        11.2069
+    10        5.159653737     1.26e-05         11.258        27.9236        35.5605
+   100       50.016403785     1.41e-05         112.58        270.684        279.096
+C  finite deadlines: 3 schedules x 36 blocks, all passed
+C  cooling: 4 exponents x 32 blocks, all passed
+All finite numerical checks passed.
+
+jumps.py
+Two states: entropy = 0.693147181, E[N_eps] = 0.111571776 (eps = 0.1)
+Stationary driven ring: activity 5, direction bias 0.6, entropy rate 3 log(4)
+Enumerated 243 movies per start: TV = 0.082244406, equilibrium TV = 0
+Reversible generators: 168 snapshots, endpoint spectra and both current bounds OK
+Uniform line n = 2..8: integrated absolute current equals (n-1)/2
+8-symbol register, Poisson mean     0.3: optimum = 0.999999999
+8-symbol register, Poisson mean     4.8: optimum = 0.935953375
+8-symbol register, Poisson mean   100.0: optimum = 0.311094800
+8-symbol register, Poisson mean 10000.0: optimum = 0.031907140
+All numerical checks passed.
+
+build.py
+Print margins [175, 171, 98, 110, 157, 116, 249, 258, 175, 100, 187, 199, 211, 156, 123, 280, 120, 207, 114, 213, 163, 180, 211] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 10 expected 10
+A4 proof, PDF links and web interaction checks passed.
+
+registry.py
+References verified: 195 files: 94
+140 entries, search, routes and display checks passed.

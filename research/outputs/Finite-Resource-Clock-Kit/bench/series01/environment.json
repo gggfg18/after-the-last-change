@@ -1,0 +1,10 @@
+{
+  "clock": {
+    "adjustable": false,
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "resolution": 1e-07
+  },
+  "python": "3.12.3",
+  "utc": "2026-12-14T03:01:31.428923+00:00"
+}

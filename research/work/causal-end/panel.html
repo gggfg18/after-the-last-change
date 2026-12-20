@@ -1,0 +1,109 @@
+<aside id="island">
+<style>
+#island{max-width:850px;margin:18px auto;color:#e2eee8;background:#123c40;font-family:'Microsoft YaHei',sans-serif;line-height:1.75;border-top:5px solid #edbd7d}
+#island>div{padding:clamp(20px,5vw,42px)}
+#island header{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px;letter-spacing:1px;color:#9dd3c4;margin-bottom:22px}
+#island h1{color:#fff9ee;font-family:inherit;line-height:1.32;border:none;margin:0;font-size:clamp(25px,4vw,36px)}
+#island .story{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#0c3035;padding:15px 12px;border-radius:4px;margin:20px 0 10px}
+#island figure{margin:0;min-width:0;text-align:center;font-size:14px}
+#island figure svg{width:100%;height:auto;max-height:154px}
+#island figcaption{color:#eefbf5}
+#island .line{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:20px}
+#island h2{margin:0;font-family:inherit;color:inherit;font-size:20px;border-color:#eeb978}
+#island output{font-size:17px;color:#eeb978}
+#island input{accent-color:#f2c17b;width:100%;min-height:28px;margin:0}
+#island .result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#island .result span{border-bottom:1px solid #548380;padding:0 0 10px;font-size:15px}
+#island strong{font-size:clamp(26px,4.1vw,37px);line-height:1.25;display:block;font-variant-numeric:tabular-nums;color:#83ddc5}
+#island .result span+span strong{color:#ffc685}
+#island .chart{display:block;width:100%;height:auto;margin-bottom:12px}
+#island small{display:block;font-size:14px;color:#badcd5}
+#island a{color:#ffda9d;font-size:14px}
+#island nav{margin-top:18px;display:flex;gap:0 1.3em;flex-wrap:wrap}
+@media(max-width:500px){#island figure{font-size:12px}#island .story{gap:6px;padding:13px 5px}#island .result span{font-size:13px}#island small{font-size:13px}}
+#island #choice{display:flex;gap:7px;margin:0 0 22px}
+#choice button{padding:8px 15px;background:transparent;color:#cde7e2;border:1px solid #64928a;font:inherit;font-size:14px;cursor:pointer;border-radius:4px}
+#choice [aria-pressed=true]{background:#e0eee6;color:#143d40;border-color:#e0eee6}
+#island .key{display:flex;align-items:center;gap:7px;color:#cee3dc;font-size:14px;margin:5px 0}
+#island i{display:inline-block;height:3px;width:21px;background:#83ddc5}
+#island i+i{background:#ffc685;margin-left:8px}
+@media(max-width:500px){#island .key{font-size:12px}#choice button{padding:7px 11px}#island .chart text,#island #logaxis{font-size:19px}#island #universe .result span{font-size:12px}}
+@media print{#island{display:none}}
+#island #choice{flex-wrap:wrap}#island .result{margin:11px 0}#island .result strong{padding-top:5px}#island .chart text{font-family:'Microsoft YaHei',sans-serif}#island .bottom{border-top:1px solid #548380;padding-top:14px;margin-top:16px}#island a:hover{color:white} #island .center{padding:4px 0 6px}#island .line{margin-top:15px}#island .line h2{font-size:18px}
+
+
+#island .chart text{fill:#c4e2da}#island .chart{margin:8px 0}
+#island header{margin-bottom:14px}#island #choice{margin:12px 0}
+#island .ink{color:#ffc685}#island #laws{border:0;margin:18px 0 0;padding:0}#laws legend{font-size:14px;color:#bdded6}
+#laws label{display:inline-flex;align-items:center;padding:4px 18px 4px 0;font-size:15px;cursor:pointer}
+#island input[type=radio]{width:17px;min-height:17px;margin-right:7px}
+#island #mini{padding:12px 15px;background:#0b3238;border-left:3px solid #7cdbc3}
+#island .key span{display:inline-block;border-top:3px dashed #ffc685;width:20px;margin-left:13px}
+#island p{margin-top:14px;font-size:16px}#island #limit{padding:14px;color:#ffe1b0;background:#254b4b}
+#island #futures{font-size:clamp(19px,3.5vw,33px)}#island .result{align-items:end}
+@media(max-width:500px){#island .key{gap:4px}#island .key span{margin-left:6px}#island p{font-size:15px}#island .chart text{font-size:20px}}
+</style><div>
+<header><span>最后一次变化之后　 /　 51</span><span>本地研究稿</span></header>
+<h1>宇宙停了。它还能再动吗？</h1>
+<p>从同一段膨胀史出发，让宇宙停在同一个半径。只改变物质在收缩时的反应，看看即使实际历史完全相同，另一种未来是否仍有可能。</p>
+<div id="choice"><button aria-pressed="true">静止与重启</button><button aria-pressed="false">同一张事件网</button></div>
+<div id="freeze">
+<fieldset id="laws"><legend>选择齐次流体的压力规律</legend>
+<label><input type="radio" id="can" name="law" checked>允许重启</label><label><input type="radio" id="must" name="law">强制静止</label></fieldset>
+<svg class="chart" viewBox="0 0 620 296" role="img" aria-label="纵轴为宇宙相对半径，横轴为缩放的共动固有时。绿线停住后保持水平。虚线代表可重启模型中的另一份解。">
+<defs><clipPath id="cut"><rect x="49" y="34" width="554" height="216"/></clipPath></defs>
+<g fill="none" stroke="#40716e"><path d="M50 250H601M50 146H601M50 42H601"/><path d="M222.1875 26V250" stroke-dasharray="5 5"/></g>
+<g text-anchor="end"><text x="37" y="47">1</text><text x="37" y="152">0.5</text><text x="37" y="255">0</text></g>
+<text x="10" y="20">半径 a</text><text x="222" y="20" text-anchor="middle">停住</text><text x="601" y="20" text-anchor="end">固有时 × α →</text>
+<g text-anchor="middle"><text x="84.4" y="278">−2</text><text x="222.2" y="278">0</text><text x="359.9" y="278">2</text><text x="497.7" y="278">4</text></g>
+<g clip-path="url(#cut)" fill="none" stroke-width="4"><path id="actual" stroke="#83ddc5"/><path id="alt" stroke="#ffc685" stroke-dasharray="9 5"/></g>
+<g id="tip"><circle cy="250" r="6" id="terminal" stroke="#ffc685" fill="#123c40" stroke-width="3"/><text y="222" id="singular" text-anchor="end">曲率发散</text></g>
+</svg>
+<div class="key"><i></i>实际保持静止<span></span>另一种允许的未来</div>
+<div class="line"><label for="wait">另一份解在静止后等多久</label><output id="delay"></output></div>
+<input type="range" min="0" max="3.8" step=".1" value="1.4" id="wait">
+<div class="result" aria-live="polite"><span>实际静止解的未来<strong>无限长</strong></span><span>另一份解的终点<strong id="futures"></strong></span></div>
+<div id="mini" aria-live="polite"></div>
+<small class="bottom">由 CE67–76 的引力方程计算。横轴为缩放后的共动固有时，α = 0.001。圆圈表示不可延拓边界，未把它当作正规事件。只在规定的精确齐次模型中比较，未据此预报现实宇宙。</small>
+</div>
+<div hidden id="sample">
+<h2>只凭先后能认出结局吗？</h2>
+<p>下面两行是另一组宇宙解。蓝绿色分支 A 拥有无限未来，金色分支 B 在有限固有时内坍缩。假如只得到一张没有日期和场值的完整取样图，你能否认出它来自哪一边？</p>
+<div class="line"><label for="beta">取样强度指数 β</label><output id="power"></output></div>
+<input type="range" min="1" max="3" step=".25" value="2" id="beta">
+<svg class="chart" viewBox="0 0 620 124" role="img" aria-label="抽样指数与两种分支的极大点存在性">
+<text x="5" y="25">A</text><text x="5" y="68">B</text>
+<g stroke-width="13" stroke-linecap="butt">
+<path d="M49 20H595M49 62H595" stroke="#49686b"/>
+<path d="M185.5 20H595" stroke="#83ddc5"/><path d="M49 62H458.5" stroke="#ffc685"/></g>
+<g stroke-width="2.5" fill="#123c40"><circle cx="185.5" cy="20" r="6" stroke="#83ddc5"/><circle cx="458.5" cy="62" r="6" stroke="#ffc685"/></g>
+<path stroke="white" id="pin" stroke-width="2.6"/>
+<g text-anchor="middle"><text x="49" y="105">1</text><text x="185.5" y="105">1.5</text><text x="322" y="105">2</text><text x="458.5" y="105">2.5</text><text x="595" y="105">3</text></g></svg>
+<small>彩色段表示有有限且非空的极大点集合。灰色段与空心端点表示几乎必然没有极大点。</small>
+<div class="result"><span>分支 A<strong id="ao"></strong></span><span>分支 B<strong id="bo"></strong></span></div>
+<div id="limit" aria-live="polite"></div>
+<small class="bottom">CE57–66 采用每物理四体积强度 ρq<sup>β</sup>。比较两支等先验下的最小平均误判率。假设可拿到整幅无限事件网，未假定内部有能力实际完成这个检验。</small></div>
+<nav><a href="#CE03">何为最后</a><a href="#CE28">共同过去</a><a href="#CE37">漏掉的变化</a><a href="#CE47">同过去两解</a><a href="#CE66">辨识门槛</a><a href="#CE69">重启判据</a><a href="#CE79">原题</a><a href="Proof-Register-v51.html">总清单 ↗</a></nav></div>
+<script>
+(()=>{
+const data=__DATA__, e=k=>document.getElementById(k), text=(k,t)=>e(k).textContent=t, x=t=>50+551*(t+2.5)/8, y=a=>250-208*a, point=(t,a)=>x(t).toFixed(3)+' '+y(a).toFixed(5);
+e('actual').setAttribute('d','M'+[...data.past].reverse().map(([t,a])=>point(-t,a)).join('L')+'H601');
+function update(){
+ let b=+e('wait').value, can=e('can').checked;
+ e('wait').disabled=!can;text('delay',can?b.toFixed(1):'无可选日期');
+ e('alt').setAttribute('d',can?'M'+data.restart.map(([t,a])=>point(t+b,a)).join('L'):'');
+ e('tip').style.display=can?'':'none';
+ e('terminal').setAttribute('cx',x(b+data.duration));e('singular').setAttribute('x',x(b+data.duration)-19);
+ text('futures',can?(b+data.duration).toFixed(3):'没有另一解');
+ text('mini',can?'两份解可在停住后继续相同 '+b.toFixed(1)+' 个图示时间单位。虚线那份随后转入收缩，再过约 1.587 个单位便坍缩。等待长度是解的选择，方程没有预置闹钟。':'整条绿线与刚才相同。改变压力规律后，方程排除了从零进入收缩的解。即使能查看全部绿线，也无法仅凭这份历史确定哪一套规律成立。');
+}
+e('wait').oninput=e('can').onchange=e('must').onchange=update;update();
+function verdict(){
+ let b=+e('beta').value,x0=49+273*(b-1);text('power','β = '+b.toFixed(2));e('pin').setAttribute('d','M'+x0+' 4V79');
+ text('ao',b>1.5?'有末点':'无末点');text('bo',b<2.5?'有末点':'无末点');
+ text('limit',b===2?'最小误判率为 50%。两边整幅未标记网完全同律，就算得到所有的点和先后关系，也没有额外优势。':b<=1.5||b>=2.5?'最小误判率为零。只需知道完整的图上有没有极大点，就能几乎必然判对。':'最小误判率在零与 50% 之间。两种分布有差别，但单份完整历史仍可能看错。');
+}
+e('beta').oninput=verdict;verdict();let buttons=[...document.querySelectorAll('#choice button')];
+buttons.forEach((b,k)=>b.onclick=()=>{buttons.forEach((a,j)=>a.setAttribute('aria-pressed',k===j));e('freeze').hidden=!!k;e('sample').hidden=!k});
+})();
+</script></aside>

@@ -1,0 +1,11 @@
+@media print{
+  .sheet article p{line-height:1.695;margin:6px 0 10px}
+  .sheet article h3{margin:14px 0 5px}
+  .sheet article .eq{font-size:19px;padding:7px 6px;margin:10px 0}
+  .sheet article aside,.sheet article .viz{margin:12px 0;padding:12px 16px}
+  #p5 article p,#p9 article p,#p6 article p {line-height:1.61}
+  #p6 svg,#p9 svg{max-height:154px}
+  #p1 td{padding:8px 10px}
+  #p11 article p{line-height:1.72}
+}
+@media screen and (max-width:550px){h2{font-size:25px}.eq{font-size:17px}.viz{padding-inline:6px}.viz p,.viz label{padding-inline:9px}}

@@ -1,0 +1,44 @@
+recurrence_test.py
+CF05–06: delta=0.025 first-crossing prefixes=26 bad overlap=0.044490513 unmatched=0.003149898
+CF05–06: delta=0.050 first-crossing prefixes=28 bad overlap=0.003379546 unmatched=0.003149898
+CF05–06: delta=0.100 first-crossing prefixes=13 bad overlap=0.000516232 unmatched=0.003149898
+CF07–10: finite translated maxima and exact cyclic example checked.
+CF11: coherent spectral truncation, pure and mixed states checked.
+CF12: Kraus completeness and all two-piece count refinements verified.
+CF13–14: d=5 p=0.101522307 sum lower=0.00027912 sum trace=3.68357306
+CF13–14: d=12 p=0.101522307 sum lower=0.30175382 sum trace=10.02660113
+CF13–14: d=32 p=0.101522307 sum lower=0.54998668 sum trace=26.14130091
+
+unitary_test.py
+CF15-22: radial bounds, Cauchy Fourier law, joint cutoff=2.7565530
+CF23-27: four exact disturbance saturations, 36 Poisson integrals and interval bounds
+CF29-36: field coefficients, Einstein components, identical averages, common-noise defect and independent control checked.
+
+gravity_test.py
+eta, kappa, r_final, a0, v0, z0, R0 0.18 1 0.948720178 [1.028093708, 0.009919092, 0.5, 0.182911765]
+eta, kappa, r_final, a0, v0, z0, R0 0.55 3.5 0.876088057 [1.076215473, 0.047702464, 0.5, 0.580594303]
+eta, kappa, r_final, a0, v0, z0, R0 1 2 0.816496581 [1.126070959, 0.05429806, 0.5, 1.081337224]
+eta, kappa, r_final, a0, v0, z0, R0 1 2 0.816496581 [1.126070959, 0.05429806, 0.5, 1.081337224]
+delta t_cut a_cut z_cut 0.005 4.03136295 0.25 0.99999813
+delta t_cut a_cut z_cut 0 8.0 1.22466749 0.99988918
+delta t_cut a_cut z_cut -0.005 5.64816672 3.3 0.98471948
+sign, times, slopes, predicted slope -1 [2.83973, 4.86728, 6.86686, 8.86176, 10.85597] [0.88055, 0.86841, 0.86637, 0.86607] 0.86603
+sign, times, slopes, predicted slope 1 [2.78014, 4.80406, 6.80325, 8.79811, 10.79231] [0.87898, 0.86824, 0.86636, 0.86607] 0.86603
+
+seed_test.py
+CF59-60: generator, drift, absorbing states, hitting moments and finite-horizon bound checked.
+N=   128  endpoint CF error=0.01866425  joint CF error=0.05597979  max L2 bound=0.21711905
+N=  2048  endpoint CF error=0.00190736  joint CF error=0.00568160  max L2 bound=0.05332828
+N= 32768  endpoint CF error=0.00016480  joint CF error=0.00021087  max L2 bound=0.01327739
+N=131072  endpoint CF error=0.00004690  joint CF error=0.00008746  max L2 bound=0.00663845
+CF61-62: seeded time inversion max finite-CDF error=0.00664560  simultaneous DKW bound=0.03730639
+
+ordinal_test.py
+CF65-72: rotated countdown, alternating dark states, exact stop windows, compact tail and projected escape bounds attained
+CF65: exact 0 through 10 successor counts verified against a binary tree with noncommuting effects
+CF72 nonlinear check: three points rule out any common linear termination effect
+
+build.py
+Section heights [796, 727, 782, 766, 898, 861, 777, 662, 793, 705, 700, 679, 697, 749, 691, 804, 734, 745, 698, 721, 711, 812, 777, 663, 633, 673, 709, 669, 798, 739, 745, 767, 736, 735, 778, 741, 889]
+Pages 37
+Verified proof pages, register entries, formula layout, anchors.

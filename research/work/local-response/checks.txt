@@ -1,0 +1,36 @@
+relations_test.py
+27 nonlinear partition families and 1000 Weyl interval pairs passed.
+Four double-wait protocols have zero final displacement and opposite phase.
+6561 vector pairs, kernel comparisons and first rational threshold crossing brackets passed.
+
+metric_test.py
+Exact variable-coefficient field jets, self-pair reconstruction, nonlinear relabelling OK
+Ordered second-jet insufficiency, self-pair drift sign and fourth-jet ambiguity OK
+
+conformal_test.py
+4D arbitrary jets: Ricci contraction, KG defect, source weights and CCR scale exact
+Common past, conformal massless probe: tau <= 2+exp(-2) = 2.135335283 vs infinity, R >= 18 exp(2t) for t>=2
+S22-S25: reciprocal branches, R=12, K=24(1+a^-8), tau_-=0.440686794 vs infinity, common phase, all-mode KG matching iff m^2+12xi-2=0
+
+echo_test.py
+H=0.0 width=0.04 c=0.11873110 self2-self1=0.00000000 corrected=0.11873110
+H=0.0 width=0.02 c=0.11882125 self2-self1=0.00000000 corrected=0.11882125
+H=0.0 width=0.01 c=0.11884380 self2-self1=0.00000000 corrected=0.11884380
+H=0.7 width=0.04 c=0.06904120 self2-self1=0.00133844 corrected=0.07037965
+H=0.7 width=0.02 c=0.06906184 self2-self1=0.00066947 corrected=0.06973131
+H=0.7 width=0.01 c=0.06906700 self2-self1=0.00033477 corrected=0.06940177
+6 smooth pulse pairs and 36 chirp, return and dephasing checks passed.
+
+registry.py
+Preserved all previous 2761 records without change.
+References verified: 3787 files: 612
+All categories passed.
+All chapter links passed.
+Rendered chapters 399 math 60735
+2815 entries, search, routes and display checks passed.
+
+build.py
+Print gaps [74, 81, 29, 177] overflow [0, 0, 0, 0]
+Guide routes, charts, viewport and four print pages verified
+Proof layout, minimum scale, overflows: [1, 0]
+Local-Response-v41-Proofs 19 pages

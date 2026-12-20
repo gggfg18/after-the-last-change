@@ -1,0 +1,69 @@
+front_test.py
+Two L1 unit bumps: D=0.400, A=0.100, B=0.100; r in [0.200,0.600]
+t,X,Y,Z,Z_over_Y
+0.000,0.000000000000,0.000000000000,0.000000000000,
+0.150,0.000000000000,0.000000000000,0.000000000000,
+0.250,0.002239175243,0.000001438623,0.000000000396,0.0002751265
+0.300,0.197098829267,0.000429871931,0.000000375112,0.0008726127
+0.400,1.653260310069,0.018438511859,0.000062087589,0.0033672777
+0.500,0.197523947064,0.039727010574,0.000425492908,0.0107104185
+0.550,0.002929517538,0.040230442451,0.000690342691,0.0171597091
+0.600,0.000980454673,0.039951602851,0.000980454673,0.0245410597
+0.650,0.001294255684,0.039649678953,0.001294255684,0.0326422740
+0.700,0.001631380086,0.039329062783,0.001631380086,0.0414802686
+0.800,0.002374043472,0.038636692582,0.002374043472,0.0614453079
+0.900,0.003205158110,0.037885092230,0.003205158110,0.0846020934
+0.990,0.004025880900,0.037167643267,0.004025880900,0.1083168193
+Checked 2048/4096 modes, 48/64-node angular integration, including zero mode, front and post-front; max disagreement < 3e-10.
+
+gravity_test.py
+P0 cross terms omitted: initial density contrast 0.05627119, early momentum flux 0.01677874
+mu^2=0 finite excess a^4 rho=0.33421918 a^4 p=0.12313338
+mu^2=1 finite excess a^4 rho=0.52771450 a^4 p=0.13925799
+mu^2=3 finite excess a^4 rho=0.17590483 a^4 p=0.03820155
+Synthetic reference only: Einstein constraints and both shifted P0 support signs verified. No vacuum constants inferred.
+
+zero_test.py
+Radial causal cancellation checked. c=0.500, oscillator variance=2.9237458, eta=20.9648678
+Illustration only: t  sign_error  Gaussian_error  noisy_age_failure  fixed_Weyl_gap  field_energy
+  4 0.00250827 0.00433365 0.65409878 0.04782572 2.62060848
+  8 0.00329134 0.00493306 0.21751505 0.26999519 2.62060848
+ 16 0.00000038 0.00000040 0.97050193 0.75116375 2.62060848
+ 32 0.00000024 0.00000025 0.01492354 0.08975781 2.62060848
+ 64 0.00000001 0.00000001 0.00121331 0.01131162 2.62060848
+128 <5e-9 <5e-9 0.00010949 0.00206194 2.62060848
+256 <5e-9 <5e-9 0.00000169 0.00029125 2.62060848
+512 <5e-9 <5e-9 0.00000001 0.00000807 2.62060848
+Finite grids check the mechanism; superpolynomial decay is an analytic bound.
+
+window_test.py
+q,r/pi,T/(2pi),space_type/pi,time_type/pi,bump_radius/pi,P_S(1),P_A(1),gain_before_normalization,space_zeros,time_zeros
+11,1/5,5/6,2/11,9/11,1/132,-0.1544066564,0.3179097738,-0.0694178614,92,420
+13,14/25,12/25,7/13,6/13,3/325,0.1748558590,-0.1403652857,-0.0347084013,276,236
+17,5/6,1/5,14/17,3/17,1/204,0.5002129322,-0.0122666224,-0.0086773914,422,90
+Three strict windows; checked n=2..513, both signs of the removable roots, theta=0 momentum gain and product identities.
+
+age_test.py
+u, u^2 Var(B_small), Var(N_cut)/u^2, Var(B_cut)
+0.060 8.0032310 0.5716521 0.0000013
+0.120 8.0086017 0.5695336 0.0000208
+0.240 8.0226263 0.5633854 0.0003280
+0.480 8.0491779 0.5552166 0.0049350
+0.960 8.0412594 0.6278380 0.0674869
+1.540 7.8547494 1.2422969 0.4327557
+468 single-effect contrasts / scale in [0.054604,0.119619]
+Test packet p in (1.25,2.75), no fit to optimal probabilities.
+
+registry.py
+Preserved all previous 2824 records without change.
+References verified: 3877 files: 625
+All categories passed.
+All chapter links passed.
+Rendered chapters 412 math 61334
+2896 entries, search, routes and display checks passed.
+
+build.py
+Print gaps [112, 26, 26, 90] overflow [0, 0, 0, 0]
+Guide routes, charts, viewport and four print pages verified
+Proof layout, minimum scale, overflows: [1, 0]
+Field-Memory-v42-Proofs 25 pages

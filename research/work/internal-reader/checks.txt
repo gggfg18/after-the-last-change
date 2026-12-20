@@ -1,0 +1,147 @@
+history.py
+n, end flip with all projections, no flip among all 1 1.0 0.0
+n, end flip with all projections, no flip among all 2 0.5 0.2499999999999999
+n, end flip with all projections, no flip among all 4 0.375 0.5307900429449552
+n, end flip with all projections, no flip among all 8 0.23460497852752224 0.7331334405473232
+n, end flip with all projections, no flip among all 20 0.10972696510942993 0.883824205396585
+n, end flip with all projections, no flip among all 100 0.024078960601111282 0.9756269141439023
+n, end flip with all projections, no flip among all 1000 0.0024613270729538254 0.9975356394195383
+Conjugate phases, penalty bounds, pulsed products, branch inequalities and spectral arcs OK.
+E4: deletion of the middle position preserves both endpoints but not deletion of the first.
+
+deletion.py
+spacing 0.9 four and five cross terms -0.009954193178551956 -0.003994767267521673
+spacing 4.0 four and five cross terms -0.0022063164642562617 -0.001093382406007057
+spacing 20.0 four and five cross terms -6.933943935749122e-05 -3.466971964039773e-05
+cutoff 8.0 TV 0.11746877308714444 first read energy 0.7214926690815809
+cutoff 25.0 TV 0.03277528249761649 first read energy 1.0516194424832794
+cutoff 80.0 TV 0.01024177891950525 first read energy 1.4060557185403917
+F1–F6 checks passed.
+
+price.py
+H2–H7: partial sums, folded cosine law, polynomial lower envelope and coefficients passed.
+H8 n, cycles, dimensionless post-energy 1 3 0.6489164273651367
+H8 n, cycles, dimensionless post-energy 2 4 0.7824537124343652
+H8 n, cycles, dimensionless post-energy 3 6 0.8082661611599153
+H8 n, cycles, dimensionless post-energy 4 8 0.8173859121977479
+H8 n, cycles, dimensionless post-energy 5 12 0.821622272894731
+H8 n, cycles, dimensionless post-energy 6 20 0.8239275669419869
+H8 n, cycles, dimensionless post-energy 7 30 0.8253189724426638
+H8 n, cycles, dimensionless post-energy 8 52 0.8262226070775074
+H8 n, cycles, dimensionless post-energy 9 90 0.8268423905284625
+H8 all distributions, orthogonal cycle construction and energies passed.
+
+switchboard.py
+2 0 3.141592653589793 0.7853981633974483
+3 1 3.6651914291880896 0.7481540675944203
+8 1 5.390131687186495 0.6737664608983118
+10 1 6.011921916835861 0.6721533040732911
+32 1 12.630668979384694 0.7894168112115434
+100 2 25.012400993732985 0.8843219178212867
+512 5 60.751864795684014 0.9492478874325627
+1000 7 86.22942372419429 0.9640742655396575
+10000 23 279.74307649059284 0.9890411318824263
+100000 71 891.2801932270842 0.9964815495274539
+1000000 225 2825.2831423785096 0.998888434373941
+G: branches, mixed-state supports, exact construction, asymptotics OK
+
+readring.py
+I1-I3: common shifts, 64 Fourier block measurements and slot tests passed.
+I3/I6/I17-I18: d, m, full, slot, largest absolute dual gap
+ 4  0.1 0.392936483 0.610409050 2.61e-15
+ 6  2.0 0.721108568 0.784310473 4.44e-16
+ 8  1.0 0.488665208 0.576266953 1.22e-15
+ 8  6.0 0.872135978 0.890001606 2.22e-16
+16  3.0 0.532962115 0.572334722 6.66e-16
+I4: d, m/d, full error / leading term, slot error / leading term
+ 4  4 0.95663000 0.96454983
+ 4 16 0.99023151 0.99191376
+ 4 64 0.99763125 0.99802960
+12  4 0.94517465 0.94604789
+12 16 0.98742072 0.98760752
+12 64 0.99693455 0.99697881
+48  4 0.94383471 0.94388924
+48 16 0.98709137 0.98710305
+48 64 0.99685291 0.99685568
+I5: log2(d), m, gain / leading term, upper bound / leading term
+ 24 1.00e-08 0.9596508 1.2624466
+ 24 1.00e+00 0.9486678 1.5382855
+ 24 7.76e+02 0.8361250 2.6440850
+128 1.00e-08 0.9893563 1.1094700
+128 1.00e+00 0.9859646 1.2182230
+128 2.59e+15 0.9577192 1.6233752
+512 1.00e-08 0.9965180 1.0539490
+512 1.00e+00 0.9950061 1.1073033
+512 4.48e+61 0.9867741 1.2929025
+I6: 40 exact step-function identities and coarsening inequalities passed.
+I19: integer certificate passed; 0.97485 < inverse F(0.90) < 0.97489.
+
+phasecost.py
+A1-A2: 70 aligned or irregular spectra, phase invariance and bounds passed.
+A3: a=2.3381074105, K=0.4734014796, Airy integrals passed.
+A2-A3: finite sine solution and low-energy coefficient passed.
+A4: 60 block-conserving random isometries passed.
+A5-A6: m, C, dual gap, (m+1)^2 P_err, m^2 eps(v=0.8), m^2 eps(v=1)
+   1 0.7785614656 -4.4e-16 0.442877069 0.027941543 0.089452948
+   4 0.9625524764 -3.3e-16 0.468094045 0.076050758 0.301661764
+  16 0.9967270815 -1.1e-16 0.472936727 0.081701059 0.426630315
+  64 0.9997759197 -3.3e-16 0.473369656 0.077893561 0.461858087
+ 256 0.9999856652 -2.2e-16 0.473399444 0.076329867 0.470538243
+ 512 0.9999964023 0.0e+00 0.473400969 0.076041252 0.471972080
+Targets: K=0.473401480, 0.16 K=0.075744237, K=0.473401480
+A14: m=512, exact V=0.8000000000, m^2 eps=0.076042183
+
+verdict.py
+B2/B4: A* in (1.2749826, 1.2749827)e-178, d_min=190, mix_198=0.002753321
+B1/B3/B5: 20 random, 20 reversible and 20 sharp two-state comparisons.
+B3: rare symmetric walks approach the bound at three state counts.
+B6/B7: eta=0.05, error=0.040297061, log median=54.64631, ratio=1.368807
+B6/B7: eta=0.01, error=0.0090468272, log median=230.5817, ratio=1.155145
+B6/B7: eta=0.001, error=0.00096877915, log median=2114.82, ratio=1.059461
+B6/B7: eta=0.0001, error=9.9003853e-05, log median=20552.06, ratio=1.029596
+B6/B7: eta=1e-06, error=9.9900038e-07, log median=2023616, ratio=1.013770
+
+hold.py
+B=1.1 r=  64  levels=  24  deficit*N^2=0.16080  trace bound/N=0.49915  width test=0.94958
+B=1.1 r= 128  levels=  47  deficit*N^2=0.16159  trace bound/N=0.49911  width test=0.94935
+B=1.1 r= 256  levels=  91  deficit*N^2=0.17318  trace bound/N=0.49348  width test=0.99195
+B=1.1 r= 512  levels= 181  deficit*N^2=0.17537  trace bound/N=0.49629  width test=0.99193
+B=2.4 r=  64  levels=  51  deficit*N^2=2.06946  trace bound/N=0.48533  width test=0.95588
+B=2.4 r= 128  levels= 100  deficit*N^2=2.16578  trace bound/N=0.47999  width test=0.97552
+B=2.4 r= 256  levels= 198  deficit*N^2=2.21573  trace bound/N=0.48233  width test=0.98551
+B=2.4 r= 512  levels= 393  deficit*N^2=2.25244  trace bound/N=0.48349  width test=0.99561
+B=4 r=  64  levels=  84  deficit*N^2=10.11893  trace bound/N=0.43315  width test=0.96295
+B=4 r= 128  levels= 166  deficit*N^2=10.26369  trace bound/N=0.43780  width test=0.97536
+B=4 r= 256  levels= 329  deficit*N^2=10.46038  trace bound/N=0.43609  width test=0.98747
+B=4 r= 512  levels= 655  deficit*N^2=10.55982  trace bound/N=0.43659  width test=0.99357
+C3 sampled writer: 441 draws, at most 596 levels, amplitude bound=0.195232 < 0.5
+C1–C7 finite checks passed.
+
+selection.py
+J3: kernel, dominance and probability OK
+J10 R, R times norm difference, R times derivative difference 24 0.04907756534968834 0.21809597301175782
+J10 R, R times norm difference, R times derivative difference 48 0.049035981973567316 0.2179716750238519
+J10 R, R times norm difference, R times derivative difference 96 0.04902561564688698 0.21794065890000358
+J10 R, R times norm difference, R times derivative difference 192 0.04902302589724581 0.21793290849433977
+J10 R, R times norm difference, R times derivative difference 384 0.04902237857416555 0.21793097111923213
+J7,K1–K4: phase, mixture, conditional logarithms, covering and terminal cost OK
+
+dates.py
+O5 0.25 -0.4 0.6 1.1999999999999997 1.1989737486589012
+O5 1 0 1 0.4999999999999997 0.49957239527454206
+O5 2.3 4 0.125 0.02717391304347821 0.027150673656225116
+O2 and O6 checks passed
+
+rewrites.py
+W1-W4 finite checks OK
+W5 path budgets OK
+
+build.py
+Print margins [202, 171, 166, 178, 137, 150, 226, 22, 216, 212, 170, 213, 268, 194, 204, 181, 118, 75] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 8 expected 8
+A4 proof, PDF links and web interaction checks passed.
+
+registry.py
+Preserved all previous 282 records without change.
+References verified: 720 files: 216
+340 entries, search, routes and display checks passed.

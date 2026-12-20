@@ -1,0 +1,133 @@
+trigger.py
+h=0.001 a=1.0010005 J=1.00000001235e-06 jumps=999999.987654 entropy>=999.500249958
+h=0.01 a=1.010050167 J=0.000100000123457 jumps=9999.98765433 entropy>=99.5024958126
+h=0.1 a=1.105170918 J=0.010001234647 jumps=99.9876550543 entropy>=9.52456343186
+h=0.0953101798 a=1.1 J=0.00908504919422 jumps=110.070950484 entropy>=10.0154904614
+h=0.4054651081 a=1.5 J=0.164735972816 jumps=6.07031957201 entropy>=2.05969907691
+h=0.6931471806 a=2 J=0.483310711301 jumps=2.06906235806 entropy>=1.09135666794
+h=1.098612289 a=3 J=1.22503541286 jumps=0.816302932554 entropy>=0.62133493456
+A10 n 500 margin 0.264694908189969 target 0.029148432692466628
+A10 n 5000 margin 0.21813393333502207 target 0.029148432692466628
+A10 n 50000 margin 0.19178470706118844 target 0.029148432692466628
+A12 n 1000 log-MGF correction [0.77523747 0.72198499]
+A12 n 10000 log-MGF correction [0.66334982 0.76531901]
+A12 n 100000 log-MGF correction [0.65044909 0.76902157]
+A12 n 500000 log-MGF correction [0.64927516 0.76868281]
+A20 entropy, equivalent bit lower bound 31.326843631077747 45.19508195325987
+Autonomous trigger A1-A8: finite checks passed
+
+pathlaw.py
+B1 and B4 1005.236806899784 32.51793509115298 859245228693070.9
+Conditional path laws tested in 30 examples with 8192 paths each.
+
+tree.py
+age 1 lower parts per billion 999999999
+age 2 lower parts per billion 989715162
+age 4 lower parts per billion 987225993
+age 8 lower parts per billion 972937519
+age 16 lower parts per billion 967836624
+age 32 lower parts per billion 964253358
+age 64 lower parts per billion 961260579
+age 128 lower parts per billion 958568467
+age 256 lower parts per billion 955978219
+age 512 lower parts per billion 954148056
+age 1024 lower parts per billion 951085559
+cuts 452 pieces 496 dimension bits 286
+lower 4938318562386597614846268175791984 / 5192296858534827628530496329220096
+
+mirror.py
+root interval 994316955011/1000000000000 248579238753/250000000000 bit lower 58.148566516642695
+108075 two-way transformations passed
+H6 exact lower exceeds 59 bits, nominal bound 59.037198544167275
+Y2: 5000 flow identities checked
+H7 exact certificate, first-year entropy lower 6902919509/3292320000 d strictly exceeds 2^62
+H8 exact certificate, extra nats above 3.4762946220581528 d strictly exceeds 2^64
+
+improved.py
+states 461150418504135990700772740248686665977765843107880739531762567977265057834012 max rate below 414
+age 1 lower parts per billion 999999999
+age 2 lower parts per billion 993683957
+age 4 lower parts per billion 991642773
+age 8 lower parts per billion 980785805
+age 16 lower parts per billion 976153562
+age 32 lower parts per billion 971622261
+age 64 lower parts per billion 967104198
+age 128 lower parts per billion 962543829
+age 256 lower parts per billion 956543992
+age 512 lower parts per billion 953933462
+age 1024 lower parts per billion 950562159
+cuts 1105 pieces 2400 dimension bits 258
+lower 4935600915736575931043394694127749 / 5192296858534827628530496329220096
+parts per trillion 950562159716
+
+branch.py
+a 1.05 K* 840.2777491268631 exponent at half capacity 0.5
+a 1.25 K* 40.277179724779444 exponent at half capacity 0.5
+a 2 K* 4.272114027859884 exponent at half capacity 0.5
+a 3 K* 1.7639807648441497 exponent at half capacity 0.5
+a 5 K* 0.8747823581427353 exponent at half capacity 0.5
+a 10 K* 0.4729346376503186 exponent at half capacity 0.5
+Checked conditional generating functions, moments, layer counts, two tails.
+
+retime.py
+R2-R8 checks passed
+
+asymtree.py
+G1 h, z-, z+, R12 lower, achievable 0.001 0.9990003333333113 1.0010003333333113 1999999.6663689697 2000000.1111113813
+G1 h, z-, z+, R12 lower, achievable 0.01 0.9900333331111134 1.0100333331111133 19999.66667225545 20000.111110741276
+G1 h, z-, z+, R12 lower, achievable 0.1 0.9033311132253989 1.103331113225399 199.66722113991136 200.1110740938544
+G1 h, z-, z+, R12 lower, achievable 0.4054651081081644 0.648744172973063 1.4596743891893917 11.840822562238454 12.27581304931844
+G1 h, z-, z+, R12 lower, achievable 0.6931471805599453 0.46209812037329684 1.8483924814931874 3.8538277022925196 4.272114027859884
+G1 h, z-, z+, R12 lower, achievable 1.0 0.3130352854993313 2.3130352854993315 1.7132895598400844 2.1075941700449965
+G1 h, z-, z+, R12 lower, achievable 2.0 0.0746294414550962 4.074629441455096 0.3773577081232701 0.5988563161213637
+G1 h, z-, z+, R12 lower, achievable 3.0 0.014909469941067514 6.014909469941068 0.21651315480186092 0.31049457652840984
+G1 h, z-, z+, R12 lower, achievable 6.0 7.373100125886728e-05 12.000073731001258 0.09421769137381729 0.11743759247777918
+G2 log M at 2000 139.905209675651
+G1-G7 finite tests passed
+
+exact.py
+Path label tests [2.59930193 0.08303323 0.08303323] I = 0.78689942
+Menu a = 1.4 fold = False cost <= 0.74951773
+Menu a = 2.0 fold = True cost <= 0.74969048
+Menu a = 4.0 fold = True cost <= 0.74980511
+a = 2 coefficient 4.272114027859883
+X1-X8 and Z2/Z6 checks passed
+
+erasures.py
+E2 d=2 N=32 w=ln 2; failure, infimum: (0.25000000002910383, 0.25)
+E4 d=2 D=2 N=8 w=ln 4; actual joint failure, top: (0.0019569471624266152, 0.0019569471624266152)
+E1--E7: spectral, shell, permutation, interval and reversible-copy checks passed
+
+scale.py
+Q2–Q5 prefix and entropy checks passed
+D1–D4 Fourier probabilities, mixed origins and median compression checked.
+
+thin.py
+S2 boundary probability 40 0.393
+S2 boundary probability 800 0.1944
+S2 boundary probability 8012 0.1062
+S2 boundary probability 90573 0.058
+S3, S4, S5, M4 and M5 finite checks OK
+
+horizon.py
+C2,C3  x_fixed, fixed, x4, M4/2, x5, M5: 2.642907990443578 1.868762598129049 3.9206903948727496 2.3899204096680102 4.965114231744276 21.201435660549922
+C1,C2  n, rho, H_rad, N/m2 plane, bound per m3 of wavelength budget: 410717806.12332666 4.174678380800376e-14 1.6115840957471448e-20 1.9100787381653102e+36 1.4387628881752644e+39
+C5  eta m3/kg, b5/(3Hrad), gain: 0.01 0.02375053611753924 1.0240348263204382
+C5  eta m3/kg, b5/(3Hrad), gain: 0.1 0.23750536117539242 1.2680817951814116
+C5  eta m3/kg, b5/(3Hrad), gain: 1.0 2.375053611753924 10.751589582200385
+C6-C8  band integral, geometric-grid checks and Poisson affinities OK
+C9  y, j(y) / prediction 4.0 1.1776689595001733
+C9  y, j(y) / prediction 44.0 1.0177038767564377
+C9  y, j(y) / prediction 444.0 1.0017690318934303
+C9  y, j(y) / prediction 4444.0 1.0001768894130587
+C10  quantized record update bounds OK
+
+build.py
+Print margins [142, 124, 105, 156, 124, 156, 119, 136, 93, 172, 156, 187, 167, 134, 156, 129, 157, 178] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 7 expected 7
+A4 proof, PDF links and web interaction checks passed.
+
+registry.py
+Preserved all previous 340 records without change.
+References verified: 888 files: 246
+406 entries, search, routes and display checks passed.

@@ -1,0 +1,19 @@
+tcc version 0.9.27 (x86_64 Windows)
+Python 3.12.3
+N=2^32, transition counts
+4168342978 124111758 2512560
+20685293 4106370763 167911240
+10469 4197781 4290759046
+Detailed balance weights 1 6 240
+1-step TV upper bound (rounded display) 2.3597730841013649872E-8
+202-step TV upper bound (rounded display) 0.0000047667416298847572741
+Short and long tick ranges (8, 12) (198, 202)
+Nominal final C probabilities P(10), P(200) 0.046839923088261367877 0.95578613568979421171
+Nominal success probability 0.95447310630076642191
+Worst tick pair and success 12 198 0.94537182577600456809
+Best tick pair and success 8 202 0.96252221056952459166
+PASS: every one of 25 tick pairs has exact success > 94%, nominal > 95%.
+device_bytes=1 table_bytes=24
+trials=16384 long=8254 correct=15615 accuracy=0.953063965
+SHA-256 of ASCII terminal states, no newline: d81d646c2fe7020a4155a45025518e1d2081754cd8713e1810f5707ad44d6937
+PASS: interface tests, 18 transition boundaries, and 16384 terminal states.

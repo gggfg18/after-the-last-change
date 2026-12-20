@@ -1,0 +1,2 @@
+Window cosine integral 0.1104509613, self term 0.0574018749, packet derivative norm 1.7543115833
+Verified 2 input spacings, zero ideal final displacement, phase difference pi, controlled write, lower energy and large-time phase derivative constants.

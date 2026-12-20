@@ -1,0 +1,61 @@
+faint-memory.py
+546 support and grouped coding trials OK
+35 noncommuting ensembles and 315 even moment bounds OK
+exp(k^q), q= 2 unnormalized truncated layer entropy part 8.178368
+exp(k^q), q= 3 unnormalized truncated layer entropy part 2000.0
+N, sum r, sum r^2, sum 1/i (sqrt example square) 10 2.9289683 1.5497677 2.9289683
+N, sum r, sum r^2, sum 1/i (sqrt example square) 100 5.1873775 1.6349839 5.1873775
+N, sum r, sum r^2, sum 1/i (sqrt example square) 1000 7.4854709 1.6439346 7.4854709
+N, sum r, sum r^2, sum 1/i (sqrt example square) 10000 9.787606 1.6448341 9.787606
+
+weak-quantum.py
+u    B3(each) B2(each) B8(each) B10(input-mean) B14(input-mean)
+0.01 0.1763569 0.1587770 0.1206981 0.1979933 0.1980281
+0.10 0.5317362 0.4787307 0.3639184 0.5669625 0.5754061
+0.25 0.7674950 0.6909883 0.5252710 0.7255699 0.7940744
+0.50 0.8862269 0.7978846 0.6065307 0.7290155 0.9213177
+0.60 0.8932096 0.7978846 0.6065307 0.7290155 0.9213177
+0.75 0.9069994 0.7978846 0.6065307 0.7290155 0.9213177
+0.90 0.9184219 0.7978846 0.6065307 0.7290155 0.9213177
+1.00 0.9213177 0.7978846 0.6065307 0.7290155 0.9213177
+nine writes, largest deterministic sum: 341/256
+B OK. 200 rotation sequences; 8 diffuse profiles; 10000 stochastic transitions.
+
+thermal-writing.py
+C2: isothermal preparation, 5 targets, 4 discretizations OK
+C4-C5: 22 finite maximum-density primal/dual optima agree
+C6-C7: 744 exact permutation inequalities and 16 reflecting updates OK
+C8: backward rule vs all nonadaptive permutation schedules, 30 tests OK
+C8: exact free-energy envelope, 25 tilted spectra and 100 dual bounds OK
+C9: 160 scaled balance maps including nonintegral ratios OK
+C10-C11: one-bit store with varying swap spans and 512 expanding steps OK
+
+redshift-pulses.py
+D1-D5 thermal, costs and Fourier contraction tests OK [0.17929, 0.32843, 0.48569, 0.49998]
+D6-D9 bits, minimal sign-information bound (nats), full Gaussian upper 8 0.766398 3.005323
+D6-D9 bits, minimal sign-information bound (nats), full Gaussian upper 32 1.186931 4.917819
+D6-D9 bits, minimal sign-information bound (nats), full Gaussian upper 128 1.622838 6.738651
+D10 fixed-stream normality witnesses checked.
+
+fixed-writer.py
+36 pairs of unitaries, all cutoff ranks through dimension 7 passed
+three-state extremizer: exact rational distances through 20 questions
+8000 transient-to-recurrent rotations passed
+N, first, Nth, total, normalized Nth and total: 4 0.35064891 0.09998164 1.0258499 0.19996327 0.51292495
+N, first, Nth, total, normalized Nth and total: 16 0.16872513 0.03990403 1.84108084 0.15961612 0.46027021
+N, first, Nth, total, normalized Nth and total: 100 0.06679663 0.01504194 4.46923471 0.15041938 0.44692347
+N, first, Nth, total, normalized Nth and total: 400 0.03334955 0.00745837 8.9012469 0.14916746 0.44506234
+N, first, Nth, total, normalized Nth and total: 1600 0.01666869 0.00372142 17.78395216 0.14885679 0.4445988
+N, first, Nth, total, normalized Nth and total: 6400 0.00833359 0.00185974 35.55864217 0.14877927 0.44448303
+N, first, Nth, total, normalized Nth and total: 1000000 0.00066667 0.00014875 444.44469137 0.14875361 0.44444469
+autonomous recording and infinitely many rate scales OK
+
+registry.py
+Preserved all previous 1119 records without change.
+References verified: 2100 files: 411
+1176 entries, search, routes and display checks passed.
+
+build.py
+Print margins [87, 87, 44, 33, 33, 42, 67, 110] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.

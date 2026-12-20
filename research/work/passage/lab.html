@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>六个事件 · 给宇宙排一次先后</title>
+<style>
+:root{--bg:#eff1ec;--paper:#fffef9;--ink:#172f3b;--red:#aa3a23;--blue:#095d80;--dim:#486066;--rule:#d4ddda;--green:#116052}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 "Microsoft YaHei","PingFang SC",sans-serif}main{max-width:1140px;margin:0 auto;padding:28px 28px 48px}header,footer,.row,.links,.count{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer{font-size:13px;letter-spacing:.08em;color:var(--dim)}
+header{border-bottom:1px solid #b5c8c5;padding-bottom:14px}header strong{color:var(--green)}header strong:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:5px 0 var(--blue);margin-right:15px}
+h1,h2,h3{line-height:1.35;margin:0;font-weight:650}h1,h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif}h1{font-size:clamp(29px,4vw,45px);margin:25px 0 9px}h2{font-size:24px}h3{font-size:17px}p{margin:6px 0 13px}a{color:var(--green);text-underline-offset:3px}button{cursor:pointer;color:inherit;border:1px solid #adbfbe;background:#fffefa;border-radius:7px;min-height:38px;font:inherit;font-weight:550;font-size:14px;padding:6px 12px}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #efa455;outline-offset:2px}
+button:hover{border-color:#155864;background:#e7f1ee}button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}button[data-value="0"][aria-pressed=true]{background:var(--red);border-color:var(--red)}button[data-value="1"][aria-pressed=true]{background:var(--blue);border-color:var(--blue)}.red{color:var(--red)}.blue{color:var(--blue)}.lead{color:var(--dim);max-width:910px;font-size:17px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:14px}.card{background:var(--paper);padding:23px 26px;border-radius:15px;border:1px solid var(--rule);min-width:0}
+.badge{font-size:13px;color:var(--green);letter-spacing:.07em;font-weight:bold;margin-bottom:8px}
+svg{display:block;width:100%;height:auto;max-height:321px;margin:5px auto}svg text{font:600 15px "Microsoft YaHei",sans-serif}
+.leg{display:flex;gap:12px;justify-content:center;font-size:13px;color:var(--dim);flex-wrap:wrap}.leg i{display:inline-block;width:21px;vertical-align:middle;border-top:2px solid var(--green);margin-right:6px}.leg .dash{border-top:2px dashed #7e989a}.leg .hot{border-top:3px solid var(--red)}
+small,.note,.muted{display:block;font-size:14px;color:var(--dim)}small{margin-top:12px}#choices{margin:15px 0}.choice{display:grid;grid-template-columns:47px repeat(4,1fr);align-items:center;gap:6px;margin-bottom:8px}.choice span{font-weight:600;font-size:15px}.choice button{padding:5px 2px;font-size:14px}
+.result{margin-top:14px;border-radius:9px;background:#e6f2eb;padding:13px 17px;color:#174e45}.result.bad{background:#fce9df;color:#8b311e}.count strong{font:600 32px/1 Georgia,serif;font-variant-numeric:tabular-nums}.count{font-size:14px;align-items:baseline}.count b{font-weight:550}#witness{font-weight:680;letter-spacing:.03em;line-height:1.8;margin:8px 0;overflow-wrap:anywhere}.result p:last-child{font-size:14px;margin-bottom:0}.links{gap:7px;justify-content:flex-start}.links button{font-size:13px}
+.second{margin-top:14px;padding-block:26px}.split{display:grid;grid-template-columns:1fr 1.15fr;gap:34px}.sl{display:flex;align-items:center;gap:18px;margin:18px 0 9px}input{min-width:50px;flex:1;accent-color:var(--green)}output{font-weight:650;color:var(--red)}.bar{height:13px;border-radius:6px;background:#dce8e5;position:relative;display:block;margin:11px 0 18px}.bar i{display:block;background:var(--blue);height:100%;border-radius:6px}.bar.cost i{background:#c34d30}.row{font-size:14px}.row strong{font-size:19px;font-variant-numeric:tabular-nums}
+details{padding:15px 0;border-bottom:1px solid var(--rule)}summary{cursor:pointer;font-weight:600}details p{padding:5px 0 0;color:var(--dim)}footer{padding-top:20px}#cert{font-size:12px}.proof{color:var(--dim);background:#f1f3ee;border-radius:8px;padding:10px 16px;font-size:14px}#cycle{font-weight:650}
+@media(max-width:870px){.grid,.split{grid-template-columns:1fr}.split{gap:15px}.card{padding:19px 18px}main{max-width:650px;padding:18px 14px 30px}.lead{font-size:16px}.choice{grid-template-columns:40px repeat(4,1fr);gap:4px}.choice button{font-size:13px}.choice span{font-size:13px}svg{max-height:252px}#cert{letter-spacing:0}}
+@media(max-width:390px){.card{padding:16px 11px}.leg{font-size:12px;gap:7px}.choice button{font-size:12px}.choice{grid-template-columns:36px repeat(4,1fr)}h2{font-size:22px}.links button{padding:6px 8px}}
+</style></head><body><main>
+<header><strong>最后一次变化之后　 /　 互动实验</strong><span id="cert">枚举所有时间表</span></header>
+<h1>给六个事件排一次先后</h1>
+<p class="lead">假如全宇宙必须共用一张时间表，能让两组蓝点都先于同号红点吗？试着在右侧或下方选两次“蓝先”。程序会核对每一种允许并列的排法。</p>
+<div class="grid">
+<section class="card"><div class="badge">01　空间俯视图</div><h2>光来得及从哪里赶到哪里？</h2>
+<svg id="scene" viewBox="0 0 460 323" role="img" aria-label="六个点沿圆周分布。每个红点可影响相邻的蓝点。选择不可能的组合时用红色显示循环。"></svg>
+<div class="leg"><span><i></i>因果先后</span><span><i class="dash"></i>待选的一对</span><span><i class="hot"></i>矛盾回路</span></div>
+<small>取光速为 1。<b class="red">红点 A</b> 与 <b class="blue">蓝点 B</b> 在图示参考系里相隔 1.2 个时间单位。相邻点距离为 1，对面点距离为 2。沿六边形边缘的箭头不能改。</small></section>
+<section class="card"><div class="badge">02　同号事件的比较</div><h2>每一对，你来决定</h2>
+<p class="note">“不限”会保留全部可能。“同时”也算作蓝点不晚于红点。</p>
+<div id="choices"></div>
+<div class="links"><button id="reverse">试两组蓝先</button><button id="one">只选一组蓝先</button><button id="clear">全部重置</button></div>
+<div id="result" class="result" aria-live="polite"><div class="count"><span><strong id="n">223</strong> 份合法排法</span><b id="strict"></b></div><p id="witness"></p><p id="reason"></p></div>
+<small>符号“&lt;”为严格早于，“=”为同时。图中只标了六个事件，按钮改变的是候选时间表，红蓝两组的物理位置不变。</small>
+</section></div>
+<section class="card second"><div class="badge">03　给宇宙掷骰子</div><div class="split"><div>
+<h2>随机抽取时间表，会更公平吗？</h2>
+<p>若规则在所有惯性系下都一样，同号两端可以互换，任何一组的前后概率差都应为零。让滑块放宽因果条件，看看代价。</p>
+<label class="sl">因果边平均排错<input type="range" id="allow" min="0" max="100" step="1" value="0"><output id="cost"></output></label>
+<p class="note">滑块最多放宽到 1/12。这里人为允许的错误指时间表违背因果先后，和仪器测量误差不同。</p></div>
+<div><div class="row"><span>三组中最大概率差的下限</span><strong id="bias"></strong></div><div class="bar"><i id="bbar"></i></div>
+<div class="row"><span>达到该边界时，每组蓝先的概率</span><strong id="rev"></strong></div><div class="bar cost"><i id="rbar"></i></div>
+<p class="proof" id="explain" aria-live="polite"></p><p class="note">横条的全长均为 100%。这里只讨论有限的六条边与三对概率，达到它们的对称，仍不足以构成全时空的对称。</p></div></div>
+<details><summary>为什么完全随机也不行？</summary><p>全部合法排法里，蓝点不晚于同号红点的组数最多为 1。若交换任一同号对都不改变分布，每组蓝点不晚于红点的概率至少为 1/2。三组合计的期望至少为 1.5，超过了每份表的上限。这个证明没有假定三组独立。</p></details>
+<details><summary>滑块上的数字是怎么算的？</summary><p>设 N 是蓝点不晚于同号红点的组数，L 是六条交叉先后里违反的条数。两组一旦都倒过来，至少要牺牲它们之间的一条交叉边。因此每张时间表都有 L ≥ N(N−1)/2 ≥ N−1。记每条交叉边的平均失败概率为 q，三对中前后概率差的最大值为 e，则 1+6q ≥ E[N] ≥ 3(1−e)/2，所以 e ≥ 1/3−4q。</p><p>要取到边界，可混合两种顺序，分别为 A₂ A₃ B₁ A₁ B₂ B₃ 与 A₃ B₁ A₁ B₂ A₂ B₃。选第二种的概率为 6q，并在每次试验中均匀打乱三组的编号。第二种恰有一条交叉边错序。</p></details>
+<details><summary>这能证明时间不存在吗？</summary><p>它排除的是给整个对称平直时空增加一张尊重因果、同时又不偏向任何惯性系的总时间表。局部固有时、因果关系、有物质或起点提供的自然参考系，以及仅讨论局部生成的理论，都没有被排除。</p></details>
+</section>
+<footer><span>离线计算　·　未使用观测数据</span><a href="Six-Events.pdf">六页核心证明</a><a href="Passage.html">完整研究</a></footer></main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),digits='₁₂₃',name=k=>(k<3?'A':'B')+digits[k%3],base=[-1,-1,-1];
+const work=[],cases=Array.from({length:6},(_,i)=>i);
+let total=0;
+for(let n=0;n<46656;n++){
+ let r=cases.map(i=>Math.floor(n/6**i)%6);
+ if(new Set(r).size!=Math.max(...r)+1) continue;
+ total++;let ok=true;
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(i!=j&&r[i]>=r[j+3])ok=false;
+ if(ok)work.push({r,cmp:[0,1,2].map(i=>r[i]<r[i+3]?0:r[i]>r[i+3]?1:2),strict:Math.max(...r)==5});
+}
+if(work.length!=223||total!=4683)throw Error('order count');
+el('cert').textContent='已核对 '+total.toLocaleString('en-US')+' 种排法';
+const labels=['红先','蓝先','同时','不限'],values=[0,1,2,-1];
+el('choices').innerHTML=[0,1,2].map(i=>'<div class="choice" role="group" aria-label="第'+(i+1)+'组"><span>第'+(i+1)+'组</span>'+labels.map((t,j)=>'<button data-row="'+i+'" data-value="'+values[j]+'">'+t+'</button>').join('')+'</div>').join('');
+const point=(k,d=126)=>{let a=k*2*Math.PI/3-Math.PI/2+(k>=3?Math.PI:0);return [230+Math.cos(a)*d,161+Math.sin(a)*d]};
+function edge(i,j,color,width,style='',arr=true,pos=.5){
+ let [x,y]=point(i),[a,b]=point(j),r=Math.hypot(x-a,y-b),u=(a-x)/r,v=(b-y)/r,m=x+pos*r*u,n=y+pos*r*v;
+ return '<line x1="'+x+'" x2="'+a+'" y1="'+y+'" y2="'+b+'" stroke="'+color+'" stroke-width="'+width+'" stroke-dasharray="'+style+'"/>'+(arr?'<path d="M '+(m-6*u+5*v)+' '+(n-6*v-5*u)+' L '+(m+7*u)+' '+(n+7*v)+' L '+(m-6*u-5*v)+' '+(n-6*v+5*u)+'" fill="none" stroke="'+color+'" stroke-linejoin="round" stroke-width="3.4"/>':'');
+}
+function scene(cycle){
+ let s='<circle cx="230" cy="161" r="126" stroke="#d0deda" fill="#f3f7f4"/>',fail='#b63222';
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(i!=j)s+=edge(i,j+3,cycle.includes(i)&&cycle.includes(j)?fail:'#116052',3);
+ for(let i=0;i<3;i++){
+  let v=base[i],c=cycle.includes(i)?fail:v==-1?'#859697':'#165777';
+  s+=edge(i+(v==1?3:0),i+(v==1?0:3),c,v==-1?1.5:3,v==-1?'5 6':v==2?'10 4':'',v==0||v==1,.31);
+  if(v==2){let [x,y]=point(i,55);s+='<circle cx="'+x+'" cy="'+y+'" r="11" fill="#fffef9"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="'+c+'">=</text>'}
+ }
+ for(let i=0;i<6;i++){
+  let [x,y]=point(i),[u,v]=point(i,148),c=i<3?'#aa3a23':'#095d80';
+  s+='<circle cx="'+x+'" cy="'+y+'" r="10" stroke="#fffef9" stroke-width="2" fill="'+c+'"/><text x="'+u+'" y="'+(v+5)+'" text-anchor="middle" fill="'+c+'">'+name(i)+'</text>'
+ }
+ el('scene').innerHTML=s;
+}
+function refresh(){
+ for(let b of document.querySelectorAll('[data-row]'))b.setAttribute('aria-pressed',String(+b.dataset.value==base[+b.dataset.row]));
+ let list=work.filter(w=>base.every((v,i)=>v==-1||v==w.cmp[i])),n=list.length,strict=list.filter(w=>w.strict).length;
+ el('n').textContent=n;el('strict').textContent='不含并列 '+strict+' 份';el('result').classList.toggle('bad',!n);
+ let cycle=[];
+ if(n){let r=(list.find(w=>w.strict)||list[0]).r;
+ el('witness').textContent='可行的一例　'+Array.from({length:Math.max(...r)+1},(_,i)=>cases.filter(k=>r[k]==i).map(name).join(' = ')).join(' < ');
+ el('reason').textContent=base.every(v=>v==-1)?'选一组“蓝先”，再选另一组。看看哪条因果关系会和它冲突。':base.some(v=>v>0)?'一组蓝点已经不晚于同号红点，另外两组必须红先。':'这些选择都能保留。你还可以试试让两组同时。';
+ }else{
+ cycle=[0,1,2].filter(i=>base[i]>0).slice(0,2);
+ let [i,j]=cycle,sg=k=>base[k]==1?' < ':' = ';
+ el('witness').textContent=name(i+3)+sg(i)+name(i)+' < '+name(j+3)+sg(j)+name(j)+' < '+name(i+3);
+ el('reason').textContent='沿高亮的回路走一圈，'+name(i+3)+' 得严格早于自己。这两组选择已经矛盾。';
+ }
+ scene(cycle);
+}
+for(let b of document.querySelectorAll('[data-row]'))b.onclick=()=>{base[+b.dataset.row]=+b.dataset.value;refresh()};
+for(let [id,v] of [['reverse',[1,1,-1]],['one',[1,-1,-1]],['clear',[-1,-1,-1]]])el(id).onclick=()=>{base.splice(0,3,...v);refresh()};
+function explain(){
+ let a=+el('allow').value/100,q=a/12,e=(1-a)/3,p=(1-e)/2,pct=x=>(100*x).toFixed(2)+'%';
+ el('cost').textContent=pct(q);el('bias').textContent=pct(e);el('rev').textContent=pct(p);
+ el('bbar').style.width=pct(e);el('rbar').style.width=pct(p);
+ el('explain').textContent=a==0?'完全遵守因果时，至少有一组的红先与蓝先概率相差 1/3 或更多。':a==1?'三组的前后概率可以各半。这时必须容许每张表平均违反半条因果边。':'可用两种时间表混合取到这个边界。有一条交叉边排错的那一类占 '+pct(6*q)+'。'
+}
+el('allow').oninput=explain;refresh();explain();
+</script></body></html>

@@ -1,0 +1,12 @@
+# Nominal ngspice simulation, never hardware data.
+# ngspice_con -n -b endpoint.cir
+** ngspice-47 : Circuit level simulation program
+charged             =  2.95361e+00
+short_v             =  2.52431e+00
+long_v              =  1.27690e-01
+reset_short         =  4.08982e-09
+reset_long          =  4.87301e-10
+charge_s            =   -3.83572e-06 from=  2.00000e-07 to=  5.03000e-01
+charge_l            =   -3.83572e-06 from=  2.00000e-07 to=  2.40300e+00
+source_s_uj         =  1.15072e+01
+source_l_uj         =  1.15072e+01

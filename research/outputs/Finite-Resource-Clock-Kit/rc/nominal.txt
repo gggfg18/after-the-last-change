@@ -1,0 +1,20 @@
+SIMULATION ONLY, no hardware data
+tau = 0.636704120 s, equilibrium thermal noise (300 K) = 64.35796 nV rms
+wait 0.1 s, complete cycle 0.502 s
+  charged 2.953610930 V, sample 2.524314756 V, guess 0.1 s, after reset 3.79e-09 V
+  source 11.507161488 uJ, stored 4.361908762 uJ, balance -1.7e-21 J
+  losses (uJ) Rc=4.607292557 Rd=3.532669226 meter=0.240221507 leakage=0.000000000 Rr=3.126978197
+  coil estimate 0.056000 J
+  system total unknown without external controller/reader input
+wait 2 s, complete cycle 2.402 s
+  charged 2.953610930 V, sample 0.127690233 V, guess 2 s, after reset 1.92e-10 V
+  source 11.507161488 uJ, stored 4.361908762 uJ, balance -1.84e-26 J
+  losses (uJ) Rc=4.607292557 Rd=6.453059707 meter=0.438808060 leakage=0.000000000 Rr=0.008001164
+  coil estimate 0.056000 J
+  system total unknown without external controller/reader input
+Fixed design envelope (independent of command-line overrides)
+  tau_s  0.530487164 to 0.717546976
+  charged_V  2.654514113 to 3.250223872
+  source_uJ  8.292683716 to 15.795607880
+  short_V  2.017115311 to 3.007323561
+  long_V  -0.041079079 to 0.305835630

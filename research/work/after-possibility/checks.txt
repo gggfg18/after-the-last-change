@@ -1,0 +1,57 @@
+graph_test.py
+Pinned branch: all 32768 configurations, 677 zero-energy prefixes at threshold.
+Slab: 196608 profile/field/flip checks; m*=4; all 1024 exterior assignments pass.
+Finite Gibbs odds: direct enumeration agrees with tree recursion in 18 cases.
+beta= 2: first majority response radius=2, sites=10
+beta= 8: first majority response radius=4, sites=46
+beta=32: first majority response radius=6, sites=190
+beta=64: first majority response radius=7, sites=382
+First-order window: b=2,3,4; rooted animal counts and both strict sides verified.
+Window equality: all 504 finite-star conditional odds and multilevel bounds pass.
+
+quantum_test.py
+Layered trees: 24576 configurations, high-end counts and amplitude bounds.
+Same weights, seven branches: critical trial 1.00781250 vs -0.59285714 at s=1.
+Six sites s=0.055 h=1.00: P(empty)=0.9978923, <K>=0.0024420.
+Six sites s=0.055 h=0.40: P(empty)=0.9986988, <K>=0.0015535.
+Six sites s=0.055 h=2.00: P(empty)=2.246233e-16, <K>=2.0010258.
+Six sites s=0.820 h=1.00: P(empty)=0.5714072, <K>=0.5525614.
+Local patterns, one-bit floors, block norms and bottom projectors verified.
+Disjoint layers: 262144 static blocks at two levels, exact empty-sector minimum checked through c=2; higher-field trial wins at 32 levels.
+
+root_test.py
+Same stationary current, two root laws: minimum end probabilities 1/8 and 0.
+Hall deficit = symmetric-fill LP for 222 finite examples.
+R=0: exact equal rooted windows and pairs; infinite mass from 0 to 9/10.
+R=1: exact equal rooted windows and pairs; infinite mass from 0 to 111/125.
+R=2: exact equal rooted windows and pairs; infinite mass from 0 to 219/250.
+R=5: exact equal rooted windows and pairs; infinite mass from 0 to 21/25.
+R=9: exact equal rooted windows and pairs; infinite mass from 0 to 99/125.
+Marked root: each exact past has mass 1/3; eternal continuation 0 vs 9/10.
+
+jacobi_test.py
+Jacobi shell H=0, incoming flux density 1. T0=3.26026852, K-=6.00779752, K+=3.46860351
+Delay 0.5 recovered on both sides. Relative critical width scales as eta^2.
+Delay 2.0 recovered on both sides. Relative critical width scales as eta^2.
+Delay 7.0 recovered on both sides. Relative critical width scales as eta^2.
+Flux cutoff n=1: mean(T-T0)=-0.1454594, mean |T-T0| <= 1.210027
+Flux cutoff n=2: mean(T-T0)=-0.03023213, mean |T-T0| <= 0.2515458
+Flux cutoff n=4: mean(T-T0)=-0.001306449, mean |T-T0| <= 0.01087028
+Flux cutoff n=8: mean(T-T0)=-2.439718e-06, mean |T-T0| <= 2.029963e-05
+Scaled flux tail d=1: coefficient 3.00935e+06, first three layers agree.
+Scaled flux tail d=2: coefficient 47021, first three layers agree.
+Turn angle 1.2 fixed: terminal on bounded cumulative windows, Jacobi half-length approaches 0.71267399.
+
+extra_test.py
+All 4095 ordered fibre-size lists through 12; max finite TV=1/110, limiting TV=1/100; sharp finite count=1/50.
+31-edge weighted paths: flux through each internal edge balanced by the endpoint term.
+Both placements R=1,2: 23 levels of the reserve bound, including the critical equality.
+
+build.py
+Section heights [849, 678, 697, 666, 772, 773, 716, 742, 812, 757, 781, 794, 855, 691, 776, 751, 688, 698, 678, 772, 711, 724, 757, 761, 654, 681, 699, 691, 724, 775, 684, 712, 698, 868]
+Pages 34
+Verified proof pages, register entries, formula layout, anchors.
+
+guide.py
+Print gaps [153, 135, 120, 174, 194] overflow [0, 0, 0, 0, 0]
+Guide routes, charts, viewport and five print pages verified

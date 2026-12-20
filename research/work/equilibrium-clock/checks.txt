@@ -1,0 +1,79 @@
+grid-past.py
+A1,A4,A5: 12 canonical maps and reverse-pair decoding checks passed.
+A2,A3,A6,A7: 1092 temperature/subset cases; lifted spectra and grid deletion passed.
+A7,A8: 16 Fourier coefficients and 20 complex-moment bounds passed.
+A10: cyclic optimum, 21 inhomogeneous spectral tests and branch overlaps passed.
+
+thermal-branch.py
+B4-B5: 49 exact binary examples and seven concavity grids; rare report OK
+B1, B3-B7: 300 finite ensembles including perturbed means
+B6: 12 Fourier label ensembles OK
+B9-B10: doubled symplectic phases, five cutoffs, dual norm squared 0.99278415
+B12-B14: 32 support-corner tests including nonzero residuals OK
+
+label-speed.py
+C3-C9: 96 matrix and perturbed-state tests; 8 scalar peak checks passed.
+C7: rational separation passed. s=0.3 scalar 2.01104060, two-level kernel 2.01807330.
+C4: four replication scales converge in the selected witness.
+C10: 32 bounded-range maxima and scalar replication checks passed.
+
+start-cost.py
+g=1; V=0.25, conditional cost=0.02481223, a=0.0327424, gap=1.5575228
+g=1; V=0.50, conditional cost=0.10612343, a=0.1211654, gap=1.7455660
+g=1; V=0.90, conditional cost=0.47692115, a=0.3535561, gap=2.4527919
+g=1; V=1.00, conditional cost=0.91995540, a=0.5000000, gap=3.1415927
+D: 220 noncommuting examples; 48 optimal cycles; 15 sampled dual lower envelopes OK.
+
+kept-label.py
+g=0.45; z=2.6508272, leading D/v^2=1.54968740
+g=0.70; z=1.8035426, leading D/v^2=1.04863050
+g=1.00; z=1.3396428, leading D/v^2=0.81107947
+g=2.00; z=0.7367945, leading D/v^2=0.59294909
+g=3.00; z=0.5068700, leading D/v^2=0.54347130
+g=8.00; z=0.1953499, leading D/v^2=0.50637653
+E: 140 instances, 560 log-partition checks and six small-contrast tests OK.
+E9-E10: 24 block-exponential coefficient checks and 8 tilted qubit checks passed.
+
+late-entropy.py
+F: 40 entropy integrals, 10 block lifts, 370 norm bounds, 2000 independent-bit terms OK.
+
+boundary-clock.py
+G6-G8: five Fourier probes for derivative, compressed Hilbert kernel, D and D^2 OK
+G4: 200 dyadic estimates on folded spectra OK
+n=  2  n^2*r_n^2=  0.8100033  n^2*error=  1.8351354  p-q(0.5)= 0.0405699  log ||f'||=  3.784003
+n=  4  n^2*r_n^2=  2.7482596  n^2*error=  6.3931951  p-q(0.5)= 0.1004165  log ||f'||=  6.790433
+n=  8  n^2*r_n^2=  7.3605673  n^2*error= 16.9356064  p-q(0.5)= 0.2353811  log ||f'||= 13.777023
+n= 16  n^2*r_n^2= 14.0418078  n^2*error= 30.6254639  p-q(0.5)= 0.3803693  log ||f'||= 28.747119
+n= 32  n^2*r_n^2= 19.2984748  n^2*error= 40.2650915  p-q(0.5)= 0.4606786  log ||f'||= 59.710169
+n= 64  n^2*r_n^2= 22.0190350  n^2*error= 44.9301447  p-q(0.5)= 0.4890307  log ||f'||=122.671163
+n=128  n^2*r_n^2= 23.2587483  n^2*error= 46.9707626  p-q(0.5)= 0.4971331  log ||f'||=249.631622
+n=224  n^2*r_n^2= 23.7481236  n^2*error= 47.7561659  p-q(0.5)= 0.4990482  log ||f'||=440.792239
+Finite compression n=1.05; maximum deviations from continuum 0.0009928 0.0001255 0.0000170
+Finite compression n=1.40; maximum deviations from continuum 0.0025152 0.0005567 0.0000453
+G2-G10: packet, transform, projection, determinant and spectral tests passed.
+
+fold.py
+H1-H2: 96 folded-gap and independent quadrature tests passed.
+H3: 48 direct quantum energy and nested matrix comparisons passed.
+H4: X=2.8; scaled residual over M=12..52: 2.32673 to 3.42958.
+H4: X=4.2; scaled residual over M=12..52: 1.83062 to 2.08164.
+
+readout-energy.py
+I: 128 Gibbs systems, 512 spectral cutoffs, 384 rotations, 6 lattice sizes OK.
+
+registry.py
+Preserved all previous 1416 records without change.
+References verified: 2440 files: 441
+All categories passed.
+All chapter links passed.
+Rendered chapters 234 math 42881
+1495 entries, search, routes and display checks passed.
+
+build.py
+Print margins [141, 121, 162, 184, 183, 110, 231, 188] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Equilibrium-v23-Proofs 41 pages
+Remembering-Start-v23 8 pages
+Future-Equilibrium-v23 18 pages

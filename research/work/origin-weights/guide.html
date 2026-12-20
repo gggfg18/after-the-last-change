@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宇宙还留着一位过去，算不算彻底静止？ · 第四十六版</title><style>/*STYLE*/</style>
+<body><main>
+<article>
+<header><span>最后一次变化之后　/　第四十六版</span><b>01　把过去也算进去</b></header>
+<div class="tag">时间、变化与概率</div>
+<h1>假如宇宙只记得<br>过去的一件小事</h1>
+<p class="lead">两只盒子，各有一盏灯。单看哪一盏，亮和灭的机会都各占一半。你能断定这个世界什么也没变吗？</p>
+<figure>
+<svg viewBox="0 0 570 225" role="img" aria-label="四种组合中，第一种只有同亮和同灭，第二种只有一亮一灭，两边单看任一盏灯都恰有一半亮">
+<defs><g id="on"><circle r="19" fill="#ffe5bb"/><circle r="11" fill="#c25217"/></g><g id="off"><circle r="18" fill="#d7e6e3"/><circle r="11" fill="#31545c"/></g></defs>
+<g fill="#153e47" font-size="19" text-anchor="middle"><text x="145" y="24">甲　总是相同</text><text x="424" y="24">乙　总是相反</text><text x="91" y="61">旧灯</text><text x="197" y="61">新灯</text><text x="371" y="61">旧灯</text><text x="477" y="61">新灯</text></g>
+<path stroke="#b8ccc7" d="M284 12V213"/><path stroke="#86aaa3" stroke-width="2" d="M91 105H197M91 161H197M371 105H477M371 161H477"/>
+<use href="#on" x="91" y="105"/><use href="#on" x="197" y="105"/><use href="#off" x="91" y="161"/><use href="#off" x="197" y="161"/><use href="#on" x="371" y="105"/><use href="#off" x="477" y="105"/><use href="#off" x="371" y="161"/><use href="#on" x="477" y="161"/>
+<g font-size="17" fill="#155d55" text-anchor="middle"><text x="145" y="213">同时亮的概率　50%</text><text x="424" y="213">同时亮的概率　0%</text></g></svg>
+<figcaption>橙色表示亮，深色表示灭。每列上下两种组合各占一半。图比较两种可能的关系，不假设灯还能继续闪动。</figcaption></figure>
+<h2>区别藏在两盏灯之间</h2>
+<p>把旧灯看作过去留下的一位记录。哪怕两盏灯各自的统计都没动，它们之间仍可能有区别。若要说“一切变化的可能性都消失了”，也得把这种区别算进去。</p>
+<div class="call"><b>本版的新结果</b>　在第 4 页的量子模型里，如果三条分支的概率在所有局部检验中都能相加，过去只需留下一位与当前系统略有关联的记录，就能让至少两条分支显出差别。前提是后面的过程碰不到旧记录。</div>
+<footer><a href="Origin-Weights-v46-Proofs.html#MW57">MW57–62　完整推导</a><span>本地研究稿　·　01 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　换名</span><b>02　谁给了概率</b></header>
+<h2 class="title">只准停下，或往一个方向继续</h2>
+<p>先把过去固定。假设规律允许停下，也允许往几个方向继续。所有方向都能互换。若只给“停”和“继续”两类答案相同的权重，停占一半。若给每个方向和“停”相同的权重，答案却会随方向数改变。</p>
+<figure>
+<label>等价方向数 <input type="range" id="ways" min="2" max="9" value="2"><output id="waysval"></output></label>
+<div class="plot" id="bars"></div>
+<div class="read" aria-live="polite"><span>停下的概率</span><span>按类别　50%</span><span id="rep"></span></div>
+<figcaption>深绿色表示停，橙色表示继续。图中两种算法都允许把各方向互换。两者都还没有给出一次真实抽取。</figcaption></figure>
+<h2>多出一个可以互相比较的关系</h2>
+<p>设想在同一世界内有许多份这样的系统。假如它们共用方向，便能问两份是不是朝着同一个方向。若每一份可以各自随意改名，这个问题就没有了。</p>
+<p>在有限换名群下，若允许任意多份、删去任意份不改变其余预测，并限制个别组合的权重不能相对平均值呈指数增长，便能推出按代表数分配。两方向时停占三分之一。这个推导没有事先假设每份独立。</p>
+<div class="call"><b>只知道方向可以互换时</b>　停止概率可以是零到一之间的任意数。无论多少个等价方向，方向对称都把“停下”留在原地。</div>
+<footer><a href="Origin-Weights-v46-Proofs.html#MW01">MW01–06　假设与反例</a><a href="After-Possibility-v45-Proofs.html#NP63">上版的无权合并</a><span>02 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　同一系统</span><b>03　不借第二个宇宙</b></header>
+<h2 class="title">每次都分两路，却永远不留差别？</h2>
+<p>量子计算里，什么都没做的过程也能拆成两项，各占一半。两项对任意输入都留下相同的状态。这样写一次没有矛盾。若事先定好每一步的分法，能一直写下去吗？</p>
+<p>试着连续分三次，用 0 和 1 表示两路。把 000 分别和图中四条路径合并。若“先合并振幅再读数”和“先各自读数再加起来”处处一致，四个差值就都该是零。</p>
+<figure>
+<label>第四种检验承担的比例 <input type="range" id="mix" min="0" max="100" value="25"><output id="mixval"></output></label>
+<div id="pairs" class="plot"></div>
+<div class="read" aria-live="polite"><span id="worst"></span><span id="total"></span></div>
+<figcaption>图中是一组能取到下界的模型。调节四个内部区块所占的权重，前三项等分剩余部分。数值是归一化的合并差，不能当作出错概率。</figcaption></figure>
+<h2>至少一次算不拢</h2>
+<p>只要每处两项都有正权、都保留同一状态，并满足正文的两条求和规则，四项之和就至少是一，至少有一项达到四分之一。这个界可以恰好达到。</p>
+<div class="call">前两次能通过。若后一步可以根据之前走了哪条路来改选分法，三次也能通过。可这样一来，还得解释世界用什么保留了前一条路的信息。</div>
+<footer><a href="Origin-Weights-v46-Proofs.html#MW09">模型假设</a><a href="Origin-Weights-v46-Proofs.html#MW17">四分之一的证明</a><a href="Origin-Weights-v46-Proofs.html#MW22">反馈反例</a><span>03 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　旧记录</span><b>04　两边一起看</b></header>
+<h2 class="title">旧记录只剩一点点用，还有影响吗？</h2>
+<p>回到两盏灯。这次用两个二能级量子系统建模。旧的一位 R 保持不动，只有 S 参与后来的分解。各自单看都完全随机。允许检验两者的联合关系。</p>
+<p>在 S 上选三条正权分支，每条都保持 S 的状态，每种合并也通过 S 上的所有末端检验。图中把原有相关强度从完全无关到完全同向记为 0 到 1。</p>
+<figure>
+<label>过去留下的相关强度 <input type="range" id="corr" min="0" max="100" value="60"><output id="corrval"></output></label>
+<div id="trace" class="plot"></div>
+<div class="read" aria-live="polite"><span>只看 S　0</span><span id="bound"></span></div>
+<figcaption>纵轴是三对结果中最大迹距离的最低可能值。它等于相关强度乘 √(2/3)。迹距离 0 表示没有任何一次是非检验能分辨，1 表示能无错分辨。</figcaption></figure>
+<h2 id="effect"></h2>
+<p id="readout"></p>
+<div class="call"><b>如果允许同时改写 R 和 S</b>　在相关强度介于零和一之间时，能构造四个联合状态也完全一样的分支。保留过去这条假设确实影响结论。</div>
+<footer><a href="Origin-Weights-v46-Proofs.html#MW58">MW58　固定旧记录</a><a href="Origin-Weights-v46-Proofs.html#MW61">MW61　精确下界</a><span>04 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　结论</span><b>05　回到时间</b></header>
+<h2 class="title">那时间到底还有没有意义？</h2>
+<p class="lead">“宇宙一动不动”和“宇宙连两个时刻的区别都不再允许”差得很远。</p>
+<dl>
+<dt>保留时空的形状</dt><dd>第 24 版构造过一个模型，物质和几何进入静态以后，沿自由落体路径仍可延伸到任意大的固有时。那里的“多久”有几何意义。没有证明静止的世界里还住着一位可以读表的人。</dd>
+<dt>只保留过去的一点痕迹</dt><dd>这点痕迹能限制怎样解释后来可能的变化。它自己不会报时。若它永远碰不到其他东西，理论中存在的关系和内部能不能读取，还要分开。</dd>
+<dt>连先后、距离、关联都拿掉</dt><dd>如果你接受“两个物理时刻要有某种物理关系才能分开”，那就没有可以再指认的第二个时刻。这里用到了关于什么算同一个物理事实的原则。</dd>
+<dt>把流逝本身看作变化</dt><dd>如果这种流逝会影响某一项关系，原先的“所有可能性都消失”就还没成立。如果它对任何关系都不产生影响，上述检验无法决定它存在与否。</dd>
+</dl>
+<div class="call"><b>目前可以排除的一步</b>　仅仅给一段无变化的过程写出几个概率，不能说明后来真的又有一件事发生。下一步要查，封闭的物理规律能不能自己保护旧记录。</div>
+<p class="small">本地条件研究。未证明现实宇宙会完全停止，也未证明绝对零度等于时间暂停。未作学术首创声明。</p>
+<footer><a href="Origin-Weights-v46-Proofs.html#MW55">全部推导</a><a href="Proof-Register-v46.html#LC12">静态时空</a><a href="Proof-Register-v46.html#MW01">研究清单</a><a href="After-Possibility-v45.html">上版</a><span>05 / 05</span></footer>
+</article></main>
+<script>/*SCRIPT*/</script></body></html>

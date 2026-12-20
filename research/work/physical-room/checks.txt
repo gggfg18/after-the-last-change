@@ -1,0 +1,89 @@
+energy-code.py
+q, coherent, invariant 0.5 0.11427453681078294 0.18668230885083706
+q, coherent, invariant 0.75 0.21887037122945247 0.38240356960242317
+q, coherent, invariant 0.9 0.3192827461804492 0.587539613272786
+q, coherent, invariant 0.99 0.44232280331897167 0.8619528223632595
+A1-A9 OK. 448 finite examples. Three-level separation uses rational signs.
+
+thermal-horizon.py
+B2-B3: U, E, a, partition upper at a, simple upper
+0.35     0            1     0.757225     0.803513
+0.35    10     0.526309      21.9928       22.046
+0.35 10000    0.0935925      3920.33      3920.39
+   1     0            1      9.35731      9.41178
+   1    10     0.973668      40.7303      40.7849
+   1 10000     0.173145      7252.63      7252.69
+   3     0            1      4374.15      4374.21
+   3    10            1      4405.57      4405.63
+   3 10000     0.803929      33674.8      33674.9
+   5     0            1  1.76899e+06  1.76899e+06
+   5    10            1  1.76902e+06  1.76902e+06
+   5 10000            1   1.8004e+06   1.8004e+06
+B5: k, max band loss, thermal distance^2 (quadrature), ideal miss bound, logM/(beta W),
+    weak pulse E=1: auxiliary graph bound, leading 2 eps^2 logM / beta
+64 0.04157834 2.650679 0.120983 0.5580601 0.8991586 0.4272647
+256 2.347294e-05 0.01757226 0.0625 0.7025033 0.9443843 0.6174345
+1024 1.252181e-08 0.003726656 0.03091414 0.7964144 0.9705842 0.7474162
+2048 2.340217e-11 0.00185703 0.02201559 0.8321902 0.9788371 0.7958186
+B7: mu, horizon radius ratio, area / weak-gravity expression
+   1e-05 0.999995000 1.000005000
+    0.01 0.994961992 1.005063518
+     0.1 0.945649274 1.057474507
+     0.3 0.786482541 1.271484041
+  0.3848 0.584938835 1.709580454
+OK
+
+local-codes.py
+C4 exact certificate   exp(L) < 11/10, M < 55/32 < 2
+  outward upper bound on exp(L), rounded for display 1.042290209
+C3 angle and convexity   2000 heterogeneous ensembles passed
+C2 compact example   M=10000, sum=9.7876060, success=0.0009787606
+C7 periodic spectrum   32 labels, discrete Gram error=4.8e-16
+C4 floating scan   2RE/(hbar c)=0.001, p=0.9, y=0.024343434, m=1
+  upper bound on ln M, rounded for display 0.396825905
+
+cavity.py
+R, modes/R^3, primitive/R^3, radicals/R^2 20 1.04 0.470375 0.5
+R, modes/R^3, primitive/R^3, radicals/R^2 50 1.046008 0.449864 0.506
+R, modes/R^3, primitive/R^3, radicals/R^2 100 1.046814 0.442654 0.5066
+density limits 1.0471975511965976 0.4355856816944562 0.5066059182116889
+log constants and ratio 2.8336960364161636 2.27569736728307 2.0182564608942766 0.8030845009619286
+E, D(E), L(E) 1 1 1
+E, D(E), L(E) 2 6 3
+E, D(E), L(E) 3 33 7
+E, D(E), L(E) 4 122 16
+E, D(E), L(E) 6 1626 69
+E, D(E), L(E) 8 16748 255
+E, D(E), L(E) 10 166009 887
+E, D(E), L(E) 12 1496466 2864
+E, D(E), L(E) 14 12409661 8712
+8 dates, exact gap certificate, upper bound rounded 0.0049286024493720776
+pack size, N, best tested worst success 672 14 0.9995491268714614
+moment test N, step, gap, sufficient-gap threshold, Gram error 8 122.44094488188976 0.004928602449489006 0.00625 4.855242786854203e-16
+two-mode-axis scale test, baseline and final mesh 54574868.53347002 1.5287740824073574e-23
+p, x_p, N_cut/(ET), N_av/(ET) 0.5 0.11427453681078291 0.3183098861837907 1.392741966265205
+p, x_p, N_cut/(ET), N_av/(ET) 0.75 0.21887037122945247 0.2122065907891938 0.7271653179819642
+p, x_p, N_cut/(ET), N_av/(ET) 0.9 0.31928274618044916 0.17683882565766149 0.49847649143541783
+p, x_p, N_cut/(ET), N_av/(ET) 0.99 0.4423228033189739 0.16076256877969225 0.35981627421800216
+p, x_p, N_cut/(ET), N_av/(ET) 1.0 0.5 0.15915494309189535 0.3183098861837907
+D1-D8 numerical checks OK
+
+energy-history.py
+strict 15-check gap 1.1881239525591705e-05
+steps, initial, after lower, construction 1 0.5 0.0 0.5
+steps, initial, after lower, construction 2 1.0 0.75 2.5
+steps, initial, after lower, construction 10 5.0 18.75 54.5
+steps, initial, after lower, construction 100 50.0 1691.25 5049.5
+steps, initial, after lower, construction 1000 500.0 166916.25 500499.5
+E OK. All nonconsecutive schedules through 10 for flag and through 8 for date.
+E13-17 OK. 12 independent renewal checks, 350 perturbed schedules, 20 atomic benchmarks.
+
+registry.py
+Preserved all previous 1070 records without change.
+References verified: 2031 files: 403
+1119 entries, search, routes and display checks passed.
+
+build.py
+Print margins [75, 38, 17, 128, 102, 69, 36, 72] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 5 expected 5
+A4 proof, PDF links and web interaction checks passed.

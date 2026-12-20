@@ -1,0 +1,8 @@
+triangular support: n=1,4,9,25,100,512. Log-diagonal evaluated without exponentiation.
+m,xi 1 0 relative error 0.0
+m,xi 2 3 relative error 6.035e-67
+m,xi 4 -7 relative error 2.8981e-66
+m,xi 9 17 relative error 1.593e-66
+m,xi 25 42 relative error 3.7563e-66
+143 simulated expectations: maximum error 4.109876586323014e-15
+PASS | 143 correlated-input checks and invariant environment marginal

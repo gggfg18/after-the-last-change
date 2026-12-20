@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>读数不再变，后来还会发生什么 · 最后一次变化之后</title><style>@@CSS@@</style></head><body>
+<nav><a href="#p1">后来</a><a href="#p2">结论</a><a href="#p3">范围</a><a href="#p4">写入</a><a href="#p5">资源</a><a href="#p6">接收</a><a href="#p7">过去</a><a href="#p8">时间</a><a href="Proof-Register-v36.html">研究索引 ↗</a></nav>
+<section class="sheet" id="p1">
+<h1>读数不再变，后来还会发生什么？</h1>
+<p class="lead">假如盯着一根指针看了一百年，读数都没变。把一百年换成一亿年，还是看不出变化。这样够不够判定它以后永远静止？</p>
+<p>我算了一个反例。指针越转越慢，却总会再转过半圈。到那时，指向右边的指针已经指向左边。</p>
+<div class="viz"><p class="cap">01　两个物质场组成的指针，横向投影给出读数</p><svg role="img" aria-label="两个物质场组成的指针，横向投影给出读数" id="spin" viewBox="0 0 570 171"></svg><label>转动相位<input type="range" id="phase" min="0" max="200" value="83" step="1"><output id="phaseout"></output></label><p class="note" aria-live="polite" id="spininfo"></p></div>
+<h3>等得太短，和以后再也不会变</h3>
+<p>指针由两个场的数值组成，转动来自它们自己遵守的方程。横向读数会反复从大于 1 变到小于 −1。任意固定的观察时长，只要开始得足够晚，读数在这段时间内的变化就能小过任何事先规定的正误差。</p>
+<blockquote>“每次只看这么久，都看不出变化”和“从此以后，无论等多久都看不出变化”，物理后果不同。</blockquote>
+<p>这次还把接收读数的另一种物质接上了。它能跟着更新，却会把上次的状态盖掉。回到原位时，靠当前读数已经分不清转了几圈。</p>
+<p class="cite">第 36 版　FE42、FE51、FE52、FE72、FE73。图按相位绘制晚期主项，等长横格代表等角度，格子实际耗时越来越长。研究稿未经独立同行评审。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>什么条件才能排除下一次大变化？</h2>
+<p class="lead">这里讨论的是一类会一直膨胀的封闭宇宙。每一种物质对引力的影响都要计算在内。</p>
+<table><tr><th>增加的条件</th><th>还能反复出现固定幅度的变化吗</th></tr>
+<tr><td>初始物质总能量有限</td><td><strong>还能。</strong> 反例从有限的初始状态出发，后来也没有人在外面上弦。</td></tr>
+<tr><td>只限制回信区</td><td><strong>还能。</strong> 甚至把这个区域每时每刻含有的物质能量对时间积分，结果也可以有限。</td></tr>
+<tr><td>全空间总量始终有上限</td><td><em>不能。</em> 对这里有标准动能的场，能证明从今天起还能走的总路程有限。</td></tr>
+<tr><td>场值有界，势函数在极限附近实解析</td><td><em>不能。</em> 足够接近极限时，函数能由收敛的幂级数表示。反例恰好没有这种性质。</td></tr>
+</table>
+<h3>同一份过去，允许两个答案吗？</h3>
+<p>固定完整物质规律和完整初值，本文的正规方程只给出一个未来。若只知道所有已经发生过的事，两套在过去表现完全相同的规律，却可以对以后的大变化给出相反答案。</p>
+<h3>这离最初的问题还有多远？</h3>
+<p>即使能证明今后只剩细微变化，也仍可能有一条无限长的未来路径。</p>
+<blockquote>如果连两个事件和它们的关系都没有留下，首先缺的是计算间隔的对象。此时直接写“经过了零秒”，反而多假设了两个端点。</blockquote>
+<p class="cite">FE41、FE44、FE54、FE55、FE56、FE65、FE67。全文中的物质能量按共动空间切片计算，不含宇宙学常数。反例用了特别设计的势，能否在自然界实现仍未知。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>站在一个地方，能看见的范围有多大？</h2>
+<p class="lead">上一版的宇宙有九个可写下的数。一个标出日期，四个描述位置，另四个给出位置标记的变化率。精确知道它们，就能认出对应的事件。</p>
+<div class="viz"><p class="cap">02　同一位置发出消息，哪些点还能回信</p><svg role="img" aria-label="同一位置发出消息，哪些点还能回信" id="cone" viewBox="0 0 570 171"></svg><label>剩余光程<input type="range" id="angle" min="0" max="100" value="50" step="1"><output id="angleout"></output></label><p class="note" aria-live="polite" id="coneinfo"></p></div>
+<h3>位置有别，局部看起来仍可以一样</h3>
+<p>空间膨胀时，能往返的共动范围越缩越小。远处可能还留着颜色鲜明的图样，附近能传回来的那一小片却越来越均匀。这里缩小的是球面上的角度，实际物理半径仍可趋向一个正数。</p>
+<div class="boxrow"><div><h3>图样留下</h3><p>空间半径翻倍，晚期往返区域能见的最大空间差约减半。同一地点未来还有的读数差约降至四分之一。</p></div><div><h3>图样退尽</h3><p>相同的翻倍下，往返途中同一高度的最大空间差约降至十六分之一。同一地点的日期差约降至八分之一。</p></div></div>
+<p>两种历史都满足同一组物质方程。还可证明四个标记总会至少一次同时归零。那一刻，单靠值分不出位置，得看变化率。</p>
+<p class="cite">EV85、FE13、FE18、FE26、FE27、FE29、FE31。图用共形光程，最上端表示无限远极限，橙线的返回边界取上确界。可达范围只给出几何上限。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>谁来把两次读数放在一起？</h2>
+<p class="lead">往宇宙里加入一个记录场。触发场经过第一个范围时，把数值往负方向写入。经过第二个范围时，反向写入。触发场本身也受写入过程影响。</p>
+<div class="viz"><p class="cap">03　两次作用后的记录，图中数值放大一万倍</p><svg role="img" aria-label="两次作用后的记录，图中数值放大一万倍" id="memory" viewBox="0 0 570 171"></svg><label>初始偏置<input type="range" id="bias" min="0" max="2" value="2" step="1"><output id="biasout"></output></label><p class="note" aria-live="polite" id="memoryinfo"></p></div>
+<h3>为什么同一个偏差很少影响结果</h3>
+<p>两次写入的权重按参考宇宙中各自会保留下来的比例校准。若信号两次都多出同一个数，前后就大致抵消。精确方程仍留下一点偏差，图中的中点也会轻微移动。</p>
+<p>橙线是分类界限，圆点是方程算出的最终记录。只对明显上升、明显下降和接近不变这三组输入作保证，中间留出过渡区。写入后无须等到永远才可读取。</p>
+<blockquote>记录能留在物质里。造出它的代价包括初始动能、可触发的内部变化，以及两次相互作用的校准。</blockquote>
+<p class="cite">FE34、FE36、FE37、FE39。滑条切换 21 组数值样本中的初始偏置。图中横轴是初始斜率，纵轴为记录场极限乘一万。对整个输入范围的证明限于充分小的耦合。</p>
+</section>
+<section class="sheet" id="p5">
+<h2>把每一刻的能量加起来，够不够？</h2>
+<p class="lead">只看晚期，选定一个地点，把还能给它回信的区域里每一刻的物质能量按时长相加。这样连一直留在原地的能量都会反复计入。反例连这笔账都可以是有限的。</p>
+<div class="viz"><p class="cap">04　给越晚的物质能量加多少权重</p><svg role="img" aria-label="给越晚的物质能量加多少权重" id="budget" viewBox="0 0 570 171"></svg><label>权重指数<input type="range" id="power" min="0" max="8" value="4" step="1"><output id="powerout"></output></label><p class="note" aria-live="polite" id="budgetinfo"></p></div>
+<h3>一条可以从正反两面验证的界线</h3>
+<p>给越晚的能量越大的权重 W。只看加权积分有限的历史，什么情况下能保证所有这类物质最终收敛？在证明规定的范围内，恰好取决于下式是否有限。</p>
+<div class="eq">∫<sub>S</sub><sup>∞</sup> ds / [ s · W(s) ]</div>
+<p>例如把时间换成固定单位的数值，取 W(s) = (ln s)<sup>α</sup>。指数大于 1 就足够。恰好等于 1，仍可造出无限转动的反例。这里换的是衡量历史的标准，滑动不会改变同一宇宙的命运。</p>
+<p>加权后的能量积分有能量乘时间的量纲，不能当作电池用掉的电量。反例中整个空间的物质总能量没有统一上限。</p>
+<p class="cite">FE54、FE56、FE57、FE58、FE59、FE60。能量账可对照 <a href="https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html">Tong 讲义第 1 章</a>。上图画 ∫₁ˣ u⁻ᵅ du，取 u = ln s。无穷远的判定来自积分公式，有限图窗只作示意。</p>
+</section>
+<section class="sheet" id="p6">
+<h2>连上接收器，会不会把它拖停？</h2>
+<p class="lead">在转动的两个场旁边，再加两个场。它们原本可以静止，只要和信号的值有差，双方就会受到相反的力。两边的动能、相互作用和引力全部保留。</p>
+<div class="viz"><p class="cap">05　信号与接收物质，共同经历一圈</p><svg role="img" aria-label="信号与接收物质，共同经历一圈" id="trace" viewBox="0 0 570 171"></svg><label>相位进度<input type="range" id="step" min="0" max="120" value="49" step="1"><output id="stepout"></output></label><p class="note" aria-live="polite" id="traceinfo"></p></div>
+<h3>接收器能保持符号，却没记住圈数</h3>
+<p>在一整片允许的初始状态里，接收器可以从零速度开始。后来它在越来越长的时间里显示正值，又在越来越长的时间里显示负值。哪怕读取有固定的小误差，仍能区分这两种状态。</p>
+<p>等指针又绕回原位，两套场的数值和速度都越来越接近上一圈的同一位置。只拿眼前这些数，读数的误差范围就会重叠。</p>
+<blockquote>一块反复改写的显示屏，能告诉你现在是什么状态。它没有因此保存此前的每一次更新。</blockquote>
+<p class="cite">FE68、FE69、FE71、FE72、FE73。图中两条曲线表示两组物质场的共同晚期相位与保守的读数区间。两者只在极限中重合。没有假定免费存储器或外来观察者。</p>
+</section>
+<section class="sheet" id="p7">
+<h2>如果知道过去发生过的每一件事呢？</h2>
+<p class="lead">反例的相互作用在越来越小的范围内有越来越细的结构。现在只把还没走到的地方磨平，看看过去和未来分别会受什么影响。</p>
+<div class="viz"><p class="cap">06　未来能否不同，取决于哪些条件保持相同</p><svg role="img" aria-label="未来能否不同，取决于哪些条件保持相同" id="pasts" viewBox="0 0 570 171"></svg><label>比较方式<input type="range" id="caseId" min="0" max="2" value="2" step="1"><output id="caseIdout"></output></label><p class="note" aria-live="polite" id="pastsinfo"></p></div>
+<h3>两条历史可以从哪里开始不同</h3>
+<p>先指定任意有限日期。在这以前，第二套规律与第一套在实际走过的所有状态上完全一致。以后，当系统进入一个此前从未进入的范围，第二套规律不再推动它沿角度转动。它最终收敛。</p>
+<p>修改可以小到使任意预先指定的有限阶导数都只相差一点。即使如此，能否无限转下去的答案仍然改变。</p>
+<blockquote>所有已发生的事实都一样，并不保证两套规律在还没遇到的条件下也一样。</blockquote>
+<p class="cite">FE61、FE62、FE63、FE64、FE65。图示意逻辑关系，分开的两线代表不同的晚期结果。固定完整规律和初值时没有分叉。</p>
+</section>
+<section class="sheet" id="p8">
+<h2>如果一切变化的可能性真都消失了</h2>
+<p class="lead">这次的反例始终有东西在动。把它拿来回答一个彻底没有任何变化可能的世界，会漏掉最重要的一步。得先说清那个世界还保留了什么。</p>
+<div class="viz"><p class="cap">07　题设中还剩下哪些物理关系</p><svg role="img" aria-label="题设中还剩下哪些物理关系" id="meaning" viewBox="0 0 570 171"></svg><label>保留条件<input type="range" id="keep" min="0" max="3" value="2" step="1"><output id="keepout"></output></label><p class="note" aria-live="polite" id="meaninginfo"></p></div>
+<h3>一个小心的回答</h3>
+<p>只要还规定了度规和一段类时路径，物理理论仍能给这条路径算出固有时。若只留下先后次序，就不知道相邻两次之间相隔几秒。若连两端都不再有，计算间隔的对象也一起消失。</p>
+<p>要把一切无法区分的标签合成一个事件，还需接受一种关于事件身份的原则。若说时间仍在客观流逝，也需要说清这种流逝额外增加了哪个事实。</p>
+<blockquote>现在能排除的是从“现有的读数都不动了”直接跳到“宇宙已经没有后来”。</blockquote>
+<p>还没有解决的是，在同一套物质规律里，能否一边更新当前值，一边保留独立的旧样本供下一轮比较，并把每一次更新和复位都算进去。</p>
+<p class="cite">LC11、AC91、AP85、FE66、FE67、FE73。<a href="Finite-Events-v36-Proofs.pdf">十章完整推导</a>　<a href="Proof-Register-v36.html">历版研究记录</a>　<a href="One-Event-v35.html">上一版</a></p>
+</section>

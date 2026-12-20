@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一秒钟会消失吗？ · 最后一次变化之后 42</title><style>/*STYLE*/</style></head>
+<body><main>
+<article>
+<header><strong>最后一次变化之后　/　42</strong><b>01　从一个问题开始</b></header>
+<div class="tag">时间、变化与可观测性</div>
+<h1>一秒钟会消失吗？</h1>
+<p class="lead">假设有一天，你拿到一小片宇宙的全部物理信息。有人告诉你，它来自第 100 万秒，或者第 100 万零 1 秒。你能看出是哪一次吗？</p>
+<p>你知道它从什么状态出发，也知道演化规律。你能选用这块区域里理论允许的任意读法，但只有一份样本，手里没有从第一秒记到现在的日记。</p>
+<p>我们找到一个模型。即使把读法选到最好，越往后，答对这道题的概率也越接近抛硬币。现在只换第二个候选，再看一次。</p>
+<table><thead><tr><th>第一份候选</th><th>第二份候选</th><th>越往后会怎样</th></tr></thead><tbody>
+<tr><td>第 t 秒</td><td>第 (t + 1) 秒</td><td>优势趋向零</td></tr>
+<tr><td>第 t 秒</td><td>第 2t 秒</td><td>优势有正下限</td></tr>
+</tbody></table>
+<h2>为什么这两个答案可以同时成立？</h2>
+<p>想象一团粒子，各自以略有不同的速度向前飞。越往后，整团散得越宽。再飞一秒，它移动的距离淹没在宽度里。再飞和之前一样久，整团的位置就会明显不同。</p>
+<p>真正计算用的是量子场。难点在于排除一种可能，要是改看别的量，能不能偷偷把那一秒找回来？第 I 章对整块区域内所有理想读法给出了同一个上限。</p>
+<div class="call"><b>这件事推翻了一个推论。</b> 越晚越认不出相差一秒的日期，仍然可以有无限的未来。模型中的 t 从选定的初始状态算起，和宇宙大爆炸的日期无关。</div>
+<footer><span>本地研究稿　·　尚未经同行评审</span><a href="Proof-Register-v42.html#FM49">看推导 I　↗</a></footer>
+</article>
+<article>
+<header><strong>最后一次变化之后　/　42</strong><b>02　改变观测范围</b></header>
+<h2 class="title">差多少，才容易认出来？</h2>
+<p>这里的空间是半径固定的三维球面。实验室越大、观测越久，就能利用越大范围的场。用 s 表示有效角半径，最远到对跖点 π。日期和窗口宽度都换成以球半径除以光速为单位的数值。</p>
+<figure>
+<label>日期 t<input id="age" type="range" min="0" max="6" step=".01" value="3"><output id="elapsed" for="age"></output></label>
+<label>半径 s / π<input id="size" type="range" min=".001" max="1" step=".001" value=".5"><output id="frac" for="size"></output></label>
+<div id="closer"><button id="half">半径一半</button> <button id="near">缺口 1/t</button> <button id="full">覆盖全局</button></div>
+<div class="legend"><span>固定间隔 h = 1</span><span class="rust">日期翻倍 h = t</span></div>
+<div class="plot" id="agechart"></div>
+<div class="read" aria-live="polite"><span id="fixed"></span><span id="twice" class="rust"></span></div>
+<figcaption>横、纵轴都按倍数变化。曲线给出区分优势的量级，省略了依赖初态的常数。读数 1 也不代表能百分之百答对。<span id="rule">半径在整条曲线上固定。</span></figcaption>
+</figure>
+<div class="eq">D = 1/s + t (π − s)　·　min(1, h/D)</div>
+<p class="demo">实际优势等于最优答对率的两倍减一。它介于右侧表达式的两个固定正倍数之间。s 取实验室角半径加上观测时宽的一半，上限为 π。</p>
+<div class="call"><b>固定间隔要一直分得清，</b>充要条件是缺口 π − s 最终不超过常数除以 t。这个结论允许随候选日期换读法。恰好覆盖全局时用到无限逼近的理想极限。</div>
+<footer><span>两个候选等概率，只交付其中一份</span><a href="Proof-Register-v42.html#FM61">看统一界 K　↗</a></footer>
+</article>
+<article>
+<header><strong>最后一次变化之后　/　42</strong><b>03　另一个实验</b></header>
+<h2 class="title">认不准日期，还能记得一件事吗？</h2>
+<p>换一份初态。给某地的场一个正或负的脉冲，远处起初完全看不见。脉冲先写在场 X 里，X 带动 Y，Y 再带动 Z。没有人赶到远处按下录制键。</p>
+<figure>
+<div class="legend"><span>场 Y 的平均响应</span><span class="rust">场 Z 的平均响应 × 10</span></div>
+<div class="plot" id="signal"></div>
+<label>查看日期<input id="when" type="range" min="0" max="200" step="1" value="160"><output id="day" for="when"></output></label>
+<div class="read" aria-live="polite"><span id="y"></span><span class="rust" id="z"></span></div>
+<figcaption>单位正脉冲。两球中心相距 0.4，半径各 0.1。最早可能抵达的时间为 0.2。纵轴为归一化均值，Z 的曲线放大十倍，数字显示原值。图中只画出最初一段。</figcaption>
+</figure>
+<h2>再过很久，远处留下的是什么？</h2>
+<p>两组场之间有一个相对的、均匀的分量。它的动量守恒，位置会一直漂移。若允许比较两组场的相对数值，只看远处一次，就能越来越可靠地认出脉冲的正负。它并没有因此变成一张精确的日期表。</p>
+<p>这个记录依赖特定物质。如果给自由漂移的分量加上再小的正质量，同样的永久保证就可能消失。若规定两组场的零点可独立任意移动，相对数值也就失去了原有的含义。</p>
+<div class="call"><b>两次实验用了不同的初态。</b> 前页比较同一条历史的两个日期。本页比较两条历史留下的消息。不能把两项结论拼成对同一份样本的断言。</div>
+<footer><span>波前由空间积分和球谐展开交叉核对</span><a href="Proof-Register-v42.html#FM13">看传播证明 C　↗</a></footer>
+</article>
+<article>
+<header><strong>最后一次变化之后　/　42</strong><b>04　回到最初的问题</b></header>
+<h2 class="title">如果连变化的可能都消失了呢？</h2>
+<p class="lead">先问一句，我们还给这个宇宙留下了什么？</p>
+<dl>
+<dt>还留下两次作用和传播规律</dt>
+<dd>即使看不出今天是哪一天，两次作用间的响应仍可能随等待长短而改变。只要有这种区别，最强的“什么都不可能再有差别”就还没有成立。<a href="Proof-Register-v42.html#LR04">LR04</a></dd>
+<dt>还留下时空几何和一条路径的两个端点</dt>
+<dd>方程仍能规定这条路径有多长。没人读得出，几何给出的固有时依旧可以为正。把时空在某处切断，还须证明它确实不能继续延拓。<a href="Proof-Register-v42.html#LC11">LC11</a></dd>
+<dt>只留下先后顺序</dt>
+<dd>“更早、更晚”本身就是一种区别。若只有顺序和常值数据，且一切保序重排都保留物理事实，无法从中唯一给出正的、有限的可加时长。<a href="Proof-Register-v42.html#AC91">AC91</a></dd>
+<dt>连“发生了两次”都没有依据</dt>
+<dd>如果一切允许的关系都可完全替代，再采用“可完全替代就算同一个事件”的原则，只剩一个等价类。后面这条原则需要单独接受。它无法单凭观测失败得到证明。<a href="Proof-Register-v42.html#LR51">LR51</a></dd>
+</dl>
+<div class="call"><b>还差一步。</b> 场里有可读的记录，谁能把它抄出来？研究中的固定线性探头如果响应那项漂移，输出能量至少按日期平方增长。能否用有限能量、由宇宙自身供给的非线性装置完成，仍待检验。</div>
+<p>如果没有哪一条物理事实能因多过一秒而改变，就没有从这些事实中算出那一秒的办法。若另给度规或独立的时间实体，问题的前提已经变了。</p>
+<p>这里没有证明热寂会消灭所有关系，也没有从“绝对零度”推出时间暂停。独立于任何关系的客观流逝，仍需额外的哲学或物理假设。</p>
+<footer><a href="Field-Memory-v42-Proofs.pdf">12 章完整推导 PDF　↗</a><a href="Proof-Register-v42.html#FM67">合并清单和反例　↗</a></footer>
+</article></main><script>/*SCRIPT*/</script></body></html>

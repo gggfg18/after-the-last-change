@@ -1,0 +1,83 @@
+arrow.py
+A4-A8: 9 resolvent identities and 6 interval stages up to rank 64 passed
+A9-A10: B*tau = 0.5000, optimal concentration = 0.15805673
+A9-A10: B*tau = 1.7000, optimal concentration = 0.50072113
+A9-A10: B*tau = 3.2627, optimal concentration = 0.80000279
+A9-A10: B*tau = 6.2209, optimal concentration = 0.97999960
+A9-A10: B*tau = 8.7871, optimal concentration = 0.99800003
+A11: n =   1, sampled max = 0.01730819, bound = 0.02581377
+A11: n =   3, sampled max = 0.00738306, bound = 0.00860459
+A11: n =  10, sampled max = 0.00245874, bound = 0.00258138
+A11: n = 100, sampled max = 0.00025685, bound = 0.00025814
+A12: 64 projection pairs, reciprocal gains and split-band checks passed
+
+history.py
+B1-B4: fixed-energy phase gates, four-site ring and open chains passed.
+B5-B7: 8 simultaneous score profiles and 16 boundary spectra passed.
+B8-B10: classical and quantum screening at the threshold passed.
+B13: n*d = 1 n^2 S = 0.949946 0.983832 0.994852 limit 1.000000
+B13: n*d = 2 n^2 S = 1.929103 1.977119 1.992718 limit 2.000000
+B13: n*d = 3 n^2 S = 2.970820 2.993226 2.998497 limit 3.000000
+B13: n*d = 4 n^2 S = 4.386122 4.384156 4.383967 limit 4.383946
+B13: n*d = 6 n^2 S = 9.120801 9.098337 9.096101 limit 9.095852
+B13: n*d = 10 n^2 S = 25.130097 25.017040 25.005805 limit 25.004557
+B11-B13: finite resolvents and three scaling regimes passed.
+
+local.py
+C1-C3/C6: 4 moment orders, 4 Jacobi blocks and semicircle control OK
+C4: 3 hidden jitter pairs, 36 distinct gate delays OK
+C5/C10: 8 logical inputs, 16 unwritten probabilities, conserved effects OK
+C7/C8: m = 20 sampled unfinished probabilities [1.       0.161621 0.034768 0.017446 0.009246]
+C7/C8: m = 80 sampled unfinished probabilities [1.       0.199733 0.042699 0.024409 0.012982]
+C7/C8: m = 240 sampled unfinished probabilities [1.       0.186839 0.04415  0.026769 0.016088]
+C9: 35 low-degree convolution inequalities OK
+C11: finite-band phase moments and 9 invariant Helstrom tests OK
+
+events.py
+D1-D3: embedded jump channel and termination normalization OK
+D4-D5: first conflicts at depths 1-8 and unambiguous chains OK
+D6-D7: 510 encoded words and orthogonality witnesses OK
+D8: exact classical maximum for b=1..9 [1, 2, 3, 4, 6, 9, 12, 18, 27]
+D9-D10: rational certificate, reset and strict/weak cutpoint checks OK
+D11-D12: finite nearest-layer evolution, Bessel amplitudes and short-level decay OK
+D13-D15: Cantor |phi(2pi)| = 0.3714373567, bound at p=1-c^2 = 0.1028237232
+D16-D17: common blank subspace, orthogonal joint readout, four binary spectra OK
+
+cost.py
+E4: Airy S0=1.3760835433 R0=1.3013391388
+s=    0.00  R=1.30133914  S=1.37608354
+s=    0.01  R=1.30076061  S=1.37608518
+s=    0.05  R=1.29845174  S=1.37612464
+s=    0.20  R=1.28987735  S=1.37674564
+s=    0.50  R=1.27322395  S=1.38024745
+s=    1.00  R=1.24736471  S=1.39257430
+s=    3.00  R=1.17166781  S=1.49780042
+s=   10.00  R=1.08245566  S=1.92838251
+s=   30.00  R=1.03782554  S=2.69456461
+s=  100.00  R=1.01562140  S=4.07912494
+s=  300.00  R=1.00690003  S=6.07135527
+s= 1000.00  R=1.00280576  S=9.47254817
+E2: half-line L = 0.174849575, pi*2*L = 1.098612280
+E5: r=1.01000 S in [5.000000, 5.075441]
+E5: r=1.00010 S in [50.000000, 50.007500]
+
+reread.py
+F1-F2: 512 adaptive leaves, conditional path checks passed
+F3: signed digits, 4 delayed starts, 96 monitored amplitudes OK
+F4: 27 local spacing estimates OK
+F5-F6: 51 packet, projection and boundary commutator tests OK
+
+monitor.py
+G1-G3: 48 contractions, 2112 noncommuting projection prefixes.
+G3-G4: 12 nonperiodic separated schedules, exact characteristic functions.
+G5-G9: 36 normalized quantum codes, polar recovery and 17 shifted bands.
+
+registry.py
+Preserved all previous 949 records without change.
+References verified: 1906 files: 385
+1022 entries, search, routes and display checks passed.
+
+build.py
+Print margins [11, 30, 47, 100, 56, 47, 56, 47] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 7 expected 7
+A4 proof, PDF links and web interaction checks passed.

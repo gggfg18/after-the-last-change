@@ -1,0 +1,58 @@
+symmetry_test.py
+Stop probability: shared frame 1/3, independent frames 1/2.
+Tested biased products, prefix-only laws and cutoff equal weights N=1..5.
+S3: five possible stabilizers, mixture, projection and entropy bounds verified.
+S3: two-block base test p=3/16, covariance=9/256, excluded mass=1/2.
+Finite base cutoff with arbitrary nonfree masses: both covariance signs.
+Odd majority cutoff: N^0.5 times the single-copy bias at 10001 = 0.3989523.
+
+series_test.py
+Clifford capacity attained in dimensions 2,4,8,16; adaptive tree d=8 all grouped effects.
+Three fixed binary tests, actual trace defects [0.25 0.25 0.25 0.25]
+Three fixed binary tests, actual trace defects [0.25 0.25 0.25 0.25]
+150 deterministic random tests passed including perturbed inputs, RHS > .99.
+Tracial spin partition: unaltered single states, identifiable pre/post relation.
+
+records_test.py
+records | visible / commutant support: four cases, Bell swap, scalar Kraus pair OK
+records | 36 joint Weyl choices, central optimum 0.64, sample POVM mean 0.297355
+replay | 18 complete projective trees with depths 1..6, including adaptive tests OK
+replay | n=  2 err/gap=2.00000000 limit=2.00000000
+replay | n=  3 err/gap=2.99999990 limit=3.00000000
+replay | n=  4 err/gap=3.41421332 limit=3.41421356
+replay | n=  8 err/gap=3.84775833 limit=3.84775907
+replay | n= 16 err/gap=3.96156883 limit=3.96157056
+replay | n= 64 err/gap=3.99758340 limit=3.99759091
+replay | n=256 err/gap=3.99981885 limit=3.99984940
+
+growth_test.py
+Imaginary coherence t=0.0, peaks through n=4: [1.0, 1.0, 1.0, 1.0]
+Imaginary coherence t=0.1, peaks through n=4: [1.0, 1.0, 1.0, 1.0]
+Imaginary coherence t=0.7, peaks through n=4: [1.0, 1.0, 1.4849999999999999, 1.8175374999999998]
+Imaginary coherence t=1.0, peaks through n=4: [1.0, 1.25, 2.25, 3.25]
+Types: m=2 n=12 bins=13 total=660.19434 max-bin=208.44141
+Types: m=2 n=12 bins=13 total=1 max-bin=0.22558594
+Types: m=4 n=7 bins=120 total=10.47309 max-bin=0.36743164
+Two projective steps: 8 full branches, symmetric rate 1+sqrt(3)/2, unrestricted rate 2.
+Rank-one grid ratio bracket: 0.10131964 to 0.10256996. Sphere constants: 0.10132118, 0.09006327, 0.08210187, 0.07988893, 0.07958233
+Swap minus equality: common reference, independent references, product and correlated probes.
+Correlated, real-part diagonal: sharp mean trace norm attained N=1 through 7.
+Coherent contraction: two ternary iid diagonals through N=4, binary star endpoint through N=7.
+
+past_test.py
+fixed old bit beta=0.00000, three actual joint distances [0. 0. 0.]
+fixed old bit beta=0.00001, three actual joint distances [8.16e-06 8.16e-06 8.16e-06]
+fixed old bit beta=0.12000, three actual joint distances [0.09797959 0.09797959 0.09797959]
+fixed old bit beta=0.50000, three actual joint distances [0.40824829 0.40824829 0.40824829]
+fixed old bit beta=0.84000, three actual joint distances [0.68585713 0.68585713 0.68585713]
+fixed old bit beta=1.00000, three actual joint distances [0.81649658 0.81649658 0.81649658]
+72 rotated triples up to d=18; joint operations restore four invisible labels.
+
+build.py
+Section heights [796, 814, 734, 769, 787, 733, 672, 704, 784, 711, 729, 788, 663, 823, 773, 703, 711, 715, 766, 715, 728, 735, 781, 757, 747, 735, 800, 819, 778, 755, 850]
+Pages 31
+Verified proof pages, register entries, formula layout, anchors.
+
+guide.py
+Print gaps [73, 137, 148, 78, 255] overflow [0, 0, 0, 0, 0]
+Guide routes, charts, viewport and five print pages verified

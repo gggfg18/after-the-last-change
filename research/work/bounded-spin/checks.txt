@@ -1,0 +1,8 @@
+M   initial flip   late mean error   ratio
+1    0.240770      0.234436       0.973692
+2    0.077682      0.076145       0.980220
+4    0.005716      0.005696       0.996478
+6    0.001649      0.001648       0.999639
+linear coherence factor: 1.0 0.96372901 0.060291442 6e-09 0.0
+Repeated oscillator contrast at returns and midway: 0.0 0.6471494
+Finite checks only. B is an independent Gaussian; no estimate of cosmological constants.

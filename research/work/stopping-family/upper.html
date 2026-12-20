@@ -1,0 +1,64 @@
+<section class="sheet" id="p5">
+<h2>怎样把时间函数装进初态？</h2>
+<p>现在构造上界。先考虑一组有 r 项的实函数和 Σ a<sub>j</sub>(T) f<sub>j</sub>(t)，其中 |a<sub>j</sub>| ≤ 1，每个 f<sub>j</sub> 都是非零的光滑紧支撑函数。以下傅里叶密度的约定为 f(t) = ∫ f̂(ω) exp(iωt) dω。记 C<sub>j</sub> = ∫ |f̂<sub>j</sub>|，S = Σ √C<sub>j</sub>，w<sub>j</sub> = √C<sub>j</sub>/S。</p>
+<h3>第一步　每项有一个正能量表示</h3>
+<p>在 K = ℂ² ⊗ L²(ℝ) 上设 H₀(ω) = diag(max(ω,0), max(−ω,0))。X 为交换两个分量的泡利矩阵。设 U₀(t) = exp(−itH₀)，取归一化向量</p>
+<div class="eq">ψ<sub>j</sub>(ω) = √[|f̂<sub>j</sub>(ω)|/(2C<sub>j</sub>)] (1, exp(i arg f̂<sub>j</sub>(ω)))<sup>T</sup>.</div>
+<p>两分量能量差是 ω，故 ⟨U₀(t)ψ<sub>j</sub>, X U₀(t)ψ<sub>j</sub>⟩ = f<sub>j</sub>(t)/C<sub>j</sub>。这一步直接由傅里叶反演得到。零点相位任取。</p>
+<h3>第二步　把 r 个系数编码在一个小矩阵里</h3>
+<p>取 d 为使 d² ≥ r+1 的最小的 2 的整数次幂。在 ℂ<sup>d</sup> 上选 r 个不同的非恒等泡利矩阵张量积 B<sub>j</sub>。每个无迹、范数为一、平方为 I，且 Tr(B<sub>i</sub>B<sub>j</sub>) = d δ<sub>ij</sub>。选共同校准常数 A₀ ≥ S²。用输入矩阵</p>
+<div class="eq">ρ<sub>T</sub> = [I + (S²/A₀) Σ w<sub>j</sub> a<sub>j</sub>(T) B<sub>j</sub>]/d.</div>
+<p>权重和为一，故方括号内偏离 I 的算子范数不超过一。ρ<sub>T</sub> 正半定且迹为一。取等距嵌入 Vξ = ⊕<sub>j</sub> √w<sub>j</sub> ξ ⊗ ψ<sub>j</sub>。在直和空间上，令 H = ⊕ I ⊗ H₀，M = ⊕ A₀ B<sub>j</sub> ⊗ X。于是</p>
+<div class="eq">Tr[ρ<sub>T</sub> V† U(t)† M U(t) V] = Σ a<sub>j</sub>(T) f<sub>j</sub>(t).</div>
+<p>展开时，第 j 块先从 V 得到 w<sub>j</sub>，再从 Tr(ρ<sub>T</sub>B<sub>j</sub>) 得到 S²w<sub>j</sub>a<sub>j</sub>/A₀，最后读出 A₀ f<sub>j</sub>/C<sub>j</sub>。每一项的权重恰好是 S²w<sub>j</sub>²/C<sub>j</sub> = 1。这里的 M 仍是联合读数，下一页将它变成只测系统的操作。</p>
+<aside><p>编码矩阵中各个系数可以同时很小。要承载这些系数，只需矩阵有足够多的独立方向。它们不会自动变成一次测量就能辨认的独立消息。后文计算的维数没有把每个系数算作一个可直接读出的比特。</p></aside>
+<p class="cite">正能量算符背景见 <a href="https://arxiv.org/pdf/1705.01878#page=3">Burgarth 与 Facchi 式 13–19</a>。相位设计、编码和后续维数论证在此给出。</p>
+</section>
+<section class="sheet" id="p6">
+<h2>把环境真正固定下来</h2>
+<p>上一页的 M 除以 A₀ 后平方为 I。记它的正负谱投影为 P<sub>±</sub>，两个像空间均为无限维可分空间。令 L<sub>±</sub> = (V†P<sub>±</sub>V)<sup>1/2</sup>。在两个子空间上分别定义映射</p>
+<div class="eq">P<sub>±</sub> Vξ　↦　L<sub>±</sub>ξ ⊗ |±⟩ ⊗ |Ω⟩.</div>
+<p>两侧任意两个向量的内积完全相同。这是定义良好的等距，且只指定了有限维部分。将正负部分各自的正交基补齐，得到酉映射 W，目标空间为 ℂ<sup>d</sup> ⊗ ℂ² ⊗ E。Ω 是同一个固定的单位环境向量。写</p>
+<div class="eq">Jξ = L<sub>+</sub>ξ ⊗ |+⟩ + L<sub>−</sub>ξ ⊗ |−⟩.</div>
+<p>J†J = I，WVξ = Jξ ⊗ |Ω⟩。故按第 1 页要求，只制备 2d 维系统的 Jρ<sub>T</sub>J† 即可。总哈密顿量换成 WHW†，仍非负且不依赖 T。读数变成 WMW† = A₀ I<sub>d</sub> ⊗ diag(1,−1) ⊗ I<sub>E</sub>。这就完成了固定环境与局部读出。</p>
+<aside><p>维数记账只包括 ℂ<sup>d</sup> 与两个谱标签，所以 D = 2d ≤ 4√(r+1)。环境初态不依赖 T。整套构造从未用随时间切换的控制，但不同精度、不同目标集合可分别设计总哈密顿量。</p></aside>
+<h3>把连续停止时刻展开为函数和</h3>
+<p>取 b(u) = exp(−1/u)（u &gt; 0），其余取零。用 b(u)/[b(u)+b(1−u)] 经平移缩放构造光滑台阶。用两个台阶相乘，取实窗 χ(t)，在 [0,a] 为一，支撑包含于 [−a,2a]。另取一个在 [−2a,a] 为一、支撑包含于 [−3a,3a] 的窗乘 b(u)，按 8a 周期延拓为 B(u)。于是一切 t ≥ 0 和 0 ≤ T ≤ a 都满足</p>
+<div class="eq">g<sub>T</sub>(t) = χ(t) B(T−t).</div>
+<p>这些函数的第 n 阶导数有上界 K Rⁿ (n!)²。对 b，在正点 u 取半径 u/2 的复圆盘，柯西估计给 n!(2/u)ⁿ exp(−2/(3u))，取上确界即可。乘积由莱布尼茨公式保持该界。对不为零的分母，由 f·(1/f) = 1 逐次求导归纳，取更大底数 D 使 (K/min|f|)Σ<sub>j≥1</sub>(R/D)<sup>j</sup> &lt; 1 即可。</p>
+<p class="cite">正则性背景见 <a href="https://arxiv.org/pdf/1402.0992#page=16">Gevrey 类函数介绍第 3 节</a>。这里无需对 T &lt; 0 的制备或 t &lt; 0 的目标作匹配要求。</p>
+</section>
+<section class="sheet" id="p7">
+<h2>精确与近似，两种上界一起得到</h2>
+<p>写 Ω₀ = 2π/(8a)。对 B 的周期傅里叶积分和 χ 的傅里叶变换分部 n 次，利用第 6 页的导数界，再取 n 为频率平方根乘足够小常数的整数部分。存在 c,K &gt; 0 使</p>
+<div class="eq">|b<sub>k</sub>| ≤ K exp(−c√|k|)，　|χ̂(ω)| ≤ K exp(−c√|ω|).</div>
+<p>将共轭频率配对，每个正频率分为两项。令 a<sub>j</sub>(T) 分别为 cos(kΩ₀T)、sin(kΩ₀T)，时间函数分别为 2χ(t) 乘 b<sub>k</sub> exp(−ikΩ₀t) 的实部、负虚部。常数项为 b₀χ，b₀ &gt; 0。零函数删去。</p>
+<h3>一　近似整个区间</h3>
+<p>只留至频率 K₀，均匀误差至多 C exp(−c₁√K₀)，因为尾和的多项式因子可由减小指数常数吸收。取 K₀ 为 log²(1/ε) 的充分大倍数，项数至多 2K₀+1。由第 5–6 页，D = O(log(1/ε))。</p>
+<h3>二　精确匹配 N 个指定时刻</h3>
+<p>先取 K₀ = N。对每个指定的 T<sub>i</sub>，加上该点完整的时间残差，系数为只在 T<sub>i</sub> 取一的指示函数。残差使用带窗函数 χ(t)B(T<sub>i</sub>−t) 定义在整条实轴。现在全部指定点精确匹配，项数至多 3N+1，D = O(√N)。</p>
+<h3>三　校准和输入能量矩不会随规模发散</h3>
+<p>对小的 c₂ &gt; 0，令 R<sub>j</sub> = ∫ |f̂<sub>j</sub>(ω)| exp(2c₂√|ω|) dω。频移至 kΩ₀ 只增加至多 exp(2c₂√|kΩ₀|) 的因子。因此第 k 频的 R<sub>j</sub> 仍受 C exp(−c₃√k) 控制。每个残差的 R<sub>j</sub> 由同样的尾和控制。加上 N 个残差后，Σ √R<sub>j</sub> 仍一致有界。</p>
+<div class="eq">⟨exp(c₂√H)⟩ ≤ (1/S) Σ √R<sub>j</sub>.</div>
+<p>上式在共轭前逐块用柯西–施瓦茨不等式得到。S ≥ √C₀ &gt; 0 且 S ≤ Σ √R<sub>j</sub>，故存在统一的 A₀ 和输入能量矩上界。这里的输入指上述编码态。结合第 2–4 页，两个最小维数的阶均已证明。</p>
+<aside><p>能量估计可逐项核验。第 j 块在频率 ω 上的能量不是 0 就是 |ω|，加权能量矩至多为</p>
+<div class="eq">w<sub>j</sub> ∫ |f̂<sub>j</sub>| exp(c₂√|ω|) dω / C<sub>j</sub> ≤ √R<sub>j</sub> / S.</div>
+<p>最后的总酉共轭同时作用于态与哈密顿量，保持这个界。有限的矩仍允许存在概率极小的任意高能分量。</p></aside>
+</section>
+<section class="sheet" id="p8">
+<h2>只要环境看上去一样，就够了吗？</h2>
+<p class="lead">不够。只放宽一个条件，允许初始的系统与环境相关，同时保持环境单独的状态完全相同，两个能级就可以精确实现连续所有停止时刻。</p>
+<h3>反例　把信息放进关联</h3>
+<p>用第 7 页未经截断的可数展开。令 C = Σ C<sub>j</sub> &lt; ∞，使用第 5 页同一个 H₀ 与各向量 ψ<sub>j</sub>。令 Z = diag(1,−1) 只作用在读出比特。对每个 T，先按 C<sub>j</sub>/C 选择 j，再以 (1±a<sub>j</sub>(T))/2 的概率分别制备 ψ<sub>j</sub> 或 Zψ<sub>j</sub>。</p>
+<p>Z 只作用于系统，故对任意 j 两个分支的环境边缘态完全一致，混合后的环境边缘也与 T 无关。Z 与 H₀ 交换，且 ZXZ = −X。因为每个实函数 f<sub>j</sub> 的两个分支相干项恰好反号，对系统之外取偏迹后得到</p>
+<div class="eq">ρ<sub>S</sub>(t) = [I + g<sub>T</sub>(t) X / C]/2.</div>
+<p>固定测量 C X 就精确产生整族期望。连比特本身的瞬时密度矩阵也会在 T 后恒为 I/2。代价是制备了依赖 T 的初始关联。第 2 页的有限秩分解已不适用。</p>
+<h3>还有哪几项代价没有计算？</h3>
+<table><thead><tr><th>资源</th><th>能推出什么</th></tr></thead><tbody>
+<tr><td>固定制备的混合</td><td>近似整段区间需要 Θ(log²(1/ε)) 个固定制备。下界见第 3 页。上界将第 5 页每项的正负响应各设一档，权重 w<sub>j</sub>(1±a<sub>j</sub>)/2，各档的期望为 ±f<sub>j</sub>/w<sub>j</sub>。利用第 5 页的 ψ<sub>j</sub> 加一个两值标签即可实现，所需校准 C<sub>j</sub>/w<sub>j</sub> ≤ S²。</td></tr>
+<tr><td>期望与单次读出</td><td>均值归零时两档 ±A₀ 各占一半。没有得到一个单次就能断定变化已经结束的装置。精确实数制备、采样及校准均不是免费的。</td></tr>
+<tr><td>整体静止</td><td>无穷维环境仍有演化。这里证明的是指定读数的可实现性，不能用来证明完整宇宙可在有限时间停止。</td></tr>
+</tbody></table>
+<p class="cite">计算材料包括独立的三角秩检验、Bessel 乘子的积分交叉检查、编码等距与二值读数检验。有限计算无法代替连续区间上的上、下界证明。</p>
+</section>
+<script>@@JS@@</script></body></html>

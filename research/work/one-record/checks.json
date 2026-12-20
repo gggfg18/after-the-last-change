@@ -1,0 +1,135 @@
+{
+  "bandwidth": {
+    "columns": [
+      "error",
+      "one_blank",
+      "sinc_Nystrom",
+      "Legendre_SVD"
+    ],
+    "roots": [
+      [
+        0.1,
+        1.8184464592320666,
+        3.2626790652899387,
+        3.262679065289934
+      ],
+      [
+        0.01,
+        2.993222846126381,
+        6.220922969468676,
+        6.220922969468549
+      ],
+      [
+        0.001,
+        4.146774726248896,
+        8.787081364233185,
+        8.787081364231648
+      ],
+      [
+        0.0001,
+        5.298292365610485,
+        11.248584941608263,
+        11.24858494159902
+      ]
+    ],
+    "max_chebyshev_error": 1.976384091215171e-14,
+    "profiles": 91
+  },
+  "stationary_history": {
+    "states": 216,
+    "energy": 5.759586531581287,
+    "checks": [
+      [
+        1.6202430385232752e-15,
+        9.71445146547012e-17
+      ],
+      [
+        1.6202430385232752e-15,
+        9.71445146547012e-17
+      ]
+    ],
+    "phase_minimum": 585,
+    "all_gate_inputs": 18,
+    "moments_tested_through_L": 80
+  },
+  "local_chain": {
+    "source_branches": 2,
+    "link_settings": 2,
+    "times_per_setting": 81,
+    "max_binomial_error": 5.10702591327572e-15,
+    "midpoint_on": 1,
+    "midpoint_gate3_disabled": 0
+  },
+  "semi_infinite": {
+    "first_time": 9.0,
+    "last_time": 53.0,
+    "checks": 23,
+    "worst_amplitude_difference": 7.530410432542026e-15,
+    "sequential_failure": 0.007440279418959528,
+    "union_bound": 0.07112666269040734,
+    "truncation": 200
+  },
+  "gravity": {
+    "max_residual": 8.881784197001252e-16
+  },
+  "field_modes": {
+    "modes": 60,
+    "max_cosine_difference": 8.462682914673238e-15,
+    "max_sine_difference": 2.7411053660613896e-15
+  },
+  "operational_test": {
+    "without_then_with_reader_rotation": [
+      [
+        3,
+        1,
+        0.0
+      ],
+      [
+        4,
+        4,
+        1.414213562373095
+      ]
+    ]
+  },
+  "light_cones": {
+    "tests": 1000,
+    "max_absolute_error": 6.821210263296962e-13
+  },
+  "precision": {
+    "survival_probability_and_minimum_N90": [
+      [
+        1.0,
+        3
+      ],
+      [
+        0.5,
+        24
+      ],
+      [
+        0.25,
+        62
+      ],
+      [
+        0.125,
+        138
+      ],
+      [
+        0.0625,
+        292
+      ],
+      [
+        0.03125,
+        594
+      ],
+      [
+        0.015625,
+        1200
+      ],
+      [
+        0.0078125,
+        2416
+      ]
+    ]
+  },
+  "python": "3.12.3"
+}

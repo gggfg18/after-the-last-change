@@ -1,0 +1,14 @@
+{
+  "source": "live_cpu_digital",
+  "total": 2048,
+  "correct": 1957,
+  "accuracy": 0.95556640625,
+  "input_sha": "e6a88c6c746d91a641b0f0b7e43de8586acaf1249961c6a52ccf9c87ec6229f7",
+  "ticks_checked": 6400,
+  "live_calls": 224920,
+  "replayed_rows": 2048,
+  "max_step_lag_ns": 683200,
+  "missed_deadlines": 0,
+  "p_upper_vs_91": "1.864498116235584650840939260297716635594726804159393992E-15",
+  "pass_predeclared_test": true
+}

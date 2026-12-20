@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最后一次跳动 · 时间、热与有限资源</title><style>@@CSS@@</style></head><body><nav><a href="#p1">最后一次</a><a href="#p7">数学证明</a><a href="#p12">一块电池</a><a href="#p16">排熵与通信</a><a href="#p23">回到时间</a><a href="Proof-Register.html" target="_blank">命题清单 ↗</a></nav>
+<section class="sheet" id="p1">
+<h1>宇宙里，<wbr>会有最后一次跳动吗？</h1>
+<p class="lead">我原本的想法很简单。把一切都冷到绝对零度，所有东西都不动了，时间也就停了。后来我发现，这句话里有一步，连一盏只有亮和灭两种状态的灯都过不去。</p>
+<p>设想这盏灯刚刚灭了。它亮起来的机会在一点一点减少。过了足够久，你挑个日子去看，几乎肯定看见它熄着。</p>
+<blockquote>要是你从那天起一直盯着它呢？有可能你还会看见它亮起来无穷多次。</blockquote>
+<div class="viz"><p class="cap">从今天一直等下去，至少再亮一次的概率</p><svg id="future" viewBox="0 0 620 168" role="img" aria-label="从今天一直等下去，至少再亮一次的概率"></svg><label>冷却系数 α<input type="range" min="50" max="200" step="1" value="110" id="alpha"><output id="alphaout"></output></label><p class="note" id="futureinfo"></p></div>
+<p>图里两种冷却方式最终都无限接近零温。把系数从 1 调到 1.1，就能从“几乎必然一直有下一次”跨到“几乎必然有最后一次”。后一种情形也可能要等很久。</p>
+<p>这份研究先证明这件事，再问如果有最后一块电池，它还能支撑多少次复位、多少条消息。走到最后，回来看时间本身。</p>
+<p class="cite">读法　前六页讲主要结论。第 7–11 页给出证明。第 12–21 页计算有限资源与内部控制。第 22–23 页回到宇宙。图中时间与能量均按模型单位表示，交互版可拖动滑条。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>等不到，和不会再来</h2>
+<p class="lead">把灯简化成两个能级，低的时候灭，高的时候亮。我们规定灯一旦亮起，平均保持一个时间单位。灯灭着时，重新点亮的速率随温度降低。</p>
+<div class="eq">灭 → 亮　λ(t) = (1+t)<sup>−α</sup>　　　亮 → 灭　μ(t) = 1</div>
+<p>这里 α 为正。能隙取 Δ，逆温度取 β=α ln(1+t)/Δ，刚好给出这对满足热详细平衡的速率。起点取 β=0 是简化，也可以从任意正时刻开始。</p>
+<h3>已知现在灯灭着，下一次还会来吗？</h3>
+<p>令 S(u) 表示从现在 t 到 u 一直没亮的概率。接下来极短一段 du 内，它会损失 S(u)λ(u)du。积分 S′=−λS，就得到了可以直接检查的答案。</p>
+<div class="eq">将来至少亮一次的概率 = 1 − exp[−∫<sub>t</sub><sup>∞</sup> λ(u) du]</div>
+<table><tr><th>系数</th><th>剩下的点亮机会总量</th><th>整条历史</th></tr><tr><td>0 &lt; α ≤ 1</td><td>积分发散</td><td>每次灭后都还会亮，概率为 1</td></tr><tr><td>α &gt; 1</td><td>(1+t)<sup>1−α</sup> 除以 α−1</td><td>点亮次数的期望有限，几乎必停</td></tr></table>
+<p>第一行里，每次亮起又必在有限时间内熄灭。逐次条件化，再对可数次事件取交集，就得到无穷次闪光。跳跃率有界，有限时间内不会挤进无穷多次。</p>
+<p>第二行里，实际点亮强度还要乘灯灭着的概率，只会更小。期望次数有限就排除了无限次点亮。初始为灭时也可能从来没亮过。</p>
+<p class="cite">对应 N02。这里没有假定各次闪光相互独立。概率 1 允许零概率的例外。“知道现在灯灭着”也没有保证观察者能一直运行。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>为什么随便看一眼，几乎总是黑的？</h2>
+<p class="lead">你早上看了一眼，灯不亮。隔了很久再看一眼，还是不亮。要从这两次读数推出中途从来没有亮过，还差什么？</p>
+<p>用 p(t) 表示恰在 t 时刻灯亮的概率。流入减去流出就是变化率。</p>
+<div class="eq">p′ = λ(t)(1−p) − p ≤ λ(t) − p</div>
+<p>固定一个很晚的起点 s。从 s 开始，λ(t) 都不会超过 λ(s)。解右边的线性比较方程，有 p(t) ≤ p(s)e<sup>−(t−s)</sup> + λ(s)。先把 t 推远，再把 s 推远，就得到 p(t) → 0。</p>
+<div class="viz"><p class="cap">临界冷却 α = 1　·　初始为灭</p><svg id="glance" viewBox="0 0 620 160" role="img" aria-label="临界冷却 α = 1　·　初始为灭"></svg><label>观察年龄的数量级<input type="range" min="0" max="6" step="1" value="3" id="age"><output id="ageout"></output></label><p class="note" id="glanceinfo"></p></div>
+<h3>同一盏灯，两种都正确的预测</h3>
+<p>在指定晚时刻，“正在亮”的概率会趋近于零。在同一时刻开始看完余下的全部历史，“以后还会亮”的概率却一直等于一。没有矛盾，后一句允许等待任意久。</p>
+<aside>临界时，已灭条件下再等 w 才仍未亮的概率为 x/(x+w)，x=1+t。等待中位数恰好是 x，平均等待却是无穷。灯能再亮，与观察者能等到它，是两个物理问题。</aside>
+<p class="cite">这一点比“测不出来不等于没有”更具体。上面两种概率可以对同一过程同时算出。临界例里 p(t)=(1−e<sup>−t</sup>)/(1+t)。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>同样的温度，结局也能不同</h2>
+<p class="lead">上一页只改了降温速度。现在把它固定，连起点也固定。我们只让灯多一个可以落进去的低能状态。</p>
+<p>三个状态排成 A、B、C。开始在 B。取 x=1+t。B 和 C 之间还会反复跳，B 和 A 之间的通道关得更快。</p>
+<div class="eq">A → B　x<sup>−3</sup>　　 B → A　x<sup>−2</sup>　　 B → C　x<sup>−1</sup>　　 C → B　1</div>
+<div class="viz"><p class="cap">最终无限跳动的概率　·　有限计算给出的上下界</p><svg id="branch" viewBox="0 0 620 166" role="img" aria-label="最终无限跳动的概率　·　有限计算给出的上下界"></svg><label>算到何时<input type="range" min="0" max="10" step="1" value="4" id="end"><output id="endout"></output></label><p class="note" id="branchinfo"></p></div>
+<p>如果最后留在 A，就有最后一次跳动。如果最后留在 B、C 这一侧，B 到 C 的剩余机会积分发散，便会一再回来。两种命运都有严格正的概率。</p>
+<blockquote>同一个初态和同一条热史下，这台模型无限跳动的概率，落在 0.5222537404463 和 0.5222537404464 之间。</blockquote>
+<p>图中的宽界靠有限时刻的概率得到。更窄的界用有理数计算，并控制了延伸到无穷远的余项。两者都没有用一条模拟轨迹充当证明。</p>
+<p class="cite">证明见第 10 页及 N03。这个概率属于指定的三态随机过程。它对真实宇宙会不会停止，不给出百分比预测。</p>
+</section>
+<section class="sheet" id="p5">
+<h2>仪器停在一个数字上，里面还在动</h2>
+<p class="lead">再换一个只有三个状态的装置。把左右两个位置的能量都定为零，中间没有能垒。另有一个高两单位的状态。从右侧过去的速率是 x⁻²，回来是 1。</p>
+<div class="viz"><p class="cap">同一条示意历史　·　比较两种读法</p><svg id="readout" viewBox="0 0 620 166" role="img" aria-label="同一条示意历史　·　比较两种读法"></svg><label>0 看能量，1 看位置<input type="range" min="0" max="1" step="1" value="0" id="reader"><output id="readerout"></output></label><p class="note" id="readoutinfo"></p></div>
+<p>长期看，高处的总进入次数期望有限，最后会离开它。两个低处之间的跳动率却始终是 1。每一种读法都可以清楚回答它自己的问题。</p>
+<table><tr><th>记录什么</th><th>能否等到最后一次</th><th>还需要什么条件</th></tr><tr><td>能量</td><td>最终固定为零</td><td>只看能量，分不出两个低位</td></tr><tr><td>位置</td><td>几乎必然不断变化</td><td>必须能分辨左右</td></tr><tr><td>累计次数</td><td>翻转一直发生</td><td>还需要能持续更新的记忆</td></tr></table>
+<p>每次低位间跳动的能量差恰为零。这个模型可以在<strong>累计交换热的绝对值有限</strong>的同时，出现无限多次位置变化。热浴和跳动机制已给定，不能据此断言一台完整装置可免费永动。</p>
+<p class="cite">N02、N07。图是示意路径，滤去位置或能量属于不同读出。若真实测量会改变跳跃率，需要把探头和它的反作用加到模型里。</p>
+</section>
+<section class="sheet" id="p6">
+<h2>最后一次，谁能认出来？</h2>
+<p class="lead">回到 α=2 的那盏灯。即使已知它此生只会亮有限次，在它每一次熄灭时，我们都能算出一个严格为正的再亮概率。</p>
+<div class="eq">给定刚刚熄灭，未来再亮概率 = 1 − e<sup>−1/(1+t)</sup></div>
+<p>因此它会有最后一次，可当那一次真正来临，谁也不能凭截至当时的闪光记录，百分之百认定这就是最后一次。允许出错，问题就能定量回答。</p>
+<table><tr><th>可接受的误报风险</th><th>在灭灯状态下至少等到的模型年龄</th></tr><tr><td>10%</td><td>约 8.49</td></tr><tr><td>1%</td><td>约 98.50</td></tr><tr><td>0.1%</td><td>约 998.50</td></tr></table>
+<p>这里按 t ≥ 1/[−ln(1−风险)] − 1 计算，判定时必须确实处于灭灯状态。若要取整数时刻，应向上取整。若存在已知的硬截止，或能直接看到控制开关，就要加入额外信息。</p>
+<h3>这个结果离最初的问题还有几步？</h3>
+<p>即使证明某件事有最后一次，也不能立刻说它永远失去了再发生的可能。即使某个读数从此不变，也不能保证其他读数都不变。即使所有读数对等待都失去区分力，还要单独问时空的几何关系是否保留。</p>
+<blockquote>一句“时间停了”，把一条实际历史、全部可能的未来、时间本身放在了一起。我们现在有办法把前两件事分开检验。</blockquote>
+<p class="cite">旧命题 R01 给独立闪光的反例。本次多了热跃迁模型、连续等待、任意有限时刻的风险公式，以及适用于一般有限能级图的分类。</p>
+</section>

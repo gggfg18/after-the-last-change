@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宇宙一定还会发生下一件事吗？ · 第四十五版</title><style>/*STYLE*/</style>
+<body><main>
+<article>
+<header><span>最后一次变化之后　/　第四十五版</span><b>01　从一个字开始</b></header>
+<div class="tag">可行与必然</div>
+<h1>宇宙一定还会<br>发生下一件事吗？</h1>
+<p class="lead">把一段已经发生的历史完整交给你。你算出它后面可以再接一件事。这个“可以”，到底什么时候能换成“一定”？</p>
+<figure>
+<svg viewBox="0 0 570 194" role="img" aria-label="共享同一完整过去的三种候选，第一种停止，第二种新增有限层，第三种无限延伸">
+<defs><g id="history"><path d="M12 0H215" stroke="#214842" stroke-width="3"/><g fill="#156661"><circle cx="30" r="7"/><circle cx="87" r="7"/><circle cx="144" r="7"/><circle cx="201" r="7"/></g></g><g id="more"><path d="M215 0H345" stroke="#a04b24" stroke-width="2"/><circle cx="265" r="7" fill="#a04b24"/><circle cx="328" r="7" fill="#a04b24"/></g></defs>
+<g font-size="18" fill="#20484b"><text x="16" y="23">同一份已知过去</text><text x="246" y="23" fill="#a04b24">未指定的部分</text><text x="472" y="65">就此停止</text><text x="472" y="120">又有两层</text><text x="472" y="175">一直延伸</text></g>
+<path d="M230 35V186" stroke="#829c96" stroke-dasharray="5 4"/>
+<use href="#history" y="59"/><use href="#history" y="114"/><use href="#history" y="169"/>
+<use href="#more" y="114"/><use href="#more" y="169"/><path d="M345 169H424" stroke="#a04b24" stroke-width="2"/><circle cx="391" cy="169" r="7" fill="#a04b24"/><text x="428" y="175" fill="#a04b24" font-size="21">…</text>
+</svg>
+<figcaption>图中每个点表示一层候选事实。线段只示意连接，间距没有设成相等的秒数。</figcaption></figure>
+<h2>先允许世界在这里结束</h2>
+<p>如果一开始就规定“凡是还能继续的历史都必须继续”，问题等于提前答完了。这次允许停下，也允许接着走。用同一条局部规则检查每个候选，看看谁能留下。</p>
+<div class="call"><b>最短的回答</b>　单靠“没有违反禁令”不够。若删掉任何新事实仍然合法，那么把新事实全部删光也可以合法。要逼出下一件事，需要一条能把空解排除的独立规律。</div>
+<footer><a href="After-Possibility-v45-Proofs.html#NP01">NP01–04　四种不同的判断</a><span>本地研究稿　·　01 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　无向关系</span><b>02　变动的代价</b></header>
+<h2 class="title">一个点不动，十一个点却会改变结论</h2>
+<p>设想每个位置只有“有”和“无”两种选择。相邻两点不同要付出 1，每多一个“有”能省下 h。既有半区全部固定，其他位置怎样选都可以，唯一要求是改动任意有限一组位置都无法再降低总代价。</p>
+<p>让每层像一棵不断分叉的树，每点在层内有三个邻居。若只保留过去，在紧邻它的一层一起填入 m 个连成一块的位置，代价变化恰好是 <b>2 ＋ (1 − h) × m</b>。</p>
+<figure>
+<label>单点收益 h <input type="range" id="gain" min="50" max="200" value="120"><output id="gainval"></output></label>
+<label>一起填入 m 个点 <input type="range" id="size" min="1" max="24" value="11"><output id="sizeval"></output></label>
+<div class="plot" id="tree"></div>
+<div class="read" aria-live="polite"><span id="cost"></span><span id="first"></span></div>
+<figcaption>橙点是改动的区域，细枝通向未填的位置。这里只画树中的一小段，未画上下层。上下两条边的代价恰好抵消。</figcaption>
+</figure>
+<h2 id="outcome"></h2><p id="interpret"></p>
+<div class="call"><b>模型给出了真正的强迫条件。</b> 若 h 大于 1，所有稳定解都会填满所有层。若 h 不超过 1，仅保留过去、再有任意有限层、无限延伸，三类解都能通过同一检验。</div>
+<footer><a href="After-Possibility-v45-Proofs.html#NP05">NP05–10　阈值与证明</a><a href="After-Possibility-v45-Proofs.html#NP19">一般图上的判据</a><span>02 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　量子模型</span><b>03　位置也很重要</b></header>
+<h2 class="title">同一组微弱作用，换个排法会怎样？</h2>
+<p>把上一页的收益固定在临界值 1。再给每个位置一点能使空、占两种状态互相混合的量子耦合。只改变它们安放的位置，总强度清单保持相同。</p>
+<figure><label>公共强度 sW <input id="force" type="range" min="0" max="300" value="150"><output id="forceval"></output></label>
+<div class="plot" id="ladder"></div>
+<div class="read"><span id="resA"></span><span id="resB"></span></div>
+<figcaption>图中每个方块是一组相同总权重的侧枝。只画前四组。甲每层放一组，乙每层放两组。两种临界值都包括等号，取 J = 1。</figcaption>
+</figure>
+<dl><dt>什么叫“空解有正概率”？</dt><dd>存在一份符合量子地态条件的状态。在这份状态的联合占位分布中，所有未指定位置恰好都空，有严格大于零的概率。</dd>
+<dt>什么叫“所有地态都给全空零概率”？</dt><dd>在这个例子里，任意有限数目的新增事实也都只有零概率。对适当的极限态，检查再大的有限区域，仍可能看到它完全空着。</dd></dl>
+<div class="call"><b>别把两句混起来。</b> “无穷范围内，全部为空的概率是零”，不等于“检查足够多的位置，一定有一个是满的”。这两句话的检验对象不同。</div>
+<footer><a href="After-Possibility-v45-Proofs.html#NP23">NP23　一般判据</a><a href="After-Possibility-v45-Proofs.html#NP59">NP59–62　两个临界值</a><span>03 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　时间和观察范围</span><b>04　有限窗口</b></header>
+<h2 class="title">看得再久，能证明它永远继续吗？</h2>
+<p>设有三个符号依次循环出现。甲的每一条历史都会结束。乙把一部分较长的历史换成短历史和无限历史。只要观察范围预先有限，就能让两种世界在这个范围内的全部概率完全相同。</p>
+<figure><label>向前、向后各看 R 步 <input type="range" min="0" max="75" value="5" id="radius"><output id="radiusval"></output></label>
+<div class="plot" id="words"></div>
+<div class="read"><span>甲永续概率　0%</span><span id="forever"></span></div>
+<figcaption>示例中长词有 151 项，在所选事件当场结束的概率固定为 10%。每次拖动都会按新的观察范围重造乙。如果给出所有窗口的精确概率，就能恢复永续率。</figcaption></figure>
+<h2>再把“观察多久”换成“保留哪种极限”</h2>
+<p>我还计算了一条定能量的力学轨道。它越来越接近一个转折点，绕行越来越慢，最后仍然能转回来。看每一个固定长度的观察窗，极限都像停住不动。保留整段路再把所有角度合到一个点，却能画出一条穿过它的路径。</p>
+<div class="call"><b>关键检查在原来的角度。</b> 这条看似延续的路径要求角度突然跳变。原方程要求它连续，所以不能把图上的接通当成原世界已经发生了下一件事。</div>
+<footer><a href="After-Possibility-v45-Proofs.html#NP44">NP44–46　局部同分布</a><a href="After-Possibility-v45-Proofs.html#NP58">NP58　轨道极限</a><span>04 / 05</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　/　回到原猜想</span><b>05　连区别都没有</b></header>
+<h2 class="title">只给一件事多起几个名字</h2>
+<p class="lead">最后，我们把树、量子耦合、路径和前后次序都拿掉。倘若只剩没有物理区别的标签，把它们分开写或合起来写，应该改变预测吗？</p>
+<figure>
+<svg viewBox="0 0 560 148" role="img" aria-label="细分的三格，甲独立一格，乙丙合成一格。任意合并一致时两格计数同分布。">
+<g stroke="#22716c" fill="#fffefa" stroke-width="1.6"><rect x="52" y="6" width="96" height="40" rx="5"/><rect x="232" y="6" width="96" height="40" rx="5"/><rect x="412" y="6" width="96" height="40" rx="5"/><rect x="52" y="100" width="96" height="40" rx="5"/><rect x="322" y="100" width="96" height="40" rx="5"/></g>
+<path d="M100 46V100 M280 46L370 100L460 46" stroke="#bd5421" stroke-width="2" fill="none"/>
+<g font-size="21" text-anchor="middle" fill="#214947"><text x="100" y="34">甲</text><text x="280" y="34">乙</text><text x="460" y="34">丙</text><text x="100" y="128">甲</text><text x="370" y="128">乙 ＋ 丙</text><text x="215" y="127" font-size="16">同分布</text></g></svg>
+<figcaption>标签没有大小或权重，粗细两张表对同一事实作预测。合并计数用相加。若标签本来就代表大小不同的物理区域，不能要求两边同分布。</figcaption>
+</figure>
+<p>假定任意合并都不改预测。三格没有区别，所以甲和乙的次数同分布。合并以后两格仍没有区别，甲与“乙加丙”也同分布。给乙加上非负的丙，次数还保持原分布。在总数有限的前提下，丙只能是零。甲和乙也一样。</p>
+<h2>如果只问有没有，答案还会一样吗？</h2>
+<p>不会。只记录“有”或“无”，合并时有一个就算有。此时所有标签一起有或一起无都合法。单靠标签不能决定哪一种要发生。</p>
+<div class="call"><b>尚未证明的那一步</b>　必须另行解释，为什么现实宇宙容许把候选事件当作可任意合并的无权标签。只要有不同的位置、方向、权重或后果，这个假设就需要重查。</div>
+<footer><a href="After-Possibility-v45-Proofs.html#NP63">NP63–68　精确界与反例</a><a href="Proof-Register-v45.html#NP64">已证清单</a><a href="State-Constraint-v44.html">上版</a><span>05 / 05</span></footer>
+</article></main><script>/*SCRIPT*/</script></body></html>

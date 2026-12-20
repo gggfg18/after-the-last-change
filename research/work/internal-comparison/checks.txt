@@ -1,0 +1,100 @@
+tests.py
+E1: 198 finite chains, both worlds and all visit counts verified
+D3: reassembled the four-state machine by allocation; 90% feasible, 91% excluded for these visit counts
+E1 4 mean steps 13.582965917709366 right [1.         1.         0.55992359 0.36922212] left [0.36922212 0.55992359 1.         1.        ]
+E1 5 mean steps 7.994302647962367 right [1.         1.         1.         0.90913729 0.83770872] left [0.83770872 0.90913729 1.         1.         1.        ]
+F2 and F3: six-state exception (Fraction(116, 127), Fraction(2205, 254)) seven-state optimum (Fraction(9, 10), Fraction(621, 80))
+E4 0.75 large design/prediction 0.9999986419586315
+E4 0.86 large design/prediction 0.9999976833494537
+E4 0.98 large design/prediction 0.9999967994503451
+E3 0.1 large design/prediction 0.9999959734036313
+E3 1 large design/prediction 0.9999897352327786
+E3 5 large design/prediction 0.9999620100841923
+
+periodic-tests.py
+E6: 66 constructions, 5130 D1 tests, 198 folded windows passed.
+
+entropy-tests.py
+G2-G5  reversible tail 1.350257995, date information 0.205865696
+G6-G7  stationary cycle, zero snapshot KL, path KL rate 2.197224577
+H  time-varying KL 0.001167153, edge 0.054519954, roots 0.055328986, graph 0.036013055, entropy 0.055788244
+H  two states a=0.5, KL/cost 0.124999230, sharp 0.125000000
+H  reflected a=0.5, finite bound 0.027471452, KL/cost 0.070058464
+H  reflected a=0.5, K=1600020000042, finite bound/sharp 0.999978371
+H  two states a=2, KL/cost 0.124999232, sharp 0.125000000
+H  reflected a=2, finite bound 0.028385763, KL/cost 0.066149822
+H  reflected a=2, K=3200040000084, finite bound/sharp 0.999992364
+H5  d=0.8, error upper 0.033440, cost*d^2 6001.227104
+H5  d=0.4, error upper 0.033277, cost*d^2 6000.146776
+H5  d=0.2, error upper 0.033235, cost*d^2 6000.036694
+
+calendar-tests.py
+G8  two-state cost 1.7577796708, infimum 1.7577796619
+G8  d=10, fixed start, early correct 9/10, late correct 90919/100000
+G8  d=11, fixed start, early correct 1, late correct 999/1100
+G8  d=10, random start, fixed reader, bracket -56/555, late margin 9.89039175739e-62
+G9  m=3, n=3, e=0.4, min correct 0.69230769, lower 0.162186, midpoint sum 2.533169, initial 2.564949
+G9  m=3, n=13, e=0.4, min correct 0.69230769, lower 0.162186, midpoint sum 2.533169, initial 2.564949
+G9  m=5, n=5, e=0.1, min correct 0.90727671, lower 7.031119, midpoint sum 9.659671, initial 9.686885
+G9  m=6, n=6, e=0.01, min correct 0.99007475, lower 22.516087, midpoint sum 23.084792, initial 23.085553
+
+scales-tests.py
+start=0 j=0 gap=0.04885418 N=655 ref_N~655 N*gap^2=1.563309 sample errors=0.1009,0.0988 max tail slack=3.08e-09
+start=0 j=4 gap=0.00481536 N=70635 ref_N~70636 N*gap^2=1.637863 sample errors=0.1020,0.1023 max tail slack=4.93e-08
+start=0 j=10 gap=0.00106320 N=1452001 ref_N~1453995 N*gap^2=1.641331 sample errors=0.0995,0.0994 max tail slack=3.16e-06
+start=1 j=1 gap=0.03960009 N=961 ref_N~961 N*gap^2=1.507008 sample errors=0.0968,0.0977 max tail slack=1.57e-08
+start=1 j=4 gap=0.01228176 N=10693 ref_N~10693 N*gap^2=1.612949 sample errors=0.1001,0.0995 max tail slack=1.26e-07
+start=1 j=10 gap=0.00271174 N=222422 ref_N~222728 N*gap^2=1.635586 sample errors=0.1000,0.0980 max tail slack=8.05e-06
+
+disturbance.py
+B1 B2 B5  R, plain, common, shift, feedback: 1.428571 1.432853 1.432853 1.925688 1.494885
+B3  ratio interval, minimax relative error: 1.6363636363636362 2.4444444444444446 0.19801980198019797
+B4  pair, joint: 0.8 1.0
+B4  n=3 joint radius: 1.3333333333333333
+B4  n=6 joint radius: 1.6666666666666667
+B4  n=9 joint radius: 1.7777777777777777
+B7  n=64 max-grid n*KL: 0.025351587736284452
+B7  n=4096 max-grid n*KL: 0.025403799362583544
+B7  n=262144 max-grid n*KL: 0.02540715435228189
+B7  n=16777216 max-grid n*KL: 0.025407365276021197
+B8  gamma=0.25 weak evidence: 55.38701415700579 624.5827640541413
+B8  gamma=0.5 weak evidence: 5.652137527217011 10.256812796530095
+B8  gamma=0.75 weak evidence: 1.1955922123243012 1.2524974185832265
+B8 (B10) u_N, x, estimated x: 0.07241363193820616 0.4 0.2394875790990822
+B6 B9  recovered rates: 2.4999999999999996 1.6999999999999995
+B10  paired states, error and time at r=0.95: False 0.00010581885292363457 3.654080389768575
+B10  paired states, error and time at r=0.95: True 7.673248530428445e-05 3.8882920806698555
+
+equilibrium-reader.py
+A1-A2  leaf switch probability 0.4050632911392408
+A5  trees and Bernoulli count law [0.       0.165908 0.709266 0.120249 0.004578]
+A3-A6  t, first labels, B, I, I_edge -0.7 [0.06986 0.2519  0.22414 0.10187 0.35223] 141.73923 0.165785 0.244894
+A3-A6  t, first labels, B, I, I_edge 0.0 [0.06816 0.3124  0.15352 0.15352 0.3124 ] 113.75091 0.104912 0.160225
+A3-A6  t, first labels, B, I, I_edge 0.7 [0.06917 0.34511 0.11281 0.20516 0.26776] 94.07703 0.053382 0.079936
+A7  lower bounds for information / log B [0.05234569264052444, 0.11804883431058961, 0.1238051076050067]
+A8  two-state equality 0.36787944117144233
+
+quantum-reader.py
+C2-C5  binomial, phase, independent damping and fixed gate checks passed
+C6-C7,C9  d=2 eps=0.2 errors=(0.16666, 0.0082784) mean<=1.70861e+07
+C6-C7,C9  d=2 eps=0.05 errors=(0.047619, 0.0020803) mean<=1.24971e+09
+C6-C7,C9  d=2 eps=0.01 errors=(0.009901, 0.00041655) mean<=1.62401e+11
+C8  d=3 h/delta^2=1/32  worst error=0.00872033  M*h=5.44971
+C8  d=3 h/delta^2=1/128  worst error=0.00212749  M*h=5.11112
+C8  d=3 h/delta^2=1/512  worst error=0.000528483  M*h=5.02769
+C8  d=5 h/delta^2=1/32  worst error=6.11249e-05  M*h=43.129
+C8  d=5 h/delta^2=1/128  worst error=3.63254e-06  M*h=37.6931
+C8  d=5 h/delta^2=1/512  worst error=2.24126e-07  M*h=36.4178
+C8  d=7 h/delta^2=1/32  worst error=3.9267e-07  M*h=313.843
+C8  d=7 h/delta^2=1/128  worst error=5.72834e-09  M*h=257.557
+C8  d=7 h/delta^2=1/512  worst error=8.79547e-11  M*h=244.877
+
+registry.py
+Preserved all previous 560 records without change.
+References verified: 1217 files: 299
+619 entries, search, routes and display checks passed.
+
+build.py
+Print margins [38, 44, 39, 43, 27, 54, 22, 17] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.

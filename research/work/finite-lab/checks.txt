@@ -1,0 +1,54 @@
+history_test.py
+P: 11 past samples, 1-b(-infinity)=3.720075976E-44, (L-10)/R -> 0.01
+Q, S4: tangent, pressure step, two hidden paths and 10 Hessian directions passed
+S: p=1, time=infinite (no start from zero), first octave=44.361419556
+S: p=1.5, time=128, first octave=37.490332008
+  b/t=0.03125000, K*t^4=12607500.0000, conformal octave=22.180709778
+S: p=2, time=64, first octave=32.000000000
+  b/t=0.03125000, K*t^4=12607500.0000, conformal octave=22.180709778
+P/Q/S: all conservation, entropy, energy, curvature and endpoint checks passed.
+
+modulus_test.py
+Decimal derivative, Friedmann, entropy-conserving flow and DEC checks: 36
+Pressure modulus pairs: 7720
+Osgood log shells, including p=2 and p=2.001: 12
+
+geometry_test.py
+T3: 46 volumes vs nested cap quadrature, seam, long branch and accelerated observer passed
+C1-C2: 28 direct Fourier quadratures passed
+C3: 48 ensemble short-time inequalities passed
+
+positive_generator.py
+A1/A3 Gibbs and null block tests: 20
+A5 spectral cutoff tests: 90
+A9 n, n^2 epsilon, n^2 r^2, lower bound T(t) for disjoint packets
+32 40.26509151 19.29847477 0.42298629
+128 46.97076262 23.25874828 0.49429393
+512 48.30431508 24.09522341 0.49963190
+2048 48.60670501 24.28911475 0.49997683
+PASS
+
+actual_instrument.py
+B1-B10: 72 finite models, 216 displacements, 216 cutoffs, 3 switches OK
+
+modular_depth.py
+D7 n=32, n^2*epsilon=40.26509151, integral gap=5.55e-17
+D7 n=128, n^2*epsilon=46.97076262, integral gap=1.67e-16
+D7 n=512, n^2*epsilon=48.30431508, integral gap=5.55e-17
+D: paired spectra, affine rescaling, two levels, thermal packets and cone radii passed.
+
+registry.py
+Preserved all previous 1495 records without change.
+References verified: 2507 files: 450
+All categories passed.
+All chapter links passed.
+Rendered chapters 242 math 43821
+1563 entries, search, routes and display checks passed.
+
+build.py
+Print margins [106, 84, 223, 130, 226, 70, 149, 145] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+After-Stillness-v24-Proofs 16 pages
+Finite-Lab-v24 16 pages

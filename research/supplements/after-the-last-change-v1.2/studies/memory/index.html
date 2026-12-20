@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>记忆会褪色，它能不能充当一只钟？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+.sheet h1{font-size:34px;margin:3px 0 7px}.sheet h2{font-size:25px;margin:0 0 16px}
+.subtitle strong{font:600 18px/1.5 var(--sans);color:var(--accent)}
+.meta{font:13px/1.7 var(--sans);color:var(--secondary);border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:17px}
+main{font-size:16.7px;line-height:1.73}h3{margin:15px 0 6px;font-size:17.5px}
+.eq{font-size:19px;white-space:normal;margin:11px 0 14px;padding:10px 10px;line-height:1;font-style:normal}
+math{font-family:"Cambria Math",math} .eq math{min-width:max-content}
+.cl{padding:10px 14px;line-height:1.68}
+p{margin:0 0 10px}p sub,p sup{font-size:70%;line-height:0}
+table{font-size:14.2px;line-height:1.53;margin:12px 0 16px}th,td{padding:7px 8px}
+.n1 td:first-child{width:25%}.n1 td:nth-child(2){width:38%}
+.n1 main>p:last-child,.n12 main>p:last-child{font:13.7px/1.68 var(--sans);padding:11px 14px;background:#f2f6f6;color:var(--secondary);margin-top:14px}
+.n12 li{font-size:13.6px;line-height:1.48;padding:6px 0 6px 35px}.refno{font-size:14px}
+
+.sheet.n1 td:first-child{width:14%}.sheet.n1 td:nth-child(2){width:23%}.sheet.n1 h1{font-size:32px}
+.sheet.n7 ol{list-style:none;font:13.5px/1.6 var(--sans)}.n7 li{padding:5px 0 4px 27px}
+.n7 li a{font-weight:500}
+#dual{border:1px solid #d3dfe1;padding:12px 12px 7px;margin:10px auto 14px}
+#test{font:15px/1.7 var(--sans);background:#eef6f5;padding:20px;margin-bottom:25px;font-variant-numeric:tabular-nums}
+#test input{display:block;width:100%;height:26px;accent-color:#09645e}
+#test label{display:flex;justify-content:space-between;margin-top:6px}
+#test output{font-weight:bold;color:#09645e}
+#results{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 9px}
+#results span{flex:1 1 125px;background:white;border-block:1px solid #cbdcdc;padding:11px}
+#results b{display:block;color:#153e53;font:600 20px/1.5 Georgia}
+#reset{font:600 14px/1.6 var(--sans);color:#09645e;border:1px solid #09645e;background:white;border-radius:4px;cursor:pointer;padding:6px 10px;margin-top:8px}
+#pick{color:var(--red);font-weight:bold}.n7 li{overflow-wrap:anywhere}
+@media screen{
+.sheet main{font-size:17px;line-height:1.88}.sheet.n1 h1{font-size:clamp(25px,5vw,32px)}.sheet h2{font-size:clamp(20px,4vw,25px)}
+.eq{font-size:clamp(16px,2vw,20px);overflow:auto}
+@media(max-width:600px){table{font-size:12px;overflow-wrap:anywhere}td,th{padding:7px 4px}.subtitle strong{font-size:16px}.meta{font-size:12px}#test{padding:13px}#dual{padding:4px}#dual svg{min-width:453px}#dual{overflow-x:auto}}
+}
+
+@media print{
+.sheet.n1 main{font-size:16.35px;line-height:1.68}
+.n1 td,.n1 th{padding-block:6px}
+.n2 main,.n3 main,.n4 main,.n5 main,.n7 main{font-size:16.95px;line-height:1.8}
+.n7 li{font-size:14px}
+}
+@media screen and (max-width:600px){
+#dual svg{min-width:0}
+#dual svg text{font-size:18px}
+#dual svg #mark{font-size:16px}
+}
+@media print{.sheet.n1 main{font-size:16.25px;line-height:1.64}}
+.n8 ol{font:13.5px/1.55 var(--sans)}
+.n8 li{padding:4px 0 4px 26px}
+@media print{.n8 main{font-size:16.05px;line-height:1.65}.n8 td,.n8 th{padding-block:5px}.n8 h3{margin-block:9px 5px}}
+</style></head><body><nav class="screenonly bar" aria-label="目录"><a href="#n1">两种办法</a><a href="#n2">首帧信息</a><a href="#n3">资源限制</a><a href="#n4">自主变化</a><a href="#n5">交点与策略</a><a href="#n6">真实记录</a><a href="#n7">模型诊断</a><a href="#n8">验证与资料</a></nav><section class="sheet n1" id="n1"><header><b>AFTER THE LAST CHANGE</b><span>两种办法　 /　 v1.2 内审</span></header><main><h1>记忆会褪色，它能不能充当一只钟？</h1>
+<p class="subtitle"><strong>只读两帧时，记录精度、可用自由能与计时能力的关系</strong></p>
+<p class="meta">《最后一次变化之后，时间还在流逝吗？》内审补篇　·　v1.2　·　2026 年 12 月 13 日</p>
+<p>桌上有两个开关。第一个在正负两种状态之间随机跳动。第二个用来做记录，开始时有九成可能为正。实验结束时，你只能看一次这两个开关，猜这次等待是长还是短。</p>
+<p>你有两种选择。可以用第二个开关记下第一个的初值，最后比较它们是否相同。也可以什么都不写，等第二个开关自己慢慢忘掉它原本偏爱 0 这件事。</p>
+<p class="cl"><strong>在相同的初始资源下，哪种选择更好，取决于存储器自己变化得有多快。</strong> 如果它足够稳定，应该记录第一帧。如果它变化得足够快，保留它原有的偏置反而更好。一只失去记忆的开关，恰好能用失去记忆的程度来计时。</p>
+<h3>先把这个结论放进数字里</h3>
+<p>开关每秒以速率 λ 对称跳转。短、长间隔分别取平均等待时间的 0.1 倍与 2 倍，先验各半。存储器的跳转率为 γ。末端读数无误，初始偏置对应九成记录精度。每格是一次实验猜对间隔的理论概率。</p>
+<table>
+<thead>
+<tr>
+<th>γ / λ</th>
+<th style="text-align:right">记下第一帧</th>
+<th style="text-align:right">保留偏置，等它自行变化</th>
+<th>更好的做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align:right">66.01%</td>
+<td style="text-align:right">50.00%</td>
+<td>记录</td>
+</tr>
+<tr>
+<td>0.25</td>
+<td style="text-align:right">65.44%</td>
+<td style="text-align:right">61.67%</td>
+<td>记录</td>
+</tr>
+<tr>
+<td>0.50</td>
+<td style="text-align:right">64.77%</td>
+<td style="text-align:right">65.39%</td>
+<td>保留偏置</td>
+</tr>
+<tr>
+<td>1</td>
+<td style="text-align:right">63.40%</td>
+<td style="text-align:right">66.01%</td>
+<td>保留偏置</td>
+</tr>
+</tbody>
+</table>
+<p>交点约为 γ / λ = 0.44455。这个数由两段候选时间和读出条件决定。把开关换掉、换一组时间，结论就要重算。</p>
+<h3>这次推进了哪一步</h3>
+<p>上一篇分别讨论平衡开关的两次读数和建立可靠副本的代价。这里把两者放进同一个实验。第 2 至 4 页给出可达到的概率上界，第 5 页比较策略，第 6 至 8 页用公开的物理波形检验哪些前提值得相信。</p>
+<p>内审稿，未经同行评审。概率上界适用于文中明示的初态与操作。无法用它预测最后一只钟何时停止。</p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>01</b>　/　08</span></footer></section><section class="sheet n2" id="n2"><header><b>AFTER THE LAST CHANGE</b><span>首帧信息　 /　 v1.2 内审</span></header><main><h2><span class="num">02</span>第一帧只记住了一部分</h2>
+<p>记第一帧为 X，末帧为 Y，二者取 ±1。X 等概率，间隔标签 i 取短 s 或长 l，各占一半，独立于 X。先把 X 写入有限个可能取值的经典存储器 M。写入通道不知标签，保留 X 且不干扰它接下来的运动。此页假定写完的 M 保持不动。知道 X 和 i 后，M 与 Y 条件独立。</p>
+<h3>用一个数表示记忆保留的程度</h3>
+<p>给定 X 为正或负，记 M 的两行条件分布为 p₊ 和 p₋。它们的总变差距离 v 衡量从 M 区分第一帧的能力。v = 0 时完全猜不到，v = 1 时能还原。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>v</mi><mo>&#x0003D;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><munder><mo>&#x02211;</mo><mi>m</mi></munder><mo stretchy="false">&#x0007C;</mo><msub><mi>p</mi><mo>&#x0002B;</mo></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><msub><mi>p</mi><mo>&#x02212;</mo></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x0007C;</mo><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>P</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">d</mi></mrow></msub><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn><mo>&#x0002B;</mo><mi>v</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<p>让 X 按速率 λ 在两种状态之间对称跳转。经过 τᵢ，其与 Y 的相关度 cᵢ 为 exp(−2λτᵢ)。条件概率为 (1+xycᵢ)/2。对 X 求和后，两种间隔下的联合概率之差为</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mi>s</mi></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><msub><mi>P</mi><mi>l</mi></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mfrac><mrow><mi>y</mi><mo stretchy="false">&#x00028;</mo><msub><mi>c</mi><mi>s</mi></msub><mo>&#x02212;</mo><msub><mi>c</mi><mi>l</mi></msub><mo stretchy="false">&#x00029;</mo></mrow><mrow><mn>4</mn></mrow></mfrac><mspace width="0.167em" /><mo stretchy="false">[</mo><msub><mi>p</mi><mo>&#x0002B;</mo></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><msub><mi>p</mi><mo>&#x02212;</mo></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>对每个可能的 (m,y)，猜给它较大概率的那个间隔。对两种情形取平均，就是逐格最大概率之和的一半。利用 max(a,b) = (a+b+|a−b|)/2 得</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>&#x0003D;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>&#x0002B;</mo><mfrac><mrow><msub><mi>c</mi><mi>s</mi></msub><mo>&#x02212;</mo><msub><mi>c</mi><mi>l</mi></msub></mrow><mrow><mn>4</mn></mrow></mfrac><mi>v</mi><mo>&#x0002E;</mo></mrow></math></div>
+<p class="cl"><strong>只需要把完美记忆高出随机猜测的部分乘上 v。</strong> 例如完整记录可以猜对 70.01%，若第一帧能读对 90%，则 v = 0.8，猜对间隔的概率约为 66.01%。两种准确率不能混用。</p>
+<h3>哪些假设还能放宽？</h3>
+<p>即使开关不满足马尔可夫性，只要两种间隔下末帧 Y 的边缘分布相同，Y 取有限种值，乘法关系依旧成立。令 δ(y) 为 X 取正时两种间隔对 Y 的条件概率之差。X 取负时差必为 −δ(y)。于是联合差等于 δ(y)[p₊(m)−p₋(m)]/2，总变差正好是保留完整 X 时的 v 倍。</p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>02</b>　/　08</span></footer></section><section class="sheet n3" id="n3"><header><b>AFTER THE LAST CHANGE</b><span>资源限制　 /　 v1.2 内审</span></header><main><h2><span class="num">03</span>同样的初始资源，能不能记得更准？</h2>
+<p>取正温 T 的热浴，把给定初始状态相对平衡态的额外自由能上界记为 B。资源包括空白存储器、辅助系统以及可调用的供功资源。用 b = B/(k<sub>B</sub>T) 表示无量纲预算。设写入保持平衡参考态，结束时信号与记录器不再相互作用，参考态为乘积。这里计算的是写完一瞬间的记录质量。<sup class="cite"><a href="#n8">[1, 2]</a></sup></p>
+<h3>把资源换算成成功率</h3>
+<p>在上述条件下，相对熵的数据处理不等式给出 b ≥ I(X:M)。这是因为输出相对乘积平衡态的相对熵，等于两个非负的边缘相对熵加互信息。定义</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>v</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>ln</mi><mn>2</mn><mo>&#x02212;</mo><mi>h</mi><mo stretchy="false">&#x00028;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>v</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mspace width="2em" /><mi>h</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mo>&#x02212;</mo><mi>p</mi><mi>ln</mi><mi>p</mi><mo>&#x02212;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mi>ln</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>从 M 最好能以 (1−v)/2 的概率猜错第一帧。知道 M 和“这次有没有猜错”就能恢复 X，所以条件熵至多为这个对错标记的熵。这给出 b ≥ I(X:M) ≥ F(v)。该信息界也能由两分布间的 Jensen–Shannon 散度与总变差关系得到。<sup class="cite"><a href="#n8">[3]</a></sup></p>
+<p>F 在 [0,1] 上严格递增。令 V(b) 为 F 的反函数在 min(b, ln 2) 处的值。上一页的结果立刻给出</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>&#x02264;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>&#x0002B;</mo><mfrac><mrow><msub><mi>c</mi><mi>s</mi></msub><mo>&#x02212;</mo><msub><mi>c</mi><mi>l</mi></msub></mrow><mrow><mn>4</mn></mrow></mfrac><mi>V</mi><mo stretchy="false">&#x00028;</mo><mi>b</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<h3>为什么这个上界真的能取到</h3>
+<p>取与 X 独立的等能存储位 Z，使它以 (1+V)/2 的概率为正。它相对均匀平衡态的自由能除以 k<sub>B</sub>T 恰为 F(V)。若 X 为负便翻转 Z，若 X 为正就保持。这是一个保留 X 的可逆置换。写完 M = XZ，边缘恰好均匀，条件分布的总变差正好是 V。</p>
+<p>这证明在允许选择初始资源形态、允许理想等能置换的模型里，给定预算就能达到上界。没有把制备偏置位、维持隔离、触发读出和重复复位所需的实际功，等同于这一初始自由能。</p>
+<p class="cl"><strong>热寂与计时之间需要一个额外前提。</strong> 若 b 随观察起始年代趋零，固定记忆方案的辨认优势就趋零。相同资源的存储器若自己在变化，上一页的推导已不适用。下面把它也纳入实验。</p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>03</b>　/　08</span></footer></section><section class="sheet n4" id="n4"><header><b>AFTER THE LAST CHANGE</b><span>自主变化　 /　 v1.2 内审</span></header><main><h2><span class="num">04</span>当记录器有自己的时间尺度</h2>
+<p>现在限定为一个等能二态存储器。写完记作 M₀，末端记作 M。初始写入可以任意选。把给定 X 的平均输出写成 a+dX，其中 |a|+|d| ≤ 1。a 是它自身的偏置，d 是它保留的首帧相关性。公平的是 X 和两个时间假设，存储器本身可以有偏。</p>
+<p>写完后两个开关独立对称跳转，速率分别为 λ、γ。定义 rᵢ = exp(−2γτᵢ)，cᵢ 沿用上文。末帧 Y 可以有独立且已知的读错率 ε，写 κ = 1−2ε。将实际读到的末帧记为 y。初始 X 均匀，求和后得</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mi>i</mi></msub><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo stretchy="false">[</mo><mn>1</mn><mo>&#x0002B;</mo><mi>m</mi><mi>a</mi><msub><mi>r</mi><mi>i</mi></msub><mo>&#x0002B;</mo><mi>m</mi><mi>y</mi><mi>&#x003BA;</mi><mi>d</mi><msub><mi>r</mi><mi>i</mi></msub><msub><mi>c</mi><mi>i</mi></msub><mo stretchy="false">]</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>定义 Δr = rₛ−rₗ，Δ(rc) = rₛcₛ−rₗcₗ。对 m,y 的四种结果逐格取两种标签的较大概率。用 |A+B|+|A−B| = 2 max(|A|,|B|) 化简，</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>&#x0003D;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>&#x0002B;</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>max</mo><mo stretchy="true" fence="true" minsize="1.2em" maxsize="1.2em">(</mo><mo stretchy="false">&#x0007C;</mo><mi>a</mi><mo stretchy="false">&#x0007C;</mo><mi>&#x00394;</mi><mi>r</mi><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mo stretchy="false">&#x0007C;</mo><mi>&#x003BA;</mi><mi>d</mi><mo stretchy="false">&#x0007C;</mo><mi>&#x00394;</mi><mo stretchy="false">&#x00028;</mo><mi>r</mi><mi>c</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="true" fence="true" minsize="1.2em" maxsize="1.2em">)</mo><mo>&#x0002E;</mo></mrow></math></div>
+<h3>在所有二态写入方法中求最优</h3>
+<p>写完时相对两个独立均匀位的联合相对熵，等于给定 X 的两行条件分布各自相对均匀分布的相对熵均值。把 F 偶延拓到负数，由凸性得</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>b</mi><mo>&#x02265;</mo><mfrac><mrow><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>a</mi><mo>&#x0002B;</mo><mi>d</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>a</mi><mo>&#x02212;</mo><mi>d</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x02265;</mo><mo>max</mo><mo stretchy="false">&#x00028;</mo><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>a</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>d</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>因此 |a| 与 |d| 均不超过 V(b)。不写就取 (a,d) = (V,0)，可逆翻转则取 (0,V)。每种都能达到相应一项，取更大的一项即为全局最优。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>&#x0003D;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>&#x0002B;</mo><mfrac><mrow><mi>V</mi><mo stretchy="false">&#x00028;</mo><mi>b</mi><mo stretchy="false">&#x00029;</mo></mrow><mn>4</mn></mfrac><mo>max</mo><mo stretchy="true" fence="true" minsize="1.2em" maxsize="1.2em">(</mo><mi>&#x00394;</mi><mi>r</mi><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mo stretchy="false">&#x0007C;</mo><mn>1</mn><mo>&#x02212;</mo><mn>2</mn><mi>&#x003B5;</mi><mo stretchy="false">&#x0007C;</mo><mi>&#x00394;</mi><mo stretchy="false">&#x00028;</mo><mi>r</mi><mi>c</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="true" fence="true" minsize="1.2em" maxsize="1.2em">)</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p class="cl"><strong>任意混合写法也不能超过这两种策略中较好的那一种。</strong> 结论只覆盖一次准备、一个存储位、两个末端读数的实验。持续读入整条轨迹、允许额外时钟或多位存储时，需要另外研究。<sup class="cite"><a href="#n8">[4]</a></sup></p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>04</b>　/　08</span></footer></section><section class="sheet n5" id="n5"><header><b>AFTER THE LAST CHANGE</b><span>交点与策略　 /　 v1.2 内审</span></header><main><h2><span class="num">05</span>什么时候应该保留初始偏置？</h2>
+<p>设 uₛ = λτₛ，uₗ = λτₗ，g = γ/λ，η = |1−2ε|。令两种策略的收益相等，移项得到 exp[−2g(uₗ−uₛ)] = (1−ηcₛ)/(1−ηcₗ)。当 0 &lt; uₛ &lt; uₗ，且存在非零资源，交点为</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>g</mi><mo>&#x0002A;</mo></msub><mo>&#x0003D;</mo><mfrac><mrow><mi>ln</mi><mo stretchy="false">[</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>&#x003B7;</mi><msub><mi>c</mi><mi>l</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>&#x003B7;</mi><msub><mi>c</mi><mi>s</mi></msub><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo></mrow><mrow><mn>2</mn><mo stretchy="false">&#x00028;</mo><msub><mi>u</mi><mi>l</mi></msub><mo>&#x02212;</mo><msub><mi>u</mi><mi>s</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<figure id="dual"><svg viewBox="0 0 640 261" style="width:100%;height:auto" role="img" aria-label="比较保留偏置和写入首帧两种策略随存储器跳转速率变化的正确率" font-size="14" font-family="Segoe UI,Microsoft YaHei,sans-serif" fill="#345466">
+    <path stroke="#cedadb" d="M54 209.0H614"/><text x="45" y="214.0" text-anchor="end">50%</text><path stroke="#cedadb" d="M54 164.49999999999994H614"/><text x="45" y="169.49999999999994" text-anchor="end">55%</text><path stroke="#cedadb" d="M54 120.00000000000001H614"/><text x="45" y="125.00000000000001" text-anchor="end">60%</text><path stroke="#cedadb" d="M54 75.49999999999997H614"/><text x="45" y="80.49999999999997" text-anchor="end">65%</text><path stroke="#cedadb" d="M54 31.00000000000003H614"/><text x="45" y="36.00000000000003" text-anchor="end">70%</text><text x="54" y="229" text-anchor="middle">0</text><text x="124.0" y="229" text-anchor="middle">0.25</text><text x="194.0" y="229" text-anchor="middle">0.5</text><text x="264.0" y="229" text-anchor="middle">0.75</text><text x="334" y="229" text-anchor="middle">1</text><text x="404.0" y="229" text-anchor="middle">1.25</text><text x="474.0" y="229" text-anchor="middle">1.5</text><text x="544.0" y="229" text-anchor="middle">1.75</text><text x="614" y="229" text-anchor="middle">2</text><path id="path0" d="M54.00 209.00 L55.40 205.65 L56.80 202.38 L58.20 199.17 L59.60 196.03 L61.00 192.95 L62.40 189.94 L63.80 186.99 L65.20 184.10 L66.60 181.27 L68.00 178.51 L69.40 175.80 L70.80 173.14 L72.20 170.55 L73.60 168.00 L75.00 165.52 L76.40 163.08 L77.80 160.70 L79.20 158.36 L80.60 156.08 L82.00 153.84 L83.40 151.65 L84.80 149.51 L86.20 147.42 L87.60 145.36 L89.00 143.36 L90.40 141.39 L91.80 139.47 L93.20 137.59 L94.60 135.75 L96.00 133.95 L97.40 132.19 L98.80 130.46 L100.20 128.78 L101.60 127.13 L103.00 125.51 L104.40 123.94 L105.80 122.39 L107.20 120.88 L108.60 119.40 L110.00 117.96 L111.40 116.55 L112.80 115.17 L114.20 113.81 L115.60 112.49 L117.00 111.20 L118.40 109.94 L119.80 108.70 L121.20 107.50 L122.60 106.32 L124.00 105.16 L125.40 104.04 L126.80 102.93 L128.20 101.86 L129.60 100.81 L131.00 99.78 L132.40 98.77 L133.80 97.79 L135.20 96.83 L136.60 95.89 L138.00 94.98 L139.40 94.08 L140.80 93.21 L142.20 92.36 L143.60 91.53 L145.00 90.71 L146.40 89.92 L147.80 89.14 L149.20 88.39 L150.60 87.65 L152.00 86.93 L153.40 86.22 L154.80 85.54 L156.20 84.87 L157.60 84.22 L159.00 83.58 L160.40 82.96 L161.80 82.35 L163.20 81.76 L164.60 81.18 L166.00 80.62 L167.40 80.08 L168.80 79.54 L170.20 79.02 L171.60 78.52 L173.00 78.02 L174.40 77.54 L175.80 77.07 L177.20 76.62 L178.60 76.18 L180.00 75.74 L181.40 75.32 L182.80 74.91 L184.20 74.52 L185.60 74.13 L187.00 73.75 L188.40 73.39 L189.80 73.03 L191.20 72.69 L192.60 72.35 L194.00 72.03 L195.40 71.71 L196.80 71.41 L198.20 71.11 L199.60 70.82 L201.00 70.54 L202.40 70.27 L203.80 70.00 L205.20 69.75 L206.60 69.50 L208.00 69.26 L209.40 69.03 L210.80 68.81 L212.20 68.59 L213.60 68.38 L215.00 68.18 L216.40 67.99 L217.80 67.80 L219.20 67.62 L220.60 67.44 L222.00 67.28 L223.40 67.11 L224.80 66.96 L226.20 66.81 L227.60 66.66 L229.00 66.53 L230.40 66.39 L231.80 66.27 L233.20 66.15 L234.60 66.03 L236.00 65.92 L237.40 65.81 L238.80 65.71 L240.20 65.62 L241.60 65.53 L243.00 65.44 L244.40 65.36 L245.80 65.28 L247.20 65.21 L248.60 65.14 L250.00 65.08 L251.40 65.02 L252.80 64.96 L254.20 64.91 L255.60 64.86 L257.00 64.82 L258.40 64.78 L259.80 64.74 L261.20 64.71 L262.60 64.68 L264.00 64.66 L265.40 64.63 L266.80 64.61 L268.20 64.60 L269.60 64.59 L271.00 64.58 L272.40 64.57 L273.80 64.57 L275.20 64.57 L276.60 64.57 L278.00 64.57 L279.40 64.58 L280.80 64.59 L282.20 64.61 L283.60 64.62 L285.00 64.64 L286.40 64.66 L287.80 64.68 L289.20 64.71 L290.60 64.74 L292.00 64.77 L293.40 64.80 L294.80 64.84 L296.20 64.87 L297.60 64.91 L299.00 64.95 L300.40 64.99 L301.80 65.04 L303.20 65.09 L304.60 65.14 L306.00 65.19 L307.40 65.24 L308.80 65.29 L310.20 65.35 L311.60 65.41 L313.00 65.46 L314.40 65.52 L315.80 65.59 L317.20 65.65 L318.60 65.72 L320.00 65.78 L321.40 65.85 L322.80 65.92 L324.20 65.99 L325.60 66.06 L327.00 66.14 L328.40 66.21 L329.80 66.29 L331.20 66.37 L332.60 66.45 L334.00 66.53 L335.40 66.61 L336.80 66.69 L338.20 66.77 L339.60 66.86 L341.00 66.94 L342.40 67.03 L343.80 67.12 L345.20 67.21 L346.60 67.29 L348.00 67.39 L349.40 67.48 L350.80 67.57 L352.20 67.66 L353.60 67.76 L355.00 67.85 L356.40 67.95 L357.80 68.04 L359.20 68.14 L360.60 68.24 L362.00 68.34 L363.40 68.44 L364.80 68.54 L366.20 68.64 L367.60 68.74 L369.00 68.84 L370.40 68.94 L371.80 69.05 L373.20 69.15 L374.60 69.26 L376.00 69.36 L377.40 69.47 L378.80 69.57 L380.20 69.68 L381.60 69.79 L383.00 69.90 L384.40 70.01 L385.80 70.12 L387.20 70.22 L388.60 70.33 L390.00 70.45 L391.40 70.56 L392.80 70.67 L394.20 70.78 L395.60 70.89 L397.00 71.00 L398.40 71.12 L399.80 71.23 L401.20 71.34 L402.60 71.46 L404.00 71.57 L405.40 71.69 L406.80 71.80 L408.20 71.92 L409.60 72.03 L411.00 72.15 L412.40 72.27 L413.80 72.38 L415.20 72.50 L416.60 72.62 L418.00 72.73 L419.40 72.85 L420.80 72.97 L422.20 73.09 L423.60 73.21 L425.00 73.33 L426.40 73.44 L427.80 73.56 L429.20 73.68 L430.60 73.80 L432.00 73.92 L433.40 74.04 L434.80 74.16 L436.20 74.28 L437.60 74.40 L439.00 74.52 L440.40 74.64 L441.80 74.77 L443.20 74.89 L444.60 75.01 L446.00 75.13 L447.40 75.25 L448.80 75.37 L450.20 75.49 L451.60 75.62 L453.00 75.74 L454.40 75.86 L455.80 75.98 L457.20 76.10 L458.60 76.23 L460.00 76.35 L461.40 76.47 L462.80 76.59 L464.20 76.72 L465.60 76.84 L467.00 76.96 L468.40 77.08 L469.80 77.21 L471.20 77.33 L472.60 77.45 L474.00 77.58 L475.40 77.70 L476.80 77.82 L478.20 77.94 L479.60 78.07 L481.00 78.19 L482.40 78.31 L483.80 78.44 L485.20 78.56 L486.60 78.68 L488.00 78.81 L489.40 78.93 L490.80 79.05 L492.20 79.18 L493.60 79.30 L495.00 79.42 L496.40 79.55 L497.80 79.67 L499.20 79.79 L500.60 79.92 L502.00 80.04 L503.40 80.16 L504.80 80.29 L506.20 80.41 L507.60 80.53 L509.00 80.66 L510.40 80.78 L511.80 80.90 L513.20 81.03 L514.60 81.15 L516.00 81.27 L517.40 81.40 L518.80 81.52 L520.20 81.64 L521.60 81.77 L523.00 81.89 L524.40 82.01 L525.80 82.13 L527.20 82.26 L528.60 82.38 L530.00 82.50 L531.40 82.63 L532.80 82.75 L534.20 82.87 L535.60 82.99 L537.00 83.12 L538.40 83.24 L539.80 83.36 L541.20 83.48 L542.60 83.61 L544.00 83.73 L545.40 83.85 L546.80 83.97 L548.20 84.09 L549.60 84.22 L551.00 84.34 L552.40 84.46 L553.80 84.58 L555.20 84.70 L556.60 84.82 L558.00 84.95 L559.40 85.07 L560.80 85.19 L562.20 85.31 L563.60 85.43 L565.00 85.55 L566.40 85.67 L567.80 85.80 L569.20 85.92 L570.60 86.04 L572.00 86.16 L573.40 86.28 L574.80 86.40 L576.20 86.52 L577.60 86.64 L579.00 86.76 L580.40 86.88 L581.80 87.00 L583.20 87.12 L584.60 87.24 L586.00 87.36 L587.40 87.48 L588.80 87.60 L590.20 87.72 L591.60 87.84 L593.00 87.96 L594.40 88.08 L595.80 88.20 L597.20 88.32 L598.60 88.44 L600.00 88.56 L601.40 88.68 L602.80 88.79 L604.20 88.91 L605.60 89.03 L607.00 89.15 L608.40 89.27 L609.80 89.39 L611.20 89.51 L612.60 89.62 L614.00 89.74" stroke-width="3" stroke="#a8412c" fill="none"/><path stroke-width="3" d="M54 12h30" stroke="#a8412c"/><text x="91" y="17">保留偏置</text><path id="path1" d="M54.00 66.53 L55.40 66.61 L56.80 66.69 L58.20 66.77 L59.60 66.86 L61.00 66.94 L62.40 67.03 L63.80 67.12 L65.20 67.21 L66.60 67.29 L68.00 67.39 L69.40 67.48 L70.80 67.57 L72.20 67.66 L73.60 67.76 L75.00 67.85 L76.40 67.95 L77.80 68.04 L79.20 68.14 L80.60 68.24 L82.00 68.34 L83.40 68.44 L84.80 68.54 L86.20 68.64 L87.60 68.74 L89.00 68.84 L90.40 68.94 L91.80 69.05 L93.20 69.15 L94.60 69.26 L96.00 69.36 L97.40 69.47 L98.80 69.57 L100.20 69.68 L101.60 69.79 L103.00 69.90 L104.40 70.01 L105.80 70.12 L107.20 70.22 L108.60 70.33 L110.00 70.45 L111.40 70.56 L112.80 70.67 L114.20 70.78 L115.60 70.89 L117.00 71.00 L118.40 71.12 L119.80 71.23 L121.20 71.34 L122.60 71.46 L124.00 71.57 L125.40 71.69 L126.80 71.80 L128.20 71.92 L129.60 72.03 L131.00 72.15 L132.40 72.27 L133.80 72.38 L135.20 72.50 L136.60 72.62 L138.00 72.73 L139.40 72.85 L140.80 72.97 L142.20 73.09 L143.60 73.21 L145.00 73.33 L146.40 73.44 L147.80 73.56 L149.20 73.68 L150.60 73.80 L152.00 73.92 L153.40 74.04 L154.80 74.16 L156.20 74.28 L157.60 74.40 L159.00 74.52 L160.40 74.64 L161.80 74.77 L163.20 74.89 L164.60 75.01 L166.00 75.13 L167.40 75.25 L168.80 75.37 L170.20 75.49 L171.60 75.62 L173.00 75.74 L174.40 75.86 L175.80 75.98 L177.20 76.10 L178.60 76.23 L180.00 76.35 L181.40 76.47 L182.80 76.59 L184.20 76.72 L185.60 76.84 L187.00 76.96 L188.40 77.08 L189.80 77.21 L191.20 77.33 L192.60 77.45 L194.00 77.58 L195.40 77.70 L196.80 77.82 L198.20 77.94 L199.60 78.07 L201.00 78.19 L202.40 78.31 L203.80 78.44 L205.20 78.56 L206.60 78.68 L208.00 78.81 L209.40 78.93 L210.80 79.05 L212.20 79.18 L213.60 79.30 L215.00 79.42 L216.40 79.55 L217.80 79.67 L219.20 79.79 L220.60 79.92 L222.00 80.04 L223.40 80.16 L224.80 80.29 L226.20 80.41 L227.60 80.53 L229.00 80.66 L230.40 80.78 L231.80 80.90 L233.20 81.03 L234.60 81.15 L236.00 81.27 L237.40 81.40 L238.80 81.52 L240.20 81.64 L241.60 81.77 L243.00 81.89 L244.40 82.01 L245.80 82.13 L247.20 82.26 L248.60 82.38 L250.00 82.50 L251.40 82.63 L252.80 82.75 L254.20 82.87 L255.60 82.99 L257.00 83.12 L258.40 83.24 L259.80 83.36 L261.20 83.48 L262.60 83.61 L264.00 83.73 L265.40 83.85 L266.80 83.97 L268.20 84.09 L269.60 84.22 L271.00 84.34 L272.40 84.46 L273.80 84.58 L275.20 84.70 L276.60 84.82 L278.00 84.95 L279.40 85.07 L280.80 85.19 L282.20 85.31 L283.60 85.43 L285.00 85.55 L286.40 85.67 L287.80 85.80 L289.20 85.92 L290.60 86.04 L292.00 86.16 L293.40 86.28 L294.80 86.40 L296.20 86.52 L297.60 86.64 L299.00 86.76 L300.40 86.88 L301.80 87.00 L303.20 87.12 L304.60 87.24 L306.00 87.36 L307.40 87.48 L308.80 87.60 L310.20 87.72 L311.60 87.84 L313.00 87.96 L314.40 88.08 L315.80 88.20 L317.20 88.32 L318.60 88.44 L320.00 88.56 L321.40 88.68 L322.80 88.79 L324.20 88.91 L325.60 89.03 L327.00 89.15 L328.40 89.27 L329.80 89.39 L331.20 89.51 L332.60 89.62 L334.00 89.74 L335.40 89.86 L336.80 89.98 L338.20 90.10 L339.60 90.21 L341.00 90.33 L342.40 90.45 L343.80 90.57 L345.20 90.68 L346.60 90.80 L348.00 90.92 L349.40 91.04 L350.80 91.15 L352.20 91.27 L353.60 91.39 L355.00 91.50 L356.40 91.62 L357.80 91.74 L359.20 91.85 L360.60 91.97 L362.00 92.09 L363.40 92.20 L364.80 92.32 L366.20 92.43 L367.60 92.55 L369.00 92.67 L370.40 92.78 L371.80 92.90 L373.20 93.01 L374.60 93.13 L376.00 93.24 L377.40 93.36 L378.80 93.47 L380.20 93.59 L381.60 93.70 L383.00 93.82 L384.40 93.93 L385.80 94.05 L387.20 94.16 L388.60 94.27 L390.00 94.39 L391.40 94.50 L392.80 94.62 L394.20 94.73 L395.60 94.84 L397.00 94.96 L398.40 95.07 L399.80 95.18 L401.20 95.30 L402.60 95.41 L404.00 95.52 L405.40 95.64 L406.80 95.75 L408.20 95.86 L409.60 95.98 L411.00 96.09 L412.40 96.20 L413.80 96.31 L415.20 96.43 L416.60 96.54 L418.00 96.65 L419.40 96.76 L420.80 96.87 L422.20 96.99 L423.60 97.10 L425.00 97.21 L426.40 97.32 L427.80 97.43 L429.20 97.54 L430.60 97.65 L432.00 97.76 L433.40 97.88 L434.80 97.99 L436.20 98.10 L437.60 98.21 L439.00 98.32 L440.40 98.43 L441.80 98.54 L443.20 98.65 L444.60 98.76 L446.00 98.87 L447.40 98.98 L448.80 99.09 L450.20 99.20 L451.60 99.31 L453.00 99.42 L454.40 99.53 L455.80 99.64 L457.20 99.74 L458.60 99.85 L460.00 99.96 L461.40 100.07 L462.80 100.18 L464.20 100.29 L465.60 100.40 L467.00 100.51 L468.40 100.61 L469.80 100.72 L471.20 100.83 L472.60 100.94 L474.00 101.05 L475.40 101.15 L476.80 101.26 L478.20 101.37 L479.60 101.48 L481.00 101.58 L482.40 101.69 L483.80 101.80 L485.20 101.90 L486.60 102.01 L488.00 102.12 L489.40 102.23 L490.80 102.33 L492.20 102.44 L493.60 102.54 L495.00 102.65 L496.40 102.76 L497.80 102.86 L499.20 102.97 L500.60 103.07 L502.00 103.18 L503.40 103.29 L504.80 103.39 L506.20 103.50 L507.60 103.60 L509.00 103.71 L510.40 103.81 L511.80 103.92 L513.20 104.02 L514.60 104.13 L516.00 104.23 L517.40 104.34 L518.80 104.44 L520.20 104.55 L521.60 104.65 L523.00 104.75 L524.40 104.86 L525.80 104.96 L527.20 105.07 L528.60 105.17 L530.00 105.27 L531.40 105.38 L532.80 105.48 L534.20 105.58 L535.60 105.69 L537.00 105.79 L538.40 105.89 L539.80 106.00 L541.20 106.10 L542.60 106.20 L544.00 106.31 L545.40 106.41 L546.80 106.51 L548.20 106.61 L549.60 106.72 L551.00 106.82 L552.40 106.92 L553.80 107.02 L555.20 107.12 L556.60 107.23 L558.00 107.33 L559.40 107.43 L560.80 107.53 L562.20 107.63 L563.60 107.73 L565.00 107.83 L566.40 107.94 L567.80 108.04 L569.20 108.14 L570.60 108.24 L572.00 108.34 L573.40 108.44 L574.80 108.54 L576.20 108.64 L577.60 108.74 L579.00 108.84 L580.40 108.94 L581.80 109.04 L583.20 109.14 L584.60 109.24 L586.00 109.34 L587.40 109.44 L588.80 109.54 L590.20 109.64 L591.60 109.74 L593.00 109.84 L594.40 109.94 L595.80 110.03 L597.20 110.13 L598.60 110.23 L600.00 110.33 L601.40 110.43 L602.80 110.53 L604.20 110.63 L605.60 110.72 L607.00 110.82 L608.40 110.92 L609.80 111.02 L611.20 111.12 L612.60 111.21 L614.00 111.31" stroke-width="3" stroke="#09645e" fill="none"/><path stroke-width="3" d="M188 12h30" stroke="#09645e"/><text x="225" y="17">写入首帧</text>
+    <text x="614" y="17" text-anchor="end">纵轴　猜对间隔的概率</text>
+    <text x="332" y="254" text-anchor="middle">存储器与信号的跳转率之比　γ / λ</text>
+    <path id="guide" d="M178.4737313580256 31V209" stroke="#4a6272" stroke-dasharray="4 4"/>
+    <circle id="cross" cx="178.4737313580256" cy="76.21458610936062" r="5" fill="#173a4f" stroke="white" stroke-width="1.5"/>
+    <text id="mark" x="188.4737313580256" y="46" font-weight="600">交点 0.44455</text>
+    </svg><figcaption id="leg">初始状态为正的概率 90%，末帧读错率 0%。虚线左侧写入首帧更好，右侧保留偏置更好。</figcaption></figure>
+<div id="test" class="screenonly">
+<label for="mem">初始状态为正的概率 q <output id="mv">90%</output></label>
+<input id="mem" type="range" min="50" max="100" step="1" value="90">
+<label for="err">末帧信号读错率 ε <output id="ev">0%</output></label>
+<input id="err" type="range" min="0" max="50" step="1" value="0">
+<label for="ratio">速率比 γ / λ <output id="rv">0.50</output></label>
+<input id="ratio" type="range" min="0" max="200" step="1" value="50">
+<div id="results"><span>保留偏置<b id="bias"></b></span><span>写入首帧<b id="copy"></b></span><span>自由能 / kBT<b id="budget"></b></span></div>
+<div id="pick" aria-live="polite"></div><button id="reset" type="button">恢复图中参数</button></div>
+<script>(()=>{const $=s=>document.getElementById(s),E=Math.exp, L=Math.log;
+function update(){
+ const q=+$('mem').value/100,e=+$('err').value/100,g=+$('ratio').value/100,v=2*q-1,h=1-2*e;
+ const p=(x,i)=>.5+v/4*(i?h:1)*(E(-.2*(x+i))-E(-4*(x+i)));
+ const t=L((1-h*E(-4))/(1-h*E(-.2)))/3.8,j=54+280*t;
+ $('mv').textContent=Math.round(q*100)+'%';$('ev').textContent=Math.round(e*100)+'%';$('rv').textContent=g.toFixed(2);
+ const pct=v=>(100*v).toFixed(4)+'%';
+ $('bias').textContent=pct(p(g,0));$('copy').textContent=pct(p(g,1));
+ $('budget').textContent=(L(2)+q*L(q)+(q===1?0:(1-q)*L(1-q))).toFixed(6);
+ $('pick').textContent=Math.abs(p(g,0)-p(g,1))<1e-13?'两种办法一样好。':p(g,0)>p(g,1)?'保留偏置更好。':'写入首帧更好。';
+ $('leg').textContent=v===0?'初始位完全均匀。两条曲线重合，均为 50%。':h===0?'末帧信号已随机化，写入首帧无法帮助判断。':'交点左侧写入首帧更好，右侧保留偏置更好。';
+ $('guide').setAttribute('d','M'+j+' 31V209');$('cross').setAttribute('cx',j);$('cross').setAttribute('cy',209-890*(p(t,0)-.5));$('mark').setAttribute('x',j+10);
+ $('mark').textContent='交点 '+t.toFixed(5);
+ for(let id of ['guide','mark','cross'])$(id).setAttribute('visibility',v===0?'hidden':'visible');
+ for(let i=0;i<2;i++){
+ let a=[]; for(let k=0;k<=400;k++)a.push((k?'L':'M')+(54+k*1.4).toFixed(2)+' '+(209-890*(p(k/200,i)-.5)).toFixed(2));
+ $('path'+i).setAttribute('d',a.join(' '))}
+}
+for(const id of ['mem','err','ratio'])$(id).addEventListener('input',update);
+$('reset').onclick=()=>{$('mem').value=90;$('err').value=0;$('ratio').value=50;update()};
+addEventListener('beforeprint',()=>{$('reset').click()});update()})();</script>
+<p>图中 q = 0.9，ε = 0，短长间隔分别为 0.1 与 2 个单位。在交点，两条曲线给出的正确率都约为 64.92%。调低 q 会使两条曲线一起向 50% 靠拢，但只要 q &gt; 0.5 就不改变交点。若在 0 至 50% 之间增大信号读错率，交点会左移。</p>
+<h3>为什么连“不写”都能得到时间信息？</h3>
+<p>存储器在起点经过准备，有九成可能为正。短时后它大概率还保留初始偏置，长时后它更接近随机。末端若读到正，就猜短。这里已经有了计时的起点，哪怕没有复制 X。前提是知道它何时被准备好，也知道它怎样随时间松弛。</p>
+<p>当 γ 为零，初始偏置不会改变，它自己也就无法计时。当 γ 极大，两种间隔都足以让它失去偏置，两个办法都趋于随机。增加存储器的跳动速度并不能无限提高精度。</p>
+<p class="cl"><strong>这条曲线解释了为什么“记忆变差”不足以推出“计时能力变差”。</strong> 如果只追踪存储器能否复制 X，就漏掉了它本身的状态变化。另一个容易忽略的条件是初始准备。一个完全均匀、独立于信号、从未被改动的平衡位，不能提供这个起点。</p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>05</b>　/　08</span></footer></section><section class="sheet n6" id="n6"><header><b>AFTER THE LAST CHANGE</b><span>真实记录　 /　 v1.2 内审</span></header><main><h2><span class="num">06</span>真实波形把理想模型推到了哪里？</h2>
+<p>取格拉茨工业大学公开的 CHIP4 振荡器频率记录，使用未照射、供电 600 mV、目录编号 0 的首段 A0。它是连续频率读数，经过一次阈值处理才得到 0 和 1。没有预设它来自一只纯净的平衡双态开关。<sup class="cite"><a href="#n8">[5]</a></sup></p>
+<h3>先分开校准和检验</h3>
+<p>A0 有 231,154 行。前 57,788 行确定中位数阈值和两种样本间隔。后面的数据不再调整规则。对每个相同的末帧 Y，分别回看两个不同距离的首帧。两次各算一个候选，只给分类器两个比特。相同就猜短，不同猜长。这样，单看末帧的正确率恰好是 50%。</p>
+<table>
+<thead>
+<tr>
+<th>A0 选取两帧的方式</th>
+<th style="text-align:right">短间隔读数相同</th>
+<th style="text-align:right">长间隔读数相同</th>
+<th style="text-align:right">固定规则正确率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按行数，间隔 2 或 512 行</td>
+<td style="text-align:right">53.284%</td>
+<td style="text-align:right">51.730%</td>
+<td style="text-align:right">50.777%</td>
+</tr>
+<tr>
+<td>按时间，约 0.5 或 100 微秒</td>
+<td style="text-align:right">52.961%</td>
+<td style="text-align:right">51.915%</td>
+<td style="text-align:right">50.523%</td>
+</tr>
+</tbody>
+</table>
+<p>首行按样本序号划分。原始相邻时间差约 0.102 至 0.205 微秒，无法视为恒定。第二行是发现这个问题后追加的敏感性分析。用每 0.25 微秒的最近邻读数重采样。两套比较的间隔值也不同，不能把差异全部归于插值。</p>
+<h3>同一器件的其余四段</h3>
+<p>固定第二行的时间网格、两种间隔和判别规则，每段各用前四分之一校准中位数，余段检验。相邻四段全部列出。</p>
+<table>
+<thead>
+<tr>
+<th>波形</th>
+<th style="text-align:right">每种间隔的配对数</th>
+<th style="text-align:right">正确率</th>
+<th style="text-align:right">分成八块后的最低至最高</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td style="text-align:right">99,754</td>
+<td style="text-align:right">50.648%</td>
+<td style="text-align:right">50.42% 至 50.98%</td>
+</tr>
+<tr>
+<td>A2</td>
+<td style="text-align:right">99,718</td>
+<td style="text-align:right">50.779%</td>
+<td style="text-align:right">50.18% 至 51.79%</td>
+</tr>
+<tr>
+<td>A3</td>
+<td style="text-align:right">99,871</td>
+<td style="text-align:right">50.669%</td>
+<td style="text-align:right">50.10% 至 50.99%</td>
+</tr>
+<tr>
+<td>A4</td>
+<td style="text-align:right">99,601</td>
+<td style="text-align:right">50.642%</td>
+<td style="text-align:right">50.04% 至 51.22%</td>
+</tr>
+</tbody>
+</table>
+<p class="cl"><strong>A1 至 A4 等权平均为 50.684%。</strong> 这些是同一器件的重叠窗口，不能当成几十万次独立实验。A0 分八块后按时间取样的得分约为 49.88% 至 51.08%。这里没测写入耗能，无法据此验证自由能上界或宇宙热寂。</p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>06</b>　/　08</span></footer></section><section class="sheet n7" id="n7"><header><b>AFTER THE LAST CHANGE</b><span>模型诊断　 /　 v1.2 内审</span></header><main><h2><span class="num">07</span>理想开关在哪一步失效？</h2>
+<p>对于平稳、时间齐次、无观测误差的二态马尔可夫链，把均值减去后，任一中心化的单比特读数只有一个衰减模式。转移矩阵在中心化子空间上只剩一个特征值，所以在等间隔网格上，归一化自相关必须满足</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>C</mi><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>d</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>C</mi><mo stretchy="false">&#x00028;</mo><mi>d</mi><msup><mo stretchy="false">&#x00029;</mo><mn>2</mn></msup><mo>&#x0002E;</mo></mrow></math></div>
+<p>A0 时间网格中，d 取两个格点。实测 C(d) 约为 0.05580。单一衰减模型预期 C(2d) 约为 0.00311，样本估计却是 0.06145。A1 至 A4 的差值 C(2d)−C(d)² 也都为正，范围为 0.03784 至 0.05850。</p>
+<p class="cl"><strong>这组数据不适合直接当作理想开关。</strong> 阈值化、采样时刻的偏差、读出噪声、慢漂移和其他隐藏状态都能影响结果。这里是模型诊断，没有进行正式的假设检验。第 1 页的 66.01% 与芯片得分对应不同的实验，不能直接相减。</p>
+<h3>是否存在更简单的解释？</h3>
+<p>用格点数 d 表示延迟。比较两条曲线。第一条只有衰减率 k。第二条允许相关性开始时就打了折扣，只对正延迟定义。两条曲线在零延迟都取一。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>C</mi><mn>1</mn></msub><mo stretchy="false">&#x00028;</mo><mi>d</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>k</mi><mi>d</mi></mrow></msup><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>C</mi><mn>2</mn></msub><mo stretchy="false">&#x00028;</mo><mi>d</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>A</mi><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>k</mi><mi>d</mi></mrow></msup><mo>&#x0002C;</mo><mspace width="1em" /><mi>d</mi><mo>&#x02265;</mo><mn>1</mn><mo>&#x0002C;</mo><mspace width="1em" /><mn>0</mn><mo>&#x02264;</mo><mi>A</mi><mo>&#x02264;</mo><mn>1</mn><mo>&#x0002E;</mo></mrow></math></div>
+<p>例如，一个真实的双态开关可以被读错。若真实状态均匀，观测时每次独立以概率 ε 翻转读数，两个时刻的读错会使相关度乘上 (1−2ε)²。由此可以理解幅度 A，但不能直接把 A 当成仪器误差的测量结果。</p>
+<p>只用 A0 上 12 个正延迟的中心化自相关进行等权最小二乘拟合。第一条得到 k ≈ 2.626，第二条得到 k ≈ 0.001032、A ≈ 0.05599。取定参数后，用其余四段的相关度检查预测。两种衰减率差距很大，提醒我们，读数相关性很低既可能是信号变得快，也可能是第一眼就没有读准。</p>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>07</b>　/　08</span></footer></section><section class="sheet n8" id="n8"><header><b>AFTER THE LAST CHANGE</b><span>验证与资料　 /　 v1.2 内审</span></header><main><h2><span class="num">08</span>放宽假设之后，预测改善了吗？</h2>
+<p>按上一页两组参数预测四段波形。每行比较 12 个延迟处自相关的均方根误差，越小越好。延迟从 0.25 至 256 微秒，包括前文的 0.5 和 100 微秒。</p>
+<table>
+<thead>
+<tr>
+<th>波形</th>
+<th style="text-align:right">固定初始幅度为一</th>
+<th style="text-align:right">允许正延迟幅度小于一</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td style="text-align:right">0.04704</td>
+<td style="text-align:right">0.00412</td>
+</tr>
+<tr>
+<td>A2</td>
+<td style="text-align:right">0.04671</td>
+<td style="text-align:right">0.00430</td>
+</tr>
+<tr>
+<td>A3</td>
+<td style="text-align:right">0.03714</td>
+<td style="text-align:right">0.01012</td>
+</tr>
+<tr>
+<td>A4</td>
+<td style="text-align:right">0.03087</td>
+<td style="text-align:right">0.01723</td>
+</tr>
+<tr>
+<td>四段等权平均</td>
+<td style="text-align:right">0.04044</td>
+<td style="text-align:right">0.00894</td>
+</tr>
+</tbody>
+</table>
+<p class="cl"><strong>四段误差都下降了，仍无法确定具体机制。</strong> 这次比较是在看过相关性偏差后追加的，四段没有参与参数拟合，但已影响研究问题的选择。需要新的独立记录，才能确认改善能否重复。</p>
+<h3>下一次可以怎样检验</h3>
+<p>在两个独立的可调双态器件上，先分别测量跳转率和读错率。起点随机选择短或长，读出端看不到选择结果、时间戳和触发信号。每次重置后只允许读一次。用相同的初始偏置，分别运行两种写入方法。在预测交点两侧各测一组，并单独检查写入对信号跳转率的影响。若要检验自由能部分，还要独立标定制备、保持和复位的能量收支。[6]</p>
+<h3>与已有研究的关系</h3>
+<p>连续记录跳跃次数或轨迹的计时器有更丰富的输入。[4] 这里禁用了中途读出。有限时间复制研究还计入实现一次实际写入时的耗散。[6] 本文按给定初态的自由能比较两种策略，因此不能从概率曲线反推设备电耗。</p>
+<h3>资料与复算</h3>
+<ol>
+<li><span class="refno">[1]</span>Bruschi 等，<a href="https://arxiv.org/abs/1409.4647">相关性与热力学资源</a>。[2] Wilming 等，<a href="https://arxiv.org/abs/1702.08473">相对熵与自由能</a>。</li>
+<li><span class="refno">[3]</span>Sason，<a href="https://arxiv.org/abs/1403.7164">对称散度与总变差的紧界</a>。[4] Prech 等，<a href="https://arxiv.org/abs/2406.19450">连续观测跳跃过程的时间估计</a>。</li>
+<li><span class="refno">[5]</span>Ramazanoglu 与 Michalowska-Forsyth，<a href="https://doi.org/10.3217/92dkj-78y77">TU Graz 原始数据</a>，2025，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。抽取与二值化方法见配套代码。</li>
+<li><span class="refno">[6]</span>Mulder 等，<a href="https://arxiv.org/abs/2312.14682">有限时间复制的热力学成本</a>。第 2 至 5 页的两帧推导及第 6 页的再分析均由本稿给出，未作首创性认定。</li>
+</ol>
+</main><footer><span>记忆会褪色，它能不能充当一只钟？</span><span><b>08</b>　/　08</span></footer></section></body></html>

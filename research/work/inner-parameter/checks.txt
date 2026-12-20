@@ -1,0 +1,54 @@
+lapse_test.py
+A1-A5: 52 reparametrized Hamiltonian checks and two outgoing signs passed.
+A6-A8: four smooth lapses and 28 occupation and counter integrals passed.
+A9: 30 smoothed crossings, quadrature residual < 1e-10, ODE residual < 1e-7.
+
+oscillator_test.py
+B1-B2: half-line normalization, boundary and group average passed.
+B3-B4, F1-F2: phase compression, conditional trace and 144 period checks passed.
+B5-B7: 105 adjacent integrals and 28 angle and dephasing checks passed.
+F3-F5: 448 Robin slopes, 64 parity checks and 10 independent stencil energies passed.
+F6: 16 ordered products and the positive leakage identity passed.
+
+dials_test.py
+C5 log: advantage = 0.23554932, bound = 0.37000000
+C6-C7: compressed density, normalization and nonuniform joint law OK
+C8: T in [-1000.000000, -985.751200], both marginals OK
+C8: T in [1000.000000, 1014.248800], both marginals OK
+C9: T < -1000, 1312 positive weights, all matrix tests matched to 2e-10
+C9: T > 1000, 1312 positive weights, all matrix tests matched to 2e-10
+
+volume_test.py
+D2/D3/D7 Parseval, 12 pairs, 1000000 negative terms, max absolute residual 5.02e-14
+D11 matched incident packets, 5 angle pairs, all retuned outgoing overlaps below 1e-12
+D11 fixed incident packet, outgoing trace distances 1.000000, 0.991689, 0.499594, 0.135582, 0.008523
+
+limit_test.py
+G3/G4/G7 D=0, 5 smooth layers, limiting loss 0.000000, last layer deviation 0.006148
+G3/G4/G7 D=1.2, 5 smooth layers, limiting loss 0.333045, last layer deviation 0.004539
+G3/G4/G7 D=inf, 5 smooth layers, limiting loss 0.634624, last layer deviation 0.003081
+G6/G9 D=0.8, rank 5, 3 extension phases, confirmed agreement at five samples and separation at a sixth
+G6/G9 D=2, rank 5, 3 extension phases, confirmed agreement at five samples and separation at a sixth
+G6/G9 D=inf, rank 5, 3 extension phases, confirmed agreement at five samples and separation at a sixth
+G8/G10 joint limits and 6 hidden-direction momentum tests passed
+
+order_test.py
+H10 projective and unsharp identities 100
+H9 H11 rotation and reset 301
+H11 strictly increasing outcomes with and without exceptional point 486
+H12 all eight disjoint outcomes and two overlapping arrangements passed
+
+registry.py
+Preserved all previous 1843 records without change.
+References verified: 2864 files: 490
+All categories passed.
+All chapter links passed.
+Rendered chapters 281 math 49374
+1920 entries, search, routes and display checks passed.
+
+build.py
+Print margins [25, 48, 89, 112, 86, 157, 161, 154] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Bare-Order-v29-Proofs 30 pages

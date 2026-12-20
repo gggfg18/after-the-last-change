@@ -1,0 +1,112 @@
+entropy_test.py
+Ising n=6: 252 field/law pairs, 84 time steps; B=2.67789844, c=0.10430688.
+Speed ratio 0.999999667 at m=.001; KP04 d/x^2 lower bounds 3.798134 to 98.967353.
+Activity: 26 laws on 3^5 states, 208 entropy/window checks; frozen-state cost per block 0.776528789.
+
+interface_test.py
+exponent 1, x0 0.75, singular time infinite
+N 64   max abs 0.1307327   last mean 0.2448378   B 3.0082525   max U 0.2095875
+N 256   max abs 0.0388989   last mean 0.1530040   B 3.0020635   max U 0.2095439
+N 1024   max abs 0.0088079   last mean 0.1229130   B 3.0005159   max U 0.2095406
+exponent 2, x0 0.75, singular time 0.41132285
+N 64   max abs 0.1520554   last mean 0.0437808   B 3.0224010   max U 0.6762009
+N 256   max abs 0.0485681   last mean 0.0081292   B 3.0056016   max U 0.6757837
+N 1024   max abs 0.0094644   last mean 0.0035484   B 3.0014004   max U 0.6757432
+x=0.0100 entropy/x²=21.233370 pressure/lambda²=0.01125579
+x=0.0030 entropy/x²=31.112503 pressure/lambda²=0.00780325
+x=0.0010 entropy/x²=41.865181 pressure/lambda²=0.00584794
+x=0.0003 entropy/x²=55.517904 pressure/lambda²=0.00443512
+x=0.0001 entropy/x²=69.667854 pressure/lambda²=0.00354638
+
+asep_test.py
+N=4 k=1 p=0.70 D(U||pi)=0.409950 stationary jumps/unit=0.572069 interface flip(1)=0.230393 TV(s=.5,1,1.5)=0.06672,0.01156,0.00199
+N=6 k=4 p=0.75 D(U||pi)=2.204151 stationary jumps/unit=0.659341 interface flip(1)=0.250499 TV(s=.5,1,1.5)=0.24586,0.06322,0.01471
+N=8 k=4 p=0.80 D(U||pi)=7.212445 stationary jumps/unit=0.529183 interface flip(1)=0.214312 TV(s=.5,1,1.5)=0.47423,0.13622,0.02975
+N=10 k=4 p=0.80 D(U||pi)=11.660227 stationary jumps/unit=0.531121 interface flip(1)=0.214312 TV(s=.5,1,1.5)=0.57013,0.16314,0.02977
+N=90 fixed D/N^2=0.14730517 H(pi)=1.11751682 pi(A=0)=0.68853754; bounded drop D/N=0.01777026 H(pi)/N=0.59228823
+N=900 fixed D/N^2=0.15333034 H(pi)=1.11751682 pi(A=0)=0.68853754; bounded drop D/N=0.01759724 H(pi)/N=0.61537621
+N=9000 fixed D/N^2=0.15396205 H(pi)=1.11751682 pi(A=0)=0.68853754; bounded drop D/N=0.01757994 H(pi)/N=0.61883310
+N=48 samples=256: left mass/N s=0,.5,1,1.5,2: 0.22217,0.10791,0.01774,0.00749,0.00610; max mean CDF error=0.017741, s=2 jumps/unit=0.500781
+N=96 samples=256: left mass/N s=0,.5,1,1.5,2: 0.22355,0.11072,0.01127,0.00309,0.00354; max mean CDF error=0.011271, s=2 jumps/unit=0.559375
+Exact finite checks and seeded samples passed. Euler and cutoff limits are analytical results, not sample inferences.
+
+ring_test.py
+N=4 full spin generator and TV checked, jump rate 0.57142857
+N=5 full spin generator and TV checked, jump rate 0.62222222
+N=6 full spin generator and TV checked, jump rate 0.64516129
+N=8 full spin generator and TV checked, jump rate 0.66141732
+N=10 full spin generator and TV checked, jump rate 0.66536204
+TV from uniform position, k0=N-1, z=-2,-1,0,1,2
+Phi(-z) 0.977250 0.841345 0.500000 0.158655 0.022750
+N=  96 0.956720 0.706351 0.317282 0.086256 0.016019 max error 0.182718, mean k/N at z=0 0.070926
+N= 384 0.964983 0.770990 0.396435 0.114805 0.018990 max error 0.103565, mean k/N at z=0 0.035312
+N=1536 0.970411 0.803975 0.442331 0.132989 0.020418 max error 0.057669, mean k/N at z=0 0.017637
+N=6144 0.973522 0.821318 0.468255 0.143948 0.021274 max error 0.031745, mean k/N at z=0 0.008816
+m= 3 E1(tau)=12 survival at mean 0.36887691
+m= 5 E1(tau)=78 survival at mean 0.36806814
+m= 9 E1(tau)=1506 survival at mean 0.36788332
+m=13 E1(tau)=24534 survival at mean 0.36787948
+m=17 E1(tau)=393162 survival at mean 0.36787944
+m=  8 max Exp(1) transform discrepancy 0.00748
+m= 16 max Exp(1) transform discrepancy 9.45e-05
+m= 24 max Exp(1) transform discrepancy 6.37e-07
+m= 48 max Exp(1) transform discrepancy 8.61e-14
+m=128 max Exp(1) transform discrepancy 1.67e-16
+m=512 max Exp(1) transform discrepancy 1.67e-16
+
+marker_test.py
+colours N=4 states=56 TV=0.00156847
+colours N=5 states=150 TV=0.00673795
+colours N=6 states=372 TV=0.01755977
+N=4 direct marker, mean and all Fourier modes checked
+N=6 direct marker, mean and all Fourier modes checked
+N=9 direct marker, mean and all Fourier modes checked
+N=64 max Laplace or mean error 0.093606958
+N=256 max Laplace or mean error 0.023584845
+N=1024 max Laplace or mean error 0.005907655
+u=0.125 not refreshed 0.769670567 diff from old 0.115164716
+u=0.250 not refreshed 0.674265141 diff from old 0.162867429
+u=0.500 not refreshed 0.539496830 diff from old 0.230251585
+u=1.000 not refreshed 0.356175736 diff from old 0.321912132
+u=2.000 not refreshed 0.156460440 diff from old 0.421769780
+u=3.000 not refreshed 0.068740322 diff from old 0.465629839
+u=4.000 not refreshed 0.030200815 diff from old 0.484899592
+
+boundary_test.py
+All 528 ordered downward mean hitting times verified exactly.
+M=32, all 33 dyadic dates: missing probability < 2^-600.
+t=4^(-3)  P_infty(X_t=0) in [3.39488,3.39489]e-4
+t=4^(-6)  P_infty(X_t=0) in [1.05286,1.05287]e-13
+t=4^(-9)  P_infty(X_t=0) in [3.18538,3.18540]e-29
+t=4^(-12)  P_infty(X_t=0) in [1.48064,1.48069]e-50
+t=4^(-15)  P_infty(X_t=0) in [1.32130,1.32164]e-77
+t=4^(-18)  P_infty(X_t=0) in [2.58263,2.58886]e-110
+t=4^(-20)  P_infty(X_t=0) in [3.01509,3.04744]e-135
+critical F(4^-3) in [3.39483,3.39500]e-4
+critical F(4^-2) in [1.96922,1.96925]e-2
+critical F(4^-1) in [2.12145,2.12147]e-1
+critical F(4^0) in [5.47944,5.47948]e-1
+critical F(4^1) in [7.65911,7.65919]e-1
+critical F(4^2) in [8.81908,8.81927]e-1
+critical F(4^3) in [9.40788,9.40834]e-1
+t=4^-8  E[(4^-X_t/t)^1] in [1.49999,1.50001]e0
+t=4^-8  E[(4^-X_t/t)^2] in [9.84374,9.84376]e0
+
+arrival_test.py
+NT65-71: null radii, dyadic powers, shell/arrival partitions and correlated-source first moments checked.
+T=2  in-flight=0.0000000000  new=0.5235987756  risk=0.4076151528
+T=3  in-flight=0.2871359877  new=0.2327105669  risk=0.4053882186
+T=10  in-flight=0.3339172133  new=0.0209439510  risk=0.2987292022
+T=100  in-flight=0.0570697244  new=0.0002094395  risk=0.0556695904
+T=1000  in-flight=0.0061967043  new=0.0000020944  risk=0.0061796258
+NT72-73: M(2)=pi/6, adaptive two-date risk=0.3918085448, tail checked.
+NT74 epsilon=2.0e-02  T_epsilon=299.56319450  epsilon*T/(2pi)=0.953539263
+NT74 epsilon=1.0e-02  T_epsilon=612.46244971  epsilon*T/(2pi)=0.974764263
+NT74 epsilon=1.0e-03  T_epsilon=6262.89766561  epsilon*T/(2pi)=0.996771122
+NT74 epsilon=1.0e-05  T_epsilon=628289.07279878  epsilon*T/(2pi)=0.999953116
+NT74 epsilon=1.0e-08  T_epsilon=628318487.44554222  epsilon*T/(2pi)=0.999999931
+
+build.py
+Section heights [754, 890, 760, 785, 847, 738, 744, 802, 769, 810, 703, 833, 733, 766, 865, 783, 797, 797, 770, 661, 768, 812, 808, 775, 840, 810, 699, 705, 741, 821, 770, 866, 822, 726, 755, 832, 811, 788]
+Pages 38
+Verified proof pages, register entries, formula layout, anchors.

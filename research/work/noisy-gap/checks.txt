@@ -1,0 +1,75 @@
+semigroup.py
+A1, A4-A5, E4: Choi measurement, leakage, Jordan decay and local slopes passed.
+E2-E3: 24 canonical or twisted dilation pairs and two-query overlaps passed.
+E1, E3, E6: binomial discrimination and square-root grid decoding passed.
+F2-F4: moving Choi support, same-phase dilations and two-frequency grid passed.
+F5: sine POVM, Bezout recovery, leakage and separated-cycle risk bounds passed.
+
+clock-array.py
+B12 swap moments in 144 fixed excitation examples passed.
+B10-B11 energy-weighted inequalities, isometries and single-excitation packets passed.
+B2 channel bounds: 56 quantum comparisons and 4 transition scales.
+B3 common-phase Fourier and phase POVM checks passed.
+B6 enclosing disks and weak-signal coefficients verified.
+B5, B7 mixed phase data and swap sector coefficients passed.
+B8 total spin moments and mean exchange operator passed.
+B9 tangent simulation and side-information scaling passed.
+
+microscopic.py
+C1,C8 15 dephasing amplitudes and 5 joint parity tests passed
+C2 100 finite tables, diameter tests and capacity bounds passed
+C3-C7 zero/positive T, cutoff examples, spin-only success 0.504923614
+C9,C12 uniform band, E*=4.5, large table success 0.95021293, 10th quantile 1.33618456
+C10,C11 finite slot test, KL 1.56328042, mesh lower 4.48486436
+C13 six characteristic functions, first two moments and 60 effect bounds passed
+C14,C15 five likelihood tests, six-mode scaled error 0.00030568
+
+exact-end.py
+D2 profile, 13 shifts within 1e-10. Dimensionless mean energy 1.915043
+D1-D3 full Choi evolutions checked: 72
+D5-D6 noisy reset thresholds: 36
+D7 late immediate, echo, recovered = 0.50 0.75 0.81830989
+D8 overlap and Helstrom inequalities: 28
+D9 CAR and product preparations: 36 reduced states with complex overlaps verified.
+D10 Bell channel and 40 phase-resolved echo tests passed.
+
+gap-clock.py
+G2-G4 16 binary product tests, 12 clock channels, compression and entropy passed
+G4-G5 64 conditional representative tables, failure and cost bounds passed
+G5-G6 8 cyclic median trees, 16376 nodes, weighted cuts and fee tests passed
+
+echo-time.py
+H2 coherence support and strict-onset checks passed.
+H3-H5 spectral peeling and three-node optimum 0.788675135
+H6-H7 Bell steering, initial and late success levels 0.500000000 0.750000000 0.833333333 0.875000000
+H8 integral by a finite grid, approximately 0.926656
+H9 paired-angle and trace-distance checks passed.
+H10 inverse phases, controlled bypass, compression and sign tests passed.
+H11 interpolation, asymmetric support and coefficient checks passed.
+
+no-delay.py
+I2/I3: 48 exact schedules, real-time amplitudes, complex truncated rows, Poisson constants OK
+I6/I7: s = 1.00, d = T = 1, b = 0.169168674, classical = 0.505477904, qubit = 0.508216856
+I6/I7: s = 1.25, d = T = 1, b = 0.133165853, classical = 0.503114078, qubit = 0.504671117
+I6/I7: s = 2.25, d = T = 1, b = 0.0726418027, classical = 0.500692007, qubit = 0.501038010
+I6/I7: s = 4.00, d = T = 1, b = 0.0406457469, classical = 0.500149145, qubit = 0.500223718
+I8: s = 10 exponents 5.8040569, 4.0020714
+I8: s = 100 exponents 5.9785801, 4.0000207
+I8: s = 1000 exponents 5.9978382, 4.0000002
+I8: s = 10000 exponents 5.9997836, 4.0000000
+I9/I10: polarization, projection branch weights and full process ranks 16, 81, 256 OK
+
+sampling.py
+J1-J2: 160 spectra/degree/power cases with 801 phases each passed.
+J3-J4: shifts, visible registers, sinc interpolation, pure point return passed.
+J1/J5: left translation of the four-pulse identity verified on 160 examples.
+
+registry.py
+Preserved all previous 862 records without change.
+References verified: 1799 files: 371
+949 entries, search, routes and display checks passed.
+
+build.py
+Print margins [28, 60, 24, 58, 67, 88, 80, 46] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.

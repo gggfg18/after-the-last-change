@@ -1,0 +1,22 @@
+grid.py
+Checked 2013 endpoint pairs. Grid strictly above continuum in 522.
+a=1 p=2 L=1 eps=1/10 s=0 t=1. Continuous optimum 14/45
+mesh 1/2    graph 3/5    gap 13/45
+mesh 1/4    graph 9/20    gap 5/36
+mesh 1/8    graph 13/40    gap 1/72
+mesh 1/16    graph 13/40    gap 1/72
+mesh 1/32    graph 13/40    gap 1/72
+mesh 1/64    graph 13/40    gap 1/72
+mesh 1/9    graph 14/45    gap 0
+
+periods.py
+Y9–14: bounds verified at 24 scale/ratio pairs and six exact half-period witnesses
+
+registry.py
+Preserved all previous 486 records without change.
+References verified: 1054 files: 273
+500 entries, search, routes and display checks passed.
+
+build.py
+Print margins [13, 87, 151, 141] [38, 38, 38, 38]
+4 pages, 202 slider states, 4 viewport sizes, 2 external links and register IDs checked.

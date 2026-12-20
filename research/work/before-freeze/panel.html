@@ -1,0 +1,101 @@
+<aside id="island">
+<style>
+#island{max-width:850px;margin:18px auto;color:#e2eee8;background:#123c40;font-family:'Microsoft YaHei',sans-serif;line-height:1.75;border-top:5px solid #edbd7d}
+#island>div{padding:clamp(20px,5vw,42px)}
+#island header{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px;letter-spacing:1px;color:#9dd3c4;margin-bottom:22px}
+#island h1{color:#fff9ee;font-family:inherit;line-height:1.32;border:none;margin:0;font-size:clamp(25px,4vw,36px)}
+#island .story{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#0c3035;padding:15px 12px;border-radius:4px;margin:20px 0 10px}
+#island figure{margin:0;min-width:0;text-align:center;font-size:14px}
+#island figure svg{width:100%;height:auto;max-height:154px}
+#island figcaption{color:#eefbf5}
+#island .line{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:20px}
+#island h2{margin:0;font-family:inherit;color:inherit;font-size:20px;border-color:#eeb978}
+#island output{font-size:17px;color:#eeb978}
+#island input{accent-color:#f2c17b;width:100%;min-height:28px;margin:0}
+#island .result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#island .result span{border-bottom:1px solid #548380;padding:0 0 10px;font-size:15px}
+#island strong{font-size:clamp(26px,4.1vw,37px);line-height:1.25;display:block;font-variant-numeric:tabular-nums;color:#83ddc5}
+#island .result span+span strong{color:#ffc685}
+#island .chart{display:block;width:100%;height:auto;margin-bottom:12px}
+#island small{display:block;font-size:14px;color:#badcd5}
+#island a{color:#ffda9d;font-size:14px}
+#island nav{margin-top:18px;display:flex;gap:0 1.3em;flex-wrap:wrap}
+@media(max-width:500px){#island figure{font-size:12px}#island .story{gap:6px;padding:13px 5px}#island .result span{font-size:13px}#island small{font-size:13px}}
+#island #choice{display:flex;gap:7px;margin:0 0 22px}
+#choice button{padding:8px 15px;background:transparent;color:#cde7e2;border:1px solid #64928a;font:inherit;font-size:14px;cursor:pointer;border-radius:4px}
+#choice [aria-pressed=true]{background:#e0eee6;color:#143d40;border-color:#e0eee6}
+#island .key{display:flex;align-items:center;gap:7px;color:#cee3dc;font-size:14px;margin:5px 0}
+#island i{display:inline-block;height:3px;width:21px;background:#83ddc5}
+#island i+i{background:#ffc685;margin-left:8px}
+@media(max-width:500px){#island .key{font-size:12px}#choice button{padding:7px 11px}#island .chart text,#island #logaxis{font-size:19px}#island #universe .result span{font-size:12px}}
+@media print{#island{display:none}}
+#island #choice{flex-wrap:wrap}#island .result{margin:11px 0}#island .result strong{padding-top:5px}#island .chart text{font-family:'Microsoft YaHei',sans-serif}#island .bottom{border-top:1px solid #548380;padding-top:14px;margin-top:16px}#island a:hover{color:white} #island .center{padding:4px 0 6px}#island .line{margin-top:15px}#island .line h2{font-size:18px}
+</style>
+<div>
+<header><span>最后一次变化之后　/　第 49 版</span><span>条件证明 · 本地研究稿</span></header>
+<div id="choice"><button aria-controls="sphere" aria-pressed="true">01　静止后的世界</button><button aria-controls="race" aria-pressed="false">02　只留下先后</button></div>
+<div id="sphere">
+<h1>反应停了，时间还剩下什么？</h1>
+<p>把一个封闭的宇宙摊成从北极到南极的一条线。两处反应从两端出发，把当地储存的能量变成热。相遇后各处的物质都停在自己的终态。</p>
+<div class="line"><h2><label for="day">沿着物质的世界线前进</label></h2><output id="date" for="day"></output></div>
+<input id="day" type="range" min="0" max="16" step=".05" value="9">
+<svg class="chart" viewBox="0 0 640 245" role="img" aria-label="各地的活化程度在反应抵达时固定。横坐标为从北极起的距离。">
+<defs><linearGradient id="glow" x2="0" y2="1"><stop stop-color="#8bddcb" stop-opacity=".3"/><stop offset="1" stop-color="#8bddcb" stop-opacity=".025"/></linearGradient></defs>
+<path stroke="#43686a" fill="none" d="M60 28H602 M60 99H602 M60 170H602 M60 28V170"/>
+<g fill="#d6efec" font-size="17" text-anchor="end"><text x="48" y="35">1</text><text x="48" y="105">0.5</text><text x="48" y="177">0</text></g>
+<path id="zf" fill="url(#glow)"/><path id="zz" fill="none" stroke="#8ce2cb" stroke-width="4"/>
+<path id="ff" fill="none" stroke="#d0e2df" stroke-width="2" stroke-dasharray="5 7"/>
+<rect x="60" y="187" width="542" height="11" rx="4" fill="#486367"/><rect id="north" x="60" y="187" height="11" rx="4" fill="#ffc47a"/><rect id="south" y="187" height="11" rx="4" fill="#ffc47a"/>
+<g fill="#d6efec" font-size="17"><text x="60" y="227">北极</text><text x="331" y="227" text-anchor="middle" id="pct"></text><text x="602" y="227" text-anchor="end">南极</text></g>
+</svg>
+<div class="key"><i></i>物质活化程度<i></i>已反应区域　┄　最终剖面</div>
+<div class="result" aria-live="polite"><span>已留下的反应时长<strong id="record"></strong></span><span id="ageLabel">停下后的几何年龄<strong id="age"></strong></span></div>
+<small id="msg" class="center"></small>
+<div class="line"><h2><label for="delay">第二个反应晚多久出发</label></h2><output id="lag" for="delay"></output></div>
+<input id="delay" type="range" min=".1" max="8" step=".1" value="2">
+<small>选取两个对跖点的示例，横向全程需 8 个时间单位，第二个反应延迟 d，相遇日为 (8+d)/2。活化曲线取 κ=1、c=2。展示的是一组指定核位置的几何推演。随机模型的概率另见 BF07、BF12。读数由图外给出。</small>
+<nav><a href="#BF03">物质与能量</a><a href="#BF10">留下的记忆</a><a href="#BF11">几何年龄</a></nav>
+</div>
+<div id="race" hidden>
+<h1>没有日期，谁先谁后？</h1>
+<p>甲、乙各有一串事件。开头两边一样多，每一步让其中一方少一个。一路走到合计只剩两个事件，双方各剩一个的概率有多大？</p>
+<div class="line"><h2><label for="bias">较长一方先动的概率</label></h2><output id="chance" for="bias"></output></div>
+<input id="bias" type="range" min="50" max="80" value="55" step=".5">
+<div class="key"><i></i>所选规则<i></i>始终公平</div>
+<svg class="chart" viewBox="0 0 640 253" role="img" aria-label="从各半出发到总数二时各余一次的概率，起始总数从四到两千零四十八">
+<path d="M65 25H600M65 81H600M65 137H600M65 193H600" fill="none" stroke="#507476"/>
+<g fill="#cae4df" font-size="16" text-anchor="end"><text x="57" y="31">90%</text><text x="57" y="87">60%</text><text x="57" y="143">30%</text><text x="57" y="199">0%</text></g>
+<g fill="#cae4df" font-size="16" text-anchor="middle"><text x="65" y="220">4</text><text x="184" y="220">16</text><text x="303" y="220">64</text><text x="422" y="220">256</text><text x="541" y="220">1024</text><text x="333" y="247">起始事件总数</text></g>
+<path id="biased" stroke="#83ddc5" fill="none" stroke-width="4"/><path id="fair" stroke="#ffc685" fill="none" stroke-dasharray="6 4" stroke-width="3"/><g id="dots"></g></svg>
+<div class="result"><span>从 2048 个事件开始<strong id="p2048"></strong></span><span>从无限过去开始<strong id="infty"></strong></span></div>
+<small id="reason"></small>
+<p>当两边一样长时，下一步各占一半。任一方清零后只剩另一方。图中曲线由有限步递推得到，右侧给出 BF31–32 构造的无起点顺序律结果。它仍然需要先后关系和规则。</p>
+<nav><a href="#BF25">公平的极限</a><a href="#BF31">微弱反馈</a><a href="#BF44">能否恢复日期</a></nav>
+</div>
+<nav class="bottom"><a href="#BF01">全文 30 页</a><a href="#BF37">下一次量子跳</a><a href="#BF59">结论</a><a href="Proof-Register-v49.html">累计清单</a><a href="No-Program-v48.html">前篇</a></nav>
+</div>
+<script>
+(()=>{const $=s=>document.getElementById(s), f=n=>n.toFixed(2), pct=n=>f(100*n)+'%', set=(s,n)=>$(s).textContent=n
+function fire(){
+ const t=+$('day').value,d=+$('delay').value,T=(8+d)/2, a=Math.min(t,T)/8,b=Math.max(0,Math.min(t,T)-d)/8
+ function vol(r){return r-Math.sin(2*Math.PI*r)/(2*Math.PI)}
+ set('date','t = '+f(t));set('lag',f(d));set('record',f(Math.min(t,T)));set('age',t<T?'还在变化':f(t-T));set('pct','已反应体积 '+pct(vol(a)+vol(b)))
+ set('msg', t<T?'还有未转化的物质。继续向右移动到模型日期 '+f(T)+'，观察曲线何时停住。':'反应在模型日期 '+f(T)+' 结束。继续向右移动，物质留下的记录不会改变，几何年龄仍会增加。')
+ function path(u){const xs=Array.from({length:129},(_,i)=>i/16).concat([T,8-b*8,a*8]).sort((x,y)=>x-y)
+ return xs.map((x,i)=>(i?' L':'M')+f(60+542*x/8)+' '+f(170-142/(1+Math.exp(2-Math.min(u,x,d+8-x))))).join('')}
+ $('zz').setAttribute('d',path(t));$('zf').setAttribute('d',path(t)+'L602 170 H60Z');$('ff').setAttribute('d',path(T))
+ $('north').setAttribute('width',542*a);$('south').setAttribute('width',542*b);$('south').setAttribute('x',602-542*b)
+}
+function odds(p){let a=new Float64Array(2050),b=a.slice(),v=[];a[1]=1
+for(let k=3;k<=2048;k++){for(let i=1;i<k;i++){let u=2*i===k?.5:2*i>k?p:1-p;b[i]=u*a[i-1]+(1-u)*a[i]}[a,b]=[b,a];if(!(k&(k-1)))v.push(a[k/2])}return v}
+const fair=odds(.5)
+function update(){let p=+$('bias').value/100, v=odds(p)
+const x=i=>65+535*i/9,y=p=>193-168*p/.9,plot=vs=>vs.map((q,i)=>(i?'L':'M')+f(x(i))+' '+f(y(q))).join('')
+$('biased').setAttribute('d',plot(v));$('fair').setAttribute('d',plot(fair));$('dots').innerHTML=v.map((q,i)=>'<circle cx="'+x(i)+'" cy="'+y(q)+'" r="4.5" fill="#a6edda"/>').join('')
+set('chance',pct(p));set('p2048',pct(v[9]));set('infty',p===.5?'无法成立':pct((2*p-1)/p))
+set('reason',p===.5?'越往前追溯，两者在低层同时活跃的概率越接近零。公平规则无法容纳两条都从无限过去延续的链。':'反馈使两边有机会一起走到最后两步。无起点构造中，这个概率为 (2p−1)/p。两条链在遥远过去都活跃。')}
+function tab(){let r=location.hash==='#race';$('sphere').hidden=r;$('race').hidden=!r;document.querySelectorAll('#choice button').forEach((e,i)=>e.setAttribute('aria-pressed',String(i===+r)))}
+document.querySelectorAll('#choice button').forEach(e=>e.onclick=()=>{history.replaceState(null,'','#'+e.getAttribute('aria-controls'));tab()})
+$('day').oninput=$('delay').oninput=fire;$('bias').oninput=update;fire();update();tab()
+})()
+</script></aside>

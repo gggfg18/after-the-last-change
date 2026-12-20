@@ -1,0 +1,33 @@
+<section class="sheet" id="p6">
+<h2>如果只差一点点，它还会停住吗？</h2>
+<p class="lead">取一张完全静止的宇宙快照。若初始半径只多极小的一点，又给它相应的向外速度，宇宙会怎样？</p>
+<p>在第 3 页的模型里，让 z 从头到尾为零，设 x = b²。方程直接化成 x″ = 2(x − 1)。任取足够小的 δ &gt; 0，下式都严格满足约束和演化方程。</p>
+<div class="eq">x(s) = 1 + δ exp(√2 s)，　ρ = 3/(2x²)，　P = ρ/3.</div>
+<div class="viz">
+<div class="cap">精确解　 /　 初始差异与离开静态的时间</div>
+<svg id="leave" viewBox="0 0 610 155" role="img" aria-label="初始偏差越小，到达百分之一偏差的时间越长"></svg>
+<label for="power">初始偏差 10 的指数 <input type="range" id="power" min="-30" max="-3" step="1" value="-12"><output id="pwr"></output></label>
+<p class="note" id="when"></p>
+</div>
+<h3>更一般的结论，连特殊反应律也可去掉</h3>
+<p>恢复 κ = 8πG。考虑任意闭合 FLRW 静态平衡，半径 a<sub>*</sub>，固定粒子总数，单位粒子熵 σ 不减，平衡内变量为 z<sub>*</sub>。假设局部解在正常邻域内可继续，温度为正，在 σ<sub>*</sub> 处平衡能量密度受其切平面从下方支撑。具体要求为</p>
+<div class="eq">ρ(n,σ,z) ≥ ρ<sub>*</sub> + (ρ<sub>*</sub> + P<sub>*</sub>)(n/n<sub>*</sub> − 1)　(σ ≥ σ<sub>*</sub>).</div>
+<p>例如，比内能 E(v,σ<sub>*</sub>,z) 凸且 E<sub>z</sub>|<sub>*</sub> = 0 时，由 E ≥ E<sub>*</sub> − P<sub>*</sub>(v − v<sub>*</sub>) 乘 n 得上式。记 y = a/a<sub>*</sub>，则 n/n<sub>*</sub> = y<sup>−3</sup>，κ(ρ<sub>*</sub> + P<sub>*</sub>) = 2/a<sub>*</sub>²。弗里德曼约束相减给出</p>
+<div class="eq">a<sub>*</sub>²H² ≥ (2/3)(y<sup>−3</sup> − 1) + 1 − y<sup>−2</sup> = (y−1)²(y+2)/(3y³).</div>
+<p>选 y 略大于 1，σ、z 取平衡值，H 取约束正根，可使初值任意近。只要还在邻域内，H 不能过零，且 ẏ ≥ (y−1)/(√3 a<sub>*</sub>)。因此必在有限时间离开固定邻域。<strong>这排除了李雅普诺夫稳定性。</strong>改动初态与从完全相同的静态自行重启是两个问题。</p>
+<p class="cite">背景参见 <a href="https://arxiv.org/abs/gr-qc/0302094">Barrow 等对爱因斯坦静态宇宙的稳定性研究</a>。切平面不等式的推导仅针对上述假设。</p>
+</section>
+<section class="sheet" id="p7">
+<h2>永远不停，能有多像已经停了？</h2>
+<p>把物质反应的相对速率 L² 限制在一个很大但有限的值。能否在改变结局的同时，保留实验所能看到的全部精度？</p>
+<h3>构造永远追不上零点的一族解</h3>
+<p>取光滑非增函数 χ，位于 0 到 1 之间，在 x ≤ 1 时为一，x ≥ 2 时为零。参数 M 大于初始 L。保持 F = exp(−L²) 和 b = exp(−F)。将第 3 页中的 L′ = L² 改成</p>
+<div class="eq">L′ = v<sub>M</sub>(L) = M² ∫₀<sup>L/M</sup> 2r χ(r) dr，　Dz = −z v<sub>M</sub>(L).</div>
+<p>在 L ≤ M 时两套规律相同。在 L ≥ 2M 时 v<sub>M</sub> 是正常数，故 z 从此作指数衰减。每个有限 M 的反应律在零点附近线性，任何有限时间都有 z &gt; 0、h &gt; 0。引力也要重新匹配。设 v = v<sub>M</sub>(L)，以 v′ 表示对 L 求导。</p>
+<div class="eq">h<sub>M</sub> = 2LvF，　h′<sub>M</sub> = 2v[(1−2L²)v + Lv′] F<br>Q<sub>M</sub> = 2(1 − exp(2F)) − 4h<sub>M</sub>² − 2h′<sub>M</sub>.</div>
+<p>代回原约束及守恒式即可。Q<sub>M</sub> 与 Q 在分岔前相同，在零点都光滑。因为 L ≥ M 后各阶导数由多项式乘高斯尾控制，Q<sub>M</sub> 的前两阶 z 导数也一致趋零。取充分靠近终点的起始区间，第 4 页的熵增和凸性在这族模型中仍成立。</p>
+<h3>为什么能保证整段未来都很接近？</h3>
+<p>两个解从同样的初值出发，直到 s = −1/M 完全重合。此后两边都满足 L ≥ M 或已经静止。对任意固定 j，|∂<sub>L</sub><sup>j</sup>v<sub>M</sub>| ≤ C<sub>j</sub> L<sup>2−j</sup>。因此反复应用 v<sub>M</sub>∂<sub>L</sub> 后，z 及其导数由多项式乘 exp(−L) 控制，几何偏差由多项式乘 exp(−L²) 控制。对数和倒数在终态的正值附近光滑，故也覆盖 σ、n。令 Y = (b,h,ρ,P,n,σ,z)，任意固定有限 k 均满足</p>
+<div class="eq">sup<sub>s ≥ s₀</sub> max<sub>0 ≤ j ≤ k</sub> |∂<sub>s</sub><sup>j</sup>(Y<sub>M</sub> − Y)| → 0　(M → ∞).</div>
+<aside><p><strong>检验边界</strong>　仅凭这些量及其有限阶导数的固定绝对误差带，不能对整族模型稳健地判定“精确停下”。若能测量近零响应斜率、改变初态、获得越来越高的精度或另有微观理论，结论可能改变。这里没有证明两套规律本身在零点一阶接近。</p></aside>
+</section>

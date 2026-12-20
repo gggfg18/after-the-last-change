@@ -1,0 +1,46 @@
+{
+  "alpha_each": "0.025",
+  "assignment": "Independent fair label per trial, hidden from clock and classifier",
+  "batch_rule": "Shared snapshot times require both candidate times fixed independently of paths and labels. Conditional on those times all paths and labels are independent.",
+  "created_utc": "2026-12-14T03:01:24+00:00",
+  "csv_fields": [
+    "trial_id",
+    "source",
+    "target",
+    "elapsed_s",
+    "state",
+    "prediction"
+  ],
+  "family": "Bonferroni: two one-sided binomial tests, family alpha 0.05",
+  "invalid": "Reject the entire confirmatory analysis on any invalid row or window violation.",
+  "measurement": "One terminal state. No timestamps, label or trajectory for prediction.",
+  "n": 4096,
+  "nulls": [
+    "two_state_window_upper_bound",
+    "0.91"
+  ],
+  "sampling": "Independent restarts. No label-dependent preparation or state-dependent timing.",
+  "schema": "final-state-v1",
+  "source": "emulated",
+  "source_definition": "Wall-clock timed software Markov simulation, not a hardware energy measurement",
+  "states": {
+    "long": [
+      "C"
+    ],
+    "short": [
+      "A",
+      "B"
+    ]
+  },
+  "stopping": "Exactly n consecutive trials. No interim decision, retries, replacement or deletion.",
+  "windows_s": {
+    "long": [
+      "1.99",
+      "2.01"
+    ],
+    "short": [
+      "0.09",
+      "0.11"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+no_flow.py
+A3/A4: 1200 EOS and velocity samples, three spacelike tilts each
+A11: signed weak identity at four endpoints
+H2-H4: lambda=0.0, optical diameter=3.14159265, Z=19.73920880
+H2-H4: lambda=0.1, optical diameter=2.99370910, Z=19.25793316
+
+einstein_wave.py
+B2-B4, B9: 128 tilted stationary frames, symbol, conormal and signed trace checks
+B4: 36 periodic multiplier identities, both signs of stress work
+B5: 41 exponents, 13120 nonnegative mixed estimates and Jensen tests
+
+lumpy_sphere.py
+C1-C6 lambda=0.01 rho=[1.4696993,1.5200000] P=[0.4900997,0.5000000] sound^2=[0.1921107,0.2015968]
+C7-C8 lambda=0.01 N_max=1.00498755, pole-equator deficit=0.09966816, exponential time bound=23.1920204
+C1-C6 lambda=0.04 rho=[1.3751572,1.5800000] P=[0.4615810,0.5000000] sound^2=[0.1697124,0.2063492]
+C7-C8 lambda=0.04 N_max=1.01980324, pole-equator deficit=0.19738036, exponential time bound=11.7669604
+C1-C6 lambda=0.10 rho=[1.1693266,1.7000000] P=[0.4097216,0.5000000] sound^2=[0.1300281,0.2156863]
+C7-C8 lambda=0.10 N_max=1.04879939, pole-equator deficit=0.30613945, exponential time bound=7.6536805
+381 Einstein profiles, 771 thermodynamic data, 27 short and 48 long arcs passed.
+
+changing_sphere.py
+E1: terminal metric and stress at 31 latitudes, 21 lapse derivatives passed
+E2-E6: 36 inhomogeneous states passed Ricci, Euler, density, particle,
+          inverse EOS, thermodynamic derivatives, entropy and Hessian checks
+E7 z=0.0 past-minus-terminal density=6.60000001e-08
+E7 z=0.5 past-minus-terminal density=6.21125924e-08
+E7 z=1.0 past-minus-terminal density=4.96831460e-08
+E8: total integral of |A'|/epsilon=1.000000000000
+
+local_start.py
+F1-F4: reaction, energy, auxiliary source and entropy checks 256
+F5: projected curvature-gradient probes 24
+F3: moving-frame principal symbols and gauge data 160
+
+extinction_test.py
+G: 50 Osgood shells; p=1 shell at L=64 is 0.7009596806 (limit log 2)
+G: integral from L=1 to infinity, p=1.001, 1.5, 2, 3: 1000.997794 2.295587149 1 0.3068528194
+G: p=1 entropy / [D log^p(1/D)] with lapse factor at L=512 1.08934524; limit 1.10000000
+G: p=1.001 entropy / [D log^p(1/D)] with lapse factor at L=512 1.08858408; limit 1.09923780
+G: p=1.25 entropy / [D log^p(1/D)] with lapse factor at L=512 0.91469216; limit 0.92498606
+G: p=1.5 entropy / [D log^p(1/D)] with lapse factor at L=512 0.76804095; limit 0.77781746
+G: p=2 entropy / [D log^p(1/D)] with lapse factor at L=512 0.54150592; limit 0.55000000
+G: p=2.5 entropy / [D log^p(1/D)] with lapse factor at L=512 0.38178780; limit 0.38890873
+G: p=3 entropy / [D log^p(1/D)] with lapse factor at L=512 0.26917881; limit 0.27500000
+G: p=4 entropy / [D log^p(1/D)] with lapse factor at L=512 0.13380691; limit 0.13750000
+G: 88 evolving samples and 8 past endpoints; density, entropy, derivatives, and asymptotic ratios passed.
+
+cone_cover.py
+D3: timelike interpolations 186 and 12 dimension-one pullbacks
+D6-D7: shell volumes 64 checks; d=2,3,4,7
+D9-D11: matched radius boost pairs 24 at rapidities up to 128
+
+log_limit.py
+D15 exact D5 checks: 324, nonzero mixed term: 162, negative P: 108
+
+registry.py
+Preserved all previous 1563 records without change.
+References verified: 2576 files: 458
+All categories passed.
+All chapter links passed.
+Rendered chapters 250 math 45233
+1632 entries, search, routes and display checks passed.
+
+build.py
+Print margins [113, 147, 112, 108, 128, 108, 128, 71] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+No-Restart-v25-Proofs 28 pages
+Milne-v25 9 pages

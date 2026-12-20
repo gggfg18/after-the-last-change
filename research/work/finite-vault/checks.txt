@@ -1,0 +1,48 @@
+archive-law.py
+A1-A4: exact marginals for 598 nonempty schedules, 10 machines
+A5: scalar blank and every leading Gram rank, 33 horizons
+A6: 120 dilation matrices and 240 pure/mixed bounds
+A7-A8: exact rational comparisons. Three vertices [307.337408 297.764616 266.354768] d >= 267 upper 398
+A8: 48 rational vertex certificates, strengthened lower bound 284
+A9-A10: 13871 schedule/letter pairs
+A11: three missed-reading counterexamples
+A12: 48 uniform stopping machines, first entry and all-or-no subsequent checks
+
+queries.py
+B1-B9: 20 frames, 2820 query lists, two block bounds, mixed states and deletion checks
+B5-B7: five prime-field power sum constructions and tensor rank checks
+B10: all 35 triples, 14 optimal. Single 7/9, joint 35/81.
+
+quiet.py
+C2-C5: 30 lattice reconstructions, exact blank and window maxima checked.
+C6-C7: 24 dual polynomials and 15 independent linear programs checked.
+C8: m=1 predicted amplitude coefficient 1.03549294, h=.0025 ratio 1.002522
+C8: m=2 predicted amplitude coefficient 1.56619895, h=.0025 ratio 1.002830
+C8: m=3 predicted amplitude coefficient 0.60409260, h=.0025 ratio 1.011975
+C8: m=4 predicted amplitude coefficient 0.64443553, h=.0025 ratio 1.017995
+C8: m=5 predicted amplitude coefficient 0.36622644, h=.0025 ratio 1.050514
+C9-C11: m=3, variance in pi^2 units 0.75000000
+C9-C11: m=4, variance in pi^2 units 0.75007501
+C9-C11: m=5, variance in pi^2 units 0.75007501
+C11: four levels, one percent window. Error 9.3897246996e-13, reset distance >= 0.0099990310
+
+dense.py
+D1-D3: Smith-Volterra measure and complement entropy verified.
+D4-D7: 694 free spans, 28 jump identities, 7 kernel tables.
+D8: 1500 varying-scale counting tests passed.
+D9: isolated double rotation, endpoint return and 12 dense cycles passed.
+
+witness.py
+E1-E2: full enumeration through six positions for two steps and five for three steps.
+E3-E4: 60 mixed-state tests. Exact weighted threshold gives 352 to 404. Uniform target gives 9999.
+E5-E6: 36 interval programs against exhaustive choices.
+
+registry.py
+Preserved all previous 1022 records without change.
+References verified: 1968 files: 395
+1070 entries, search, routes and display checks passed.
+
+build.py
+Print margins [48, 22, 103, 106, 60, 144, 78, 113] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 5 expected 5
+A4 proof, PDF links and web interaction checks passed.

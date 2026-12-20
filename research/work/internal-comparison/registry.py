@@ -1,0 +1,188 @@
+"""Offline searchable proof register. Local links are checked before archiving."""
+import os,base64,re,json,html
+from pathlib import Path
+from markdown_it import MarkdownIt
+from playwright.sync_api import sync_playwright
+p=Path(__file__).resolve().parent
+os.chdir(p)
+old=p.parent/'infinite-change'
+v2=p.parent/'rare-directions'
+v3=p.parent/'lasting-record'
+v4=p.parent/'clock-drift'
+v5=p.parent/'silent-time'
+v6=p.parent/'internal-reader'
+v7=p.parent/'update-budget'
+v8=p.parent/'late-universe'
+v8plus=p.parent/'time-equivalence'
+v9=p.parent/'time-from-events'
+out=p.parents[1]/'outputs';out.mkdir(exist_ok=True)
+catalog=[('P','记录者与时间','current',59),('Z','从变化找时间','current',60),('Y','时长的等价','current',14),('X','宇宙还分得清多久吗','current',80),('W','谁来触发下一次','current',66),('V','谁能认出最后一次','current',58),('U','变化能消失吗','current',44),('T','等待与读数','current',44),('S','记录与时间','current',30),('N','方向与活动','current',44),('C','零度与宇宙','previous-cosmos',10),('K','有限时钟','previous-clock',18),('R','记录与终止','previous-record',37),('L','回归与几何','previous-late',55)]
+md=MarkdownIt('commonmark',{'html':False}).enable('table')
+def read(f):return Path(f).read_text('utf8')
+def math(m):
+    s=m[0];display=s.startswith('$$')
+    e='div' if display else 'span'
+    return '<'+e+' class="math">'+html.escape(s.strip('$').strip())+'</'+e+'>'
+def render(s):
+    ms=[]
+    def sub(m):
+        ms.append(math(m))
+        return 'FORMULA'+str(len(ms)-1)+'Z'
+    v=md.render(re.sub(r'\$\$[\s\S]*?\$\$|\$[^$\n]+\$',sub,s))
+    v=re.sub(r'FORMULA(\d+)Z',lambda m:ms[int(m[1])],v)
+    return re.sub(r'<p>(<div class="math">.*?</div>)\s*</p>',r'\1',v,flags=re.S)
+kp=old/'package/dist'
+def inline(m):
+    raw=(kp/m[1]).read_bytes()
+    return 'src:url(data:font/woff2;base64,'+base64.b64encode(raw).decode()+') format("woff2")'
+css=re.sub(r'src:url\(([^)]+\.woff2)\)[^}]+',inline,read(kp/'katex.min.css'))
+doc="""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>时间与变化 · 已证命题清单</title><style>"""+css+"""
+*{box-sizing:border-box}body{margin:0;color:#142c3b;background:#f4f6f4;font:16px/1.84 'Microsoft YaHei',sans-serif}
+header{background:#102f41;color:white;padding:38px max(calc(50% - 490px),5%)}h1,h2{font-family:'Noto Serif SC',SimSun,serif;line-height:1.4}
+h1{font-size:clamp(27px,5vw,39px);margin:10px 0}header p{margin:6px 0 12px;max-width:810px}small{color:#badeda;letter-spacing:2px}
+header a{color:#ffe5ae;white-space:nowrap;display:inline-block}a{color:#076256;text-underline-offset:4px}header a{margin-right:15px}header h1{text-wrap:balance}
+nav{background:#fff;border-bottom:1px solid #c4d4d6;position:sticky;top:0;z-index:3;padding:12px 5%}
+.row,main{max-width:980px;margin:0 auto}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+input,button{font:inherit;color:#163d4a;background:#fff;border:1px solid #a5bfc0;border-radius:7px;padding:4px 11px}
+input{flex:1;min-width:125px}button{cursor:pointer;font-size:14px}button[aria-pressed=true]{background:#075f57;color:white}
+main{padding:12px 0 70px;width:92%}article,details{padding:20px 26px;margin:14px 0;background:white;border:1px solid #d2dfdd;border-radius:8px;overflow-wrap:anywhere;scroll-margin:228px}
+summary{cursor:pointer;color:#07554f;font-weight:600}details table{display:block;overflow-x:auto;max-width:100%}h2{font-size:22px;margin:0 0 11px}h2 a{text-decoration:none;margin-right:12px;font:600 16px/1.8 Consolas;color:#a3381d}
+p{margin:6px 0}article:target,details:target{border:2px solid #cf6634}.katex{font-size:1.05em}.katex-display{margin:.35em auto}.math{max-width:100%;overflow-x:auto;vertical-align:middle}span.math{display:inline-block}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f6f6;padding:15px;font:15px/1.65 Consolas,monospace}
+details h1{font-size:25px}details h2{margin-top:20px}td,th{padding:6px;border-top:1px solid #bed1d0}table{font-size:14px}
+footer{margin:25px auto;color:#425e66}#status{font-weight:600;color:#155660}
+@media(max-width:620px){article,details{padding:18px 14px}nav{padding:9px 4%;position:static}article,details{scroll-margin:8px}input{flex-basis:75%}.row{gap:5px}button{font-size:13px;padding:3px 8px}h2{font-size:19px}header{padding-block:25px}header p{font-size:14px}}
+</style></head><body><header><small>最后一次变化之后　 /　研究索引　·　10</small>
+<h1>时间与变化 · 619 条研究记录</h1>
+<p>收录已给出条件证明、构造或反例的结论。K01、K02 明确记录了旧猜想被推翻。每条都有引用编号，需连同条件使用。清单没有把物理假设当成观测事实。</p>
+<a href="Internal-Time-v10.html">图解导读 ↗</a><a href="#P57">间隔尺度</a><a href="#P05">最后的日期信息</a><a href="#P08">平衡反例</a><a href="#P12">十态与十一态</a><a href="#P25">平均最快</a><a href="#P29">首报</a><a href="#P39">干扰</a><a href="#P48">量子记忆</a><a href="#P50">速率</a><a href="#Z01">最后一次以后</a><a href="#Z57">互相校时</a><a href="#Z08">有限证书</a><a href="#Z19">无限逼近</a><a href="#Z20">箭头</a><a href="#Z27">四格钟</a><a href="#Z37">第一把尺</a><a href="#Z44">三环界</a><a href="#Z52">实测次数</a><a href="#Y02">旧版等价分类</a><a href="#L27">不可辨</a><a href="#X66">局部检验</a><a href="#R34">给定等待</a><a href="Time-Equivalence.html">旧版图解 ↗</a>
+</header><nav><div class="row"><input aria-label="搜索命题" placeholder="输入编号或关键词" id="query">
+<button data-cat="*" aria-pressed="true">全部</button>"""
+for c,label,f,n in catalog:doc+=f'<button data-cat="{c}" aria-pressed="false">{label}</button>'
+doc+='</div></nav><main><p id="status" aria-live="polite"></p><details id="changes"><summary>重返旧问题时，这轮增加了什么？</summary><p>第十版接续 W07、N36、Z01 和 Z57，增加剩余熵产的逆命题、读者容量和一次读取的极限。P12 纠正了固定读头等于固定初态的错误推断。编号包括引用后的推论、构造和反例，未作原创性认定。</p><h3>第九版</h3><p>第九版收录 Z01–Z60。由 R33–R35、L27、T01、L30 和 R37 分别撤去实数时标、维数信息、速度、因果方向及指针校准，新增对精确证明与有限询问的区分。Y03 的无理比结论与 T35 有交叠，Y09 和 Y10 的整数代价及黄金比阶分别见 T36、T37，保留原编号供追溯，不重复计作独立突破。</p><h3>第八版补论</h3><p>第八版补论 Y01–Y14 在 L27 基础上加入所有后续检验，给出三类闭等价关系、最优有限误差界与周期校准代价。</p><h3>第八版</h3><p>第八版新增 X01–X80。X01–X29 从场读数、热链和经典引力分别问有无最后一次。X30–X50 将判别扩大到一生能收到的整片区域。X51–X64 丢掉时间戳，X65–X80 撤去几何对称性，再分三种仪器预算追问短等待是否仍可辨。各篇条件独立。先读 M2、D4、K6、P2 可把握主线。</p><h3>第七版的增量</h3><p>第七版新增 W01–W66。对 V55 去掉外界安排的写入时刻，追问一台自己运行的钟需要多少动作、状态和熵产。对 N14 加入工作记忆与热单元的尺寸限制。换成封闭量子系统，研究仅在末端读一次的条件。对 C06 加入背景光自身的引力和接收器资源限制。各组假设和计价分别见原证明。</p><h3>第六版的增量</h3><p>第六版新增 V01–V58。对 L27 和 U02，把读者放回系统。先判断最后一次能否被认出，再区分相容的概率、可存档的历史与真正读得出的内容，最后放开末次必定存在的假定，给出日期密度的能量代价。最后仅凭可读状态的改写次数推导估计年龄的必要条件。每组的能量账、读取规则与篇内编号各自独立。详见图解第 1、8、17、18 页。</p><h3>第五版的增量</h3><p>第五版新增 U01–U44。由 L27 追问何时物理上能丧失一切可辨等待。T35–T44 的区分能力改由具体的可读算符、复测与能谱推导，再将无限未来截到有限期限，估算精度和维数代价。把主动操作换成被动读取或单纯事件计数，问同一份初态中哪些信息只能靠记忆获得。第 1 至 8 页是主证明，U02、U06、U16 分别给出精确、渐近与有限资源结论。</p><h3>第四版的增量</h3><p>第四版新增 T01–T44。由 S22–S30 的精确定时改为只靠不同物理量的比值，得到时长积分、有限精度反例与恢复条件。再分别限制读数次数、仪器漂移和采样偏差。将 S12 的时间反演条件改成允许速度标签，再定量考察普通非平衡记录的代价。对 R33–R34 增加近似误差、无限状态与两种不同的极限次序，给出 W1–W10，包括稳定加法和只读一次的精确命中率。各篇同名的符号与篇内编号只在该篇有效。</p><h3>第三版的增量</h3><p>第三版新增 S01–S30。把 N44 的首次报告分成平均计数和最短时限两项，加入事件间隔和谱分析得 S01–S05。从 N38 的发送改成有接收器的联合系统，增加保存、读出和年龄估计，得 S06–S12。对 L27 的内部等价问题，限定按先后接收，再加入参考信号，得到 S13–S21。S22–S24 对 S14 加入场方程和可控制的回光实验。S25–S30 在同一系统加入一种物理场，得到最少读数和误差限。</p><h3>第二版的增量</h3><p>第二版新增 N21–N44。N20 中熵产线性下界需要共同的占据下界。撤去这一条件，用固定截止时间的倒放估计、稀有通道的四态反例和按计数截止的活动界，得到 N21–N32。对固定速率另用谱测度给出 N33–N35。把关注点从录像转向机器自己，分定时读数、选择日期和按事件发信三种条件得 N36–N38。允许报告有误，进一步计算可信报告的最大比例和所需物理状态数，见 N39–N42。N43–N44 再要求收到的第一份报告也可信。</p><h3>第一版的增量</h3><p>R01、L07 已经给出独立闪光的反例与条件概率判据。本轮 N01–N05 从能量、鞍点和热史出发，确定哪些无向边会无限次走过，并算出三态例子的严格概率区间。</p><p>K05 对一次末态判别给出限制。N06–N07 改为整部录像或精确计数。L51 的耦合常数改变量没有计入热成本，N08–N14 分开核算净功、最坏电池容量与排熵。C06 的被动收光改为有时限的主动通信，见 N15–N17。</p><p>N10 先规定时刻，N18–N19 撤去排程，检查一条轨迹上真实发生的各次相位变化。N20 又撤去详细平衡，用熵产和计数边的占据概率控制方向误差。全部结论保留模型条件。修改物理假设时请先查原证明。</p></details><details id="models"><summary>查阅前先看模型定义和引用边界</summary>'
+for c,label,f,n in catalog:
+    if c=='K':doc+=render(read(old/(f+'.md')).split('## 一')[0].split('**共同模型。**')[-1])
+doc+='<p>K 组未特别说明时使用上面的假设。其他分组符号互相独立。点击每条标题左侧的编号可复制页内位置。本轮证明在本页下方，其他原文链接使用工作区的相对路径。移动文件时请保留压缩包内的目录层次。</p></details>'
+sources=set();refs=0;records=[]
+appendices={'future':'第十版　G　日期信息与剩余熵产','visits':'第十版　D　有限记忆与访问次数','speed':'第十版　E　容量与等待时间','fastest':'第十版　F　最快判断需要的状态','equilibrium-reader':'第十版　A　平衡中的读者与首次报告','disturbance':'第十版　B　测量的干扰及相对校准','quantum-reader':'第十版　C　量子记忆与自主停机','snapshot':'第十版　H　速率变化与末态读取','scales':'第十版　I　极长间隔的采样条件','finite-rate':'第十版　E7　有限机器的误差','single-history':'J　只给一条历史，不给标准钟','jacobi':'A　从运动轨迹读出时长','order':'B　从无向信号表分出先后','relative':'C　定态中的条件读数','composition':'D　用串接造一把尺','cascade':'E　一段用完还有下一段吗','sampling':'F　没有秒数的转移表','stability':'G　辨认过程需要多少精度','last':'H　还有什么可以叫时间','certificate-time':'I　有限实验能否认出永久沉默',"classification":"Y1–Y5　何时从此再无差别","precision":"Y6–Y10　有误差的等待","periods":"Y11–Y14　校准到有限精度","coupling":"Q　有限作用强度和会走的记忆","locality":"M　每个正常时空点的两次实验","read-energy":"N　两台仪器的能量上界","reset-probe":"O　去掉保持单位算符的条件","peak":"P　途中峰值和操作次数","windows":"A　等待与两次读数","probe":"B　热响应与无穷翻转","vacuum":"C　潮汐与真空几何","late":"D　余生可见区域的判别界","jets":"E　高斯初态的首个不同阶","copies":"F　任意集体测量的代价","tails":"G　相同场矩下仍可判别","energy":"H　只限制能量矩","untimed":"I　从纸带恢复等待和膨胀","weakcurve":"J　极弱膨胀的检测门槛","random-gaps":"K　随机间隔的分布","paperstrip":"L　单条历史的错误比例","branch":"P　容量不足时的最优成功概率","sharpturn":"Z　持续报准且代价低的概率","mirror":"H　九组检验与 65 位下界","exact":"X　任意倍率的长期最小熵产","finitegraph":"Y　有限机器的最小容量","improved":"V　改进有限窗口的达标机器","trigger":"A　拿走外部排程，靠自身跳动知道过了多久","pathlaw":"B　把一整条历史算一次。更强的状态容量下界","tree":"F　同一题目的达标构造。把触发器也计入","retime":"R　从更早和更晚两个日期反推，读准年龄至少要付多少熵产？","asymtree":"G　整机能量不变，仍要付出多少状态容量？","erasures":"E　一个工作比特和不断送来的热单元，能清空多少份新记录？","scale":"Q　纸面上只需五种答案，封闭量子钟能只用五个能级吗？","gears":"D　把外部预排改写换成自己走的相位","thin":"S　能量谱很薄，还能知道自己有多老吗？","jointread":"M　同一只钟能不能读遍未来？一组有限检验的充要条件","horizon":"C　向天空借一只钟，接收器要长到多大？","rewrites":"W　最后改写与年龄估计","verdict":"B　机器自己宣布最后一次","lastreport":"J　误报是否能严格归零","selection":"J 续　按确切日期挑选","calendar":"K　只有大致的日期","dates":"O　没有末次的可能和日期的能量代价","history":"D　任意细分与历史可加","refine":"E　有限细分和三眼反例","deletion":"F　相容的概率与四眼干涉","price":"H　同样的概率和不同的能量","switchboard":"G　恰好翻转一次","readring":"I　读出切换的格子","phasecost":"A　归还相位参照","hold":"C　写入后只读一次","disappear":"A　永久消失与衰减速度","optimal":"J　所需初始能量","duration":"M　有限期限","offset":"V　半步错开的检验","capacity":"Y　期限与精度的乘积","packet":"F　一次波包制备","depth":"D　复测和干预次数","bounds":"H　有误差的两种间隔","pulse":"P　两个误差指数","paths":"Q　相干比较和闭圈","exchange":"E　多份与相关噪声","returns":"B　被动读取的间隔","resource":"G　有限能量与相对年龄",'waiting':'W　所有等待都一样吗','three-fields':'T　三路记录的时间积分','finite-future':'F　有限与无限的共同前史','stable':'V　有界背景与精度','five':'E　五组三路数据','four-blind':'Q　四份记录的两种解释','paired':'P　两路与共同漂移','self-reference':'A　时钟本身的校准','finite-clock':'D　三次、五次、七次','jitter':'J　不准时的触发','age':'B　读方向与记年龄','noise':'I　多少幅度误差会抹去区别','two-samples':'H　两次读数的最坏正确率','field-test':'G　三次读数与有限精度','cosmos':'F　两种宇宙与回光','latch':'B　接收器与年龄','meaning':'C　只看先后顺序','reference':'E　另一只钟','arrival':'A　最少平均计数','faster':'D　缩短时限','joint':'AA　第一盏真正等得到的灯','median':'Y　允许出错后要多少状态','size':'X　全对时的最少状态','tilt':'Z　较低可信度的状态下界','memory-rate':'W　允许部分反向步的报告','memory':'M　它自己还记得吗','hundred':'K　前一百步的分数核算','auto':'P　自治平衡下的两项最优常数','hidden':'U　有隐藏跳动的自治系统','sharp':'V　联合代价和精确常数','budget':'H　任意程序的活动预算','ladder':'L　最优指数与预定时间表','no-drift':'固定截止时刻的方向约束','three':'三态下界','four':'四态反例与单条边','minimal':'J　每次换相都计数','phases':'G　三相均匀占据的反例','switch':'F　双点操作与工作量','floor':'I　从速率比恢复占据下界','dissipation':'E　有限熵产与单向控制','event':'D　事件触发与单条历史','basins':'A1–A8　单调冷却','certificate':'A9　三态概率证书','reset':'B　有限电池','jumps':'固定热浴与有限记忆','entropy':'排熵与复位','photons':'消息与截止时刻'}
+def update(m):
+    global refs
+    ref=m[1]
+    if ref.startswith('../../outputs/Proof-Register-v8.html#'):
+        return 'href="#'+ref.split('#',1)[1]+'"'
+    if ref.startswith(('https:','http:','#')):return m[0]
+    f,_,anchor=ref.partition('#')
+    target=(base/f).resolve()
+    assert target.is_file() and target.is_relative_to(p.parent),ref
+    if anchor:assert re.search(r'''id=["']'''+re.escape(anchor)+r'''["']''',read(target)),ref
+    refs+=1;sources.add(str(target.relative_to(p.parents[1]).as_posix()))
+    if target.stem in appendices and target.parent in (p,old,v2,v3,v4,v5,v6,v7,v8,v8plus,v9) and target.suffix=='.md':
+        return 'href="#proof-'+target.stem+'"'
+    rel=os.path.relpath(target,out).replace(os.sep,'/')
+    return 'href="'+rel+('#'+anchor if anchor else '')+'"'
+for c,label,f,n in catalog:
+    s=read((p if c=='P' else v9 if c=='Z' else v8plus if c=='Y' else v8 if c=='X' else v7 if c=='W' else v6 if c=='V' else v5 if c=='U' else v4 if c=='T' else v3 if c=='S' else old)/(f+'.md'))
+    if c=='N':s+='\n\n'+read(v2/'current.md')
+    entries=list(re.finditer(r'^(?:- )?\*\*('+c+r'\d\d)　(.*?)\*\*',s,re.M))
+    assert len(entries)==n,(f,len(entries))
+    for j,m in enumerate(entries):
+        id_,title=m.groups()
+        assert id_==c+str(j+1).zfill(2)
+        t=s[m.end():entries[j+1].start() if j+1<n else len(s)]
+        t=re.split(r'\n(?:##|---|\*\*重返|\*\*本组|\*\*增量|\*\*再次)',t)[0]
+        fresh=c=='N' and j>=20
+        base=p if c=='P' else v9 if c=='Z' else v8plus if c=='Y' else v8 if c=='X' else v7 if c=='W' else v6 if c=='V' else v5 if c=='U' else v4 if c=='T' else v3 if c=='S' else (v2 if fresh else old)
+        records.append({'id':id_,'group':('本轮结果' if c=='N' and not fresh else label),'title':title.rstrip('。'),'entry':t.strip(),'source':'work/'+base.name+'/'+f+'.md'})
+        t=render(t.strip())
+        doc+=f'<article id="{id_}"><h2><a href="#{id_}">{id_}</a>{title.rstrip("。")}</h2>'+re.sub('href="(.*?)"',update,t)+'</article>'
+prev=json.loads(read(out/'Proof-Register-v9.json'))
+assert len(prev)==560 and [r for r in records if r['id'] in {oldrec['id'] for oldrec in prev}]==prev
+print('Preserved all previous 560 records without change.')
+doc+='<h2>分组证明与反例</h2>'
+for f,title in appendices.items():
+    base=next(z for z in (p,v9,v8plus,v8,v7,v6,v5,v4,v3,v2,old) if (z/(f+'.md')).exists())
+    body=re.sub('href="(.*?)"',update,render(read(base/(f+'.md'))))
+    doc+=f'<details id="proof-{f}"><summary>{title}</summary>{body}</details>'
+doc+='<footer>公式使用 KaTeX 渲染。<a href="Internal-Time-v10.html">返回图解</a></footer></main><script>'+read(kp/'katex.min.js')+'</script>'
+doc+='<details><summary>KaTeX · MIT License</summary><pre>'+html.escape(read(old/'package/LICENSE'))+'</pre></details>'
+doc+="""<script>
+const all=[...document.querySelectorAll('article')],query=document.querySelector('#query'),btn=[...document.querySelectorAll('button')];let cat='*'
+function search(){
+ let n=0,q=query.value.toLowerCase().trim().split(/\\s+/);
+ for(let e of all){e.hidden=!(cat=='*'||e.id[0]==cat)||!q.every(w=>e.textContent.toLowerCase().includes(w));n+=+!e.hidden}
+ btn.forEach(e=>e.setAttribute('aria-pressed',e.dataset.cat==cat));
+ document.getElementById('status').textContent=n?'匹配 '+n+' / '+all.length+' 条':'没有匹配项。试试“能量”“末态”或“复位”。'
+}
+query.oninput=search;btn.forEach(e=>e.onclick=()=>{cat=e.dataset.cat;query.value='';search();document.querySelector('main').scrollIntoView()})
+function jump(){
+ let e=document.getElementById(location.hash.slice(1));if(!e)return;
+ if(e.tagName=='DETAILS')e.open=true;else if(e.hidden){query.value='';cat='*';search()}
+ e.scrollIntoView({block:'start'})
+}
+document.querySelectorAll('.math').forEach(e=>katex.render(e.textContent,e,{displayMode:e.tagName=='DIV',throwOnError:false,strict:false}));
+search();window.addEventListener('hashchange',jump);document.fonts.ready.then(jump);document.addEventListener('click',e=>{if(e.target.hash==location.hash&&location.hash)jump()});
+</script></body></html>"""
+(out/'Proof-Register-v10.json').write_text(json.dumps(records,ensure_ascii=False,indent=2),'utf8')
+page=out/'Proof-Register-v10.html';page.write_text(doc,'utf8')
+Path("references.json").write_text(json.dumps(sorted(sources),ensure_ascii=False,indent=2),'utf8')
+print('References verified:',refs,'files:',len(sources))
+with sync_playwright() as pw:
+    b=pw.chromium.launch()
+    tab=b.new_page(viewport={'width':390,'height':820});errors=[]
+    tab.on('pageerror',lambda x:errors.append(str(x)))
+    tab.goto(page.as_uri());tab.screenshot(path='registry-mobile.png');tab.evaluate('document.fonts.ready')
+    assert tab.locator('article:visible').count()==619
+    tab.locator('#query').fill('P05')
+    tab.locator('#P05 a[href="#proof-future"]').click()
+    tab.locator('#proof-future[open]').wait_for(timeout=5000)
+    tab.locator('#query').fill('Z01')
+    tab.locator('#Z01 a[href="#proof-last"]').click()
+    tab.locator('#proof-last[open]').wait_for(timeout=3000)
+    tab.locator('#query').fill('Y11')
+    tab.locator('#Y11 a[href="#proof-periods"]').click()
+    tab.locator('#proof-periods[open]').wait_for(timeout=3000)
+    tab.locator('#query').fill('X66')
+    tab.locator('#X66 a[href="#proof-locality"]').click()
+    tab.locator('#proof-locality[open]').wait_for(timeout=3000)
+    tab.locator('#query').fill('N03');assert tab.locator('#N03').is_visible()
+    tab.locator('#N03 a[href="#proof-certificate"]').click()
+    assert not errors,errors
+    tab.locator('#proof-certificate[open]').wait_for(timeout=3000)
+    for c,label,f,n in catalog:
+        tab.locator('button[data-cat="'+c+'"]').evaluate('(b)=>b.click()')
+        assert tab.locator('article:visible').count()==n
+    tab.locator('button[data-cat="*"]').evaluate('(b)=>b.click()')
+    tab.evaluate("document.querySelectorAll('details').forEach(e=>e.open=true)")
+    assert tab.locator('.katex-error').count()==0,tab.locator('.katex-error').all_text_contents()[:8]
+    for part in ['future','scales','finite-rate','quantum-reader','equilibrium-reader','speed','visits','disturbance','fastest','snapshot','single-history','jacobi','order','relative','composition','cascade','sampling','stability','last','classification','periods','precision','coupling','locality','read-energy','reset-probe','peak','windows','probe','vacuum','late','jets','copies','tails','energy','untimed','weakcurve','random-gaps','paperstrip','branch','sharpturn','mirror','finitegraph','exact','improved','trigger','pathlaw','tree','retime','asymtree','erasures','scale','gears','thin','jointread','horizon','rewrites','verdict','dates','calendar','selection','lastreport','phasecost','hold','deletion','refine','history','price','switchboard','readring']:
+        assert tab.locator('#proof-'+part+' .katex').count()>10,part
+    assert tab.locator('#proof-disappear .katex').count()>50
+    assert tab.locator('#proof-capacity .katex').count()>30
+    assert tab.locator('#proof-optimal .katex').count()>30
+    assert tab.locator('#proof-three-fields .katex').count()>30
+    assert tab.locator('#proof-waiting .katex').count()>60
+    assert tab.locator('#proof-age .katex').count()>30
+    assert tab.locator('#proof-finite-clock .katex').count()>30
+    assert tab.locator('#proof-noise .katex').count()>50
+    assert tab.locator('#proof-two-samples .katex').count()>25
+    assert tab.locator('#proof-field-test .katex').count()>30
+    assert tab.locator('#proof-reference .katex').count()>20
+    assert tab.locator('#S23 a[href="#proof-cosmos"]').count()==1
+    assert tab.locator('#proof-memory .katex').count()>20
+    assert tab.locator('#proof-sharp .katex').count()>15
+    assert tab.locator('#proof-joint .katex').count()>20
+    assert tab.locator('#proof-median .katex').count()>20
+    assert tab.locator('#N38 a[href="#proof-memory"]').count()==1
+    assert tab.locator('article').count()==len(records)
+    for w in [360,390,820,1280]:
+        tab.set_viewport_size({'width':w,'height':800})
+        assert tab.evaluate('document.documentElement.scrollWidth-window.innerWidth')==0,tab.evaluate('Array.from(document.querySelectorAll("details,table,p,pre")).filter(e=>e.getBoundingClientRect().right>window.innerWidth).map(e=>e.textContent.slice(0,50)).slice(0,5)')
+    assert not errors,errors
+    assert tab.evaluate("Array.from(document.querySelectorAll('a')).filter(a=>a.getAttribute('href').startsWith('#')).every(a=>!!document.getElementById(a.hash.substring(1)))")
+    tab.locator('#query').fill('N38')
+    assert tab.locator('#N38').is_visible()
+    tab.evaluate("location.hash='N36'");tab.wait_for_timeout(200)
+    assert tab.locator('#N36').is_visible()
+    b.close()
+print('619 entries, search, routes and display checks passed.')

@@ -1,0 +1,13 @@
+10 identities, cumulative | finite stopping solution and independent conservation identities
+20 identities, cumulative | Gibbs relation, pressure equation, sign of D eta, Hessian minors
+31 identities, cumulative | sound symbol, arbitrary rate v(L), homogeneous instability
+46 identities, cumulative | AdS boost, induced metric, tangent causal character
+upper bound on |Q_z / z| for L >= 6: 0.00105679606379
+L      z              h              d(sigma)/ds        residual
+6    0.002478752   1.002034e-13   0.0004423669  4.262395e-255
+8   0.0003354626   1.642302e-25     1.44045e-5            0.0
+10    4.539993e-5   7.440152e-41    4.122307e-7  4.162495e-258
+12    6.144212e-6   1.000388e-59    1.087239e-8   1.30078e-259
+16    1.125352e-7  5.420041e-108   6.484053e-12  6.351463e-263
+20    2.061154e-9  3.064271e-170   3.398683e-15            0.0
+PASS | SymPy 1.14.0 | working precision 250 digits

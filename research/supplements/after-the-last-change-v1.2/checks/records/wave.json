@@ -1,0 +1,16 @@
+{
+  "n": 231154,
+  "k": 57788,
+  "threshold": 6965105.044811806,
+  "step": 1.444130817898578e-07,
+  "grid_max_error": 0.00010628420997289834,
+  "t0": -0.0166907935046506,
+  "t1": 0.0166907235903204,
+  "gap_min": 1.0185362179994557e-07,
+  "gap_max": 2.046463711997959e-07,
+  "uniform_dt": 2.5e-07,
+  "uniform_worst": 9.76723380794256e-08,
+  "uniform_sha256": "0a7b31dd66a0f72d3d84dfed181d87bc4ef2539bba725d7ca8e4880ce86f0d1a",
+  "source_sha256": "15d18dfdf897cc25112403453a9f0891e9edfdfe7b13ce72806dd96cebe6f2c5",
+  "bits_sha256": "b6ce2e0a4b769e348df1d4a1fa0a91cd2f2712c33219179623d3b66f6def6f9e"
+}

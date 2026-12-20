@@ -1,0 +1,79 @@
+ring_test.py
+A2/A3: 72 channels x 2 orientations, 3-cell monodromy and Gram checks passed
+A2/A4/A10/A11: 17 independent local differential checks, mean energy, opposite and zero current passed
+A5: 4 channel/interval transfer derivatives and common-momentum gap passed
+A6-A9: complete two-input amplitude tables and exact comparison bit on both alternatives passed
+
+line_test.py
+B1-B4/B8-B10 51 stationary flux checks, 3 delay matrices, 6 common phases and 9 speed bounds
+B5-B7 384 joint record tests with an entangled reference and two copies
+B8-B12 wavepacket quadrature, 71 saturations, 9 low energies, 4 recalibrations
+
+alarm_test.py
+C2: 516 weighted prefix identities and all outcome sums passed
+C4: d=2..6, 85 deleted-question obstructions, word depth 1 vs 2 verified
+C7: 10 sampled sums silent, 8 interleavings, off-menu flip probability 0.09531751
+C8-C10: sparse interval integrals, spectral aliases and 8 dyadic ensembles passed
+C11/C13: spectral projection formula and coherent-port checks passed
+
+frozen_test.py
+D1-D4: 14 symplectic Jacobians and 28 transformed vector fields passed
+D3-D8: 6 full histories, 72 physical snapshots, phase alias, slow limit and distinct continuations passed
+
+scatter_test.py
+E1-E3/E5 24 full gate and flux checks, 12 spectral residues and a hidden environment
+E4 one normalizable packet, past and future tails, value and derivative boundary, energy
+E6-E7 coherent versus mixed, four finite-shell null-space examples
+E8-E9 fixed total energy, reservoir change of variables, 15 opaque offsets
+E10-E11 normalized factors, 27-factor slit integral, 6 zeros and 3 nonzeros
+
+smooth_test.py
+F2-F3 flux, determinant, reciprocity OK. max Born error 1.2671e-10
+F4 max simplex error at k=40,160,640 1.4845e-02 3.7089e-03 9.2675e-04
+F5-F7 finite-spectrum window F=3.2298e-03 eps=1.6425e-06 lhs=0.09754 rhs=0.62823
+F8-F9 top=100 E0=0.010 projected energy=8.1682 tail=0.3192
+F8-F9 top=1000000 E0=0.010 projected energy=74938.0174 tail=0.3192
+
+loop_test.py
+G2-G5: 3 unitary joins, 12 phase delays, 3 mixed output channels passed
+G6/G9: zero at one wave number vs 2/15 for one pass; 4 narrow positive packets passed
+G7-G8: 1521 paths, 3 double transfer values, 5 Fourier tests and close labels passed
+
+restart_test.py
+H1-H5/H7: 48 semigroup and 9 projected-law checks passed; departure mismatch detected
+H6: 12 smooth crossings passed; delay 2 amplification at t=.5: 18, 789, 3.91e+04, 2.02e+06
+H8-H11: equal suffix sets and marginals, optimal accuracies 0.5 vs 1; scale dependence passed
+
+pressure_test.py
+RV01 5 pressure substitutions, two off-orbit energy and fluid checks
+RV02 det(d[ln a,H]_end/d[ln a,H]_start)-1 = -1.12838744e-52
+RV03 tangent wrt H_0 = 0.09115977153721, 1.00827701901934
+  dH_0=-1e-52 dSigma_0=-3.05312e-101 max secant error=1.838e-53
+  dH_0=-1e-60 dSigma_0=-3.05516e-109 max secant error=1.838e-61
+  dH_0=+1e-52 dSigma_0=+3.05719e-101 max secant error=1.838e-53
+pulse mesh refinement, max column change 2.374e-18
+  pulse 1: -2.57121707888e-04, -3.03951952941e-03
+  pulse 2: -1.96426080467e-04, -3.03044790182e-03
+  pulse 3: -1.35887626505e-04, -3.02380113543e-03
+  ordered determinant 1,2 = 1.82153032518e-07
+  ordered determinant 1,3 = 3.64451817689e-07
+  ordered determinant 2,3 = 1.82153032518e-07
+  null direction (1.000000000000, -2.000800165945, 1)
+  relative refinement change in scaled residual 1.118e-15
+  eps=1e-52, scaled residual before/after one correction 6.064e-59 / 3.945e-79
+Passed. Finite-grid checks, not proofs of continuous controllability.
+
+registry.py
+Preserved all previous 1920 records without change.
+References verified: 2962 files: 499
+All categories passed.
+All chapter links passed.
+Rendered chapters 290 math 50739
+2018 entries, search, routes and display checks passed.
+
+build.py
+Print margins [79, 89, 138, 168, 89, 194, 132, 126] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 1 expected 1
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Internal-Trigger-v30-Proofs 39 pages

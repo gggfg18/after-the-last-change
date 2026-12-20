@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>所有钟都停了，谁来规定一秒？ · 最后一次变化之后</title>
+<style>/*STYLE*/</style></head>
+<body>
+<main>
+<article>
+<header><span>最后一次变化之后　 /　研究稿 41</span><b>01　问题</b></header>
+<div class="tag">时间的存在是否需要变化</div>
+<h1>所有钟都停了，<br>谁来规定一秒？</h1>
+<p class="lead">想象两幅完全一样的宇宙画面。有人说中间隔了一秒。你要找到什么，才有理由相信这句话？</p>
+<figure>
+<svg viewBox="0 0 620 154" role="img" aria-label="两幅相同的空间图样，中间是否有可比较的关系">
+<defs><g id="patch"><rect width="172" height="130" rx="8" fill="#0e3b42"/><g fill="#fbd58a"><circle cx="38" cy="32" r="3.5"/><circle cx="128" cy="37" r="5"/><circle cx="105" cy="105" r="2.5"/><circle cx="63" cy="89" r="2.5"/></g><path d="M16 65 Q53 115 86 65T156 65" fill="none" stroke="#93d9ce" stroke-width="2.6"/><circle cx="86" cy="65" r="15" fill="none" stroke="white" opacity=".7"/></g></defs>
+<use href="#patch" x="12" y="12"/><use href="#patch" x="436" y="12"/>
+<path stroke="#bf592d" stroke-dasharray="3 4" d="M198 77H422"/><g text-anchor="middle" fill="currentColor"><text x="310" y="58" font-weight="bold" font-size="21">隔了一秒？</text><text x="310" y="108" font-size="17">比较中间的关系</text></g></svg>
+<figcaption>两幅图相同，只能说明你选来看的东西没变。物理定律可能还规定，先在这里作用，后在那里会有什么响应。</figcaption>
+</figure>
+<h2>把所有钟都拿掉，仍可能有答案</h2>
+<p>选四维光滑时空里一种标准的自由标量场。即使单独看每一刻都一样，把同一片区域在两个相邻时刻联系起来看，场的响应仍会随间隔改变。这个结论对任何场态成立，模型有基态时也包括基态。</p>
+<div class="call"><b>排除了一种可能</b> 只要这些局部传播关系还在，就不可能有一整段未来，让所有比较都跟零间隔毫无区别。</div>
+<p>这给“零度等于时间暂停”划了界限。零温本身推不出这种彻底停止。至于还有没有物质能把差别写下来，得单独算。</p>
+<footer><a href="Proof-Register-v41.html#LR04">查证明　LR03–05 ↗</a><span>本地稿　·　未经同行评审</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　 /　研究稿 41</span><b>02　刻度</b></header>
+<h2 class="title">没有秒表，先把间隔加起来</h2>
+<p>只有一串排好先后的切片，谁也没给它们标上秒数。把相邻两片之间的场响应加起来，越分越细，和会趋近一个固定的值。这个值大于零，把两段接起来还能直接相加。</p>
+<p>可它量出来的长度，和沿固定位置走过的固有时一定相同吗？看看下面这个膨胀模型。</p>
+<figure class="plot">
+<label>膨胀率 H <input type="range" min="0" max="1" step=".05" value=".45" id="H"><output id="hread" for="H"></output></label>
+<div class="legend"><span>共动位置的固有时</span><span class="rust">累计场响应</span></div>
+<svg id="plot1" viewBox="0 0 620 278" role="img" aria-label="共动固有时与累计场响应比较"></svg>
+<div id="res1" class="read" aria-live="polite"></div>
+<figcaption>横轴为共动固有时 τ。选固定共动形状，归一化后累计场响应为从 0 到 τ 对 exp(−3Ht) 的积分。单位取自同一组初始标定。</figcaption></figure>
+<div class="call"><b>关键反例</b>　只要 H 为正，这把尺的总读数就有上限。沿那条路径能走过的固有时却没有上限。读数越来越慢，不能用来判定时空快结束了。</div>
+<p>如果再给不同空间形状之间的全部精确短时响应，并固定场的标定，就能反推出局部几何，进而算出指定路径的固有时。这里用到了比一只探头更多的资料。</p>
+<footer><a href="Proof-Register-v41.html#LR08">查证明　LR07–24 ↗</a><span>第二章至第四章</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　 /　研究稿 41</span><b>03　终局</b></header>
+<h2 class="title">同样的过去，两种不同的终局</h2>
+<p>给两个世界同一段平直的过去。到零时刻以后，一个继续平直，另一个逐渐收缩。若只有一种无质量、共形耦合的场，允许场的幅值单位随位置改变，两个世界的全部这类响应可以完全相同。</p>
+<figure class="plot">
+<label>共同坐标 t <input type="range" min="0" max="5" step=".05" value="3.5" id="T"><output id="tread" for="T"></output></label>
+<div class="legend"><span>平直世界的固有时</span><span class="rust">收缩世界的固有时</span></div>
+<svg id="plot2" viewBox="0 0 620 278" role="img" aria-label="两个指定时空中的共动固有时对比"></svg>
+<div id="res2" class="read" aria-live="polite"></div>
+<figcaption>零以后，收缩世界每单位坐标增加的固有时为 Ω(t) = exp(−t² exp(−1/t))。曲线按积分计算。右边画到 t = 5，坐标本身可以无限延续。</figcaption></figure>
+<p>平直世界里的共动路径能走到无限远。收缩世界里，任何从零出发的未来类时路径都走不过 2.136 个单位。越到后来，曲率越大，最终发散。这里给的是严格上界，图中曲线是一个具体例子。</p>
+<div class="call"><b>别把两个模型拼成一个证明</b>　这里分别指定两份几何，检验同一种场有没有能力分辨它们。没有证明同一套引力方程凭相同完整初值会生出两个未来。两边都仍有变化的可能。</div>
+<footer><a href="Proof-Register-v41.html#LR34">查证明　LR31–36 ↗</a><span>第六章</span></footer>
+</article>
+<article>
+<header><span>最后一次变化之后　 /　研究稿 41</span><b>04　边界</b></header>
+<h2 class="title">那要是连可能性都没了呢？</h2>
+<p class="lead">先说清楚，消失的究竟是哪一项。</p>
+<dl>
+<dt>01　世界上再也没有记录者</dt>
+<dd>没有人能给出一张写着“又过了一秒”的纸条。只要几何还在，路径长度仍可能有确定的答案。</dd>
+<dt>02　对每一对作用，只知道“有影响”或“没影响”</dt>
+<dd>如果每一对作用怎样组合、哪些有影响仍然明确，就还没失去一切区别。在给定位置和相对标定时，这些答案甚至可以确定整条路径的时长有限还是无限。</dd>
+<dt>03　连先后、位置和一切物理关系都拿掉</dt>
+<dd>“后来又过了一秒”需要两个能分开的端点，还需要给出它们之间的长度。剩下的资料一个也提供不了。愿意把完全可替代的出现只算一次，就只剩一个事件类。这个计数原则要另外说明。</dd>
+</dl>
+<div class="call"><b>到这里能证明的结论</b>　在指定模型中，普通的局部场还在，最强的“全停”前提就无法成立。如果连这种关系都去掉，现有资料无法支持额外的一秒。这两步都不能推出时空必然终止，也不能证明有一个独立流动的“现在”。</div>
+<h2>还有一道具体的检验</h2>
+<p>顺序安排两个平滑脉冲，理论上可以区分两种等待。可谁提供触发、能量、保持相干的装置和写入空间？要回答宇宙能不能自己留下证据，还要让它们都成为同一个宇宙解里的物质。</p>
+<footer><a href="Local-Response-v41-Proofs.pdf">九章推导 PDF ↗</a><a href="Proof-Register-v41.html#LR49">合并清单 ↗</a><a href="Inner-Witness-v40.html">第 40 版 ↗</a></footer>
+</article></main>
+<script>/*SCRIPT*/</script></body></html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>绝对零度能只存在于一处吗？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+@media print{.sheet.n4 main{font-size:16.3px!important;line-height:1.64!important}}
+
+.sheet .eq{padding:12px 15px;margin:16px 0 18px}
+.sheet h2{margin:0 0 20px;font-size:26px}
+.sheet h3{font-size:18px}
+.sheet h1{font-size:clamp(29px,5vw,36px);margin:4px 0 8px}
+.subtitle{font:600 19px/1.5 var(--sans);color:var(--accent)}
+.meta{font:13px/1.7 var(--sans);color:var(--secondary);border-bottom:1px solid var(--rule);padding:0 0 14px;margin:0 0 17px}
+.chain{display:flex;align-items:center;gap:0;background:#f3f7f7;padding:16px 6%;margin:14px 0 22px}
+.chain div{text-align:center;flex:1 0 16%;padding:7px 0;font:600 15px/1.5 var(--sans);border:1.5px solid var(--accent);background:white;color:var(--accent)}
+.chain div:first-child{color:white;background:var(--accent)}.chain div span{display:block;font:600 17px/1.6 var(--sans)}
+.chain b{width:16%;height:2px;position:relative;background:var(--accent)}
+.chain b:before{display:block;content:'热路';position:absolute;top:-23px;width:100%;color:#506e75;text-align:center;font:12px/1.4 var(--sans)}
+.sheet:last-child ol{font:13px/1.41 var(--sans);list-style:decimal;padding-left:22px}
+.sheet:last-child ol li{padding:4px 0 4px 5px}.sheet:last-child li::marker{color:var(--red)}
+.sheet:last-child main>p:last-child{margin-top:12px;color:var(--secondary);font:13px/1.55 var(--sans)}
+.sheet .highlight{background:#eef6f5;border-left:3px solid var(--accent);padding:12px 14px;line-height:1.65}
+.sheet table td,.sheet table th{padding:7px 9px}
+.sheet .mathword{font-style:normal}
+@media print{
+.sheet main{font-size:16.8px;line-height:1.79}
+.sheet.n1 main,.sheet.n2 main,.sheet.n3 main{font-size:16.55px;line-height:1.73}
+.n1 .chain{margin:10px 0 14px;padding:12px 6%}.n1 .eq,.n2 .eq,.n3 .eq{margin:11px 0 12px}
+.sheet.n5 main{font-size:16.2px;line-height:1.67}
+.sheet.n4 main{font-size:16.55px;line-height:1.70}
+.n5 main h3{margin:14px 0 6px}
+.n5 main p{margin-bottom:10px}
+.n5 .eq{font-size:19px;margin:10px 0 12px;padding:9px 10px}
+}
+@media screen{
+.bar{gap:9px;padding:15px}.bar a{white-space:nowrap}
+.sheet .eq{font-size:clamp(15px,3vw,20px);overflow:auto}
+.sheet:last-child ol{font-size:14px;line-height:1.6}.sheet:last-child ol li{padding:9px 0 9px 5px}
+@media(max-width:550px){.sheet h2{font-size:23px}.sheet h3{font-size:17px}.sheet table td,.sheet table th{padding:7px 4px}.chain b{width:13%}.chain b:before{font-size:11px}.chain div{min-width:0}.chain div span{font-size:14px}.chain{padding:14px 4%}}
+}
+</style></head><body><nav class="screenonly bar" aria-label="目录"><a href="#n1">推导</a><a href="#n2">换热</a><a href="#n3">反例</a><a href="#heatlab">交互演算</a><a href="#n4">观测</a><a href="#n5">检验与文献</a></nav><section class="sheet n1" id="n1"><header><b>AFTER THE LAST CHANGE</b><span>零温猜想　 /　 研究补篇</span></header><main><h1>绝对零度能只存在于一处吗？</h1>
+<p class="subtitle"><strong>局部零温、热连通与观测的边界</strong></p>
+<p class="meta">《最后一次变化之后，时间还在流逝吗？》研究补篇　·　2026 年 12 月 13 日　·　内审修订稿</p>
+<p>设想一座密闭实验室里有三个相邻的区域。甲与乙能交换热量，乙与丙也能。现在有人断言，甲此刻恰好处于绝对零度。仅凭这一条消息，能否知道丙的温度？</p>
+<div class="chain" aria-label="甲乙之间和乙丙之间有热路"><div>甲<span>0 K</span></div><b></b><div>乙<span>未知</span></div><b></b><div>丙<span>未知</span></div></div>
+<h3>一个不需要预先假定全体同温的证明</h3>
+<p>把系统划成有限个区域，各区均有定义明确的非负温度。每区的体积、物质组成和能级固定。用 <span class="m">u<sub>i</sub></span> 表示第 <span class="m">i</span> 区超过自身最低能量的部分。假设它随时间可微，且在考察的局部平衡模型里，<span class="m">u<sub>i</sub> ≥ 0</span>，恰在 <span class="m">T<sub>i</sub> = 0</span> 时取零。</p>
+<p>各区只经热路交换能量，没有做功、外部制冷或其他收支。对每条热路的两个方向都要求，若一端为零温，正温邻居必在该时刻向它输入严格正的净热流。两端都为零温时，净热流为零。记流入第 <span class="m">i</span> 区的各项为 <span class="m">J<sub>j → i</sub></span>。</p>
+<p><strong>命题。</strong> 在演化区间内部的时刻，若任一区域恰为零温，则同一时刻与它通过上述热路相连的所有区域都为零温。</p>
+<p><strong>证明。</strong> 甲的过剩能量既不能为负，此刻又等于零，故它在时间上取得局部最小值，导数必为零。能量平衡给出</p>
+<div class="eq"><span>0 = du<sub>i</sub>/dt = ∑<sub>j ∼ i</sub> J<sub>j → i</sub> ,　J<sub>j → i</sub> ≥ 0</span></div>
+<p>一组非负的数相加等于零，每一项就都得是零。若乙温度为正，由热路假设，它向甲输入的功率必为正，矛盾。于是乙也为零温。对乙重复同一推理，便得到丙也为零温。沿任意有限路径递推，命题得证。</p>
+<p class="highlight"><strong>结论中的“全体”有明确边界。</strong> 只有满足上述瞬时热流条件的连通区域才适用。仅有相互作用并不够。这里没有假设全宇宙热连通，也没有零温向外扩散的过程。</p>
+</main><footer><span>绝对零度能只存在于一处吗？</span><span><b>01</b>　/　05</span></footer></section><section class="sheet n2" id="n2"><header><b>AFTER THE LAST CHANGE</b><span>能量守恒　 /　 研究补篇</span></header><main><h2><span class="num">01</span>零温会向外扩散吗？</h2>
+<p>若每条热路的流出与流入互相抵消，把所有区域的方程相加，便得到总过剩能量守恒。在一个封闭、连通且满足前页假设的系统中，若起初总过剩能量为正，后来任何一个内部时刻都不可能处处为零。结合前页命题，甚至连第一个精确零温点也不会出现。</p>
+<h3>为什么“起初有一块零温区域”不矛盾？</h3>
+<p>把甲、乙两区的总过剩能量归一化为 1。先假设甲在起点已经处于基态，乙持有全部过剩能量。取相同的两区，令无量纲时间为 <span class="m">s</span>，以能量差决定传输率。甲满足</p>
+<div class="eq"><span>du<sub>A</sub>/ds = u<sub>B</sub> − u<sub>A</sub> = 1 − 2u<sub>A</sub> ,　u<sub>A</sub>(0) = 0</span></div>
+<p>解为 <span class="m">u<sub>A</sub> = (1−e<sup>−2s</sup>)/2</span>，乙持有余量。起点的右导数是 1，甲立刻吸热。证明用到了时刻两侧的取值，起点没有左侧。若从一开始就把热路断开，甲可以始终留在零温，乙保持原来的正温。两个例子都把零温当作初始条件，均没有给出从正温制备零温的办法。<sup class="cite"><a href="#ref1">[1]</a></sup></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">无量纲时间</th>
+<th style="text-align:right">被动换热时甲的能量份额</th>
+<th style="text-align:right">完全隔离时甲的能量份额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0%</td>
+<td style="text-align:right">0%</td>
+</tr>
+<tr>
+<td style="text-align:right">0.5</td>
+<td style="text-align:right">31.61%</td>
+<td style="text-align:right">0%</td>
+</tr>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">43.23%</td>
+<td style="text-align:right">0%</td>
+</tr>
+<tr>
+<td style="text-align:right">趋向无穷</td>
+<td style="text-align:right">50%</td>
+<td style="text-align:right">0%</td>
+</tr>
+</tbody>
+</table>
+<h3>如果把“全体”扩大到宇宙</h3>
+<p>静态时空里有一个独立的检验。托尔曼与埃伦费斯特指出，处于共同热平衡的静止物质满足下式。用 <span class="m">N(x)</span> 表示当地钟相对于静态坐标时间的红移因子。<sup class="cite"><a href="#ref2">[2]</a></sup></p>
+<div class="eq"><span>T<sub class="mathword">loc</sub>(x) N(x) = C</span></div>
+<p>只要各处的红移因子都有限且严格为正，并把关系延续到零温极限，一处为零就迫使常数为零，整个平衡区都为零。正温下当地温度反而未必处处相同。这个结果不适用于任意动态时空、彼此隔离的系统或红移因子为零的边界。</p>
+</main><footer><span>绝对零度能只存在于一处吗？</span><span><b>02</b>　/　05</span></footer></section><section class="sheet n3" id="n3"><header><b>AFTER THE LAST CHANGE</b><span>量子反例　 /　 研究补篇</span></header><main><h2><span class="num">02</span>相互作用着，也能一冷一热吗？</h2>
+<p>或许完全隔离太理想。下面让两个系统真的交换能量，看看开头的推理在哪一步失效。</p>
+<p>取两个能隙同为 <span class="m">E &gt; 0</span> 的量子比特。0 表示低能级，1 表示高能级。态 |10⟩ 表示甲激发、乙未激发。设两者以强度 <span class="m">g &gt; 0</span> 交换一次激发，相互作用哈密顿量为</p>
+<div class="eq"><span>H<sub class="mathword">int</sub> = ℏg ( |10⟩⟨01| + |01⟩⟨10| )</span></div>
+<p>先指定一个有关联的初态。以概率 <span class="m">1-r</span> 制备 |00⟩，以概率 <span class="m">r</span> 制备 <span class="m">(|10⟩ − i|01⟩)/√2</span>，其中 <span class="m">0 &lt; r &lt; ½</span>。在单激发子空间里，演化算符的对角元为 cos(gt)，非对角元为 −i sin(gt)，已略去整体相位。乘上初始振幅列向量，取 <span class="m">s = 2gt/π</span>，得到</p>
+<div class="eq"><span>p<sub>A</sub> = r <span class="mathword">cos</span>²(π/4 + πs/2) ,　p<sub>B</sub> = r − p<sub>A</sub></span></div>
+<table>
+<thead>
+<tr>
+<th>取 r = 0.4</th>
+<th style="text-align:right">甲激发概率</th>
+<th style="text-align:right">乙激发概率</th>
+<th style="text-align:right">两者合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>s = 0</td>
+<td style="text-align:right">20%</td>
+<td style="text-align:right">20%</td>
+<td style="text-align:right">40%</td>
+</tr>
+<tr>
+<td>s = 0.5</td>
+<td style="text-align:right">0%</td>
+<td style="text-align:right">40%</td>
+<td style="text-align:right">40%</td>
+</tr>
+<tr>
+<td>s = 1</td>
+<td style="text-align:right">20%</td>
+<td style="text-align:right">20%</td>
+<td style="text-align:right">40%</td>
+</tr>
+</tbody>
+</table>
+<p>中间时刻，甲严格处于自己的基态，乙仍有 40% 概率处于激发态。两个约化态在各自的能量基底下都呈对角形式，可与相应的热态匹配。乙的有效温度为 <span class="m">E/[k<sub>B</sub> ln(1.5)]</span>，甲对应零温极限。这里的局部温度取决于选定的能级，不能据此宣称两个系统已经达到共同热平衡。<sup class="cite"><a href="#ref3">[3]</a></sup></p>
+<h3>为什么它不违反前面的命题？</h3>
+<p>在甲恰好处于基态的一瞬间，激发概率曲线的斜率为零。两者还有耦合，乙还有能量，却没有正的瞬时流入。相干交换不满足开头要求的严格热流条件。量子关联能够改变能流，相关实验可参阅文献 <sup class="cite"><a href="#ref4">[4]</a></sup>。上表是模型算例。</p>
+<p>初始联合态的四个特征值是 <span class="m">1-r</span>、<span class="m">r</span>、0 和 0。两个局部热态各自满秩，联合态却不满秩。若改用两个独立的正温热态，联合态也满秩。酉演化与取约化态都保持满秩，甲便不可能精确到达基态。<sup class="cite"><a href="#ref1">[1]</a></sup></p>
+</main><footer><span>绝对零度能只存在于一处吗？</span><span><b>03</b>　/　05</span></footer></section><aside id="heatlab" class="screenonly" aria-labelledby="heatTitle">
+<style>
+#heatlab{--ha:#09645e;--hb:#ad452b;--hi:#172f42;--hq:#47606d;--hr:#c7d7d9;max-width:min(210mm,100%);padding:clamp(20px,5vw,40px) clamp(16px,6vw,66px);margin:18px auto;border-top:4px solid var(--ha);background:white;font:15px/1.72 var(--sans,sans-serif);color:var(--hi);font-variant-numeric:tabular-nums}
+#heatlab h2{font:700 clamp(21px,4vw,26px)/1.45 var(--body,serif);margin:5px 0 10px}
+#heatlab .hk{color:var(--ha);font-size:13px;letter-spacing:1px;font-weight:600}
+#heatlab p{margin:0 0 10px;text-align:left;font-size:14px;color:var(--hq);overflow-wrap:anywhere}
+#heatlab .hchoose{display:flex;gap:7px;margin:15px 0 12px}
+#heatlab button{border:1px solid var(--hr);border-radius:5px;cursor:pointer;background:#f3f8f8;padding:8px 4px;color:var(--hi);font:600 14px/1.6 var(--sans,sans-serif);flex:1;min-width:0}
+#heatlab button[aria-pressed=true]{color:white;background:#174559;border-color:#174559}
+#heatlab :is(button,input):focus-visible{outline:3px solid var(--hb);outline-offset:3px}
+#heatlab .hchart{position:relative;margin:20px 6px 30px 44px;height:clamp(132px,27vw,186px);font:12px/1.2 var(--sans,sans-serif);color:var(--hq)}
+#heatlab .hchart svg{width:100%;height:100%;overflow:visible}
+#heatlab .hchart path,#heatlab .hchart line{fill:none;vector-effect:non-scaling-stroke}
+#heatlab .hchart span{position:absolute;white-space:nowrap}
+#heatlab .hy{right:calc(100% + 7px);transform:translateY(-50%)}
+#heatlab .hx{bottom:-20px;transform:translateX(-50%)}
+#heatlab .hpt{height:11px;width:11px;transform:translate(-50%,-50%);border:2px solid white;box-shadow:0 0 0 1px currentColor;background:currentColor}
+#heatlab .ha{color:var(--ha)}#heatlab .hb{color:var(--hb)}
+#heatlab .hread,#heatlab .hslide{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+#heatlab .hread{margin-top:12px;font:600 14px/1.6 var(--sans,sans-serif)}
+#heatlab output{font:600 22px/1.4 Georgia,serif;font-variant-numeric:tabular-nums}
+#heatlab .hread output{margin-left:5px}
+#heatlab .hmass{display:flex;background:var(--hb);height:9px;margin:7px 0 16px;border-radius:2px;overflow:hidden}
+#heatlab .hmass i{background:var(--ha);height:100%}
+#heatlab input{display:block;width:100%;height:30px;margin:0 0 9px;accent-color:var(--ha);cursor:pointer}
+#heatlab #heatComment{background:#eef6f5;border-left:3px solid var(--ha);color:var(--hi);padding:10px 13px}
+#heatlab #heatRule{font-size:14px;margin-bottom:0}
+@media(max-width:490px){
+#heatlab .hchoose{gap:5px}#heatlab button{font-size:13px;padding:10px 2px}
+#heatlab .hread{font-size:13px}#heatlab .hread output{display:block;margin:1px 0 0;font-size:20px}#heatlab .hb{text-align:right}
+}
+</style>
+<div class="hk">交互演算　/　两个系统之间的能量交换</div>
+<h2 id="heatTitle">一边的过剩能量为零，另一边呢？</h2>
+<p>把两边的过剩能量之和定为 1。曲线和色条显示的是能量份额。要把它换算成温度，还得知道各自的热学性质。</p>
+<div class="hchoose" role="group" aria-label="选择能量交换模型">
+<button type="button" data-kind="passive" aria-pressed="true">被动换热</button>
+<button type="button" data-kind="off" aria-pressed="false">理想隔离</button>
+<button type="button" data-kind="swap" aria-pressed="false">相干交换</button>
+</div>
+<p id="heatSetup">起初能量全在 B。用两区域能量之差设定传输率，以该速率系数的倒数为时间单位。两边的能量差按指数衰减。</p>
+<div class="hchart" role="img" aria-label="横轴为无量纲时间，纵轴为过剩能量份额。A 为实线，B 为虚线，竖线标出当前时刻。">
+<svg viewBox="0 0 500 170" preserveAspectRatio="none" aria-hidden="true">
+<path stroke="#d5e1e2" d="M0 5H500M0 45H500M0 85H500M0 125H500M0 165H500M0 5V165M125 5V165M250 5V165M375 5V165M500 5V165"/>
+<path id="heatCurveA" stroke="#09645e" stroke-width="2.6" d="M0 165.00 L5 161.86 L10 158.85 L15 155.95 L20 153.17 L25 150.50 L30 147.93 L35 145.46 L40 143.09 L45 140.81 L50 138.63 L55 136.52 L60 134.50 L65 132.56 L70 130.70 L75 128.90 L80 127.18 L85 125.53 L90 123.94 L95 122.41 L100 120.95 L105 119.54 L110 118.18 L115 116.88 L120 115.63 L125 114.43 L130 113.28 L135 112.17 L140 111.10 L145 110.08 L150 109.10 L155 108.15 L160 107.24 L165 106.37 L170 105.53 L175 104.73 L180 103.95 L185 103.21 L190 102.50 L195 101.81 L200 101.15 L205 100.52 L210 99.91 L215 99.33 L220 98.76 L225 98.22 L230 97.71 L235 97.21 L240 96.73 L245 96.27 L250 95.83 L255 95.40 L260 94.99 L265 94.60 L270 94.23 L275 93.86 L280 93.52 L285 93.18 L290 92.86 L295 92.55 L300 92.26 L305 91.97 L310 91.70 L315 91.44 L320 91.18 L325 90.94 L330 90.71 L335 90.49 L340 90.27 L345 90.06 L350 89.86 L355 89.67 L360 89.49 L365 89.31 L370 89.15 L375 88.98 L380 88.83 L385 88.68 L390 88.53 L395 88.39 L400 88.26 L405 88.13 L410 88.01 L415 87.89 L420 87.78 L425 87.67 L430 87.57 L435 87.46 L440 87.37 L445 87.28 L450 87.19 L455 87.10 L460 87.02 L465 86.94 L470 86.86 L475 86.79 L480 86.72 L485 86.65 L490 86.59 L495 86.53 L500 86.47"/>
+<path id="heatCurveB" stroke="#ad452b" stroke-width="2.6" stroke-dasharray="7 4" d="M0 5.00 L5 8.14 L10 11.15 L15 14.05 L20 16.83 L25 19.50 L30 22.07 L35 24.54 L40 26.91 L45 29.19 L50 31.37 L55 33.48 L60 35.50 L65 37.44 L70 39.30 L75 41.10 L80 42.82 L85 44.47 L90 46.06 L95 47.59 L100 49.05 L105 50.46 L110 51.82 L115 53.12 L120 54.37 L125 55.57 L130 56.72 L135 57.83 L140 58.90 L145 59.92 L150 60.90 L155 61.85 L160 62.76 L165 63.63 L170 64.47 L175 65.27 L180 66.05 L185 66.79 L190 67.50 L195 68.19 L200 68.85 L205 69.48 L210 70.09 L215 70.67 L220 71.24 L225 71.78 L230 72.29 L235 72.79 L240 73.27 L245 73.73 L250 74.17 L255 74.60 L260 75.01 L265 75.40 L270 75.77 L275 76.14 L280 76.48 L285 76.82 L290 77.14 L295 77.45 L300 77.74 L305 78.03 L310 78.30 L315 78.56 L320 78.82 L325 79.06 L330 79.29 L335 79.51 L340 79.73 L345 79.94 L350 80.14 L355 80.33 L360 80.51 L365 80.69 L370 80.85 L375 81.02 L380 81.17 L385 81.32 L390 81.47 L395 81.61 L400 81.74 L405 81.87 L410 81.99 L415 82.11 L420 82.22 L425 82.33 L430 82.43 L435 82.54 L440 82.63 L445 82.72 L450 82.81 L455 82.90 L460 82.98 L465 83.06 L470 83.14 L475 83.21 L480 83.28 L485 83.35 L490 83.41 L495 83.47 L500 83.53"/>
+<line id="heatCursor" x1="125" x2="125" y1="0" y2="170" stroke="#172f42" stroke-width="1.3"/>
+</svg>
+<span class="hy" style="top:2.94%">100%</span><span class="hy" style="top:50%">50%</span><span class="hy" style="top:97.06%">0%</span>
+<span class="hx" style="left:0">0</span><span class="hx" style="left:25%">0.5</span><span class="hx" style="left:50%">1</span><span class="hx" style="left:75%">1.5</span><span class="hx" style="left:100%">2</span>
+<span class="hpt ha" id="heatDotA" style="left:25%;top:67.31%;border-radius:50%"></span>
+<span class="hpt hb" id="heatDotB" style="left:25%;top:32.69%"></span>
+</div>
+<div class="hread">
+<div class="ha">● A · 实线 <output id="heatA" for="heatTime">31.61%</output></div>
+<div class="hb">■ B · 虚线 <output id="heatB" for="heatTime">68.39%</output></div>
+</div>
+<div class="hmass" aria-hidden="true"><i id="heatShare" style="width:31.61%"></i></div>
+<div class="hslide"><label for="heatTime">无量纲时间 s</label><output for="heatTime" id="heatNow">0.50</output></div>
+<input type="range" id="heatTime" min="0" max="2" step="0.01" value="0.50" aria-describedby="heatSetup">
+<p id="heatComment" aria-live="polite">A 只在初始时刻为零。只要过去一点时间，B 就已向 A 传入能量。</p>
+<p id="heatRule">u<sub>A</sub> = (1 − e<sup>−2s</sup>)/2，u<sub>B</sub> = 1 − u<sub>A</sub>。切换模型会更换初态或时间单位，同一个 s 未必对应相同的秒数。</p>
+<noscript>此图固定显示被动换热在 s = 0.50 时的结果。启用 JavaScript 即可调节。</noscript>
+<script>
+(() => {
+  const root = document.getElementById('heatlab');
+  const get = key => root.querySelector('#heat' + key);
+  const time = get('Time');
+  const buttons = root.querySelectorAll('[data-kind]');
+  const models = {
+    passive: {
+      value: s => -Math.expm1(-2*s)/2,
+      setup: '起初能量全在 B。用两区域能量之差设定传输率，以该速率系数的倒数为时间单位。两边的能量差按指数衰减。',
+      rule: '(1 − e<sup>−2s</sup>)/2',
+      note: s => s === 0 ? '这里的零是给定的初始条件。B 正在向 A 传热，A 的能量随即升高。' : 'A 只在初始时刻为零。只要过去一点时间，B 就已向 A 传入能量。'
+    },
+    off: {
+      value: () => 0,
+      setup: '起初能量全在 B。切断热通道，沿用被动换热的时间单位作对照。',
+      rule: '0',
+      note: () => 'A 始终为零，B 保留全部能量。理想隔离只能维持设定的初态，不能解释怎样制备它。'
+    },
+    swap: {
+      value: s => s === 0.5 ? 0 : s === 1.5 ? 1 : Math.cos(Math.PI*(.25+s/2))**2,
+      setup: '起初 A 和 B 各占一半，两者已有量子关联。以半个能量振荡周期为时间单位，s = 2 对应一个完整周期。',
+      rule: 'cos²(π/4 + πs/2)',
+      note: s => s === .5 ? '此刻 A 恰为零，B 占全部能量。交换速率在这里为零，随后 A 的能量重新升高。' :
+        s === 1.5 ? '此刻轮到 B 恰为零，能量全在 A。再等一会儿，能量又会流回 B。' :
+        '试着把 s 调到 0.50 或 1.50。A 和 B 依次触及零点，随即回升。这里有相干交换，不能套用被动换热的通量规律。'
+    }
+  };
+  let model = models.passive;
+  function read() {
+    const s = Number(time.value), a = model.value(s);
+    get('Now').textContent = s.toFixed(2);
+    time.setAttribute('aria-valuetext', 's = ' + s.toFixed(2));
+    for (const [name, value] of [['A',a],['B',1-a]]) {
+      get(name).textContent = (100*value).toFixed(2) + '%';
+      const dot = get('Dot'+name);
+      dot.style.left = 50*s + '%';
+      dot.style.top = (165-160*value)/1.7 + '%';
+    }
+    get('Share').style.width = 100*a + '%';
+    for (const key of ['x1','x2']) get('Cursor').setAttribute(key, 250*s);
+    const note = model.note(s);
+    if (get('Comment').textContent !== note) get('Comment').textContent = note;
+  }
+  function choose(kind) {
+    model = models[kind];
+    buttons.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.kind === kind)));
+    get('Setup').textContent = model.setup;
+    get('Rule').innerHTML = 'u<sub>A</sub> = ' + model.rule + '，u<sub>B</sub> = 1 − u<sub>A</sub>。切换模型会更换初态或时间单位，同一个 s 未必对应相同的秒数。';
+    const values = Array.from({length:201}, (_,i) => model.value(i/100));
+    for (const name of ['A','B']) {
+      const path = values.map((a,i) => (i ? 'L':'M') + 2.5*i + ' ' + (165-160*(name==='A' ? a : 1-a)).toFixed(3)).join(' ');
+      get('Curve'+name).setAttribute('d',path);
+    }
+    read();
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => choose(btn.dataset.kind)));
+  time.addEventListener('input',read);
+  choose('passive');
+})();
+</script>
+</aside>
+<section class="sheet n4" id="n4"><header><b>AFTER THE LAST CHANGE</b><span>测量与判别　 /　 研究补篇</span></header><main><h2><span class="num">03</span>测到基态，能否证明恰好是 0 K？</h2>
+<p>先把观测者放在目标之外。理想的能量读出可以把基态和激发态分别关联到仪器的两个不同读数，同时保留输入的能量本征态。仪器需要准备、控制和记录。读出不要求把热量注入目标。量子非破坏读出已有实验实例，实际精度有限。<sup class="cite"><a href="#ref5">[5]</a></sup></p>
+<h3>一次测到激发与一千次没测到激发</h3>
+<p>给定一个能隙已知、两级均非简并的系统，比较两个等可能的假设。甲假设温度恰为零，乙假设为某个指定正温，激发概率为 <span class="m">p &gt; 0</span>。有 <span class="m">n</span> 份独立制备的热平衡样本，能量读出无误。反复读同一个已被投影的样本并不算作独立制备。</p>
+<p>在甲之下，读数必定全为基态。在乙之下，也有 <span class="m">(1−p)<sup>n</sup></span> 的机会全为基态。因此，只要出现一次激发，就选乙。若全为基态，就选甲。两个假设的密度矩阵在同一能量基底下对角化，任何联合测量都等价于对能量串再作随机处理，无法降低这个判法的错误率。<sup class="cite"><a href="#ref6">[6]</a></sup></p>
+<div class="eq"><span>P<sub class="mathword">err</sub><sup>∗</sup> = ½ (1−p)<sup>n</sup></span></div>
+<table>
+<thead>
+<tr>
+<th>固定测量 1,000 份样本</th>
+<th style="text-align:right">正温时全为基态的概率</th>
+<th style="text-align:right">最优判断正确率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p = 1%</td>
+<td style="text-align:right">0.0043%</td>
+<td style="text-align:right">99.9978%</td>
+</tr>
+<tr>
+<td>p = 0.1%</td>
+<td style="text-align:right">36.77%</td>
+<td style="text-align:right">81.62%</td>
+</tr>
+<tr>
+<td>p = 0.001%</td>
+<td style="text-align:right">99.00%</td>
+<td style="text-align:right">50.50%</td>
+</tr>
+</tbody>
+</table>
+<p>对任意指定的正温，增加独立样本可以把错误率压得很低。反过来，固定任何有限样本数，总能找到足够低的正温，使最优判断接近猜测。<strong>能看到一条记录，与能用它排除所有正温，是两个不同要求。</strong></p>
+<h3>若把观察者也算进“全体”</h3>
+<p>再假定包含目标、仪器和记忆的封闭整体处于固定总哈密顿量的基态。整体密度矩阵不随外部时间参数改变，任何固定记录的概率也不变。在这些条件下，仪器无法从确定的空白状态演化成另一个可辨读数。这并未排除早已存在的关联，或相对于内部钟读数定义的条件描述。<sup class="cite"><a href="#ref7">[7]</a></sup></p>
+<p>所以，若包含仪器的整体处于总哈密顿量的基态，最难解释的恰恰是这句话里的最后一个动作——“宇宙到了零温，仪器随后记下了它”。那个“随后记下”的过程本身就要求可辨的变化。</p>
+</main><footer><span>绝对零度能只存在于一处吗？</span><span><b>04</b>　/　05</span></footer></section><section class="sheet n5" id="n5"><header><b>AFTER THE LAST CHANGE</b><span>可检验的推论　 /　 研究补篇</span></header><main><h2><span class="num">04</span>可以检验的版本</h2>
+<p>若仪器只能给出甲的温度上限，怎样约束乙的温度？</p>
+<p>设甲乙只通过辐射彼此换热，无其他能量收支。先取恒定的辐射系数 <span class="m">K &gt; 0</span>。观测时长为 <span class="m">τ</span>，甲的温度始终不高于 <span class="m">ε</span>，甲的净内能增加不超过 <span class="m">Q</span>。在这段时间内积分净辐射律。<sup class="cite"><a href="#ref8">[8]</a></sup></p>
+<div class="eq"><span>ΔU<sub>A</sub> = K ∫<sub>0</sub><sup>τ</sup> (T<sub>B</sub>⁴ − T<sub>A</sub>⁴) dt ≤ Q</span></div>
+<p>移项即得上限，横线表示同期平均。</p>
+<div class="eq"><span>(<span style="text-decoration:overline">T<sub>B</sub>⁴</span>)<sup>1/4</sup> ≤ (ε⁴ + Q/(Kτ))<sup>1/4</sup></span></div>
+<p>若甲不超过 1 K，且 <span class="m">Q/(Kτ) = 15</span> K⁴，乙的四次方平均温度至多为 2 K，瞬时温度仍可能更高。</p>
+<p>若系数随时间变化，已知 <span class="m">0 &lt; K<sub>−</sub> ≤ K(t) ≤ K<sub>+</sub></span>，分别约束入射和出射项可得</p>
+<div class="eq"><span><span style="text-decoration:overline">T<sub>B</sub>⁴</span> ≤ (Q/τ + K<sub>+</sub> ε⁴) / K<sub>−</sub></span></div>
+<p class="highlight"><strong>若有未计入的冷源，或辐射律失效，上界需要重算。能交换信息，仍不足以证明观察者也在零温。</strong></p>
+<h3>参考资料</h3>
+<ol>
+<li id="ref1">F. Ticozzi &amp; L. Viola (2014). <a href="https://www.nature.com/articles/srep05192">Quantum resources for purification and cooling</a>. Scientific Reports 4, 5192.</li>
+<li id="ref2">R. C. Tolman &amp; P. Ehrenfest (1930). <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.36.1791">Temperature equilibrium in a static gravitational field</a>. Physical Review 36, 1791.</li>
+<li id="ref3">A. De Pasquale et al. (2016). <a href="https://www.nature.com/articles/ncomms12782">Local quantum thermal susceptibility</a>. Nature Communications 7, 12782.</li>
+<li id="ref4">K. Micadei et al. (2019). <a href="https://www.nature.com/articles/s41467-019-10333-7">Reversing the direction of heat flow using quantum correlations</a>. Nature Communications 10, 2456.</li>
+<li id="ref5">J. Yoneda et al. (2020). <a href="https://www.nature.com/articles/s41467-020-14818-8">Quantum non-demolition readout of an electron spin in silicon</a>. Nature Communications 11, 1144.</li>
+<li id="ref6">S. A. Ghoreishi &amp; M. Ziman (2021). <a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.104.062402">Minimum-error discrimination of thermal states</a>. Physical Review A 104, 062402.</li>
+<li id="ref7">D. N. Page &amp; W. K. Wootters (1983). <a href="https://doi.org/10.1103/PhysRevD.27.2885">Evolution without evolution</a>. Physical Review D 27, 2885.</li>
+<li id="ref8">OpenStax. <a href="https://openstax.org/books/college-physics/pages/14-7-radiation">College Physics, §14.7 Radiation</a>. Net radiative heat transfer.</li>
+</ol>
+<p>本文为 AI 辅助的理论讨论稿，未经同行评审。文中数值来自给定模型的计算，未开展新的零温实验。</p>
+</main><footer><span>绝对零度能只存在于一处吗？</span><span><b>05</b>　/　05</span></footer></section></body></html>

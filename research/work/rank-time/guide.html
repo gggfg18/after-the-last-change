@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>当时间方向消失 · 最后一次变化之后</title><style>@@CSS@@</style></head><body>
+<nav><a href="#p1">两点</a><a href="#p2">答案</a><a href="#p3">几何</a><a href="#p4">记录</a><a href="#p5">重启</a><a href="#p6">终点</a><a href="#p7">极限</a><a href="#p8">各地</a><a href="Proof-Register-v31.html">研究索引 ↗</a></nav>
+<section class="sheet" id="p1">
+<h1>谁说刚才有两个时刻？</h1>
+<p class="lead">假设整个宇宙都停住了。有人说，停了足足一万年。另一个人说，那段静止只是一瞬间。究竟有什么物理事实，能让他们中间的一个人说错？</p>
+<p>先允许他们在纸上各画一个点，叫甲和乙。现在再假定，拉伸或压缩这段线，宇宙里的全部资料都保持原样。看看这条假设能把我们带到哪里。</p>
+<div class="viz"><p class="cap">01　甲和乙可以靠近，物理资料保持原样</p><svg role="img" aria-label="01　甲和乙可以靠近，物理资料保持原样" id="pair" viewBox="0 0 570 173"></svg><label>移动乙，试着靠近甲<input type="range" id="gap" min="0" max="100" value="65" step="1"><output id="gapout"></output></label><p class="note" aria-live="polite" id="pairinfo"></p></div>
+<h3>试着把乙不断推向甲</h3>
+<p>如果某个读数真的只取决于这些物理资料，每次压缩都不能改变它。假如乙恰好和甲重合时，这个读数仍然有定义且连续，它就只能等于原先的值。</p>
+<div class="eq">R（甲，乙） = R（甲，甲）</div>
+<p>这个论证没有要求读数像秒数一样可以相加。同理，能把多个标记一起压向同一点时，连续读数就与这些标记全都重合时相同。</p>
+<blockquote>如果坚持这里有两个时刻，究竟是哪一项关系把它们分开的？</blockquote>
+<p class="cite">第 31 版　见 DG02、DG04、AC93。图上的两点由我们在纸上指定。若允许直接检验两个标签是否相等，这种检验在重合时会跳变。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>这一轮，哪些问题有了答案？</h2>
+<p class="lead">把最初的条件说完整。宇宙曾经有过变化。给定全部过去，往后连再出现一点变化的可能性也没有。这样的宇宙还有时间吗？</p>
+<table><tr><th>能证明的结果</th><th>成立的范围</th></tr>
+<tr><td>无法数出两次</td><td>整段任意拉伸都不改物理资料，且读数在标记重合时仍连续。这样的读数无法区分标一次和标两次。</td></tr>
+<tr><td>仍能有变化</td><td>即使一段区域不再有类时方向，扩展的一阶引力方程仍允许别的场发生变化。特定耦合下，两个物质场之间还可以传递这种区别。</td></tr>
+<tr><td>仍能接下去</td><td>若完整场在整片向未来伸展的区域内都只剩空间资料，在允许同样退化的模型中可以给它再接上一段。</td></tr>
+<tr><td>排除彻底停止</td><td>在本版给出的引力与标量模型里，再要求能由普通解逼近，任何有限截面以前的资料都与一种将来各地重新活动的完整结局相容。</td></tr>
+</table>
+<h3>最重要的限制</h3>
+<p>这里使用一种放宽了通常广义相对论的理论。即使在这套理论中，能让某些时间读数归零，也没有让宇宙失去一切可能的后继。不能拿这个例子宣布时间已经消失。</p>
+<aside><p>只保留能被连续关系区分的事件，可以把第 1 页的标记认作一个。保留原始点和先后顺序，则仍能说有多个。采用哪一条认同原则，方程尚未决定。</p></aside>
+<p class="note">本版没有用低温或热寂代替完全静止。全部结论为有条件的模型结果，未经独立同行评审。</p>
+<p class="cite">先读 DG05、DG11、DG31、DG42、DG63、DG73。与此前结论的联系见 Z07、L27、AC87、AC91、AC92。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>把“没有一秒”写成物理条件</h2>
+<p class="lead">一个静止的房间里，即使一只钟也没有，几何仍能规定一条路径经过了多少固有时。这个定义不需要有人在场。</p>
+<p>这一次再往前走一步。用四个方向描述局部几何，保留三个空间方向，允许负责积累固有时的那一项降到零。此时沿原来静止的位置往后走，固有时不再增加。</p>
+<div class="viz"><p class="cap">02　坐标差为 1 时，时间线元的大小</p><svg role="img" aria-label="02　坐标差为 1 时，时间线元的大小" id="frame" viewBox="0 0 570 173"></svg><label>留下多少时间方向<input type="range" id="rank" min="0" max="100" value="0" step="1"><output id="rankout"></output></label><p class="note" aria-live="polite" id="frameinfo"></p></div>
+<h3>这个假设比“所有钟都坏了”强得多</h3>
+<p>沿着时间标签的差值记为 Δt，给这条线的单位换算量取 N。若这一小段 N 恒定，共动累计量就是 N × Δt。把标签间距拉大一倍，N 非零时就会改变读数，除非同时调整换算量。</p>
+<p>若任意局部拉伸都保持同一份原始场，在指定条件下，所有场都只能从三个空间方向取得资料。反过来，只把 N 设为零还不够。</p>
+<p class="cite">DG02、DG03、DG08、DG09、DG14。图只画出两条空间轴。背景可对照 <a href="https://arxiv.org/abs/1602.04559">Kaul 与 Sengupta 的退化四标架研究</a>。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>没有固有时，物质居然还能留下记录</h2>
+<p class="lead">试想一段没有类时方向的区域。空间距离一直保持原样。但理论还给出了另一项资料，叫联络。它规定怎样比较相邻位置上的方向。</p>
+<p>在一种真空解里，联络可以先变化再恢复。我们又在另一套明确写出的相互作用里加入两份物质场。让第一份留下脉冲的痕迹，再让第二份接受完全相同的后续作用。</p>
+<div class="viz"><p class="cap">03　同一个探测过程，有写入和无写入</p><svg role="img" aria-label="03　同一个探测过程，有写入和无写入" id="write" viewBox="0 0 570 173"></svg><label>调节几何脉冲幅度 A<input type="range" id="pulse" min="0" max="50" value="50" step="1"><output id="pulseout"></output></label><p class="note" aria-live="polite" id="writeinfo"></p></div>
+<h3>给这个反例划清边界</h3>
+<p>没写入过的分支里，第二份记录一直为空。写入过的分支里，它发生了变化。两份历史可以从相同的过去出发，末尾还可接回正常活动。这里的恢复步骤会擦掉记录。</p>
+<p>这项构造使用特定耦合，普通最小耦合标量没有这样的写入。若进一步把某些数学上的自由变化都认作同一物理状态，这对历史也会合并。</p>
+<aside><p><strong>所以，即便几何已经没有固有时，仍得逐项检验还有没有别的东西能变。</strong></p></aside>
+<p class="cite">DG10、DG11、DG25、DG28、DG29、DG30、DG31、DG32。图取无量纲示例，耦合系数及读出幅度取一。每个幅度按 D7 选方向，色条各自归一。</p>
+</section>
+<section class="sheet" id="p5">
+<h2>如果中间真的什么也不动呢？</h2>
+<p class="lead">换一套具体的物质规律。这个世界在过去确实经历过收缩，物质场也在变化。让它走到一个转折点，接下来允许全部场一起停住。</p>
+<p>在这个解族中，一份守恒的标量通量不为零。用空间半径和标量变化，可以算出共动路径积累的长度。标量整段不变，当且仅当这段的累计量为零。</p>
+<div class="viz"><p class="cap">04　图上停带加宽，前后活动原样保留</p><svg role="img" aria-label="04　图上停带加宽，前后活动原样保留" id="acc" viewBox="0 0 570 173"></svg><label>画面中静止带的宽度<input type="range" id="span" min="0" max="100" value="45" step="1"><output id="spanout"></output></label><p class="note" aria-live="polite" id="accinfo"></p></div>
+<h3>把右边的活动段彻底删掉，会发生什么？</h3>
+<p>如果此后全部场都只剩不变的空间资料，原来的无限尾段就可以压进一段有限的坐标区间。所有场依旧原样。现在从这个区间的端点出发，先补上一小段同样的静止，再让它恢复活动，仍然符合原来的方程。</p>
+<blockquote>这条历史写了无穷多行，看似已经写完。可它仍然能接下去。</blockquote>
+<p class="cite">DG33、DG36、DG37、DG38、DG39、DG42。图用两个相同的平滑活动段示意，纵轴为累计量。底流形始终保留，零段没有通常的类时路径。</p>
+</section>
+<section class="sheet" id="p6">
+<h2>只走了有限的时间，世界就结束了吗？</h2>
+<p class="lead">让世界反复经历活动和静止。第一次活动积累一个单位，第二次积累四分之一，第三次九分之一。这样下去，总量只有约 1.645。</p>
+<p>现在允许任意换坐标，也允许延拓的空间不再均匀。能不能在原来的场上平滑接出一片更大的区域？对正文这一族形状固定的活动段，答案可以精确算出。</p>
+<div class="viz"><p class="cap">05　每次活动的增量取 1/nᵇ</p><svg role="img" aria-label="05　每次活动的增量取 1/nᵇ" id="edge" viewBox="0 0 570 173"></svg><label>选择幂指数 b<input type="range" id="power" min="0" max="40" value="10" step="1"><output id="powerout"></output></label><p class="note" aria-live="polite" id="edgeinfo"></p></div>
+<h3>为什么总量相同还会有不同的结局？</h3>
+<p>如果能够接长，必有一条有限的坐标曲线穿过这些停带，抵达新区域。每次经过停带，累计量的各阶导数都归零。要让导数保持有界，就必须给每段活动留下足够的坐标空间。</p>
+<p>平方倒数列连一阶连续可微的场延拓都没有。若改用每次减半的几何列，就能光滑接上。还可以让两列乘以不同常数，令总量精确一样。结局依然不同。</p>
+<p class="cite">DG40、DG43、DG44、DG45、DG46、DG49。图只绘前 12 段，分类根据解析级数给出。这里是扩展方程的开延拓性，不能直接解释为真实宇宙寿命。</p>
+</section>
+<section class="sheet" id="p7">
+<h2>看完了全部过去，仍然漏掉什么？</h2>
+<p class="lead">从同一段完整过去出发，这套方程可以给出两个再也接不长的世界。一条共动路径的累计量有限，另一条却无限。</p>
+<p>再仔细看。对于同一个无限累计的解，我们可以一次次更换坐标，把以后才会明显分开的部分移到越来越远。它在每个预先固定的有限区域里，都能任意逼近另一个结局。</p>
+<div class="viz"><p class="cap">06　有限窗口相同，未来上界可以不同</p><svg role="img" aria-label="06　有限窗口相同，未来上界可以不同" id="limit" viewBox="0 0 570 173"></svg><label>把后来恢复活动的部分向右推<input type="range" id="count" min="0" max="100" value="45" step="1"><output id="countout"></output></label><p class="note" aria-live="polite" id="limitinfo"></p></div>
+<h3>先看无穷远，还是先逐步逼近？</h3>
+<p>正文用一份有界的标量场核对。对每个无限累计的候选先算终值，再取逼近极限，得到约 <strong>1.57452</strong>。先在有限区域取极限，再算平方倒数例的终值，得到约 <strong>1.42390</strong>。</p>
+<p>任何在上述逼近中连续、又不随坐标改变的读数都无法把这两个结果区分开。终值本身可以区分它们。这说明关于整段未来的问题还需要额外控制。</p>
+<p class="cite">DG50、DG51、DG52、DG53、DG55、DG56。图用简化函数展示极限次序，纵轴为任意单位。两个标量数值来自完整母解的独立积分。</p>
+</section>
+<section class="sheet" id="p8">
+<h2>让每个地方按自己的方式停下</h2>
+<p class="lead">最后，撤掉宇宙各处必须同步的限制。给一个地点取名叫北极。它从此不再积累固有时。离它越远，后来发生的活动越明显。</p>
+<p>如果允许接出的边界连空间方向也全部消失，那么只靠北极这一条停住的线就能给历史接上一块新区域。若边界必须至少保留一个方向，某些同样的历史就再也接不长。</p>
+<div class="viz"><p class="cap">07　各地的活动幅度不同，北极为零</p><svg role="img" aria-label="07　各地的活动幅度不同，北极为零" id="space" viewBox="0 0 570 173"></svg><label>从北极沿球面移动<input type="range" id="angle" min="0" max="180" value="65" step="1"><output id="angleout"></output></label><p class="note" aria-live="polite" id="spaceinfo"></p></div>
+<h3>如果每个地方最终都停了，只是早晚不同呢？</h3>
+<p>在这类连续空间中，可以证明总有一片非空的开放区域，从同一截面起整片静止。这片区域本身便足以接出仍保留三维空间的新区域，和原先的不可延拓要求矛盾。</p>
+<p>因此，在给定的模型与延拓条件下，<strong>每一片再小的开放区域里，都有位置会在任意晚的截面之后继续变化。</strong>这并不要求每一处都动，也没有给出一只可以永久工作的钟。</p>
+<p class="cite">DG57、DG61、DG62、DG63、DG64、DG66、DG72、DG73。依赖普通解可逼近、空间切片正定和所选最大性。图示取北极消失阶二，幅度已归一。</p>
+</section>

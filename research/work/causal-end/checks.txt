@@ -1,0 +1,41 @@
+graph_test.py
+Support: d steps, sharp shift, two Kraus operators and a dark block
+Transport: forward and backward path sums, budgets, source correction
+Lanes: exact heavy tails and phase predictions, one collector and two ring variants
+Sharp window: distances 0 through d-2 cost one vertex each, d-1 has divergent mean
+Width three: unweighted CP transport, exponential powers, failure of affine row normalisation
+
+flow_test.py
+CE23-30: total variation, flow defect and limit error on final order [[0.9999674, 1.6447254, 0.685663], [0.6313701, 0.1058807, 0.0473255], [0.0989112, 0.0104989, 0.0047598], [0.0104362, 0.0010535, 0.0004784], [0.000105, 1.05e-05, 4.8e-06]]
+CE31-32: exact affine identity, first eight weighted leaf arrivals, omitted left-tail bound 3.05e-16 and terminal sample max weight 5.56e-06
+
+silent_test.py
+Silent quantum paths: depths 0..9, 61 positive sums, and persistent dark weight checked independently.
+Anchored bit paths: 4096 words and all forced suffix lengths 1..11 checked; no claim of equal finite conditional laws.
+Marked support graphs d=1: 1/7 satisfy the closed-class criterion; independent stationary/walk test agrees.
+Marked support graphs d=2: 181/961 satisfy the closed-class criterion; independent stationary/walk test agrees.
+Marked support graphs d=3: 276535/2048383 satisfy the closed-class criterion; independent stationary/walk test agrees.
+Only finite algebra and support checks; infinite-history claims require proofs.
+
+geometry_test.py
+past Einstein, wave, KG, volume density and DEC pass; minimum sampled (rho-|p|)/rho = 0.666666
+A Einstein, wave, KG, volume density and DEC pass; minimum sampled (rho-|p|)/rho = 3.103658e-11
+B Einstein, wave, KG, volume density and DEC pass; minimum sampled (rho-|p|)/rho = 0.6666658
+Common flat departure, force ratios and opposite proper-time tails pass
+S3 frontier E[M] exact 1.87977967 sampled 1.88825000; P(greatest) exact 0.39447942 sampled 0.39066667
+beta 1.75 E[M0] A 30.06961630 B 1.27637236; moment and inverse checks pass
+beta 2.00 E[M0] A 1.87977967 B 1.87977967; moment and inverse checks pass
+beta 2.25 E[M0] A 1.11426038 B 10.23253170; moment and inverse checks pass
+
+stop_test.py
+alpha times proper duration to collapse 1.587404411767
+n=1 forward/backward IVP, constraint, dominant energy, conservation and reciprocal integral passed
+n=6 forward/backward IVP, constraint, dominant energy, conservation and reciprocal integral passed
+scaled cutoff 0.01, linear response time per log step 0.0730189248
+scaled cutoff 0.0001, linear response time per log step 0.0382764394
+scaled cutoff 1e-06, linear response time per log step 0.0221998245
+
+build.py
+Section heights [760, 756, 687, 738, 699, 752, 698, 774, 790, 666, 672, 748, 822, 857, 750, 675, 703, 701, 778, 725, 700, 764, 737, 732, 703, 666, 656, 760, 671, 771, 682, 736, 811, 719, 780, 777, 773, 610, 672, 720]
+Pages 40
+Verified proof pages, register entries, formula layout, anchors.

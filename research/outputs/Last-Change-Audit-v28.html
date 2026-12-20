@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真的到了最后一次变化吗？ 研究复审 v20–28</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{--fg:#172e36;--soft:#476169;--paper:#fffefa;--line:#ced8d5;--accent:#006a65;--red:#98411e;background:#e9eeea;color:var(--fg);font:16px/1.8 'Microsoft YaHei','Noto Sans SC',sans-serif}
+body{margin:0}section{margin:26px auto;max-width:890px;padding:52px min(6vw,68px);background:var(--paper);box-shadow:0 12px 50px #163b3109}
+h1,h2{font-weight:700;line-height:1.3;letter-spacing:.01em;margin:.7em 0 .42em}h1{font-size:2em}h2{font-size:1.67em}
+h3{font-size:1.11em;line-height:1.5;margin:1.12em 0 .34em}p{margin:.42em 0}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1em;color:var(--soft);font-size:.82em;line-height:1.5}
+header{border-bottom:2px solid var(--accent);padding-bottom:1em;letter-spacing:.055em}footer{border-top:1px solid var(--line);margin-top:2em;padding-top:.9em}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+strong,.tag{color:var(--accent)}.tag{font:700 .92em/1.5 'Consolas',monospace;margin-right:.75em}
+.lead{font-size:1.12em;line-height:1.75;margin:.55em 0 .9em}
+.note{background:#ecf4f0;padding:.82em 1.05em;border-left:3px solid var(--accent);margin:.88em 0}
+.note.warn{background:#faf1e8;border-color:var(--red)}.warn strong{color:var(--red)}
+.cell{display:grid;grid-template-columns:7.15em auto;border-top:1px solid var(--line);padding:.71em 0;gap:1.15em}
+.cell div>b{display:block;margin-bottom:.15em}
+.eq{font:1.12em/1.6 Georgia,'Cambria Math',serif;overflow-wrap:anywhere;letter-spacing:.005em;color:#044f56;padding:.18em .6em}
+sub,sup{line-height:0}
+.small{font-size:.88em;color:var(--soft)}.row{display:flex;justify-content:space-around;align-items:center;text-align:center;gap:.45em;background:#f1f4f0;padding:.82em .55em;margin:1em 0}
+.row b{display:block;color:var(--accent);font-size:1.25em;line-height:1.35;font-family:Georgia,serif}
+.row span{font-size:.9em}.row i{font-style:normal;color:var(--red);font-weight:700}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25em;margin:1.25em 0;font-size:14px}
+@media(max-width:600px){html{font-size:15px}section{padding:24px 5%;margin:12px 0}.cell{display:block}.cell>strong{display:block;margin-bottom:.35em}h1{font-size:1.65em}h2{font-size:1.46em}header,footer{letter-spacing:0}.row{font-size:.86em}.eq{font-size:1em;padding:.2em 0}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav{display:none}html{font-size:14.3px;line-height:1.72}section{display:flex;flex-direction:column;max-width:none;margin:0;padding:13mm 16mm 12mm;width:210mm;height:297mm;box-shadow:none;break-after:page}section:last-child{break-after:auto}footer{margin-top:auto}a[href^="Proof"]{text-decoration:none}.cell{padding:.65em 0}.note{margin:.7em 0}h3{margin:1.03em 0 .33em}.row{margin:.8em 0}p{margin:.38em 0}h2{margin-top:.85em}}
+@media print{html{font-size:14.8px}#test{font-size:14.55px}}
+</style>
+<body>
+<nav><a href="#audit">结论</a><a href="#test">反例检验</a><a href="#literature">时间与文献</a><a href="Last-Change-Audit.html">前次审查</a><a href="Proof-Register-v28.html">证明清单</a></nav>
+<section id="audit"><header><b>最后一次变化之后　 /　 研究复审</b><span>v20–28　 ·　 2026.12.16</span></header>
+<main>
+<h1>真的到了最后一次变化吗？</h1>
+<p class="lead">第 28 版有新推导，也有几处把旧结论当成了新突破。它找到了一个<strong>仍有时间关联的静止宇宙</strong>。你问的那个宇宙，连形成这种差别的可能性都已经消失。</p>
+<div class="note warn"><strong>更正上次总结</strong>　我把“从此不再变化”说成了“真正发生了最后一次变化”。按 <a href="Proof-Register-v28.html#LC06">LC06</a>、<a href="Proof-Register-v28.html#JE23">JE23</a> 的判据，第 28 版的膨胀率在每个 s &lt; 0 时都为正，到 s = 0 已经归零。对任何仍在变的时刻 s，都还有更晚的 s/2 也在变。这里有静止的起点，没有最后一个正在变化的瞬间。</div>
+<h3>沿着上次审查的缺口核对</h3>
+<div class="cell"><strong>v20–23<br>内部实验</strong><div><b>补了操作条件，离主问题仍有距离。</b>把准备、复查、能量、存储放进同一个系统，能判断谁还有条件读钟。第 21 版第 323 轮曾转回可能性，随后又做了多轮读数和预算估计。即使这些估计全部正确，也不能从“内部无法读数”推出时空的终点。参看 <a href="Proof-Register-v28.html#A91">A91</a>、<a href="Proof-Register-v28.html#B73">B73</a>、<a href="Proof-Register-v28.html#EQ12">EQ12</a>、<a href="Proof-Register-v28.html#LC30">LC30</a>。</div></div>
+<div class="cell"><strong>v24–25<br>直接进展</strong><div><b>排除了随手截断时空的做法。</b><a href="Proof-Register-v28.html#LC11">LC11</a>–12 给出停止后仍有无限固有时的最大解，<a href="Proof-Register-v28.html#NR09">NR09</a> 把非对称竞争解纳入特定经典模型。<a href="Proof-Register-v28.html#LC18">LC18</a>–25 另找到了同过去有不同最大未来的例子，但有限的那一支又发生了变化。<a href="Proof-Register-v28.html#LC32">LC32</a> 也补上了前次审查的三项摘要勘误。</div></div>
+<div class="cell"><strong>v26–27<br>改变了前提</strong><div><b>加入更多物质自由度后，原先的静止可能消失。</b><a href="Proof-Register-v28.html#HT70">HT70</a>–72 区分宏观和全场。<a href="Proof-Register-v28.html#JE22">JE22</a>、<a href="Proof-Register-v28.html#JE52">JE52</a> 讨论几何与物质分开停止，以及同一过去能否分叉。<a href="Proof-Register-v28.html#JE63">JE63</a> 留下的微观问题是物质为何真的能在有限时间吸收完能量，同时给出唯一后续演化。</div></div>
+<div class="cell"><strong>v28<br>增量与重复</strong><div><b>换了物质来源，仍未解释停止机制的微观起源。</b><a href="Proof-Register-v28.html#QM39">QM39</a>、<a href="Proof-Register-v28.html#QM43">QM43</a> 排除了特定纯量子场模型中先变后彻底静止的历史。<a href="Proof-Register-v28.html#QM65">QM65</a> 改加经典反应物质，沿用 <a href="Proof-Register-v28.html#LC03">LC03</a>–05 的几何与终止规律。量子场可以相容，决定停止的那部分物质仍由人为指定的有效规律描述。</div></div>
+<p><strong>最直接的证据在 <a href="Proof-Register-v28.html#QM76">QM76</a> 的 H8。</strong>作者已经写明，若要求所有跨时关联都不再有差别，这个模型不满足前提。第 25 版 <a href="Proof-Register-v28.html#NR54">NR54</a> 和第 27 版 <a href="Proof-Register-v28.html#JE62">JE62</a> 也已分别说明了历史关系与客观流逝的区别。</p>
+<p class="small">逐版比较了 v19 至 v28 的十份清单快照，原 1,176 条按原序保留，新增 667 条，其中 v28 有 76 条。数字包括设定、引理、例子和边界说明。抽查核心推导，未逐条复证或作全球首创鉴定。</p>
+</main><footer><span>编号对应第 28 版证明清单　 ·　 旧版原文保留</span><b>01　/　03</b></footer></section>
+<section id="test"><header><b>复核附证　 /　 相同物质规律</b><span>G2–G6　 ·　 E8–E9</span></header>
+<main>
+<h2>反应照常结束，空间却开始收缩</h2>
+<p class="lead">固定第 28 版的物质规律、反应进度、量子热态和初始半径。只要把初始膨胀率稍微调低，并按能量约束调整流体的初始熵，就能让反应结束那天的几何仍在变化。</p>
+<p>本页沿用 <a href="Proof-Register-v28.html#QM61">QM61</a>–66 的光滑闭合、均匀且各向同性的半经典模型。重返 <a href="Proof-Register-v28.html#R07">R07</a> 的初值稳定性问题，新增两份量子场的引力反作用，以及从<strong>反应结束前</strong>开始比较的初值。全程用原单位，静态半径为 1。</p>
+<h3><span class="tag">复核 01</span>先查压力是怎么选的</h3>
+<p>写 A = 1/(1440π²)，X = H² + a⁻²，Y = a″/a，H = a′/a。引力迹方程为 X + (1 − 2AX)Y = 1 − Q/2。旧历史满足 X<sub>c</sub> + Y<sub>c</sub> = 1 − Q₁/2，故指定它继续精确成立，就要求</p>
+<div class="eq">Q(z) = Q₁(z) + 4A X<sub>c</sub>(z) Y<sub>c</sub>(z).</div>
+<p>G2 恰好这样定义了压力修正。若仍取 Q₁，旧历史的方程残差为 −2AX<sub>c</sub>Y<sub>c</sub>，在末段不为零。由 L = −1/s ≥ 11、H<sub>c</sub> = 2L³ exp(−L²)，直接求导得 Y<sub>c</sub> = H<sub>c</sub>′ + H<sub>c</sub>² &lt; 0。两项都是成分 z 的预定函数。这证明存在一种相容的介质，没有证明实际物质会自动补偿。</p>
+<h3><span class="tag">复核 02</span>固定同一条反应史，停住需要哪些初值？</h3>
+<p>令 u = ln a。取 s₀ = −1/11，固定 z(s) 沿 G3、na³ = 1 和相同圆柱热态。几何的演化方程为</p>
+<div class="eq">u′ = H,　H′ = F(u,H,s) = [1 − Q(z(s))/2 − X] / (1 − 2AX) − H².</div>
+<p>原解在 [s₀, 0] 远离分母为零处。以后 z = 0，永久静止必须有 H = 0、a = 1。给定同一 z(s)，几何方程对 (u,H) 光滑，能从这个终态唯一反推整个有限区间。所以在这个初值切片上，能在反应结束时停住的附近几何初值只有原来那一对。反应方程本身没有被反向求解。</p>
+<h3><span class="tag">复核 03</span>任意小的单向偏差都足以改变结局</h3>
+<p>取 H(s₀) = H<sub>c</sub>(s₀) − ε，ε &gt; 0 足够小，初始仍在膨胀。按 G2–G4，令 C = 1/(4π²)、D₀ = 3/2 − 3A − C。由能量约束求流体密度 ρ<sub>f</sub> 并反解熵 σ，</p>
+<div class="eq">ρ<sub>f</sub> = 3X − 3/2 − 3AX² − C/a⁴,　exp(σ + z²) = (ρ<sub>f</sub> + 3Q/4)a⁴/D₀.</div>
+<p>两种应力的守恒保证熵方程成立。有限区间连续依赖保证正焓、温度和 G4 的熵产条件保持，两解都在分母为正的邻域，其中</p>
+<div class="eq">∂F/∂u = 2e<sup>−2u</sup>[1 − 2A(1 − Q/2)] / (1 − 2AX)² &gt; 0.</div>
+<p>令 w = u<sub>c</sub> − u。沿两解连线积分求差得 w″ = b(s)w + d(s)w′，b &gt; 0。起初 w = 0、w′ = ε。若 w′ 首次为零，届时 w &gt; 0、w″ &gt; 0，与从正侧首次碰零矛盾。因此反应结束时 u &lt; 0、H &lt; 0。往后 X &gt; 1，故 Y = (1 − X)/(1 − 2AX) &lt; 0，收缩将在该正则分支持续。</p>
+<p class="small">改变了初值，不能称为同一过去发生分叉。以上结论限于这组方程，也不意味着真实宇宙将会收缩。</p>
+</main><footer><span>比较初值　 ·　 保留同一反应律与量子场</span><b>02　/　03</b></footer></section>
+<section id="literature"><header><b>核心命题　 /　 原创性与证据</b><span>从周期到时长</span></header>
+<main>
+<h2>能认出相位，能知道过去了多久吗？</h2>
+<p>取第 28 版所选热态，令 T = 2πa<sub>*</sub>/c。下面三种候选间隔，在静态段内给出完全一样的自由场关联。这里保留了几何时间，只比较这些关联能告诉我们多少。</p>
+<div class="row"><span><b>T / 4</b>四分之一圈</span><i>→</i><span><b>5T / 4</b>再加一整圈</span><i>→</i><span><b>9T / 4</b>再加一整圈</span></div>
+<p><a href="Proof-Register-v28.html#QM73">QM73</a>–74 真正的新意在于，在任意非空小球里，固定半径与温度，有限组实对称关联就足以区分圆周上的任意两种相位。允许分别选取空间取样函数，并取场对时间的导数。单独一条余弦曲线区分不了正反方向。前提和具体证明见 H1、H5–H6。</p>
+<div class="note"><strong>套用 <a href="Proof-Register-v28.html#B73">B73</a>、<a href="Proof-Register-v28.html#Z01">Z01</a> 的检验</strong>　如果累计时长 D 只能取决于上述相位，同时要求有限、非负、可以相加，那么 D(T) = D(0) = 0。对 0 ≤ x ≤ T，D(x) + D(T − x) = 0，所以两个数都只能是零。再按整圈分解即可覆盖任意正间隔。这里归零的是这种赋值方式。理论中的几何时长仍然存在。</div>
+<p>若另保留最后一张静止前后分界面与因果过去体积，<a href="Proof-Register-v28.html#LC27">LC27</a>、<a href="Proof-Register-v28.html#NR54">NR54</a> 已说明，在相应因果与有限体积条件下，更晚的类时事件会有更大的历史体积。要是连这类关系也一律禁止，就不能同时保留这些条件和更晚事件。逻辑矛盾没有替自然界决定究竟舍弃哪项。</p>
+<h3>哪些是新结果，哪些已有先例</h3>
+<p><strong>项目内值得保留</strong>　<a href="Proof-Register-v28.html#QM47">QM47</a>–51 的半周期延拓判据尤其具体。在这套共形场、正激发能和对称解限制下，静态几何与应力维持半周期足以保证全程延拓。任意更短的长度都有反例。短例中量子态仍在变，受限模型失效也不等于时空终止。静态解及其二点函数有<a href="https://arxiv.org/abs/2007.14311">Sanders</a> 和 <a href="https://arxiv.org/abs/1407.3907">Cho、Hu</a> 等先例，具体阈值与局部判据的首创性待查。</p>
+<p><strong>已有哲学主张</strong>　<a href="https://www.mdpi.com/2409-9287/11/3/67">Deasy《Time Is Change》</a>第 3 节讨论了 Prior 所说的变化终止后相同状态不断接续。项目最初的中文稿已列为第 20 条文献。对“时间就是变化”的辩护有哲学前提。</p>
+<p><strong>近年物理研究</strong>　<a href="https://arxiv.org/abs/2409.06479">Chataignier 等（2026）</a>研究周期钟的规范不变性与圈数问题。<a href="https://journals.aps.org/prresearch/abstract/10.1103/1h9j-df4k">Barontini（2026）</a>用冷原子内部的熵变化排列事件。<a href="https://arxiv.org/abs/2610.40791">Semião 与 Chataignier 的预印本</a>统一了几种含相互作用的量子钟描述。它们都还保留能形成差别的自由度。</p>
+<div class="note warn"><strong>对后续工作的判断</strong>　<a href="Proof-Register-v28.html#Z29">Z29</a>–33 已做过定态内部的条件读数。仅重复一次换钟或去掉公式中的 t，不会解除这里的困难。推进主线需要说明，在不预设时长、没有额外记录者的同一套理论里，哪些物理事实仍能排除“到此为止”或“仍有后继”中的一个。</div>
+</main><footer><span>本地审查　 ·　 研究记录与独立定理分开计</span><b>03　/　03</b></footer></section>
+</body></html>

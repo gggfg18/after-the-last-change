@@ -1,0 +1,86 @@
+paired-energy.py
+A3-6 complex mixed states and arbitrary local POVMs: 180 trials, 540 tests
+A1,A2: 36 noninteger budget cross-checks, primal vs dual
+A7 dimension bounds including partial last label passed
+A8,A12  M=16 p=0.50  local 1.00664381  matched 3.50000000
+A8,A12  M=16 p=0.75  local 4.29727240  matched 8.25000000
+A8,A12  M=16 p=0.90  local 8.38989292  matched 12.07500000
+A8,A12  M=128 p=0.50  local 13.65265213  matched 31.50000000
+A8,A12  M=128 p=0.75  local 41.02869388  matched 71.25000000
+A8,A12  M=128 p=0.90  local 72.65145570  matched 102.78125000
+A8,A12  M=1024 p=0.50  local 116.02033078  matched 255.50000000
+A8,A12  M=1024 p=0.75  local 335.18558811  matched 575.25000000
+A8,A12  M=1024 p=0.90  local 587.67679121  matched 828.54023438
+
+joint-window.py
+B2-B5: 10 late projections and 48 rational two-date witnesses.
+B6-B8: 210 geometric predictors and two rigidity checks.
+B4: direct two-tape gates through step 4, 206 successful leaves; minimum ideal fraction 0.625000000
+B14: direct two-tape gates through step 4, 206 successful leaves; minimum ideal fraction 0.682138348
+B14: tangent proof k=1, rational upper 0.6617191295
+B14: tangent proof k=2, rational upper 0.6968698370
+B9-B12: label averaging; Gram transfer equalities 1521 and finite support verified.
+
+exact-edge.py
+C2 normalized Jensen deficits 0.909304 0.886316 0.883029 0.882602 target 0.882542
+C2 normalized Jensen deficits 1.597148 1.599779 1.599984 1.599999 target 1.6
+C6-10 saddle y=0 ratio 0.99748062
+C6-10 saddle y=1 ratio 0.99748080
+C6-10 saddle y=100 ratio 0.99837474
+C6-10 saddle y=1000 ratio 0.99929983
+C6-10 saddle y=20000 ratio 0.99961522
+C8-9 midpoint growth b=0.10000000 sample 0.376229 target 0.378988
+C8-9 midpoint growth b=0.22063560 sample -0.002686 target 0.000000
+C8-9 midpoint growth b=0.40000000 sample -0.566033 target -0.563490
+C12 saddle edge exponent -0.2435285, target -0.2402265
+C1-C12 finite checks passed.
+C13 interval certificate: 5 cells, maximal upper bound -0.020426537711186705
+
+critical-front.py
+D2-3 d=1/8,1/16,1/32 and Airy p(.5): [0.302522 0.31081  0.33264  0.353822]
+D3 tau=1, c=1/8. Early success 0.63212056, late 0.50000000, both 0.09788766
+D4 controlled pulse, residual norms: [0.044563 0.013083 0.004108]
+D8-11 flux identities and auxiliary rotations passed.
+
+charged-record.py
+D=  0.0500 once(1) 1.59599526, keep(infty) 3.16665897
+D=  0.4000 once(1) 1.78347753, keep(infty) 3.34583679
+D=  1.0000 once(1) 2.14845415, keep(infty) 3.66811848
+D=  3.1416 once(1) 3.79223780, keep(infty) 4.97418837
+D=  6.2832 once(1) 6.65400002, keep(infty) 7.33038286
+D=  8.0000 once(1) 8.29737142, keep(infty) 8.82246703
+D= 12.7300 once(1) 12.92096111, keep(infty) 13.24686852
+D= 50.0000 once(1) 50.04929941, keep(infty) 50.13159473
+E1-10 Hermite tangency, weighted inverse Gram, grid, contact tolerance passed.
+E11-13 sample, distinct phases 174, horizon 200, max single failure 0.0332704
+
+recheck-cost.py
+F6  N=1024 cutoff=102 total upper bound 1266 d/N=1.2363281
+F6  N=16384 cutoff=479 total upper bound 12196 d/N=0.7443848
+F6  N=262144 cutoff=2173 total upper bound 158435 d/N=0.6043816
+F5-7 explicit d=134, N=128, p=0.38580320, eta=0.00010092
+F12 coherent probes, exact initial delay 0
+F12 coherent probes, exact initial delay 4
+F12 coherent probes, exact initial delay 11
+F10 initial moments short-band numerical test passed
+
+repeat-test.py
+G: 60 noncommuting trials, 3 high post-measurement energy tests passed.
+G: uniform-sum spectrum, 3 time scales, n=1 to 4096, log bounds passed.
+G13-20 grid cancellation, resource bounds, 9 arc tests and 3 matrix sizes OK.
+
+registry.py
+Preserved all previous 1244 records without change.
+References verified: 2288 files: 426
+All categories passed.
+All chapter links passed.
+1343 entries, search, routes and display checks passed.
+
+build.py
+Print margins [93, 124, 51, 150, 154, 158, 188, 99] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Last-Distinction-v21-Proofs 56 pages
+Flag-Cost-v21 12 pages
+Can-Change-End-v21 11 pages

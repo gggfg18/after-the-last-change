@@ -1,0 +1,60 @@
+fluid_test.py
+Two separate final records 0.0864456829, gate entering, leaving before stop 1.109523463 0.670293705
+Logistic flow and both convolutions agree for both signs.
+Lyapunov descent, barrier and stability checks passed.
+Coupled FLRW schedule 0,.48,.48,1.4 monotone entropy; exact terminal geometry.
+Late scale 2*remaining*L ~1 and double-precision activity proxy verified.
+
+protect_test.py
+Conserved classical label allows controls. Joint commutant dimensions 8,4,4.
+Single 96-dimensional Hamiltonian, product input, retained label, finite recurrence.
+Isometry with position-conditioned channels: every Choi entry checked.
+Continuous deconvolution, period 256, sampled beta*max|f| 0.940152, max write error 3.154e-05
+Continuous deconvolution, period 512, sampled beta*max|f| 0.940153, max write error 7.851e-06
+Continuous deconvolution, period 1024, sampled beta*max|f| 0.940153, max write error 1.949e-06
+Sampled lower bound on unnormalized Choi eigenvalues 0.026781
+Time-independent write checked at early, transitional and late samples; no claim from sampling alone.
+High accuracy m=8 beta=0.996093750000 ET=255.500651 max correction 7.697e-03 sampled coefficient residual/eta 5.445e-15
+High accuracy m=12 beta=0.999755859375 ET=383.953166 max correction 5.653e-07 sampled coefficient residual/eta 2.031e-19
+High accuracy m=16 beta=0.999984741211 ET=511.996096 max correction 4.372e-11 sampled coefficient residual/eta 1.009e-23
+High accuracy m=24 beta=0.999999940395 ET=767.999977 max correction 2.830e-19 sampled coefficient residual/eta 3.370e-32
+High accuracy m=32 beta=0.999999999767 ET=1024.000000 max correction 1.920e-27 sampled coefficient residual/eta 1.396e-40
+
+schedule_test.py
+Source-conditioned orthogonal slots mapped to common blank, four labels, final density OK
+36 product targets through 512 labels, exact transport, relative entropy checks OK
+Entropy inequality over the full real line, including equality and mixed input.
+N=10 reciprocal schedules: linear 2.92896825, square 1.54976773
+N=100 reciprocal schedules: linear 5.18737752, square 1.63498390
+N=10000 reciprocal schedules: linear 9.78760604, square 1.64483407
+Paired transfer m=10, max sampled residual <1e-9 and positive margins
+Paired transfer m=16, max sampled residual <1e-9 and positive margins
+
+path_test.py
+constant bias 0.15000000:  scaled witness [0.02253  0.022742 0.022825 0.022835]
+constant bias 0.38196601:  scaled witness [0.028241 0.02995  0.03119  0.032084]
+constant bias 0.75000000:  blank probability [0.137027 0.135866 0.136088 0.136166]
+CNOT pair, finite-window exact gauge and two-term amplitude check OK
+Endpoint cutoff residuals N=1 through 1024 OK
+Finite controlled phase pulses converge; 128-pulse residual 0.0002527545
+R measured/predicted witness asymptote [1.00945 0.99806 0.9987  0.99875 0.99824]
+D measured/predicted witness asymptote [1.0042  1.00565 1.00302 1.00264 1.00412]
+Duhamel and sparse time propagation agree. Threshold constant 0.0211645453
+
+quiet_test.py
+n=256 C=0.072265635 terminal=(-3.613274105e-05,-3.613274105e-05) norm2/scaled=1.9999915 energy error=4.9e-12
+n=256 C=0.072265635 terminal=(-3.083325918e-10,-3.61330877e-05) norm2/scaled=1.0000149 energy error=5e-12
+n=512 C=0.072266271 terminal=(-3.613305925e-05,-3.613305925e-05) norm2/scaled=1.9999915 energy error=2.3e-13
+n=512 C=0.072266271 terminal=(-3.084184336e-10,-3.613340591e-05) norm2/scaled=1.0000150 energy error=2.3e-13
+n=1024 C=0.072266270 terminal=(-3.613305842e-05,-3.613305842e-05) norm2/scaled=1.9999915 energy error=4.5e-13
+n=1024 C=0.072266270 terminal=(-3.08420317e-10,-3.613340507e-05) norm2/scaled=1.0000150 energy error=4e-13
+Annular gradient costs in d=1,2,3,4,6 verified; timelike sweep geometry checked.
+
+build.py
+Section heights [784, 743, 770, 798, 844, 708, 772, 761, 758, 812, 723, 723, 715, 728, 768, 820, 738, 812, 787, 716, 709, 707, 808, 794, 821, 729, 760, 646, 691, 776, 602, 723, 839, 754, 821]
+Pages 35
+Verified proof pages, register entries, formula layout, anchors.
+
+guide.py
+Print gaps [90, 178, 130, 155, 204] overflow [0, 0, 0, 0, 0]
+Guide routes, charts, viewport and five print pages verified

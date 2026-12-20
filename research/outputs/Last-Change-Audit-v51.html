@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>最后一次变化之后 | 第 51 版复审</title><style>*{box-sizing:border-box}
+html{background:#eff2ee;color:#1a3034;font-family:"Microsoft YaHei", sans-serif;font-size:16px;line-height:1.84}
+body{margin:auto;width:min(860px,100%);padding:0 14px 25px}
+nav{margin:18px auto 0;display:flex;gap:12px;flex-wrap:wrap;font-size:.9em;justify-content:center}
+section{background:#fffefa;box-shadow:0 4px 16px #164c4720;margin:22px 0;padding:42px 58px 48px;border-radius:10px;scroll-margin-top:12px;overflow-wrap:anywhere}
+.top{font-size:.87em;color:#167267;border-top:3px solid #20766a;padding-top:10px;letter-spacing:.04em;font-weight:700}
+h1,h2{line-height:1.4;letter-spacing:-.01em;color:#123e41}
+h1{font-size:1.88em;margin:.48em 0 .68em}h2{font-size:1.23em;margin:1.1em 0 .44em}
+p{margin:.64em 0}.lead{font-size:1.15em;color:#254d4d}
+.nums{margin:1.42em 0;display:grid;grid-template-columns:.8fr 1.2fr 1fr;background:#e3f2ed;border-radius:6px;padding:16px 0}
+.nums div{padding:0 15px;font-size:.91em;text-align:center;line-height:1.4}.nums div+div{border-left:1px solid #a7cbc3}
+.nums b{display:block;font-size:2.16em;color:#006e65;margin-bottom:6px;letter-spacing:.02em}
+a{color:#006b62;text-decoration-line:underline;text-decoration-thickness:1px;text-decoration-color:#81bdb1;text-underline-offset:3px}
+a[data-id]{font-size:.93em;font-weight:600;white-space:nowrap}
+a:hover{color:#b55414}
+.math,.note{border-left:3px solid #d38b45;background:#fcf1de;margin:1.07em 0;padding:12px 16px;color:#5f3c1e}
+.math{background:#e7f4ef;color:#135c56;border-color:#39887a}
+.fine{font-size:.89em;color:#466267;margin:1.28em 0 0}
+table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.73;text-align:left;margin:.98em 0}
+th{background:#e6f1ee;color:#194d4b}
+td,th{padding:9px 11px;border-bottom:1px solid #ceddd9;vertical-align:top}
+td:first-child,th:first-child{width:26%;font-weight:600;color:#185550}
+#loops td:first-child,#loops th:first-child{width:20%}#draft th:first-child{width:34%}
+li{padding-left:4px;margin:.63em 0}ul{padding-left:1.32em}li::marker{color:#147468}
+sup{line-height:0}
+@media screen and (max-width:650px){
+html{font-size:15px}body{padding:0 7px}section{padding:21px 16px}h1{font-size:1.55em}.nums b{font-size:1.54em}.nums div{font-size:.85em;padding:0 3px}
+td,th{padding:7px 5px}.top{font-size:.8em}.note,.math{padding:10px 12px}
+}
+@page{size:A4;margin:16mm 17.5mm 18mm}
+@media print{
+html{background:white;font-size:15.7px;line-height:1.78;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{width:100%;padding:0}nav{display:none}
+section{margin:0;padding:0;box-shadow:none;border-radius:0;background:white}
+section+section{break-before:page}#start{font-size:15.4px}
+#draft,#stop{font-size:15px}
+p{margin:.59em 0}h1{margin:.44em 0 .6em}h2{margin:.93em 0 .4em}
+table{margin:.86em 0}
+td,th{padding:8px 10px}.note{margin:.96em 0}
+a{text-decoration:none}
+}</style><body><nav><a href="#start">总览</a><a href="#work">已有成果</a><a href="#audit">计数反例</a><a href="#draft">因果网</a><a href="#stop">重启</a><a href="#loops">重复投入</a><a href="#decision">下一步</a></nav><section id="start"><div class="top">最后一次变化之后　 /　 复审 03　　·　　2026.12.20</div>
+<h1>哪些研究真正改变了答案？</h1>
+<p class="lead">有新成果，也有持续数轮的偏题。最贴近原问题的进展，是给出了一个精确反例。即使知道整段静止历史，物质规律上一点从未被这段历史检验过的差别，也可能决定以后是否还允许变化。</p>
+<div class="nums"><div><b>28</b>清单快照</div><div><b>1,709</b>相对第 28 版新增记录</div><div><b>10 / 10</b>指定脚本复跑通过</div></div>
+<h2>先把原问题放回中心</h2>
+<p>你问的是，当整个宇宙连形成新区别的可能性都失去后，还有什么依据说又过了一秒？这比「有没有一只可读的钟」强，也比「某类事件后来恰好没再出现」强。</p>
+<table><thead><tr><th>审核对象</th><th>能成立的判断</th></tr></thead><tbody>
+<tr><td>已经发生的历史</td><td>可以证明某类变化有最后一次。即使先验上仍有机会，实际也可以没有下一次。<a data-id="NT64" title="一个实际有限、可能性始终正的例子" href="Proof-Register-v51.html#NT64">NT64</a>、<a data-id="BF07" title="全空间何时开始，何时结束" href="Proof-Register-v51.html#BF07">BF07</a></td></tr>
+<tr><td>所有合法后续</td><td>要证明以后不可能再变，须固定完整状态和物理规律，对所有允许的延续作判断。概率为零不自动排除每个合法例外。<a data-id="NP68" title="对最初问题的裁决范围" href="Proof-Register-v51.html#NP68">NP68</a></td></tr>
+<tr><td>时长与存在</td><td>若只剩彼此完全等效的等待，依其效果定义的可加时长为零。若没有第二个端点，长度没有定义。保留度规和两个端点时仍可计算固有时。<a data-id="Z01" title="空过程能不能有长度" href="Proof-Register-v51.html#Z01">Z01</a>、<a data-id="BF11" title="时长有定义，内部年龄没有读数" href="Proof-Register-v51.html#BF11">BF11</a></td></tr>
+</tbody></table>
+<div class="note"><b>审核裁决</b>　这组工作还没有证明「时间存在必须以变化为条件」，也没有证明「绝对零度等于时间暂停」。如果规定毫无区别的两次出现算同一次，结论依赖这条同一性原则。<a data-id="NC54" title="彻底丧失区别以后，什么结论站得住" href="Proof-Register-v51.html#NC54">NC54</a> 已经把它单列。</div>
+<p class="fine">以<a href="Last-Change-Audit-v28.html">上一次复审</a>为基线，检查第 29-51 版及补篇，重点复核第 50、51 版。下文「新增」指相对项目旧稿。未逐条复证全部命题，未作全球首创鉴定。点击编号可查本地证据。</p>
+</section>
+<section id="work"><div class="top">01　 /　 证据排序</div>
+<h1>哪些成果应该留下</h1>
+<h2>第一，已有时间参数时，哪些过程不能先变化再收敛</h2>
+<p><a data-id="R02" title="单射演化不能在有限时刻首次永久停住" href="Proof-Register-v51.html#R02">R02</a> 从演化的单射性出发。<a data-id="CF09" title="有限片段重现定理" href="Proof-Register-v51.html#CF09">CF09</a>-<a data-id="CF11" title="能量有上界还须限制简并" href="Proof-Register-v51.html#CF11">CF11</a> 改用同一套线性量子仪器、每个确定日期的实际条件概率、迹距离右连续和一列远古分布的紧性。对无始全史，有限组有理偏移的状态样本能在同一条历史中任意晚地近似重现。因此，曾经变过的完整态后来收敛到单一状态的概率为零。</p>
+<p>这个进展容许随机分支。仍然要先有时间参数和完整态的比较规则。远古平均能量有界还需有限秩能量截止，才能按此论证保证紧性。</p>
+<h2>第二，拿掉秒数后，仍然能证明一条限制</h2>
+<p><a data-id="CF63" title="从所有发生过的事检验同一条规律" href="Proof-Register-v51.html#CF63">CF63</a>-<a data-id="CF66" title="有限维下，末项的概率为零" href="Proof-Register-v51.html#CF66">CF66</a> 考察没有最早项、任意两项之间只有有限步的线性事件链。在两条非负计数等式、同一完全正续行映射与有限维条件下，有最后一项的概率为零。</p>
+<p class="math">离末项少于 m 步的点最多有 m 个　→　有限窗的总期望有界</p>
+<p>有限维使终止效应的支撑最终稳定，所有终止权重可由某个有限窗口乘常数控制。若末项概率为正，通向它的无穷多前驱又会让总期望无穷，产生矛盾。这里没有把结论预设进去。<a data-id="CF72" title="恰好取等，和一条非线性反例" href="Proof-Register-v51.html#CF72">CF72</a> 另给无限维和非线性的反例。</p>
+<h2>第三，判断什么算最后一次</h2>
+<p><a data-id="LC06" title="停止的边界不必是一声最后的响动" href="Proof-Register-v51.html#LC06">LC06</a>、<a data-id="JE23" title="这里的最后一次指什么" href="Proof-Register-v51.html#JE23">JE23</a> 已说明静止起点可以没有最后一个仍在变化的瞬间。<a data-id="BF07" title="全空间何时开始，何时结束" href="Proof-Register-v51.html#BF07">BF07</a>-<a data-id="BF08" title="不能自发复原" href="Proof-Register-v51.html#BF08">BF08</a> 的有限速传播模型中，按逐点状态可取得最后的局部跳变。若忽略零体积集合，只保证全局静止的起点。这个差别有内容。反应不能重新启动仍来自规定的吸收律。</p>
+<p class="fine">文献边界也要保留。<a data-id="CF15" title="一个二值读数已足够" href="Proof-Register-v51.html#CF15">CF15</a> 把<a href="https://arxiv.org/abs/2309.03625">正能量下正观测量的衰减限制</a>用于具体相变曲线。项目的增量是这个检验。已有衰减限制须归于原文。</p>
+</section>
+<section id="audit"><div class="top">02　 /　 对第 50 版结论的压力测试</div>
+<h1>把下一步概率写错，也能通过总计数</h1>
+<p class="lead">这是本次审核需要加在 <a data-id="CF63" title="从所有发生过的事检验同一条规律" href="Proof-Register-v51.html#CF63">CF63</a> 旁边的一条警告。即使两条计数等式都要求，也未必能从中读出某一步的真实条件概率。</p>
+<h2>一个不需要指定关停日的反例</h2>
+<p>取一条向两头无限延伸的比特链，每一位都独立、公平。当前态是对应比特的正交投影。给出一条故意写错的规则，下一位为 1 的概率只报 10%。形式上令 σ 为对角态 (0.9, 0.1)，T(B) = Tr(σB) I，终止效应 A = 0。</p>
+<table><thead><tr><th>检验方式</th><th>真实过程</th><th>错误规则</th></tr></thead><tbody>
+<tr><td>指定一步，下一位为 1</td><td>50%</td><td>10%</td></tr>
+<tr><td>指定 100 步，1 的期望个数</td><td>50</td><td>10</td></tr>
+<tr><td>全链按常权累计，1 的期望个数</td><td>无穷</td><td>无穷</td></tr>
+</tbody></table>
+<p>还需排除更巧的权重。任取只用无编号过去的同一非负权重 f 和非零正效应 B。若 f 均值为正，由于下一位独立且两种分布都允许 0 和 1，双方在每个起点的期望均为正。平稳求和后同为无穷。若均值为零或 B 为零，两侧都为零。链无末项，第二式也成立。指定的 100 步仅是对照，CF63 不准拿外加编号选取它们。</p>
+<div class="note"><b>结论应收窄</b>　CF66 的证明控制了有限终止窗，所以仍然成立。不能把「微步没有末项」直接换成「状态没有最后一次改变」。若要这样使用，应在真实变化构成的链上直接验证条件，或按 <a data-id="CE35" title="把无穷尾放回有限检验" href="Proof-Register-v51.html#CE35">CE35</a> 证明删去无声步骤后预测律仍成立。</div>
+<p class="fine"><a data-id="CE37" title="翻转会停止，形式上的尾项却为零" href="Proof-Register-v51.html#CE37">CE37</a> 的另一例让前半段独立公平，随后永远复制同一位。两个过程都满足相同的弱计数条件，却只有后者有最后一次翻转。两份完整概率律不同。<a data-id="CF09" title="有限片段重现定理" href="Proof-Register-v51.html#CF09">CF09</a> 需要真实的逐日条件律，故也未被反驳。</p>
+</section>
+<section id="draft"><div class="top">03　 /　 第 51 版 · 与旧结果对照</div>
+<h1>同一张事件图，能否对应两种未来？</h1>
+<h2>先看因果网中的「最后」</h2>
+<p><a data-id="CE03" title="四个不同的条件" href="Proof-Register-v51.html#CE03">CE03</a> 区分没有后继的极大点和所有点都能到达的至大点。两条互不相见的链都停下，可以有两个极大点而没有一个共同末项。<a data-id="CE12" title="局部预测下的无始终止定理" href="Proof-Register-v51.html#CE12">CE12</a> 把 CF66 推广到分叉和汇合的无始网。它保留 <a data-id="CE05" title="每条路径的权重" href="Proof-Register-v51.html#CE05">CE05</a>-<a data-id="CE06" title="两条要分别检验的线性预测" href="Proof-Register-v51.html#CE06">CE06</a> 的份额传递与有限维线性预测，并要求末端的计数满足可积条件。</p>
+<p><a data-id="CE15" title="让一件事与一份历史的抽样不同" href="Proof-Register-v51.html#CE15">CE15</a>-<a data-id="CE19" title="把链顶接成一个环" href="Proof-Register-v51.html#CE19">CE19</a> 的反例揭示了抽样差别。在第零层，先抽一份历史、条件于该层存在，到顶概率为 (1/4) ÷ (3/4) = 1/3。按该层所有事件计权则为 1/2。每份历史都有限也不保证平均数有限。<a data-id="CE28" title="共同过去定理" href="Proof-Register-v51.html#CE28">CE28</a> 保留传递与预测条件，改以各点过去两两只差有限项来证明，存在有限终端集的概率为零。<a data-id="CE31" title="长链不断分出终端叶" href="Proof-Register-v51.html#CE31">CE31</a>-<a data-id="CE32" title="仍有同一个线性预测" href="Proof-Register-v51.html#CE32">CE32</a> 说明它仍容许无限多个末点、各点都只有有限未来。</p>
+<h2>再看相同的取样为什么可能看漏时空差别</h2>
+<p><a href="../work/finite-lab/two-futures.md">旧稿 S5-S8</a> 即 <a data-id="LC22" title="走过相同过去，剩余固有时却可以不同" href="Proof-Register-v51.html#LC22">LC22</a>-<a data-id="LC25" title="把分支、可能性和真正的终点放在一起" href="Proof-Register-v51.html#LC25">LC25</a> 已固定同一物质规律和完整过去，连全部因果先后与共动轨迹都相同，仍可有无限或有限的剩余固有时。<a data-id="CE47" title="统一的物质模型" href="Proof-Register-v51.html#CE47">CE47</a>-<a data-id="CE58" title="只问这些点，能否看出时空结束" href="Proof-Register-v51.html#CE58">CE58</a> 换用两个标量场与球面波映射。A 的未来共动固有时无限，B 在有限固有时坍缩。有限与无限的对比应列为旧结论的新实例。</p>
+<p>代价是势能给出的力在接缝处失去局部利普希茨连续性。模型给出允许的解，没有给出选择每条解的概率。分叉面虽有 H = 0，但由 R(0) = 1、R″(0) = −1 得 dH/dt = α² &gt; 0。几何在那里仍会改变。</p>
+<div class="note"><b>项目内值得保留的新增</b>　用场定义 q = R²，其中 R 是尺度因子的倒数。每单位物理四体积的泊松取样率取 ρq² 时，q² 恰好抵消四体积中的尺度因子。两支可以共用所有取样点和因果关系。试验不反作用于场。改变取样率还得到下表。给两支相同先验，资料只含全部取样点间的先后关系。没有假设静止宇宙里有实验者。</div>
+<table><thead><tr><th>取样率 ρq<sup>β</sup></th><th>最小平均误判率 · <a data-id="CE60" title="换一种物质灵敏度会不会破坏例子" href="Proof-Register-v51.html#CE60">CE60</a>-<a data-id="CE66" title="三段判断" href="Proof-Register-v51.html#CE66">CE66</a></th></tr></thead><tbody><tr><td>β ≤ 1.5 或 β ≥ 2.5</td><td>零。整张网中有无极大点足以区分。</td></tr><tr><td>1.5 &lt; β &lt; 2.5 且 β ≠ 2</td><td>严格介于 0 和 1/2。能改善判断，不能保证判对。</td></tr><tr><td>β = 2</td><td>1/2。分布完全相同，无法胜过随机猜测。</td></tr></tbody></table>
+</section>
+<section id="stop"><div class="top">04　 /　 重启 · 最接近原问题的一组检验</div>
+<h1>从来没有再动，能证明不可能再动吗？</h1>
+<p><a data-id="LC18" title="零处能否自行出发有一条分界" href="Proof-Register-v51.html#LC18">LC18</a>、<a data-id="LC25" title="把分支、可能性和真正的终点放在一起" href="Proof-Register-v51.html#LC25">LC25</a> 早已给出一个反例。内变量 v 一直为零的历史，在 p = 1 时只能保持零，在 p &gt; 1 时还可以等任意久再动。<a data-id="LC11" title="把禁止重启的定理用在一条确实停下的历史上" href="Proof-Register-v51.html#LC11">LC11</a>-<a data-id="LC12" title="最大解为什么必须包含任意晚的类时后继" href="Proof-Register-v51.html#LC12">LC12</a>、<a data-id="NR09" title="立即应用到上一版真正膨胀过的解" href="Proof-Register-v51.html#NR09">NR09</a> 也已有被迫静止与无限固有时共存。<a data-id="CE75" title="同一份实际全史，模态结论不同" href="Proof-Register-v51.html#CE75">CE75</a> 把这一差别放到直接依赖膨胀率的物质方程里。值得单列的改进在 <a data-id="CE76" title="无需把负侧整段归零" href="Proof-Register-v51.html#CE76">CE76</a>。</p>
+<h2>两个比较不能混在一起</h2>
+<p><a data-id="CE67" title="哪些自由度在题内" href="Proof-Register-v51.html#CE67">CE67</a>-<a data-id="CE70" title="到了零以后是否还可能重启" href="Proof-Register-v51.html#CE70">CE70</a> 限于精确齐次、各向同性的经典解。膨胀率 H 满足 dH/dt = −g(H)，连续函数 g 非负、在零点为零，两侧去掉零点后为正。正侧从零到小正数的 1/g 积分有限才可有限时到零。负侧对应积分有限才可由零出发收缩。</p>
+<table><thead><tr><th>比较对象</th><th>固定了什么，改了什么</th></tr></thead><tbody>
+<tr><td><a data-id="CE73" title="有可能重启的版本" href="Proof-Register-v51.html#CE73">CE73</a>-<a data-id="CE74" title="有限固有时与真正的终点" href="Proof-Register-v51.html#CE74">CE74</a></td><td>固定整段过去和同一套方程。一个最大解永久静止，另一个等待后收缩，在有限固有时内曲率发散，无法作 C² 延拓。差别来自解的非唯一性。</td></tr>
+<tr><td><a data-id="CE75" title="同一份实际全史，模态结论不同" href="Proof-Register-v51.html#CE75">CE75</a>-<a data-id="CE76" title="无需把负侧整段归零" href="Proof-Register-v51.html#CE76">CE76</a></td><td>两套规律共用一条永远静止下去的实际历史。只改这条历史没走过的微小负侧区间，函数值的最大改动可任意小，却能彻底排除重启。此处换了规律。</td></tr>
+</tbody></table>
+<h2>复审补充推论 · 反方向也成立</h2>
+<p>固定能到达静止的正侧规律。任取上述连续的负侧响应，只在 0 ≤ y = −H ≤ δ 内改写为</p>
+<p class="math">g<sub>a</sub>(−y) = g(−δ) (y/δ)<sup>a</sup>　　取 a = 1 或 a = 1/2。</p>
+<p>两条曲线在端点都接回原值。各自与原曲线的最大差不超过原函数在这段上的最大值，由连续性趋于零。由零走到 δ 需要的时间是 δ/g(−δ) 乘以从 0 到 1 的 x<sup>−a</sup> 积分。a = 1 时发散，不能重启。a = 1/2 时积分等于 2，允许重启。两种规律都保留原来那条永久静止的实际历史。</p>
+<div class="note"><b>这说明什么</b>　只要允许函数值有任意小的非零误差，就仍可同时容纳两种答案。若有导数限制或微观方程，允许的改动可能被排除。<a data-id="CE79" title="有变化的可能，是否是几何时间的必要条件" href="Proof-Register-v51.html#CE79">CE79</a> 还保留度规、材料线和给定后点。<a data-id="CE80" title="还缺什么" href="Proof-Register-v51.html#CE80">CE80</a> 没有证明去掉齐次限制、恢复微观自由度后仍能被迫静止。</div>
+</section>
+<section id="loops"><div class="top">05　 /　 循环与投入</div>
+<h1>有几条路线该停在已有证明处</h1>
+<h2>同一段证明反复出现</h2>
+<p><a data-id="R34" title="非零可加时长需要哪些结构" href="Proof-Register-v51.html#R34">R34</a>、<a data-id="RT10" title="回到最后一次变化" href="Proof-Register-v51.html#RT10">RT10</a>、<a data-id="AP85" title="两个点和一个点是否相同" href="Proof-Register-v51.html#AP85">AP85</a>、<a data-id="NC05" title="只有这些关系时，没有正的有限可加段长" href="Proof-Register-v51.html#NC05">NC05</a> 的共同一步是，若任意内区间都可经对称互换，且赋值不变、有限、可加，则各段同值 d，二分立即得 d = d + d，故 d = 0。<a href="../work/trigger-within/research-log.md">第 412 轮</a>已明确 RT10 沿用 R34。后续直接引用即可。<a data-id="NC04" title="主动重标号在这类数据中可以证明" href="Proof-Register-v51.html#NC04">NC04</a> 的新工作是对特定辛结构和约束面构造该对称，值得单留。</p>
+<h2>两轮切换规则执行不一致</h2>
+<table><thead><tr><th>记录</th><th>审查判断</th></tr></thead><tbody>
+<tr><td><a href="../work/trigger-within/research-log.md">409-412</a></td><td>两轮仪器研究后，明确承认未改变最强前提，转向重启及无时长后继。符合约定。</td></tr>
+<tr><td><a href="../work/field-memory/research-log.md">533-536</a></td><td>连续讨论实验室、滤波与读区尺度。确有读数界。第 536 轮注明只做综合，未另算成新物理结果。</td></tr>
+<tr><td><a href="../work/origin-weights/research-log.md">654-661</a></td><td>连续八轮讨论副本组合、增长率、地址及删份。日志明列为支线，也承认没有从静止前提推出真实副本。按主问题衡量，应在第 655 轮后转向。不能将八轮都说成数学错误。</td></tr>
+<tr><td><a href="../work/scale-return/current.md">717-720</a></td><td>回到主问题后又用三轮优化假设性的日期区分。若目标是证明所有变化的可能性消失，这几轮可单独归档。</td></tr>
+</tbody></table>
+<p class="fine"><a data-id="QO66" title="怎样理解“时间的流逝本身就是变化”" href="Proof-Register-v51.html#QO66">QO66</a>、<a data-id="NC54" title="彻底丧失区别以后，什么结论站得住" href="Proof-Register-v51.html#NC54">NC54</a>、<a data-id="KP70" title="还没有被方程推出的东西" href="Proof-Register-v51.html#KP70">KP70</a>、<a data-id="NT60" title="现在还差哪一步" href="Proof-Register-v51.html#NT60">NT60</a>、<a data-id="BF60" title="物质冻结以后，还能不能有两个时刻" href="Proof-Register-v51.html#BF60">BF60</a>、<a data-id="CF74" title="把剩下的假设说清楚" href="Proof-Register-v51.html#CF74">CF74</a> 反复交代了操作、几何与客观流逝之间的边界。为独立阅读复述有用，不能把同一结论反复列为突破。按逐页安排的「轮」也不能直接当作独立研究次数。</p>
+<div class="note"><b>循环论证要另判</b>　若从内部无法分辨出发，先规定凡不可分辨者都算同一个时刻，再宣称物理学已证明时间消失，决定答案的就是中间那条规定。抽查的主证明把这条原则单列。没有充分依据把整组证明判为循环。</div>
+</section>
+<section id="decision"><div class="top">06　 /　 审核结论与复核范围</div>
+<h1>从现在起，什么才算向前一步</h1>
+<div class="note"><b>一个足够具体的判断标准</b>　重返旧问题前先写出旧模型仍允许哪两种相反的答案。这次新加的物理证据、反例或证明排除了哪一个？若两种答案仍都允许，又没查明为何无法裁决，只作技术记录。连续两轮如此，就换方向或报告瓶颈。</div>
+<h2>建议只留下这一个主问题</h2>
+<p>固定完整物质和引力状态、同一动力学及同一边界条件。若从某处起，所有合法未来都不能产生新的内部区别，物理规律是否还要求有第二个可指认的事件？若有，何种仍然保留的关系给它们定间隔？</p>
+<p><b>优先检查第 51 版留下的具体缺口。</b>　能否从局域、因果的物质动力学推导出上述压力响应，并排除非齐次扰动的重启？若做不到，先报告限制。继续增加假想时钟的精度，无法回答这个问题。</p>
+<p>把「没有任何差别」直接定义为「连两个事件都不许有」，会预先决定答案。反过来，先给一条无限长的时间轴也已经放进了部分结论。若两种描述在全部允许资料上等效，报告不可识别的范围即可，不应承诺用更多相同实验裁决客观流逝。</p>
+<h2>这次核了什么</h2>
+<ul><li>逐项比较 v28 至 v51 的 28 份清单，含 41a、42a、43a、47a。27 次版本衔接都完整保留上一份。1,843 条增至 3,552 条。标题和去链接摘要均无逐字重复。语义重复按前页原文判断，不报虚假的「无用率」。</li>
+<li>核对 v50、v51 完整包的文件哈希。v51 的 1,674 份研究材料里，1,647 份与 v50 相同。按压缩后字节计，继承部分约占全包的 97.8%。这是存档开销，与学术重复率无关。按保留旧版的要求未作删除。</li>
+<li>按重点抽查证明。用临时副本复跑第 50、51 版各五个脚本，均通过。两份引力曲线数据均逐字节复现。有限例子不能证明所有无穷历史。复审没有替代同行评议。</li></ul>
+<p class="fine"><a href="../work/review-v50/inventory.txt">比对记录</a>　·　<a href="../work/review-v50/rerun.txt">复跑结果</a>　·　<a href="../work/review-v50/recheck.py">复算脚本</a>　·　<a href="Proof-Register-v51.html">第 51 版清单</a>　·　<a href="Causal-End-v51.html">第 51 版正文</a></p>
+</section></body></html>

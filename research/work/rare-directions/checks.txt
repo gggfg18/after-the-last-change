@@ -1,0 +1,116 @@
+verify.py
+Rational comparisons all passed. Decimal display only:
+P >= 0.9501192306623629 B lower / 1e325 4.677360240810958 B upper / 1e326 6.217012606237942
+ratio <= 13.291712175583978 time / 1e333 6.033610734353923
+35 two-state transfers verified by independent integration
+2280 exact phase-gate checks and 21 single-window survival laws
+1176 finite directed rate steps checked
+24 reverse prefix moment checks. Maximum discrepancy 2.6645352591003757e-15
+49 optimized exponents and 48 sharp endpoint evaluations checked
+
+three.py
+4644 edge checks passed: UC gap, UD cancellation, UD gap, low counted, transition.
+Stopped chain: E|S|=0.711078513, E[F]=0.190183796, signed integral=-0.249291495.
+All finite checks passed.
+
+four.py
+h=3, n=2, R=12, K=6912, C->D, gates=82944, success=0.474480071 >= 0.165764256, E[count]=48.455680, tag leakage=0.00104, preparation entropy=0.00169506
+h=4, n=2, R=10, K=11200, D->C, gates=134400, success=0.520334452 >= 0.212489166, E[count]=44.324763, tag leakage=0.000613, preparation entropy=0.00168112
+Integer scale checks for h=3,...,12 passed.
+All finite checks passed.
+
+no-drift.py
+Weighted norm identity and both multipliers: 400 tests passed
+Time-dependent pair, min endpoint mass = 0.286, Sigma = 1.62704048, R = 0.42156664, max terminal moment = 0.9345001399
+Time-dependent pair, min endpoint mass = 4e-05, Sigma = 0.19067800, R = 0.04847406, max terminal moment = 0.9770819727
+Time-dependent pair, min endpoint mass = 4e-09, Sigma = 0.19024256, R = 0.04835971, max terminal moment = 0.9770986823
+Ring rates (1, 1) over T=4: R = 0.000000000, E[Z] = 1
+Ring rates (1.1, 0.8) over T=6: R = 0.143606182, E[Z] = 1
+Ring rates (3.4, 0.35) over T=3: R = 5.696936088, E[Z] = 1
+Ring tail and binary entropy comparisons: 108 tests passed
+All checks passed.
+
+ladder.py
+L2-L5  sample distributions with time limit 2n (no asymptotic inference)
+ n   K       p     Pr(accepted | at 0)       ln B       ln T
+10   7   0.7500           0.8082472154    11.7314    13.6776
+20  13   0.8000           0.7983021817    22.4156    24.5605
+40  28   0.7500           0.9650162745    36.1890    38.0985
+24  24   0.9917           0.8261981089   116.0102   121.3374
+L6-L7  81 mass, rate and conditional transfer checks passed
+L8    delta    eta           K         upper exponent   J(delta)
+       0.20   0.01200       154074077       0.13328639  0.08109302
+       0.20   0.00300      8154074077       0.09284144  0.08109302
+       0.20   0.00075    494554074077       0.08395067  0.08109302
+       0.50   0.01200       331851855       0.69765323  0.54930614
+       0.50   0.00300     19531851854       0.58414687  0.54930614
+       0.50   0.00075   1222731851855       0.55788214  0.54930614
+       0.85   0.01200       539259262       2.69238622  2.13545978
+       0.85   0.00300     32805925928       2.25761473  2.13545978
+       0.85   0.00075   2072272592596       2.16513496  2.13545978
+L9-L12  ln B minus (n-1)*ln(n/K*), plus separate time check
+   p*       n      lower    gated upper   multiple paths   autonomous    ln T_multi - n ln(n/K*)
+  0.25     512   -2.07632      13.72953         6.73324      6.83018         10.76934
+  0.25    2048   -2.07866      15.31461         6.73018      7.02602         10.83910
+  0.25    8192   -2.07925      16.86748         6.72942      7.19187         10.88575
+  0.80     512   -0.33463      29.05299        21.39980     26.08292         22.14001
+  0.80    2048   -0.33470      30.42439        21.18498     25.93687         21.92618
+  0.80    8192   -0.33471      31.92507        21.13250     26.01970         21.87396
+  0.95     512   -0.07694      95.27962        87.61614    111.13838         86.12368
+  0.95    2048   -0.07694      91.89617        82.64566    103.24326         81.15323
+  0.95    8192   -0.07694      92.32882        81.52495    101.63588         80.03253
+Autonomous detailed balance and total-rate checks passed
+L13   checked 2499 atoms, 64 rounds, success >= 0.116922, target=0.0497871
+L13   p*      n      ln B - base    ln T - base    base=(n-1)ln(n/K*)
+      0.25     512         7.765771       13.247376
+      0.25    2048         7.759313       13.314796
+      0.25    8192         7.757704       13.360873
+      0.80     512        30.065394       33.695808
+      0.80    2048        29.554575       33.187260
+      0.80    8192        29.431228       33.064507
+      0.95     512       135.025066      137.889102
+      0.95    2048       122.873960      125.738023
+      0.95    8192       120.288065      123.152137
+All finite numerical checks passed.
+
+hidden.py
+U2-U8: 72 hidden-channel systems/deadlines, 360 power tests passed.
+
+auto.py
+Exact lower bounds B>3.976e326, T>2.098e330
+B example (scaled by 10^326), success lower 3.9786395587737267 0.9500000341122278
+T example (scaled by 10^330), success lower 2.100553936527148 0.9500000337495975
+
+sharp.py
+V1-V3: 24 signed-spectrum examples with inert component, 1152 parameter checks passed.
+
+memory.py
+M1 entropy cost and path test 0.7105773300825466 0.7105773300825332
+M2 exact uniformity at finite L and limiting cost verified.
+M3 randomized = False path cost, retained, information 0.7627088420075232 0.1924517710904093 0.7557114107697184
+M3 randomized = True path cost, retained, information 0.21322408400830387 0.11277867124272394 0.1265535529228142
+M4/M5 hidden channels, moment and signal tests passed.
+W2/W3 tilted hidden-channel recursion and concavity bounds passed.
+M5 exact rational bounds for a hundred steps verified.
+
+median.py
+Strict dimension bounds, ordinary, forced and exact channel: [2025, 1950, 11160]
+Boundary k=d-1: 22 exact half-probability checks passed.
+Attaining examples above 99% at each compatible threshold: [64, 56]
+
+tilt.py
+Z1-Z3: 60 reversible systems, 300 tilted chains, 420 threshold checks passed.
+
+joint.py
+AA6 exact: w x 1e326 = 2.7415616058151526 T x 1e-326 = 1.0942668563918723
+AA3-AA4: 30 finite chains, 360 first-report tests, 90 survival tests passed.
+
+build.py
+Print margins [170, 174, 148, 194, 62, 149, 116, 142, 222, 167, 83, 113, 71, 71, 145, 150, 175, 128] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 5 expected 5
+A4 proof, PDF links and web interaction checks passed.
+
+registry.py
+Preserved all previous 140 records without change.
+References verified: 294 files: 120
+164 entries, search, routes and display checks passed.

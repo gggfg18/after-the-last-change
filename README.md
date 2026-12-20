@@ -1,5 +1,10 @@
 # 最后一次变化之后，时间还在流逝吗？
 
+> **研究更新 · 第 51 版**　[研究导读](research/README.md) · [3,552 条记录索引](research/INDEX.md) · [复审报告](research/outputs/Last-Change-Audit-v51.pdf) · [完整下载](https://github.com/gggfg18/after-the-last-change/releases/tag/research-v51)
+>
+> 宇宙从此一直没有再动，能否说明它永远不可能再动？[最新推导](research/work/causal-end/part5.md)和[复审补充推论](research/restart.md)比较了同一规律下的不同未来，以及同一实际历史背后的不同规律。结果限于所列模型，尚未解决时间存在是否必须以变化为条件。以下保留原预印本和先前公开的补篇。
+
+
 **无变化区间的时长、记录与可辨识性**　·　研究预印本 v1.1　·　2026-12-13
 
 [中文全文](paper.zh-CN.md)　·　[排版 PDF](paper.pdf)　·　[下载离线交互版](https://github.com/gggfg18/after-the-last-change/releases/download/v1.1/After-the-Last-Change.html)　·　[English research note](English.md)　·　[计算结果](results.json)

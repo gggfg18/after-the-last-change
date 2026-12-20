@@ -1,0 +1,56 @@
+tube.py
+Ray integral 0.2816447529    angular mean 4.5141333333
+Radial boundary-value check    max relative error 3.40e-11
+Physical-space quadrature    max relative error 2.02e-14
+Compact pulse    squared L2, H1/2 seminorm, derivative 0.983380813 1.324919551 3.026461769
+Small R    E/R 4.119176878    limit 4.119175917
+L       10    offset 0.50000000    E 5.45646377e-02
+L     1000    offset 0.50000000    E 4.95361138e-04
+L   100000    offset 0.50000000    E 4.94891214e-06
+Kernel cusp 1.500000000    trial log-gap slope 0.749999985
+All checks passed.
+
+field.py
+Flat | -4pi^2 h^2 Re W, -16pi Im W, log slope: 1.000000118 1.689999995 0.250000773
+Real-only | scaled bias -1.07919387 (limit -1.07919532)
+de Sitter | n=  32  sum=1.0014761863  error=1.476e-03
+de Sitter | n= 128  sum=1.0001194426  error=1.194e-04
+de Sitter | n= 512  sum=1.0000091754  error=9.175e-06
+de Sitter | n=2048  sum=1.0000006803  error=6.803e-07
+de Sitter | signed limits from last partition: -1.0000012 0.1250000
+Static pair | max KG residual=6.495e-14  max relative kernel difference=1.110e-16  durations=1,1.4142135624
+PASS
+
+finite.py
+Mean Gram entries (millionths, +/- 17): [976448, 933310, 875194, 823836, 777741, 735967, 697842, 662859, 630615, 600786, 573105, 547344, 523312, 500844, 479797, 460044, 441476, 423994, 407513, 391953]
+Sorted profiles: 3268760 witness Z from edge to center: (18, 18, 19, 19, 20, 20, 21, 21, 21, 22)
+Certified interval for E/(4*pi) in ten-thousandths: 3493 3519
+
+review.py
+Kasner K = 64/27 /t^4. 20 echo times checked.
+Null reconstruction finite endpoint identity residual 7.238654120556021e-14
+Independent mass and energy quadrature validated 61 targets.
+Positive square identity checked on asymmetric curves.
+T 0.7 exact 2.530319677141202 SLSQP 36/72 2.5378810751041225 2.5322081364945115
+T 1.5 exact 1.1279377842739677 SLSQP 36/72 1.1277534876330417 1.1278917637577983
+T 2.0 exact 2.24308464043742 SLSQP 36/72 2.241999033982906 2.2428134383459084
+Fixed proper radius constants checked.
+Fourier check for a positive energy density, no field experiment implied.
+
+past.py
+Verified common and one-sided geodesic counterexamples, negative K periods and 612 paired calibrations. Max ratio residual: 1.4210854715202004e-14
+
+build.py
+Kasner K = 64/27 /t^4. 20 echo times checked.
+Null reconstruction finite endpoint identity residual 7.238654120556021e-14
+Independent mass and energy quadrature validated 61 targets.
+Positive square identity checked on asymmetric curves.
+T 0.7 exact 2.530319677141202 SLSQP 36/72 2.5378810751041225 2.5322081364945115
+T 1.5 exact 1.1279377842739677 SLSQP 36/72 1.1277534876330417 1.1278917637577983
+T 2.0 exact 2.24308464043742 SLSQP 36/72 2.241999033982906 2.2428134383459084
+Fixed proper radius constants checked.
+Fourier check for a positive energy density, no field experiment implied.
+Browser graph results agree with 56 independent calculations.
+Print margins [98, 129, 92, 158, 160, 116, 89, 170, 65, 123, 135, 41, 60, 107, 110, 185, 67, 152, 118, 104, 48, 155, 199, 125] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 16 expected 16
+A4 proof, PDF links and web interaction checks passed.

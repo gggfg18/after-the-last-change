@@ -1,0 +1,96 @@
+{
+  "repo": "Hnandreas/Supercapacitor-Discharge-Measurements-25-F-50-F-DUT-Sets-",
+  "commit": "1d887569d1c356e27769436edd79175bef1da7b5",
+  "files": [
+    {
+      "path": "25F/Eaton/C_A4_DUT1_V1_EATON_25F_cut.csv",
+      "size": 297248,
+      "sha": "27494f78a0e86ceef28767bf32061f1fa126e612"
+    },
+    {
+      "path": "25F/Eaton/C_A4_DUT2_V1_EATON_25F_cut.csv",
+      "size": 250885,
+      "sha": "deead0bf1547ab154dd1a105053100d973affc21"
+    },
+    {
+      "path": "25F/Eaton/C_A4_DUT3_V1_EATON_25F_cut.csv",
+      "size": 180496,
+      "sha": "98dca851813719a5c9b6192b333a0b793d016528"
+    },
+    {
+      "path": "25F/Kyocera/C_A4_DUT1_V1_Kyocera_25F_cut.csv",
+      "size": 210390,
+      "sha": "1a0fc2afc0f138c33dcec2b626a45a536ce27c81"
+    },
+    {
+      "path": "25F/Kyocera/C_A4_DUT2_V1_Kyocera_25F_cut.csv",
+      "size": 637573,
+      "sha": "e0c153d5c3fed296e65920d267fbd05025747d37"
+    },
+    {
+      "path": "25F/Kyocera/C_A4_DUT3_V1_Kyocera_25F_cut.csv",
+      "size": 158129,
+      "sha": "7c9776a2406135dfe75e3c417e65a7bbd1438f95"
+    },
+    {
+      "path": "25F/Maxwell/C_A4_DUT1_V1_Maxwell_25F_cut.csv",
+      "size": 157931,
+      "sha": "9a11939b9ad247c16841ca632668178c61b8de99"
+    },
+    {
+      "path": "25F/Maxwell/C_A4_DUT2_V1_Maxwell_25F_cut.csv",
+      "size": 197345,
+      "sha": "0a1e690cdbe4f94f8dd2310c6458d670255eacdb"
+    },
+    {
+      "path": "25F/Maxwell/C_A4_DUT3_V1_Maxwell_25F_cut.csv",
+      "size": 174115,
+      "sha": "470bb9aadd78e57ceae2d278c314fda4806ae60a"
+    },
+    {
+      "path": "25F/Sech/C_A4_DUT1_V1_SECH_25F_cut.csv",
+      "size": 165732,
+      "sha": "8c7ed5795cc5705058c11019e33c8d280545b80f"
+    },
+    {
+      "path": "25F/Sech/C_A4_DUT2_V1_SECH_25F_cut.csv",
+      "size": 573843,
+      "sha": "bec478dfe99f8c4b92849486c09656d4cadd8d7a"
+    },
+    {
+      "path": "25F/Sech/C_A4_DUT3_V1_SECH_25F_cut.csv",
+      "size": 265369,
+      "sha": "c382b4b5ac13da191723c2280617128b47df7f16"
+    },
+    {
+      "path": "25F/Vishay/C_A4_DUT1_V1_Vishay_25F_cut.csv",
+      "size": 168005,
+      "sha": "7b52dfb3c1c363a53fcc4e0655820d51ba3f9e4f"
+    },
+    {
+      "path": "25F/Vishay/C_A4_DUT2_V1_Vishay_25F_cut.csv",
+      "size": 291732,
+      "sha": "540750081a00bcb49b5ef55f6d79579ff17fd9b8"
+    },
+    {
+      "path": "25F/Vishay/C_A4_DUT3_V1_Vishay_25F_cut.csv",
+      "size": 165997,
+      "sha": "816abfc5be6f560594c87826d86201b68e90cbe2"
+    },
+    {
+      "path": "25F/W\u00fcrthElektronik/C_A4_DUT1_V1_WuerthElektronik_25F_cut.csv",
+      "size": 281880,
+      "sha": "129e789c1404d19134cf8265f7608a2de1df97fa"
+    },
+    {
+      "path": "25F/W\u00fcrthElektronik/C_A4_DUT2_V1_WuerthElektronik_25F_cut.csv",
+      "size": 216713,
+      "sha": "74eaa1a9e33bac04b16fd59f99e403dca4733b25"
+    },
+    {
+      "path": "25F/W\u00fcrthElektronik/C_A4_DUT3_V1_WuerthElektronik_25F_cut.csv",
+      "size": 380126,
+      "sha": "11995b26c13aa1f03f7946f608c2debc166620ba"
+    }
+  ]
+}

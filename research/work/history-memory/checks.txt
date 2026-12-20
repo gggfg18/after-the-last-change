@@ -1,0 +1,80 @@
+trace_test.py
+B1-B2: three complete initial states, maximum inverse error 4.85e-14, minimum certified lower age 1.5957
+B3-B4: 256 admissible data; maximum angular error 2.78e-05; last scaled neighbor gap 1.0000000000
+B5-B6: log-time comparator, threshold exponent error 9.1e-14
+B7-B8: 49 alignment curves, maximum grid discrepancy 1.7e-07; adjacent turn growth threshold 535.49165552
+
+lift_test.py
+C: determinant 5.55e-16, energy 5.55e-17, acceleration 1.33e-15, horizontal curvature 1.01e-12, potential 3.1e-17
+C: sigma0=[0.0, 0.0], J/A^3=[0.0, 0.0]; two formulations 8.88e-16, constraint 2.83e-14, dissipation 3.33e-18, periodic charge 0
+C: exact lift: original variables 5.55e-16, |delta z| 0.00029719
+C: sigma0=[0.01, -0.04], J/A^3=[0.0, 0.0]; two formulations 8.88e-16, constraint 2.85e-14, dissipation 3.69e-17, periodic charge 0
+C: sigma0=[0.01, -0.04], J/A^3=[0.02, 0.05]; two formulations 1.33e-15, constraint 2.75e-14, dissipation 1.02e-16, periodic charge 2.86e-14
+
+stability_test.py
+D2-7: norm bounds at 245 samples, min margins for R/sigma/T_u/theta/d 0.45 0.45 0.9 0.0305579 0.122457
+D6-8: adjusted-start inverse residual 1.8e-16; 24-step unadjusted drift 0.839645
+
+compare_test.py
+E: exact target (+0.35,0), initial M=C=0, final M=+0.347265625 C=-0.344552612
+E: exact target (-0.35,0), initial M=C=0, final M=-0.347265625 C=+0.344552612
+E: square 21x21 max residual 5.55e-16; 12 pulse checks max error 4.67e-13
+E: eps=0 n=1016 Xn=+0.351836866 Xnext=+0.003655520 Mnext=+0.349854272 Cnext=-0.343478707
+E: eps=0 n=45863 Xn=-0.353560449 Xnext=-0.003960283 Mnext=-0.350136324 Cnext=+0.343445001
+E: 46000 turns, eps=0, max memory 0.00792403 diff 0.015562 sum end defects 0
+E: eps=1e-05 n=1016 Xn=+0.351838311 Xnext=+0.003654064 Mnext=+0.349855694 Cnext=-0.343481563
+E: eps=1e-05 n=45863 Xn=-0.353559059 Xnext=-0.003961745 Mnext=-0.350134956 Cnext=+0.343442193
+E: 46000 turns, eps=1e-05, max memory 0.00792403 diff 0.0155619 sum end defects 3.07201e-06
+
+shift_test.py
+F3-F7: h=1, 256 prefixes, 1024 one-bit pairs; k=8 threshold 3.0517578125e-05
+F3-F7: summable excess, 256 prefixes, 1024 one-bit pairs; k=8 threshold 3.05200543682e-05
+F7: exact decoded interval tests k=1..8; maximum-k late drift 4.52e-21
+
+evidence_test.py
+G2: rho 0.0001 r+ 1e-10 lower angle 13.815523058 turns 2
+G3: angle 6.2832, C lower 0.688816211, sampled min 0.691818237, |dq|<3.487e-06
+G3: angle 12.5664, C lower 0.691812631, sampled min 0.691818237, |dq|<6.512e-09
+G3: angle 18.8496, C lower 0.691818227, sampled min 0.691818237, |dq|<1.216e-11
+G4: T=25 x0>=80 angle<2.6e-16 |H-L|<2.65e-19 tail phi<3.38e-29 zeta<1.2e-10
+G4: T=40 x0>=100 angle<1.89e-20 |H-L|<7.72e-31 tail phi<1.68e-46 zeta<2.06e-16
+G4: T=60 x0>=160 angle<2.65e-33 |H-L|<3.21e-46 tail phi<1.42e-69 zeta<4.19e-24
+G5: same two values, latest first visit 7 or 110003
+G6: 32 five-bit inputs merge into 16 admissible outputs
+
+counter_test.py
+H2-H3: 16384 updates, max raw errors (T 0.02207389, N 0.01988471), envelope 0.02307964
+H7: gain -0.080, first uncorrected failure at 7, final error -799.998991
+H7: gain +0.001, first uncorrected failure at 499, final error +10.001098
+H7: gain +0.080, first uncorrected failure at 7, final error +800.001184
+H6/H8: 16 phase integrations, output map residual 7.28e-14, worst corrected error 0.02039267, universal bound 0.0232901
+H8: sine map residual 2.47e-14; e=0.51 went to the adjacent basin
+H9: 18 histories x 32768 updates; worst counter error 0.0203018; threshold error bound 0.0383125
+
+schedule_test.py
+I7: x=n^3 n=3 inverse 2.559272211  n*(n-X)=1.322183
+I7: x=n^3 n=10 inverse 9.866674673  n*(n-X)=1.333253
+I7: x=n^3 n=100 inverse 99.98666667  n*(n-X)=1.333333
+I7: x=n^3 n=1000 inverse 999.9986667  n*(n-X)=1.333333
+I: quadrature discrepancies Phi/b/bx/bxx 1.2e-13 1.2e-15 1.9e-16 2.2e-17
+I: complex-step relative error 3.26e-14; sampled b^2 integral 2.26097 (truncated Jensen bound 6.41835)
+I: sampled maximal phase errors n=4/12/24/40, shifts -4,0,4 0.16706 0.037684 0.010366 0.0038728
+I: v0=0.0001308; max constraint/tracking/phase errors 1.7e-13 8.1e-19 4.9e-15; v/force at s=32 0.3333730
+I: v0=-0.5; max constraint/tracking/phase errors 1.7e-13 5e-16 4e-15; v/force at s=32 0.3334530
+I: v0=0; max constraint/tracking/phase errors 1.7e-13 7.9e-19 3.8e-15; v/force at s=32 0.3333730
+I: v0=0.5; max constraint/tracking/phase errors 1.7e-13 1.7e-16 2e-15; v/force at s=32 0.3333446
+
+registry.py
+Preserved all previous 2484 records without change.
+References verified: 3504 files: 569
+All categories passed.
+All chapter links passed.
+Rendered chapters 360 math 58267
+2560 entries, search, routes and display checks passed.
+
+build.py
+Print margins [113, 150, 121, 111, 154, 119, 164, 133] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Remembering-v37-Proofs 31 pages

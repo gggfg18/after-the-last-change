@@ -1,0 +1,8 @@
+23. Lluís Masanes & Jonathan Oppenheim (2017). [A general derivation and quantification of the third law of thermodynamics](https://doi.org/10.1038/ncomms14538). Nature Communications 8, 14538.
+24. Francesco Ticozzi & Lorenza Viola (2014). [Quantum resources for purification and cooling: fundamental limits and opportunities](https://doi.org/10.1038/srep05192). Scientific Reports 4, 5192.
+25. Philip Taranto et al. (2023). [Landauer Versus Nernst: What is the True Cost of Cooling a Quantum System?](https://doi.org/10.1103/PRXQuantum.4.010332) PRX Quantum 4, 010332.
+26. Matteo Lostaglio, Kamil Korzekwa, David Jennings & Terry Rudolph (2015). [Quantum Coherence, Time-Translation Symmetry, and Thermodynamics](https://doi.org/10.1103/PhysRevX.5.021001). Physical Review X 5, 021001.
+27. John Watrous (2018). [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=136). Cambridge University Press, §3.1, Theorem 3.4, Holevo–Helstrom theorem.
+28. MIT OpenCourseWare (2012). [Harmonic Oscillator](https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/7290342f83e64ea532f20aa0c8d9a63a_MIT22_51F12_Ch9.pdf#page=6). 22.51 Quantum Theory of Radiation Interactions, chapter 9, pp. 5–6 of the chapter notes.
+29. Christian Deppner et al. (2021). [Collective-Mode Enhanced Matter-Wave Optics](https://doi.org/10.1103/PhysRevLett.127.100401). Physical Review Letters 127, 100401.
+30. Paul Guyer & Rolf-Peter Horstmann (2026). [Idealism](https://plato.stanford.edu/entries/idealism/). Stanford Encyclopedia of Philosophy, introductory distinctions.

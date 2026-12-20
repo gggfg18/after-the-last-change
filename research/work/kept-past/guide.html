@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宇宙停下以后，谁能替过去作证？ · 第四十七版</title><style>/*STYLE*/</style>
+<body><main>
+<article>
+<header><span>最后一次变化之后　/　第四十七版</span><b>01　两种过去</b></header>
+<div class="tag">时间、变化与证据</div>
+<h1>宇宙停下以后，<br>谁能替过去作证？</h1>
+<p class="lead">假设你拿到了宇宙进入静止以后某一刻的全部资料。每个地方的物质、几何和记录，都交给你。你能证明其中某份记忆，真的被写入过吗？</p>
+<figure>
+<svg viewBox="0 0 580 240" role="img" aria-label="两种历史，第一种从空白到写好，第二种从来都有同样的值，两种终态一模一样">
+<rect x="396" width="181" y="1" height="213" rx="8" fill="#d7e8e2"/><line x1="396" y1="0" x2="396" y2="211" stroke="#387b76" stroke-dasharray="5 4"/>
+<g fill="#14474c" font-size="19"><text x="8" y="26">甲　有过写入</text><text x="8" y="143">乙　始终如此</text><text x="420" y="27">完整终态相同</text></g>
+<path d="M14 94H176C246 94 239 61 307 61H558M14 177H558" stroke="#136862" fill="none" stroke-width="3"/>
+<g fill="#fffefa" stroke="#136862" stroke-width="3"><circle cx="70" cy="94" r="8"/><circle cx="150" cy="94" r="8"/></g>
+<g fill="#14645d"><circle cx="316" cy="61" r="8"/><circle cx="489" cy="61" r="8"/><circle cx="70" cy="177" r="8"/><circle cx="150" cy="177" r="8"/><circle cx="316" cy="177" r="8"/><circle cx="489" cy="177" r="8"/></g>
+<g font-size="17" fill="#9a401d"><text x="60" y="72">空白</text><text x="293" y="40">写好</text><text x="218" y="158">没有发生写入</text><text x="434" y="92">读数都是 ＋</text><text x="434" y="156">读数都是 ＋</text></g>
+<path d="M12 225H565l-9-5m9 5-9 5" stroke="#849d98" stroke-width="1.6" fill="none"/></svg>
+<figcaption>示意图只画一个存位。甲和乙遵守同一套规律，走过的历史各自完整。两者共享终态，早期的物质资料不同。</figcaption></figure>
+<h2>一份永远不坏的记录，仍有来历问题</h2>
+<p>在下面的封闭宇宙模型里，我们能证明甲确实从空白开始写，而且后来再也无法改写。可如果只给你终态，乙也一样说得通。哪怕把此后无限长的静态历史都交出来，答案依然一样。</p>
+<div class="call"><b>这件事与时间有关。</b> 能保存一段真实的过去、能证明过去发生过、能说出从那以后过了多久，分别需要不同的物理条件。</div>
+<footer><a href="Kept-Past-v47-Proofs.html#KP01">KP01　为什么仅凭终态不够</a><span>本地研究稿　·　01 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　封闭流体</span><b>02　看一次写入</b></header>
+<h2 class="title">原信号消失了，两份记录还在</h2>
+<p>设想一个没有空间边界的宇宙。流体里有一种逐渐耗尽的成分。它先影响存位，校验位只接收存位传过来的信息。整个过程由物质自己的方程触发。把静止起点记作零。</p>
+<figure>
+<label>共动固有时 <input type="range" id="date" min="-150" max="45" value="-47"><output id="timeval"></output></label>
+<div class="plot" id="track"></div>
+<div class="read" aria-live="polite"><span id="signal"></span><span id="stored"></span><span id="copy"></span></div>
+<figcaption>橙色是输入，深绿是存位，蓝色是校验位。后两者按最终值归一。横坐标是模型时间单位。曲线由正文积分式生成。</figcaption>
+</figure>
+<h2 id="stage"></h2><p id="stageinfo"></p>
+<div class="call">这台装置使用了特定的不可逆反应律。接近耗尽时，速率对成分的斜率没有上界。换成有限响应，写入路径可以一样，却可能需要无限长时间才真正停下。</div>
+<footer><a href="Kept-Past-v47-Proofs.html#KP05">KP05–08　两级写入</a><a href="Kept-Past-v47-Proofs.html#KP13">为何不会重启</a><span>02 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　前史分类</span><b>03　多给一条证据</b></header>
+<h2 class="title">如果再知道早期宇宙有多大</h2>
+<p>固定全部终态。每组存位可能真正写过，也可能一直是现在的值。三组便有八种不同的真实写入名单。还没把它们各自的写入日期算进去。</p>
+<p>在这套特定的引力方程中，曾经活跃的各组会影响膨胀。通过一次独立的早期体积测量，我们可以算出一个数 D。每个当时仍活跃的组贡献大于零且严格小于一。</p>
+<figure>
+<label>记录组数 <input type="range" id="count" min="1" max="10" value="4"><output id="num"></output></label>
+<label>早期测量 D <input type="range" id="prior" min="0" max="39" value="21"><output id="observed"></output></label>
+<div id="grid" class="plot"></div>
+<div class="read" aria-live="polite"><span id="lower"></span><span id="candidates"></span></div>
+<figcaption>柱子按真正写过的组数排列，高度为对应的名单数量。灰色表示被观测排除。未另给早期样本到终态的间隔上限，未给名单分配概率。</figcaption>
+</figure>
+<h2 id="counttitle"></h2><p id="countinfo"></p>
+<div class="call">这条体积数据必须有独立来源。如果你只是从终态再翻出一张写着“当时体积”的纸条，问题又回来了。这张纸条本身有没有真的被写过？</div>
+<footer><a href="Kept-Past-v47-Proofs.html#KP15">KP15–18　完整分类</a><a href="Kept-Past-v47-Proofs.html#KP19">短窗能恢复哪些日期</a><span>03 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　量子模型</span><b>04　把保存能力算一遍</b></header>
+<h2 class="title">一直备份同一条消息，有限能量够吗？</h2>
+<p>换一个模型。原始信号受到守恒律保护，新记录起初各自随机。每份写好后都能以相同准确度反映原信号。只要求在某一天把到期的记录一起看一次，给定信号后各份独立。</p>
+<figure>
+<label>每份猜对率 <input id="reliability" type="range" min="51" max="99" value="85"><output id="acc"></output></label>
+<label>副本数 <input id="copies" type="range" min="0" max="4" value="3"><output id="total"></output></label>
+<div id="budget" class="plot"></div>
+<div class="read" aria-live="polite"><span id="linear"></span><span id="square"></span></div>
+<figcaption>图中是平均能量的一条必要下界，使用模型单位。橙线为第 n 份在 n 之前写好，绿线为在 n² 之前写好。横轴每格增加十倍。数值不是地球设备的耗电量。</figcaption></figure>
+<h2>两条曲线最后走向不同的结局</h2>
+<p>固定准确度且高于一半时，匀速增加的副本需要的平均能量无界。按平方日期增加，图里的下界有上限。正文还构造了能按第二种方式一直工作的系统。</p>
+<div class="call">它仍需要无限多个存储位置、专门准备的辅助系统和持续的内部演化。记录可以越来越可靠，却不能据此推断一个彻底停下的世界还在备份。</div>
+<footer><a href="Kept-Past-v47-Proofs.html#KP36">KP36　能量判据</a><a href="Kept-Past-v47-Proofs.html#KP51">几种日期安排</a><span>04 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　结论</span><b>05　回到最初的问题</b></header>
+<h2 class="title">如果宇宙永远停在写完的那一页</h2>
+<p class="lead">即便这页上的每个字都是真的，它也不能告诉你，写完以后又过了多久。</p>
+<dl>
+<dt>一份真实的记录能保存多久？</dt><dd>在本版的经典流体模型里，可以永久保存。信号耗尽，两份记录保留下来。给定精确停止资料，同一规律不再允许启动。固有时仍然可以无限延伸。</dd>
+<dt>它能证明曾经发生过什么吗？</dt><dd>只知道最后那一页，不够。如果另有可信的早期几何资料，就能排除一些没有写入过的历史。有时甚至能证明每一组都写过。</dd>
+<dt>它能证明现在又过去了一秒吗？</dt><dd>静止后的任何完整瞬时状态都一样。仅凭这份状态作答，误差可以任意大。若保留时空度规和可以指认的起点，整段历史中仍有可以计算的时间间隔。</dd>
+<dt>如果连这些关系也消失呢？</dt><dd>接受“物理事实由关系穷尽”这一原则，第二个时刻就失去了可以单独指认的依据。若你认为时间本身仍在流逝，又规定它不会影响任何关系，上述物理检验无法裁决这个主张。</dd>
+</dl>
+<div class="call"><b>还剩一个关键问题。</b> 能不能让封闭宇宙里的微观粒子依靠局部作用，自行产生第 2 页那种真正不可逆的有限时停止？这个条件还没有得到证明。</div>
+<p class="small">本文是条件性模型研究，未经同行评审。没有把绝对零度、热寂、几何终止或客观流逝相互等同。</p>
+<footer><a href="Kept-Past-v47-Proofs.html#KP69">35 页推导</a><a href="Proof-Register-v47.html#KP01">研究清单</a><a href="Origin-Weights-v46.html">上版导读</a><span>05 / 05</span></footer></article>
+</main><script>/*SCRIPT*/</script></body></html>

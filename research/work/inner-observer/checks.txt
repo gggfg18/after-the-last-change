@@ -1,0 +1,52 @@
+one-start.py
+m=1; L=3; dimension=8; accepted fraction=0.33333333
+m=3; L=5; dimension=38; accepted fraction=0.32727273
+m=3; L=5; dimension=34; accepted fraction=0.32727273
+m=3; L=5; dimension=26; accepted fraction=0.32727273
+m=4; L=9; dimension=100; accepted fraction=0.58516196
+m=10 unbiased completed dates; eta=0.28451429
+
+energy-reader.py
+B1-B6/B8: direct branch checks 336
+B7: d=3 m=2 all-record optimum 0.2034648346
+B9-B10: m=1 beta=1.0000000 scaled trial 0.4734014
+B9-B10: m=2 beta=0.6666667 scaled trial 0.4734014
+B9-B10: m=5 beta=0.5161290 scaled trial 0.4734014
+B9-B10: m=100 beta=0.5000000 scaled trial 0.4734014
+
+cosmic-lab.py
+C: angular identity, two radial resolutions, phase loss, 30 autonomous stages passed.
+C: F=0.20479353, balanced D_inf=0.00028115, unbalanced slope=0.00044532
+C13-14: shell integrals and exterior cutoff, two quadratures, thermal covariance passed.
+
+window-price.py
+D: 20 harmonic slopes, root factors, coefficient recursions, DFT corrections and 48 saddle tests passed.
+D: example N=100, M=300, trial energy 65.951633 (upper bound only).
+
+moving-reader.py
+n=8 clock=34 max sample trace distance=0.13226934 flip deviation=0.00851845 n^2*dist=8.46524
+n=16 clock=66 max sample trace distance=0.03193514 flip deviation=0.00226432 n^2*dist=8.17540
+n=32 clock=130 max sample trace distance=0.00822633 flip deviation=0.00058391 n^2*dist=8.42376
+n=64 clock=258 max sample trace distance=0.00207653 flip deviation=0.00014827 n^2*dist=8.50547
+300 finite experiments compared; no bound on unsampled inputs inferred.
+
+future-cone.py
+15 interval pairs, 2 quadrature resolutions and doubled Gaussian identity OK.
+Slope for a=lambda=1: 0.24991645, target 0.25
+
+registry.py
+Preserved all previous 1343 records without change.
+References verified: 2361 files: 432
+All categories passed.
+All chapter links passed.
+1416 entries, search, routes and display checks passed.
+
+build.py
+radial samples; lambda, shared F, normalization, last probabilities 0.8241921521947668 0.20479353018479513 1.0830650514521625 [0.96940866 0.50882495]
+Print margins [112, 34, 133, 174, 158, 58, 152, 55] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Inner-Observer-v22-Proofs 38 pages
+Finite-Window-v22 7 pages
+Surviving-Time-v22 14 pages

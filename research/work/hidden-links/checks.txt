@@ -1,0 +1,69 @@
+pairs_test.py
+seed 397041
+73 boosts, 72 quartics, 3650 point pairs, 8 inverse errors
+200 recovered cap boundaries, 6000 binary checks, 100 unknown thresholds
+12 scalar kernels with finite contact sets, 720 strict-midpoint checks
+8 harmonic mixtures, 568 angular checks, 960 paired noise bounds
+max |delta|/(1+|reference|) Gram=1.67e-14 Lorentz=1.11e-15 cap boundary=6.16e-14 date sup=7.1e-16 derivative=6.02e-16 gradient=8.98e-17 harmonic=2.22e-14 inverse=2.79e-13 inverse C=5.79e-16 kernel sup=3.56e-15 minimum=1.44e-15 optimizer=2.09e-13 range=2.22e-16 reference=1.55e-15 root=2.07e-15 single row fit=1.9e-14 single row known=2.51e-12 single row unit=2.62e-12 slope=2.34e-08 threshold shift=3.45e-16 two rows=2.65e-12 weights=2.78e-16 witness=6.87e-14
+
+texture_test.py
+texture: 16 active samples, 96 off-orbit states, kappa=1E-24, ell=1, lambda=3
+max scaled residuals F=6.6e-79 K=2.6e-82 density=1e-239 energy=4.5e-77 entropy=1.8e-92 fixed-U=4.6e-77 geometry=2.8e-71 phi=1.3e-82 pressure=7.4e-86 stress=7.4e-86 wave=7.8e-79
+min W=2.00000, sound^2 range=[0.333333333,0.333333333], min active entropy rate=4.1223E-15, F near 10=10002.9972250
+texture: perturbed data seed=1e-02 to eta=.05 at s=1.323687, linear comparison=1.323536, max constraint/kappa=1.3e-18
+texture: perturbed data seed=1e-04 to eta=.05 at s=3.988314, linear comparison=3.988194, max constraint/kappa=8.7e-19
+texture: perturbed data seed=1e-06 to eta=.05 at s=6.647111, linear comparison=6.646991, max constraint/kappa=2.2e-18
+texture: perturbed data seed=1e-08 to eta=.05 at s=9.305907, linear comparison=9.305787, max constraint/kappa=2.2e-18
+
+harmonic_test.py
+harmonics: ell=4 dim=25, lambda=24, jet=2, PSD edge=0.40000000, normalized witness=0.09375
+harmonics: ell=5 dim=36, lambda=35, jet=2, PSD edge=0.33333333, normalized witness=0.0384
+harmonics: ell=6 dim=49, lambda=48, jet=3, PSD edge=0.28571429, normalized witness=-0.0154321
+harmonics: ell=7 dim=64, lambda=63, jet=3, PSD edge=0.25000000, normalized witness=-0.0061199
+harmonics: ell=8 dim=81, lambda=80, jet=4, PSD edge=0.22222222, normalized witness=0.00240326
+harmonics: ell=9 dim=100, lambda=99, jet=4, PSD edge=0.20000000, normalized witness=0.000936657
+harmonics seed 390412 90 Gram reconstructions and wave checks
+max scaled errors J-norm=1.1e-16 J-symmetric=0 Laplace=3.2e-14 PSD-edge=1.5e-15 band=2.9e-16 bilinear=1.7e-16 eigenfield=2.7e-15 extreme=4.4e-16 feature=4.6e-15 forced-wave=1.6e-15 hidden-jet=2.2e-15 holomorphic=6.5e-14 isotropic-base=0 jet-recovery=5.8e-10 odd-reversal=0 odd-weights=1.7e-16 orthogonal=1.1e-16 same-degree=3.2e-16 spectrum=8.7e-16 stress=2.6e-15 tangent=2.1e-14 tensor=1.1e-14 unit=1.6e-15 visible-jet=3.8e-15
+
+field_test.py
+P4 rational upper bound 18891.605; analytic sum bound 0.0202732 < 1/32
+DST grid discrepancy 2.22e-16; selected independent quadratures 1.13e-12
+sum n^3 |c| 5.316815118e-05; b1 0.2250445558; total excitation 0.5; vacuum weight 0.65921538
+errors / a: field 4.05e-14, momentum 1.06e-08, propagation 4.35e-13, periodicity 4.35e-13
+independent O(2) frames: 205 classifications away from threshold, max gap error 2.78e-16
+54 Weyl characteristic functions, Gaussian vs number trace 2.22e-16
+2R+T <= alpha: 372 samples, max residual / a 1.78e-13
+R=0.65 T=0.95: point / a 0.0563859, smeared / a 0.0563291, Weyl ratio minus 1 -4.8131e-11
+R=0.35 T=1.55: point / a 0.0797472, smeared / a 0.0796874, Weyl ratio minus 1 -6.809e-11
+R=1.40 T=0.45: point / a 0.00402347, smeared / a 0.00421498, Weyl ratio minus 1 -3.6016e-12
+
+recover_test.py
+seed 399173
+I2-I4: 8 thresholds, 72 finite sections, 1019592 cells, 22662 strict boundary exclusions, 494 connected pieces
+I6: 350 integer graph fronts, 35 dates at whole steps, 7 antipode-only exclusions, 72 full cuts
+I6: 560 equal-step spherical paths, including poles
+I5-I7: 9 unknown angles, 360 hidden dates (58 whole), 14040 order comparisons away from equality
+I2/I8: 700 kernel row checks, 7 cancellation witnesses, 7 periodic swaps on integer gap tables
+J2/J3: 197 exact contacts, 9620 lifted chronological tests
+J5: numerical derivative stencil, smallest singular value 0.28241
+J5: sine warp scale 0.01, sampled kernel error / scale 0.45454
+J5: sine warp scale 0.001, sampled kernel error / scale 0.457417
+J5: sine warp scale 0.0001, sampled kernel error / scale 0.457648
+J5: sine warp scale 1e-05, sampled kernel error / scale 0.45767
+J6: 11214 assignments, 2 named past elements, 1-4 variables
+max |delta|/(1+|reference|) 2pi=9.45e-15 causal margin=1.35e-14 center=5.1e-15 date=3.41e-15 equal segments=2.07e-15 mass inverse=5.16e-14 open residual=0 pi flip=1.3e-14 radius=4.56e-16 thin cancellation=3.68e-17
+
+registry.py
+Preserved all previous 2627 records without change.
+References verified: 3638 files: 589
+All categories passed.
+All chapter links passed.
+Rendered chapters 380 math 59583
+2694 entries, search, routes and display checks passed.
+
+build.py
+Print margins [81, 96, 92, 50, 100, 25, 54, 83] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Hidden-Links-v39-Proofs 27 pages

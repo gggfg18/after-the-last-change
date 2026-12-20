@@ -1,0 +1,24 @@
+:root{--ink:#122a40;--teal:#11598a;--red:#a5431f;--bd:#bacdd6;--bg:#fcfbf6;--ice:#e7f0f5;--dim:#385063}
+body{background:#dde6ed}
+.sheet{border-top:4px solid var(--teal)}
+blockquote{background:#193752;border-left-color:#e8ad62}
+header:before{border-radius:50%;box-shadow:4px 0 0 #e6ac60;margin-right:4px}
+a{color:#0d5785}
+button[aria-pressed=true]{background:#184b76;border-color:#184b76}
+@media print{
+ body{background:white}
+ .sheet{border-top:none}
+ .sheet article p{line-height:1.695;margin:6px 0 10px}
+ .sheet article h3{margin:14px 0 5px}
+ .sheet article .eq{font-size:19px;padding:7px 6px;margin:10px 0}
+ .sheet article aside,.sheet article .viz{margin:12px 0;padding:12px 16px}
+ #p4 article p,#p6 article p,#p12 article p,#p13 article p{line-height:1.635}
+ #p4 svg,#p6 svg,#p12 svg{max-height:161px}
+ #p1 td,#p6 td,#p15 td{padding:7px 10px}
+ #p4 article p,#p5 article p,#p8 article p,#p9 article p,#p10 article p,#p11 article p,#p12 article p,#p13 article p,#p17 article p,#p19 article p,#p20 article p,#p21 article p,#p23 article p,#p25 article p{line-height:1.82;margin:9px 0 13px}
+ #p16 article p,#p18 article p,#p21 article p,#p24 article p,#p27 article p,#p28 article p{line-height:1.62;margin:6px 0 8px}
+ #p28 blockquote,#p16 blockquote{margin-block:9px;font-size:19px;line-height:1.6;padding-block:12px}
+ .sheet .eq{color:var(--teal)}
+ #p16 article h3{margin-top:10px}
+}
+@media screen and (max-width:550px){h2{font-size:25px}.eq{font-size:17px}.viz{padding-inline:6px}.viz p,.viz label,.viz .controls{padding-inline:9px}}

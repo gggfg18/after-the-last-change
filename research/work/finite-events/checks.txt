@@ -1,0 +1,69 @@
+late_marker_test.py
+B: proper vs x=1/a and endpoint checks: 24 max discrepancy 7.43e-13
+B: illustrative shooting t=0.0227998999 F=-2.15e-14 J=2.63867161
+B: near de Sitter, max scaled B7 error at q+nu=1e-8: 1.84e-06
+
+tuning_test.py
+C: n=1 t(nu=0)=0.02731248189 t(nu=t(1-t)/3)=0.0227998999
+C: n=2 t(nu=0)=0.0007289022759 t(nu=t(1-t)/3)=0.0006034512627
+C: n=3 t(nu=0)=1.937645539e-05 t(nu=t(1-t)/3)=1.603590222e-05
+C: n=4 t(nu=0)=5.150265141e-07 t(nu=t(1-t)/3)=4.262290323e-07
+C: max relative integral mismatch 5.908e-11, tuned |F| 4.212e-15
+C: 40 near-critical checks, max |T-log(1/delta)/2| 2.201, |angle/pi-sqrt(3)log(1/delta)/(2pi)| 0.7092
+
+patch_test.py
+D: critical family min change 0.58281, other family max tail bound 0.021947
+D: d=0.02727103413083688 from finite shooting, endpoint s=29
+D: nonzero, a=(25.0, 80.0, 240.0), max errors in ratios and position: 0.0816, 0.00472, 0.000622
+D: near zero, a=(25.0, 80.0, 240.0), max errors in ratios and position: 0.000662, 6.46e-05, 7.09e-06
+
+two_readings_test.py
+E: p=1.0051718114 phi_ref_inf=0.9670461187
+E: Z1,Z2=0.0844154930 0.0792792648 mean1,mean2=0.1792408288 0.5706326206
+E: gain=0.3893780023 thresholds=+/-0.0004672536 eps=0.0000584067
+E: M_inf by D -0.6 -0.45 -0.15 0.0 0.15 0.45 0.6
+E: x0=-0.3 -0.0009594031 -0.0007168643 -0.0002384743 -0.0000018672 +0.0002335003 +0.0007019268 +0.0009356792
+E: x0=+0.0 -0.0009377631 -0.0007021173 -0.0002335821 +0.0000000000 +0.0002335821 +0.0007021173 +0.0009377631
+E: x0=+0.3 -0.0009356792 -0.0007019268 -0.0002335003 +0.0000018672 +0.0002384743 +0.0007168643 +0.0009594031
+E: max linear, T=3 tail, constraint/energy errors 2.4895873395271184e-05 3.209675847100509e-06 6.870781721346475e-11
+E: x0=.3 D=.6 M(.45), M(3), M_inf -0.0005113139507771047 0.00095619340295382 0.0009594030788009205
+E: rescaled errors on halving lambda 0.006223968348817777 0.003077168249881579 0.0015300347524599966
+
+turn_test.py
+G: m=1, derivative error 1.19e-12, min inward margins [0.3    0.1217 0.1192], local limit error 5.76e-07
+G: m=1, 3 short orbits 0..12, max constraint error 2.21e-14, max |R|/w^(3/2) 0.136
+G: m=2, derivative error 1.75e-11, min inward margins [0.3    0.125  0.1191], local limit error 5.76e-07
+G: m=2, 3 short orbits 0..12, max constraint error 2.25e-14, max |R|/w^(3/2) 0.136
+
+receiver_test.py
+J: k=0; two formulations 7.1e-15, constraint 1.2e-13, Lyapunov derivative 8.8e-20, integral 8.9e-18, energy 4.4e-16
+J: k=0; s=18, |m-m0|=0, |m'|=0 (physical units)
+J: k=0.5; two formulations 3.6e-15, constraint 1.2e-13, Lyapunov derivative 6.8e-20, integral 1.4e-17, energy 5.6e-16
+J: k=0.5; s=18, |m-m0|=3.78751e-11, |m'|=2.32716e-12 (physical units)
+J: k=2; two formulations 5.5e-14, constraint 8.2e-14, Lyapunov derivative 4.1e-20, integral 6e-17, energy 4.4e-16
+J: k=2; s=18, |m-m0|=4.31108e-11, |m'|=2.32832e-12 (physical units)
+
+budget_test.py
+F/H: 300 instantaneous damping estimates; continuity residual 1.42e-14
+H: exponent 0; phase 9.903487553 weighted integral 0.999950000 at x=20000
+H: exponent 0.25; phase 7.715149075 weighted integral 0.999553981 at x=20000
+H: exponent 0.75; phase 3.797022498 weighted integral 0.977562520 at x=20000
+H: exponent 1; phase 2.389082697 weighted integral 0.908286225 at x=20000
+I: taper radius 0.018, sampled potential deviation 2.14e-15
+I: taper radius 0.012, sampled potential deviation 3.6e-22
+I: taper radius 0.008, sampled potential deviation 4e-32
+
+registry.py
+Preserved all previous 2411 records without change.
+References verified: 3428 files: 559
+All categories passed.
+All chapter links passed.
+Rendered chapters 350 math 57194
+2484 entries, search, routes and display checks passed.
+
+build.py
+Print margins [45, 70, 71, 111, 88, 56, 81, 73] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 1 expected 1
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Finite-Events-v36-Proofs 30 pages

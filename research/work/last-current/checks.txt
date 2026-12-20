@@ -1,0 +1,51 @@
+damping.py
+B1-B5: 148 noncommuting matrix checks, W(6)/W(0)=1.1033426e-05
+B6: high conductivity, e(5)=0.00074925862, z(5)=0.88884818
+B7: 2000 pulses, integrated peaks=0.5707672, weighted loss=0.01840604
+B8: torus, 9 scales, unchanged charge RMS=0.015876639
+
+inertia.py
+D1-D4: 240 charged local states, work, entropy, causal flux and divergence checked
+D5: 180 tilted fluids, momentum constraint and integrated Gauss sign checked locally
+D6-D7: 120 conformal balance checks; past integral 0.08827139621, global bound 0.001653476457
+D8: cyclic basis, characteristic polynomial, unique node, integrated heat; x(0) = [0.00802476 0.00975658 0.02003646]
+
+stored.py
+F static: residual=4.02e-10, charge sum=3.01e-17, min tangent Hessian det=1.82301, max cs^2=0.512847
+F finite arrival: max normalized residual=2.22e-16
+F checks pass. Sampled identities only; see proof for all dates and uniqueness.
+
+phase_check.py
+315 amplitude, entropy and ODE checks. Relative residual 3.844445469731341e-16
+Cap ell 6 energy fraction at old stopping time 0.0009290523719357969
+Cap ell 8 energy fraction at old stopping time 0.00010899395908047371
+Cap ell 15 energy fraction at old stopping time 1.8657190164788126e-06
+Cap ell 20 energy fraction at old stopping time 3.083389143767294e-07
+Cap ell 35 energy fraction at old stopping time 9.789022645205781e-09
+Cap ell 70 energy fraction at old stopping time 1.4411191224766186e-10
+Slow trajectory x^3/(12 t) [0.7382513764733775, 0.8255311022254843, 0.8967171351752016, 0.9420829609270033]
+231 constant conductivity checks passed
+
+choice_check.py
+ell 16 b 11.1479392 log inverse radius at entry to slow cone 34.26027377 remaining heat 3.112535287828621e-10
+ell 20 b 14.7016701 log inverse radius at entry to slow cone 43.73755911 remaining heat 2.5490762784887825e-13
+ell 25 b 19.2553904 log inverse radius at entry to slow cone 55.73213614 remaining heat 2.8253460913511254e-17
+ell 40 b 33.3153875 log inverse radius at entry to slow cone 92.18211271 remaining heat 1.7326600396086856e-29
+ell 55 b 47.6784806 log inverse radius at entry to slow cone 128.95950018 remaining heat 5.795477261110203e-42
+ell 64 b 56.3753809 log inverse radius at entry to slow cone 151.10791133 remaining heat 1.6182945949081389e-49
+Causal volumes and 121 stored-current chart samples passed.
+
+registry.py
+Preserved all previous 1704 records without change.
+References verified: 2711 files: 474
+All categories passed.
+All chapter links passed.
+Rendered chapters 265 math 47118
+1767 entries, search, routes and display checks passed.
+
+build.py
+Print margins [123, 49, 151, 117, 154, 120, 122, 134] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Last-Current-v27-Proofs 31 pages

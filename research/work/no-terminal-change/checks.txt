@@ -1,0 +1,4 @@
+ 9 identities verified so far | curvature scalar, dilution bounds, homogeneous and perturbed half times
+18 identities verified so far | Friedmann constraint, time reflection, exact Einstein-static solution
+65 identities verified so far | both pressure laws, joining, conservation, non-restart, energy bounds, stopping time
+PASS | SymPy 1.14.0

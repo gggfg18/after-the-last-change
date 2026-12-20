@@ -1,0 +1,38 @@
+causal_test.py
+seed 813572 360 ray pairs, 240 nested caps, 180 similarities, 3 x 64 boost intervals, 120 marked triples, 120 cut/deck frames, 101 volume quadratures
+max |delta|/(1+|reference|): Lorentz=8.53e-14 ambient=9.13e-14 arc=5.76e-16 axis=1.97e-12 cap=2.43e-13 chi=4.68e-14 cubic=3.46e-14 cuts=9.05e-15 dS=1.07e-14 deck=9.33e-16 focus=3.77e-15 mass=3.24e-14 pole=2.12e-14 rest=2.00e-15 similarity=5.61e-14 triple=1.79e-14
+
+feedback_test.py
+feedback: square 17x17 5e-16, 20 pulse solutions 2.61e-11, two-way Jacobian 1.36e-11
+feedback: 65536 turns amp 0, first pairs (+,-)=(1016,45863), max gaps (6,6), sum defects 0, max M/C error 0.01581/0.02347
+feedback: 65536 turns amp 2e-06, first pairs (+,-)=(1016,45863), max gaps (6,6), sum defects 7.769e-06, max M/C error 0.01581/0.02347
+feedback: 105 points, max coord 4.85e-12 inverse 5.76e-16 block 2.84e-14 pin 1.11e-16/3.55e-15 dissipation 2.78e-17
+feedback: eps 0, two forms 1.11e-15, gravity 7.63e-14, energy 4.93e-18
+feedback: eps 1e-05, two forms 1.33e-15, gravity 7.69e-14, energy 4.82e-18
+feedback: eps 0.0125, two forms 8.88e-16, gravity 7.52e-14, energy 9.54e-18
+
+limits_test.py
+G/H: 9999 separated supports, 91 log-scale comparisons per bound
+D: 240 fixed-span reflections, one unlabelled permutation
+D7: two dates under large boosts 3.05e-10 8.69e-10
+E: 400 cut membership checks
+G7/H3: 255 frozen quadratic inequalities, largest scaled eigenvalue -0.0197899
+I: late regime, eps 0.05, residual 1.1e-14, final amplitude 0.015833
+I: late regime, eps 0.2, residual 1.98e-14, final amplitude 4.2832e-06
+I: late regime, eps 1, residual 1.3e-14, final amplitude 7.7466e-28
+J: 125 past cap families, 500 hidden dates, max error 3.55e-15
+
+registry.py
+Preserved all previous 2560 records without change.
+References verified: 3571 files: 579
+All categories passed.
+All chapter links passed.
+Rendered chapters 370 math 58831
+2627 entries, search, routes and display checks passed.
+
+build.py
+Print margins [120, 64, 97, 112, 86, 152, 133, 114] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [0.9554896142433235, 0]
+Quiet-Order-v38-Proofs 21 pages

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下一刻能与这一刻完全一样吗？ · 最后一次变化之后 43</title><style>/*STYLE*/</style></head>
+<body><main>
+<article>
+<header><strong>最后一次变化之后　/　43</strong><b>01　一个没有钟的宇宙</b></header>
+<div class="tag">从整个宇宙的关系出发</div>
+<h1>下一刻能与这一刻<br>完全一样吗？</h1>
+<p class="lead">把原子、温度计、钟、观察者都拿走，只留下爱因斯坦真空方程允许的时空。它还有什么可以改变？</p>
+<p>想象有一张表，列出宇宙中所有事件，以及从哪里出发可以沿低于光速的路径到达哪里。表里没有坐标、年份或秒数。</p>
+<p>把表的每一行都重新安排一次，所有先后关系必须原样保留。能不能刚好把一个事件换到它自己严格的未来？这是比“两张照片看起来相同”严格得多的检验。</p>
+<div class="call"><b>本轮推导只留下两类例外。</b> 一类是时间平移后完全相同的平坦宇宙。另一类是整个世界等比例伸缩的平坦锥形宇宙。除此之外，哪怕连一秒的单位都没给，也无法做出这样的重排。</div>
+<h2>这里限定了哪类宇宙？</h2>
+<p>三维空间加一维时间，时空光滑、有时间方向。空间有限而无边界，有一张能被每条不可延长因果路径穿过一次的完整切片。选取同一初始资料所决定的最大整体双曲发展。真空，宇宙学常数为零。</p>
+<p>“平坦”指局部时空曲率为零，仍允许空间有复杂的连接方式。正宇宙学常数会改变答案。这个分类不能直接当作现实宇宙的终局预测。</p>
+<footer><span>本地研究稿　·　尚待独立同行核验</span><a href="Orbit-Order-v43-Proofs.html#GO40">完整分类 GO40　↗</a></footer>
+</article>
+<article>
+<header><strong>最后一次变化之后　/　43</strong><b>02　先后次序与时长</b></header>
+<h2 class="title">同一张表，两段时间谁更长？</h2>
+<p>取第二类例外。在同一空间位置标出 A、B、C。两套宇宙中，从哪个事件能到哪个事件都完全相同。一套在膨胀，另一套在收缩。</p>
+<figure>
+<label>半径变化倍率<input type="range" id="factor" min="1.1" max="4" step=".1" value="2"><output id="ratio" for="factor"></output></label>
+<div class="plot" id="intervals"></div>
+<div class="read" aria-live="polite"><span id="up"></span><span class="rust" id="down"></span></div>
+<figcaption>每行把 A 到 C 的总时长单独归一化。B 的位置按固定地点的固有时计算。拖动倍率，两行共用相同的事件先后表。</figcaption>
+</figure>
+<h2>为什么会得出相反的答案？</h2>
+<p>倍率取 2 时，膨胀宇宙的三个半径是 1、2、4，前一段走了 1 个单位，后一段走了 2 个单位。收缩宇宙里是 1、1/2、1/4，前一段走了 1/2，后一段只走了 1/4。</p>
+<div class="call"><b>双方仍然同意一件事。</b> 每一段半径都按相同的倍率改变。把倍率取对数，就有一把双方同意、首尾相接时可以相加的标尺。对数间隔和一只沿路径运动的理想钟所累积的固有时，要分开计算。</div>
+<p>从这里也能看出，给出全宇宙的因果关系，比只说“先有 A，后有 B”多了多少信息。</p>
+<footer><span>全米尔恩锥　·　同一组有序事件</span><a href="Orbit-Order-v43-Proofs.html#GO41">两种度规 GO37–41　↗</a></footer>
+</article>
+<article>
+<header><strong>最后一次变化之后　/　43</strong><b>03　一瞬间停住的陷阱</b></header>
+<h2 class="title">所有方向的速度都降到零，接着呢？</h2>
+<p>再换成一个有曲率的封闭宇宙。经典 Taub 真空解有一张很特殊的切片。三个空间方向的伸缩速度同时为零。只看空间总体积，连一阶、二阶、三阶导数也全为零。</p>
+<figure>
+<div class="legend"><span>相对总体积</span><span class="rust">当前所选位置</span></div>
+<div class="plot" id="volume"></div>
+<label>解的参数 u<input type="range" id="moment" min="-0.4" max="0.4" step="0.005" value="0"><output id="ur" for="moment"></output></label>
+<div class="read" aria-live="polite"><span id="vol"></span><span id="curv" class="rust"></span></div>
+<figcaption>图为解析值 V/V₀ = √(1 − 16u⁴)。横轴 u 方便画图，在零点附近与法向固有时 t 一阶相同。H 表示单位体积的变化率，相对于 t 计算。</figcaption>
+</figure>
+<h2>从第四阶才看出总体积变了</h2>
+<div class="eq">V(t) / V₀ = 1 − 8t⁴ + O(t⁶)</div>
+<p>只有一瞬间的速度归零。各方向的长度从二阶就发生变化，早期效应在总体积里彼此抵消。空间自身的曲率决定接下来怎样演化，模型里没有人按下重启键。</p>
+<div class="call"><b>同样要小心另一端。</b> 即便沿某条路径剩余的固有时有限，也不能就此断言一切时空都已结束。这个经典例子的柯西视界外还可有别的延拓。</div>
+<footer><span>解析恒等式及独立三轴数值积分均已核对</span><a href="Orbit-Order-v43-Proofs.html#GO15">真空例子 GO13–16　↗</a></footer>
+</article>
+<article>
+<header><strong>最后一次变化之后　/　43</strong><b>04　回到原问题</b></header>
+<h2 class="title">把一切变化的可能性都拿走</h2>
+<p class="lead">这句话究竟拿走了什么，决定了能证明到哪一步。</p>
+<dl>
+<dt>拿走钟和记录者</dt>
+<dd>空间紧致、四维非平坦、宇宙学常数为零的真空里，每张完整类空切片上至少有一个地点，沿某些自由落体方向比较，潮汐作用会立即改变。即便没人记下来，这种几何差别也在解里。<a href="Orbit-Order-v43-Proofs.html#GO21">GO21–26</a></dd>
+<dt>拿走全部局部潮汐变化</dt>
+<dd>在上述真空类中，这迫使时空平坦。但全局连接方式仍可区分日期。即便是没有独特日期的静态宇宙，一对事件间的时长仍能与空间尺度比较。<a href="Orbit-Order-v43-Proofs.html#GO41">GO41</a></dd>
+<dt>拿走秒数，留下所有因果关系</dt>
+<dd>非平坦情形下，真空方程与全时序把度规确定到一个共同常数倍。路径时长之比仍然确定。形成这一结论的是整个宇宙的关系，单独一条时间线的先后顺序做不到。<a href="Orbit-Order-v43-Proofs.html#GO18">GO18</a></dd>
+<dt>连事件身份和任何可能的关系都拿走</dt>
+<dd>上述定理到此失去适用对象。若接受“在一切可能的物理关系中可互换，就算同一个物理事件”这条原则，完全无差别的候选只剩一个等价类。原则本身需要独立说明。<a href="Proof-Register-v43.html#LR51">LR51</a></dd>
+</dl>
+<div class="call"><b>现有证明的边界</b>　这里没有从绝对零度推出时间暂停，也没有证明热寂必然让一切变化失去可能。几何允许后继事件、物质能记录它、时间客观流逝，仍是三件需要分别回答的事。</div>
+<footer><a href="Orbit-Order-v43-Proofs.pdf">22 页完整推导 PDF　↗</a><a href="Proof-Register-v43.html#GO01">合并证明清单　↗</a></footer>
+</article></main><script>/*SCRIPT*/</script></body></html>

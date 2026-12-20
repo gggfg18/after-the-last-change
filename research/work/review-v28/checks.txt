@@ -1,0 +1,15 @@
+Version 20 added 68 retained 1176
+Version 21 added 99 retained 1244
+Version 22 added 73 retained 1343
+Version 23 added 79 retained 1416
+Version 24 added 68 retained 1495
+Version 25 added 69 retained 1563
+Version 26 added 72 retained 1632
+Version 27 added 63 retained 1704
+Version 28 added 76 retained 1767
+Registry continuity passed. No originality inference.
+eps 1E-52 steps 40 delta entropy -3.053E-101 u(0)/eps -0.091159771537 H(0)/eps -1.008277019019 critical a 0.1089160643
+eps 1E-52 steps 80 delta entropy -3.053E-101 u(0)/eps -0.091159771537 H(0)/eps -1.008277019019 critical a 0.1089160643
+eps 1E-60 steps 40 delta entropy -3.055E-109 u(0)/eps -0.091159771537 H(0)/eps -1.008277019019 critical a 0.1089160643
+eps 1E-60 steps 80 delta entropy -3.055E-109 u(0)/eps -0.091159771537 H(0)/eps -1.008277019019 critical a 0.1089160643
+All checks passed. Conditional model only.

@@ -1,0 +1,300 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>热寂以后，时间还有意义吗？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-of-type{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+.sheet h1{font-size:34px;margin:3px 0 7px}.sheet h2{font-size:25px;margin:0 0 16px}
+.subtitle strong{font:600 18px/1.5 var(--sans);color:var(--accent)}
+.meta{font:13px/1.7 var(--sans);color:var(--secondary);border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:17px}
+main{font-size:16.7px;line-height:1.73}h3{margin:15px 0 6px;font-size:17.5px}
+.eq{font-size:19px;white-space:normal;margin:11px 0 14px;padding:10px 10px;line-height:1;font-style:normal}
+math{font-family:"Cambria Math",math} .eq math{min-width:max-content}
+.cl{padding:10px 14px;line-height:1.68}
+p{margin:0 0 10px}p sub,p sup{font-size:70%;line-height:0}
+table{font-size:14.2px;line-height:1.53;margin:12px 0 16px}th,td{padding:7px 8px}
+.n1 td:first-child{width:25%}.n1 td:nth-child(2){width:38%}
+.n1 main>p:last-child,.n12 main>p:last-child{font:13.7px/1.68 var(--sans);padding:11px 14px;background:#f2f6f6;color:var(--secondary);margin-top:14px}
+.n12 li{font-size:13.6px;line-height:1.48;padding:6px 0 6px 35px}.refno{font-size:14px}
+
+.n1 td:first-child{width:24%}.n1 td:nth-child(2){width:37%}
+.n4 td:first-child{width:22%}.n4 td:nth-child(2){width:39%}
+.sheet main>p:last-child,.n4 main>p:nth-last-child(2){font:13px/1.62 var(--sans);margin-top:13px;padding:11px;background:#edf5f5;color:var(--secondary);text-align:left}
+.n4 main>p:last-child{background:none;padding:0;margin-top:6px}
+.sheet a{font-weight:600}
+aside{padding:16px 20px;background:#f0f6f6;margin:18px 0 20px;font:15px/1.62 var(--sans);border-top:2px solid var(--accent)}
+aside label{font-weight:600;display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px}
+aside input{display:block;width:100%;margin:10px 0 13px;accent-color:var(--accent);height:26px}
+aside output{font-variant-numeric:tabular-nums;color:var(--accent)}
+aside .scale{height:14px;background:#cddadc;position:relative;margin:8px 0 12px;overflow:hidden;border-radius:3px}
+aside .scale:after{content:"";position:absolute;left:50%;height:100%;top:0;width:2px;background:white}
+aside .scale i{display:block;height:100%;background:#0a6964}
+aside b{font:600 21px/1.5 var(--sans);color:var(--red)}
+@media print{
+main{font-size:16.9px;line-height:1.78}
+.n3 main,.n4 main{font-size:16.35px;line-height:1.69}
+.n3 .eq{font-size:18px}
+}
+@media screen{
+.sheet main{font-size:17px;line-height:1.86}.sheet h1{font-size:clamp(26px,5vw,34px)}
+.sheet h2{font-size:clamp(20px,4vw,26px)}
+.eq{font-size:clamp(15px,2vw,20px);overflow:auto}
+@media(max-width:600px){table{font-size:12px;overflow-wrap:anywhere}td,th{padding:7px 4px}.subtitle strong{font-size:16px}.meta{font-size:12px}aside{padding:13px}}
+}
+
+@media print{
+.sheet.n2 main{font-size:16.4px;line-height:1.69}
+.sheet.n2 td,.sheet.n2 th{padding:6px 8px}
+.sheet.n1 main{font-size:16.75px;line-height:1.75}
+}
+@media print{.sheet.n3 main,.sheet.n4 main{font-size:16.1px;line-height:1.66}.sheet.n4 td{padding-block:6px}}
+</style></head><body><nav class="screenonly bar" aria-label="目录"><a href="#n1">热寂与降温</a><a href="#n2">平衡中的时间</a><a href="#n3">可靠记录的代价</a><a href="#n4">理论的边界</a></nav><section class="sheet n1" id="n1"><header><b>AFTER THE LAST CHANGE</b><span>热寂与降温　 /　 阶段结语</span></header><main><h1>热寂以后，时间还有意义吗？</h1>
+<p class="subtitle"><strong>一只钟的读数、两次读数的间隔，以及保存它们的代价</strong></p>
+<p class="meta">《最后一次变化之后，时间还在流逝吗？》阶段结语　·　2026 年 12 月 13 日</p>
+<p>想象宇宙最后一只钟还在走，只是它的存储器已经写满了。再过一个周期，指针回到老地方。钟有没有走过这一圈？如果不准借用外面的钟，不准翻看旧照片，连“我记得它动过”也得算作一份物理记录，谁还能够回答？</p>
+<p class="cl"><strong>热寂把问题从天空带回了观察者身上。</strong> 前一篇问还有多少背景光能带来新证据。这一次，即使信号已经到了，也要问接收者还有没有条件把它记下来。</p>
+<h3>降温本身能证明热寂吗？</h3>
+<p>黑体辐射随空间绝热膨胀，温度 Tγ 反比于尺度因子 a，熵密度 sγ 正比于温度的三次方。在固定共动体积内，物理体积 V 正比于 a³。于是</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>T</mi><mi>&#x003B3;</mi></msub><mo>&#x0221D;</mo><msup><mi>a</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>S</mi><mi>&#x003B3;</mi></msub><mo>&#x0003D;</mo><msub><mi>s</mi><mi>&#x003B3;</mi></msub><mi>V</mi><mo>&#x0221D;</mo><msubsup><mi>T</mi><mi>&#x003B3;</mi><mn>3</mn></msubsup><msup><mi>a</mi><mn>3</mn></msup><mo>&#x0003D;</mo><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo>&#x0002E;</mo></mrow></math></div>
+<p>尺度因子翻一倍，温度减半，熵密度变为八分之一，体积刚好增至八倍。光变冷了，这部分光的总熵却没变。这个计算没有涉及黑洞、引力或宇宙学视界的熵，不能据此判断全宇宙离热寂还有多远。</p>
+<h3>先把三个问题分开</h3>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>要检查的物理量</th>
+<th>达到极限时能推出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有没有到绝对零度</td>
+<td>指定系统的热力学温度</td>
+<td>热平衡基态极限，未必没有量子涨落</td>
+</tr>
+<tr>
+<td>是否趋向热寂</td>
+<td>能持续用来做功的温差、燃料等资源</td>
+<td>需要持续供能的过程受限</td>
+</tr>
+<tr>
+<td>时间有没有终点</td>
+<td>时空是否还能延伸，有无可比较的事件</td>
+<td>需要额外的几何与动力学依据</td>
+</tr>
+</tbody>
+</table>
+<p>在长期趋近德西特时空的模型中，观察者还可能感受到正的视界温度。原有背景光可以继续红移。两者描述不同的物理对象，也都不能单独决定时空何时终止。</p>
+<p>依据　<a href="https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=65">宇宙学中的熵守恒</a>　·　<a href="https://arxiv.org/pdf/astro-ph/9701131#page=47">Adams 与 Laughlin 对热寂的讨论</a>　·　<a href="https://doi.org/10.1103/PhysRevD.15.2738">Gibbons 与 Hawking 的视界温度</a></p>
+</main><footer><span>热寂以后，时间还有意义吗？</span><span><b>01</b>　/　04</span></footer></section><section class="sheet n2" id="n2"><header><b>AFTER THE LAST CHANGE</b><span>平衡中的时间　 /　 阶段结语</span></header><main><h2><span class="num">02</span>看不出正放倒放，还能量出时间吗？</h2>
+<p>给你一段没有时间戳的录像。画面中只有一只开关，在 0 和 1 之间随机翻转。两个状态能量相同。从 0 到 1、从 1 到 0，每秒的跳转率都等于 λ。起初两种状态各占一半。这个模型满足细致平衡。</p>
+<h3>只看一帧，认不出年代</h3>
+<p>无论选哪个时刻，看到 0 或 1 的概率各半。每条轨迹和倒放轨迹的概率密度也相同。若等概率选择正放或倒放，最佳判断成功率只有 50%。</p>
+<h3>看两帧，却能得到间隔的线索</h3>
+<p>记 p(τ) 为相隔 τ 的两次读数相同的概率。短时间内，相同可以翻成不同，不同也可以翻回相同。两种变化的速率相等，因此</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mfrac><mrow><mi>d</mi><mi>p</mi></mrow><mrow><mi>d</mi><mi>&#x003C4;</mi></mrow></mfrac><mo>&#x0003D;</mo><mi>&#x003BB;</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><mi>&#x003BB;</mi><mi>p</mi><mo>&#x0002C;</mo><mspace width="1em" /><mi>p</mi><mo stretchy="false">&#x00028;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002C;</mo><mspace width="1em" /><mi>p</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C4;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn><mo>&#x0002B;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mn>2</mn><mi>&#x003BB;</mi><mi>&#x003C4;</mi></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<table>
+<thead>
+<tr>
+<th>间隔，以平均等待时间 1/λ 为单位</th>
+<th>两次相同的概率</th>
+<th>两次不同的概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1</td>
+<td>90.94%</td>
+<td>9.06%</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>68.39%</td>
+<td>31.61%</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>56.77%</td>
+<td>43.23%</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>50.92%</td>
+<td>49.08%</td>
+</tr>
+</tbody>
+</table>
+<aside class="screenonly"><label for="gap">间隔占平均等待时间的倍数<output id="gap-label" for="gap"></output></label><input id="gap" type="range" min="0" max="400" value="50" step="1">
+<div class="scale" aria-hidden="true"><i id="gap-bar"></i></div><div>两次读数相同的概率　<b id="gap-out"></b></div></aside>
+<p>若只可能间隔 0.1 或 2 个单位，先验各半。读数相同猜短，不同猜长。一次判断的成功率约为 (90.94% + 49.08%)/2，即 70.01%。已知跳转率并重复独立取样，还能估计间隔。</p>
+<p class="cl"><strong>在同一个平衡模型里，既看不出绝对年代，也认不出时间方向，却能分辨长短。</strong> 一个重要条件是我们已经拿到了两帧。假如还要亲自录下第一帧并保存到第二帧，录像机本身也得计入物理系统。</p>
+<p>现实中，热平衡附近的电阻也有电压涨落。美国国家标准与技术研究院利用这类噪声测温。这个实验展示了可测的平衡涨落，仪器所需的电源和存储依然来自外部。</p>
+<p>依据　<a href="https://web.pa.msu.edu/people/dykman/pub06/Petukhov_noise2023.pdf#page=7">双态随机过程的转移概率</a>　·　<a href="https://www.nist.gov/programs-projects/johnson-noise-thermometry">NIST 约翰逊噪声测温</a></p>
+</main><footer><span>热寂以后，时间还有意义吗？</span><span><b>02</b>　/　04</span></footer></section><section class="sheet n3" id="n3"><header><b>AFTER THE LAST CHANGE</b><span>可靠记录的代价　 /　 阶段结语</span></header><main><h2><span class="num">03</span>把录像机也算进来</h2>
+<p>规定一个具体任务。信号 X 是等概率的 0 或 1。保留原信号，再在另一块独立准备的存储器 M 里留下副本，要求以后仅从 M 就能读出 X，平均错误率至多为 p &lt; 1/2。所有失败都要算进去。</p>
+<h3>一条有条件的资源下界</h3>
+<p>假设有固定正温 T 的热浴。开始时把空白存储、燃料、控制装置及可调用的外功都算进资源。用 B(t) 表示从时刻 t 开始能为整个任务调用的非平衡自由能上界。采用保持热平衡参考态的操作，结束时信号与存储器不再相互作用，平衡参考态为二者的乘积。以下用自然对数。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mfrac><mrow><mi>B</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><msub><mi>k</mi><mrow><mi mathvariant="normal">B</mi></mrow></msub><mi>T</mi></mrow></mfrac><mtext>&#x000A0;</mtext><mo>&#x02265;</mo><mtext>&#x000A0;</mtext><mi>I</mi><mo stretchy="false">&#x00028;</mo><mi>X</mi><mi>:</mi><mi>M</mi><mo stretchy="false">&#x00029;</mo><mtext>&#x000A0;</mtext><mo>&#x02265;</mo><mtext>&#x000A0;</mtext><mi>ln</mi><mn>2</mn><mo>&#x02212;</mo><mi>h</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mspace width="2em" /><mi>h</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mo>&#x02212;</mo><mi>p</mi><mi>ln</mi><mi>p</mi><mo>&#x02212;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mi>ln</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>第一步可由相对熵得到。以 k<sub>B</sub>T 为单位，非平衡自由能等于状态相对热平衡的相对熵。上述操作不会增大它。输出相对乘积平衡态的相对熵等于两个边缘相对熵加互信息，前两项非负。</p>
+<p>第二步更直观。X 原有 ln 2 的不确定性。知道 M 后，再告诉你猜得对不对，就能还原 X。这个对错标记的熵至多是 h(p)，所以 M 至少保留了 ln 2−h(p) 的信息。</p>
+<table>
+<thead>
+<tr>
+<th>目标正确率</th>
+<th>至少需要的 B(t) / (k<sub>B</sub>T)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>51%</td>
+<td>0.000200</td>
+</tr>
+<tr>
+<td>75%</td>
+<td>0.130812</td>
+</tr>
+<tr>
+<td>90%</td>
+<td>0.368064</td>
+</tr>
+<tr>
+<td>99%</td>
+<td>0.637146</td>
+</tr>
+</tbody>
+</table>
+<aside class="screenonly"><label for="goal">记录的目标正确率<output id="goal-label" for="goal"></output></label><input id="goal" type="range" min="500" max="1000" value="900" step="1">
+<div class="scale" aria-hidden="true"><i id="goal-bar"></i></div><div>所需资源下界，单位 kBT　<b id="goal-out"></b></div></aside>
+<p class="cl"><strong>如果剩余资源与热能之比趋于零，那么对每个固定的可靠度，终会有一个有限时刻，此后无法再完成这种复制。</strong> 即使目标只有 51%，门槛也严格大于零。越接近随机猜测，门槛越低。</p>
+<p>这是对最终相关性所需资源的必要条件。不能把表格读作每看一眼必然散失的热量。转移状态、利用已有记录、允许任意低的可靠度或更换热浴，均需另算。</p>
+<p>依据　<a href="https://arxiv.org/abs/1409.4647">建立相关性的热力学限制</a>　·　<a href="https://arxiv.org/abs/0809.4098">测量与擦除的区别</a>　·　<a href="https://arxiv.org/abs/1702.08473">相对熵与非平衡自由能</a></p>
+</main><footer><span>热寂以后，时间还有意义吗？</span><span><b>03</b>　/　04</span></footer></section><section class="sheet n4" id="n4"><header><b>AFTER THE LAST CHANGE</b><span>理论的边界　 /　 阶段结语</span></header><main><h2><span class="num">04</span>最后一个 1，究竟回答了什么？</h2>
+<p>假定只留下一份可信日志，最后一行是寄存器从 0 变成 1。甲认为时间到此结束。乙认为又过了一亿年才结束。丙认为时间无限延续。如果对每一种允许的读出，三种说法都给出完全相同的结果分布，那么数据不会改变它们之间的相对可信度。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>P</mi><mo stretchy="false">&#x00028;</mo><mi>r</mi><mo>&#x02223;</mo><msub><mi>H</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>P</mi><mo stretchy="false">&#x00028;</mo><mi>r</mi><mo>&#x02223;</mo><msub><mi>H</mi><mi>j</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0003E;</mo><mn>0</mn><mspace width="1em" /><mi>&#x027F9;</mi><mspace width="1em" /><mfrac><mrow><mi>P</mi><mo stretchy="false">&#x00028;</mo><msub><mi>H</mi><mi>i</mi></msub><mo>&#x02223;</mo><mi>r</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>P</mi><mo stretchy="false">&#x00028;</mo><msub><mi>H</mi><mi>j</mi></msub><mo>&#x02223;</mo><mi>r</mi><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mo>&#x0003D;</mo><mfrac><mrow><mi>P</mi><mo stretchy="false">&#x00028;</mo><msub><mi>H</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>P</mi><mo stretchy="false">&#x00028;</mo><msub><mi>H</mi><mi>j</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<p>这里 r 是读到的日志，双方先验均为正。这是关于证据的判断。要是有独立的时空理论能禁止其中一种延长，仍可依据该理论作出选择。</p>
+<h3>“时间的流逝本身算不算变化？”</h3>
+<p>若把“现在”的推进看作世界的一项真实变化，假设“一切变化都已停止”时，就已经把这种推进也排除了。若只说物质和记录停止变化，能否保留时空间隔，以及是否还有一个移动的“现在”，是两个不同的问题。相信时间可以独立于物质变化，并不要求相信时间由意识创造。</p>
+<h3>这套研究目前完成到哪里？</h3>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>已经得到</th>
+<th>仍然缺少</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>记录与时长</td>
+<td>同分布记录无法区分不同延长</td>
+<td>真实宇宙能否出现完全相同的全部记录</td>
+</tr>
+<tr>
+<td>光与温度</td>
+<td>在指定膨胀与自由场模型中，晚期背景光的辨认优势趋零</td>
+<td>包括本地钟、引力和早期存档的统一结论</td>
+</tr>
+<tr>
+<td>热寂与记录</td>
+<td>指定热浴模型下，复制一个可靠比特需要资源</td>
+<td>真实宇宙是否满足资源比趋零的前提</td>
+</tr>
+<tr>
+<td>时间是否终结</td>
+<td>记录终止不足以判定时间终止</td>
+<td>关于时空未来边界的独立理论和证据</td>
+</tr>
+</tbody>
+</table>
+<p class="cl"><strong>若日志可信，最后一个 1 说明曾经有过变化。</strong> 它是否标记整个宇宙的最后一次变化，单凭这个 1 无法知道。下一篇把开关和记录器放在同一个实验里，检验记忆本身能否充当钟。</p>
+<p>延伸阅读　<a href="https://plato.stanford.edu/entries/time/">《斯坦福哲学百科》时间条目</a>　·　<a href="https://arxiv.org/abs/hep-th/0412197">不同膨胀史下的长期观测</a>　·　<a href="https://github.com/gggfg18/after-the-last-change">原始研究稿与复算</a></p>
+<p>本篇为 AI 辅助的阶段性讨论稿，未经同行评审。开关和热浴在本篇分开讨论，均不预言最后记录的日期。可靠度的门槛可以不同，不能据此确定一个对所有观测都有效的终止时刻。</p>
+</main><footer><span>热寂以后，时间还有意义吗？</span><span><b>04</b>　/　04</span></footer></section><script>(()=>{const el=x=>document.getElementById(x);
+for(let k of ['gap','goal']) {
+const update=()=>{const x=+el(k).value/(k==='gap'?100:1000);
+const y=k==='gap'?(1+Math.exp(-2*x))/2:(x===1?Math.log(2):Math.log(2)+x*Math.log(x)+(1-x)*Math.log1p(-x));
+el(k+'-label').textContent=k==='gap'?x.toFixed(2):(x*100).toFixed(1)+'%';
+el(k+'-out').textContent=k==='gap'?(100*y).toFixed(3)+'%':y.toFixed(7);
+el(k+'-bar').style.width=(100*y/(k==='gap'?1:Math.log(2)))+'%';el(k).setAttribute('aria-valuetext',el(k+'-label').textContent+'，'+el(k+'-out').textContent)};
+el(k).addEventListener('input',update);update()}})()</script></body></html>

@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一台装置能复制多少种停止时刻？</title><style>@@CSS@@</style></head><body>
+<nav><a href="#p1">结论</a><a href="#p2">精确下界</a><a href="#p3">近似下界</a><a href="#p4">频率估计</a><a href="#p5">编码</a><a href="#p6">固定环境</a><a href="#p7">精确上界</a><a href="#p8">解释</a></nav>
+<section class="sheet" id="p1">
+<h1>一台装置能复制多少种停止时刻？</h1>
+<p class="lead">如果把停止时刻写进整个宇宙的初态，每换一个时刻，都可以重新准备环境。现在把环境固定。只许改变一个小系统的初态，想让它选择什么时候停下，至少需要多大的系统？</p>
+<h3>研究对象</h3>
+<p>取固定 a &gt; 0，观察从 t = 0 开始。对 0 ≤ T ≤ a 设</p>
+<div class="eq">g<sub>T</sub>(t) = exp[−1/(T−t)]　(0 ≤ t &lt; T)，　其余 t ≥ T 取 0.</div>
+<p>这是《如果宇宙真的停了》中的内变量。将起点移到 0 后，它从 exp(−1/T) 出发，满足 ż = −z ln²(1/z) 并在 T 停住。T = 0 代表始终为零。要求匹配一个有界自伴读数的<strong>期望</strong>；负时间不作要求。</p>
+<p>制备 D 维系统 S 的状态 ρ<sub>T</sub>。环境 E 初态 Ω、总哈密顿量 H ≥ 0 和系统读数 A 对这台装置全部固定。初态是乘积，演化 U(t) = exp(−itH)。不向装置提供随时间变化的控制。只允许 T 影响 ρ<sub>T</sub>，允许一般混合态编码。</p>
+<div class="eq">y<sub>T</sub>(t) = Tr[(ρ<sub>T</sub> ⊗ Ω) U(t)†(A ⊗ I) U(t)].</div>
+<h3>定理　最小输入系统维数</h3>
+<table><thead><tr><th>要求</th><th>最小 D 的阶</th><th>条件</th></tr></thead><tbody>
+<tr><td>精确复制</td><td>Θ(√N)</td><td>N 个互异的正停止时刻，位置任意。全部 t ≥ 0 的误差为零。</td></tr>
+<tr><td>一致近似</td><td>Θ(log(1/ε))</td><td>覆盖整个 [0,a]，对全部 T 和全部 t ≥ 0 的绝对误差不超过 ε，ε 趋于零。</td></tr>
+</tbody></table>
+<p>Θ 表示上下界只差与 N、ε 无关的正常数。一个固定的有限维系统无法精确覆盖连续的所有时刻。上界构造允许无限维环境，读数可取共同的两档 ±A₀，且所用初态满足统一的能量矩界。</p>
+<p class="cite">独立数学推导 · 本地研究稿。维数未计入环境、态制备精度、采样次数和测量成本。未对真实宇宙作维数估计，未主张学术首创性。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>为何再大的固定环境也不能绕过下界？</h2>
+<p>将环境的固定态代入演化后的观测量，可得 D × D 的厄米矩阵 B(t)。于是 y<sub>T</sub>(t) = Tr[ρ<sub>T</sub> B(t)]。厄米矩阵作为实向量空间的维数只有 D²。取一组固定的正交基 F<sub>j</sub>，便得到</p>
+<div class="eq">y<sub>T</sub>(t) = Σ<sub>j≤D²</sub> Tr(ρ<sub>T</sub> F<sub>j</sub>) Tr(F<sub>j</sub> B(t)).</div>
+<p>改变初态只能改变这 D² 个固定时间函数的系数。它们都是有界连续函数，来自固定初态和强连续幺正演化。没有要求 T 到初态的编码连续、线性或可测。</p>
+<h3>每增加一个确定的停止时刻，就多一个独立函数</h3>
+<p>按大小排好 T₁ &lt; ⋯ &lt; T<sub>N</sub>，T₁ &gt; 0。令 T₀ = 0，取测试时刻 t<sub>j</sub> = (T<sub>j−1</sub>+T<sub>j</sub>)/2。矩阵 G<sub>ij</sub> = g<sub>Tᵢ</sub>(t<sub>j</sub>) 在主对角线上方全为零，主对角线每一项严格为正。因此秩恰好是 N。</p>
+<div class="viz">
+<div class="cap">每一行是一次制备　 /　 每一列是一个测试时刻</div>
+<svg id="rank" viewBox="0 0 604 210" role="img" aria-label="三角形排列的非零项给出精确秩下界"></svg>
+<label for="size">停止时刻个数<input type="range" value="9" min="1" max="25" id="size" step="1"><output id="count"></output></label>
+<p class="note" id="result"></p>
+</div>
+<p>任何精确装置都要满足 D² ≥ N。在一条区间里任取任意多个不同的时刻，就排除了固定有限 D 的精确方案。若只用 K 个固定制备的概率混合，时间函数的维数上限是 K，故 K ≥ N。</p>
+<aside><p>三角形只够证明误差恰等于零的情况。时刻挤得很近时，对角元会极其微小。即使它们全是正数，微小的绝对误差也可能改变秩。近似下界需要另一种方法。</p></aside>
+</section>
+<section class="sheet" id="p3">
+<h2>如果允许一点误差，能节省多少？</h2>
+<p>在 [0,a] 上定义积分算子 V。把停止时刻写成 x，把测试时刻写成 y，核正好是 g<sub>x</sub>(y)。</p>
+<div class="eq">(Vh)(x) = ∫₀<sup>x</sup> exp[−1/(x−y)] h(y) dy.</div>
+<p><strong>引理。</strong> 对一切充分大的 n，都存在一个 n 维实子空间 E<sub>n</sub> ⊂ L²[0,a]，其上对每个 h 有 ‖Vh‖₂ ≥ c exp(−C√n) ‖h‖₂。常数只依赖 a。第 4 页完成引理的证明。</p>
+<h3>先把引理变成需要的维数下界</h3>
+<p>取 n = max(n₀,D²+1)，n₀ 是引理所需起点。在 E<sub>n</sub> 选一个单位函数 h，垂直于第 2 页所有固定的时间函数。对每个 T 分别有 ∫₀<sup>a</sup> y<sub>T</sub>(t) h(t) dt = 0。若误差一致不超过 ε，则</p>
+<div class="eq">|(Vh)(T)| ≤ ε ‖h‖₁ ≤ √a ε，　‖Vh‖₂ ≤ aε.</div>
+<p>这里积分的是 g<sub>T</sub>，不要求编码本身关于 T 可测。结合引理得 aε ≥ c exp(−C√n)。当 ε 足够小时，D ≥ c₁ log(1/ε)。至于 K 个固定制备的概率混合，取 K+1 代替 D²+1 就得 K ≥ c₂ log²(1/ε)。</p>
+<h3>构造引理里的子空间</h3>
+<p>选 f 为 [0,a/2] 上前 n 个狄里克雷正弦函数 sin(2πjy/a) 的实线性组合，延拓为区间外的零。因端点为零，它的一阶弱导数没有脉冲。正交性给出 ‖f′‖₂ ≤ (2πn/a)‖f‖₂。取傅里叶约定 Ff(ξ) = ∫ f(y) exp(−iξy)dy。由普朗歇尔等式</p>
+<div class="eq">∫<sub>|ξ|≤4πn/a</sub> |Ff(ξ)|² dξ / (2π) ≥ (3/4) ‖f‖₂².</div>
+<p>这是因为频带之外只需用导数的平方积分除以 (4πn/a)² 就能控制。选 m = D₀√n，D₀ 是下一页才确定的正常数。令 E<sub>n</sub> 为所有 h(y) = exp(my) f(y) 构成的空间。乘正函数不会改变维数。</p>
+<aside><p>要处理的困难是只允许在 [0,a] 内观察卷积。指数权重同时压低了远端的尾部。最后一步必须把这项权重的代价计回。</p></aside>
+</section>
+<section class="sheet" id="p4">
+<h2>有多少差异一定留在观测区间内？</h2>
+<p>令 k<sub>m</sub>(u) 在 u &gt; 0 时等于 exp(−mu−1/u)，在 u ≤ 0 时取零。于是对 0 ≤ x ≤ a 精确地有</p>
+<div class="eq">exp(−mx) (Vh)(x) = (k<sub>m</sub> ∗ f)(x).</div>
+<h3>一　频带上的乘子没有衰减得过快</h3>
+<p>记 λ = m+iξ，取主平方根。对乘子积分作代换 v = 1/u，再用修正贝塞尔函数的积分表示和大参数渐近式。</p>
+<div class="eq">Fk<sub>m</sub>(ξ) = ∫₀<sup>∞</sup> exp(−λu−1/u)du = 2 K₁(2√λ)/√λ<br>= √π λ<sup>−3/4</sup> exp(−2√λ) [1 + O(|λ|<sup>−1/2</sup>)].</div>
+<p>|arg √λ| &lt; π/4，渐近余项在包含该范围的闭扇区上一致。先把 n 取到足够大，使 m ≤ n 且 m 大于渐近阈值。在 |ξ| ≤ 4πn/a 内有 |λ| ≤ (1+4π/a)n。因此乘子模至少 c exp(−C√n)，这里将多项式因子吸收到指数里，C 可与 D₀ 无关。用前一页的频带估计，在整条实线上得</p>
+<div class="eq">‖k<sub>m</sub> ∗ f‖₂ ≥ c′ exp(−C√n) ‖f‖₂.</div>
+<h3>二　丢掉区间外的尾部</h3>
+<p>在 x &lt; 0 时卷积为零。若 x &gt; a 而 y 在 f 的支撑内，则 x−y ≥ a/2。把卷积核截在 u ≥ a/2，利用其 L¹ 范数和 Young 卷积不等式得</p>
+<div class="eq">‖k<sub>m</sub> ∗ f‖<sub>L²(a,∞)</sub> ≤ exp(−ma/2) ‖f‖₂ / m.</div>
+<p>现在固定 D₀，使 D₀ a/2 &gt; C。再把 n 取足够大。尾部至多占上述整线下界的一半。因此区间内至少保留一半。由 ‖h‖₂ ≤ exp(ma/2) ‖f‖₂，最终</p>
+<div class="eq">‖Vh‖₂ ≥ (c′/2) exp[−(C+D₀a/2)√n] ‖h‖₂.</div>
+<p>引理得证。估计只给渐近阶，没有宣称已求得最佳常数。</p>
+<p class="cite">特殊函数依据　NIST DLMF <a href="https://dlmf.nist.gov/10.32#E10">10.32.10 积分式</a>和<a href="https://dlmf.nist.gov/10.40#E2">10.40.2 渐近式</a>。本页的 Fourier 变换没有 1/(2π) 前因子。</p>
+</section>

@@ -1,0 +1,52 @@
+windows.py
+A1-A2 smooth bump V, p(1.25), p(2.25) (0.6002998285343136, 0.4917254754457285, 0.498168388245324)
+A2 smoothed quadratic lower bound 0.0013956399081126627
+A4 D(0), minimum Cholesky diagonal (7.147803107905637, 1.0134612515335997)
+A6-A8 power laws, critical correction and exact degeneracy OK
+A9 unit cutoff, variance infimum, energy infimum, variance at energy limit (0.04166666666666663, 0.3289868133696453, 0.08333333333333329)
+
+probe.py
+B1–2  Thermal ratio and the uniform one-date cutoff bound checked.
+B3    Minimum-variance weights on three grids checked.
+B4    265 exact rational extremizers checked, including q = 1e-6.
+B5    All three-mark marginals on a six-mark window checked exactly.
+      At q=1/4 the two possible normalized slopes are 11/32 and 13/32.
+B5/7  Flip-count moments, silence and cyclic decoding checked in 12 cases.
+B6    Speed cap inequalities checked over 256 event patterns, 15 blocks.
+B7    At q=1/4, kappa*Delta=1 the archive rate is 0.72169763 bits/step.
+B8–10 136 three-sign laws, causal bounds and Gaussian error sums checked.
+
+vacuum.py
+C2  m = 1,...,6, worst equation residual 7.11e-15
+C3  two Cotton integrals per transverse coordinate area 0.234091302464, 0.234091302463
+C4  flat limit at observer 0.5000000000, -1.43e-14, max discrepancy 3.03e-12, time gap 2.07944154
+C6  successive delays 0.10536052, 0.11711499
+
+fock.py
+E  coherent and symmetric ratios, unit-temperature b(0,0) [1.99985001 3.9990538 ] 0.08333333333334046
+F  cubic remainder ratio, least tensor gap 7.996797197263593 -1.1102230246251565e-16
+G  Pareto checks passed, full and truncated sine integrals 9.020562075079397e-16 0.05821309878567106
+H  beta, norm squared, rescaled overlap 1.0 6.853490989498867e-08 0.9999999923850355
+H  beta, norm squared, rescaled overlap 2.0 0.006944444444445174 1.0000000000000002
+H  beta, norm squared, rescaled overlap 3.0 0.06250000095188332 0.9999999923850353
+
+strip.py
+I/L1  J=4.0003048287 by two integrals. Four two-lag inversions and scaling passed.
+J     KL/(n*r^3) = 0.0001117, 0.0001230, 0.0001291   gap/r = 0.0030761 (limit 0.0029684), sign Var/HS^2=1.949242.
+K     Discrete and continuous spectra matched. Inferred h=0.310000000, weight=0.600000000, flat c101/c100=0.980284.
+K5/L  Single-cut error >= 0.486765131, D=0.0003154287, ln2-H(.487)=0.0003380381, max sample KL/n=0.0002251807.
+
+pulses.py
+M N  sequential correlation, field energy 0.03834747088112811 0.025600000000000008
+O P  final and sampled peak energies / t^2 (np.float64(1.00001999999502), np.float64(25.000000000000004)) (np.float64(1.0000007879997337), np.float64(1.9600003191998332))
+Q: bounded sine and 27 joint energy-bandwidth regimes OK
+
+registry.py
+Preserved all previous 406 records without change.
+References verified: 1037 files: 269
+486 entries, search, routes and display checks passed.
+
+build.py
+Print margins [142, 77, 190, 191, 179, 130, 265, 204, 197, 190, 201, 231, 115, 163, 156, 39] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 4 expected 4
+A4 proof, PDF links and web interaction checks passed.

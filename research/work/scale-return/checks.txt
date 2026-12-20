@@ -1,0 +1,38 @@
+schedule_test.py
+KP04 dates: open -1.1095234631 peak -0.7240333317 close -0.6702937045 stop 0
+a=0.0864456829 peak=0.1917055034 w_peak=0.8147881016 X_at_peak=0.8966534302
+Order switches U=0.0864450735 and 0.0867729810. All five orders checked.
+U=8192 dates=218. Max XYR marginal error 0.00006088 <= 0.00006104; joint law checked.
+
+walk_test.py
+Physical 12-site SWAP ring and double cover agree, including reverse propagation.
+N=256 L=4 M=4096 Q=65536 t_return=5376
+  line centers/N s=-1,0,1  -1.0028362 -0.0037816 +0.9952731
+  line X s=-1,0,1           1.0000000 0.5155818 8.3298e-06
+  second crossing, line X=3.65295e-08 ring X=0.99963491 ring restore error=0.00036509
+N=625 L=5 M=15624 Q=262144 t_return=19374
+  line centers/N s=-1,0,1  -1.0011514 -0.0014392 +0.9982729
+  line X s=-1,0,1           1.0000000 0.5148848 2.90382e-07
+  second crossing, line X=8.5525e-11 ring X=0.99994986 ring restore error=5.01449e-05
+N=1296 L=6 M=46656 Q=524288 t_return=55728
+  line centers/N s=-1,0,1  -1.0005444 -0.0006533 +0.9992378
+  line X s=-1,0,1           1.0000000 0.5067209 1.10271e-08
+  second crossing, line X=1.73374e-13 ring X=0.99999186 ring restore error=8.1359e-06
+Three finite tests passed. The returning window moves to infinity with N.
+
+position_test.py
+SC30 rational lower sum = 4883642177798282889/25600000000000000000 = 0.19076727257
+M 0.19170550341, alpha 0.11690417432
+Delta 0.02: global D 0.25931314, success 0.62965657
+Delta 0.10: global D 0.48228476, success 0.74114238
+Delta 0.25: global D 0.70989249, success 0.85494624
+Delta 0.50: global D 0.86340842, success 0.93170421
+Delta 1.00: global D 0.95875687, success 0.97937843
+Delta 2.00: global D 0.99487697, success 0.99743848
+Delta 3.00: global D 0.99931427, success 0.99965714
+SC20-22 finite ranks and inverse bounds passed
+
+build.py
+Section heights [851, 692, 853, 646, 728, 754, 750, 834, 681, 814, 765, 796, 808, 788, 818, 791]
+Pages 16
+Verified proof pages, register entries, formula layout, anchors.

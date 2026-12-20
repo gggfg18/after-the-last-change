@@ -1,0 +1,61 @@
+{
+  "accuracy": 0.953125,
+  "adversarial_changes_to_empirical_chance": 928,
+  "calibration": {
+    "A": {
+      "long": 8,
+      "short": 761
+    },
+    "B": {
+      "long": 33,
+      "short": 226
+    },
+    "C": {
+      "long": 974,
+      "short": 46
+    }
+  },
+  "calibration_n": 2048,
+  "conditional_simultaneous_interval": [
+    0.9367,
+    0.9666
+  ],
+  "forbidden_timestamp_only_correct": 2048,
+  "kind": "posthoc_emulated_only",
+  "rule": {
+    "A": "short",
+    "B": "short",
+    "C": "long"
+  },
+  "sha256_lf": "44157a7043cc6d74e4206389b6f94b87d2486e40901b83ed6644244e96e3a391",
+  "strict_chance_margin_basis_points": 4367,
+  "swapped_both_labels_correct": 1952,
+  "swapped_state_codes_correct": {
+    "AB": 1952,
+    "AC": 276,
+    "BC": 870
+  },
+  "swapped_validation_labels_correct": 96,
+  "synthetic_correct_by_joint_long_count": {
+    "0": 52,
+    "486": 1024,
+    "950": 1952,
+    "998": 2048
+  },
+  "validation": {
+    "A": {
+      "long": 10,
+      "short": 784
+    },
+    "B": {
+      "long": 38,
+      "short": 218
+    },
+    "C": {
+      "long": 950,
+      "short": 48
+    }
+  },
+  "validation_correct": 1952,
+  "validation_n": 2048
+}

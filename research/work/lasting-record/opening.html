@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最后一盏灯 · 它亮了多久？</title><style>@@CSS@@</style></head><body>
+<nav><a href="#p1">起点</a><a href="#p3">回光实验</a><a href="#p5">三次读数</a><a href="#p9">红蓝信号</a><a href="#p11">记录年龄</a><a href="#p15">一百步</a><a href="#p18">结论</a><a href="Proof-Register-v3.html" target="_blank">194 条命题 ↗</a></nav>
+<section class="sheet" id="p1">
+<h1>最后一盏灯，它亮了多久？</h1>
+<p class="lead">假设宇宙里最后发生的一件事，是一盏灯亮了。它再也不会熄灭。你说，它已经亮了一秒。另一个人说，它已经亮了一万亿年。你们俩到底在争什么？</p>
+<p>先把“看”这个动作也算进去。灯如果还在发出光子，眼睛还能接收光，脑子里还能多出一句“它还亮着”，那宇宙里就又发生了事。真要走到你说的那一步，连第二眼都得拿掉。</p>
+<blockquote>把最后一份记录留在原地。我要是在它后面多加一段等待，宇宙里有什么会因此不同？</blockquote>
+<h3>这句话有一个能证明的答案</h3>
+<p>如果对任何允许的内部实验，两段不同的等待都能互相替换，连下一步怎么做、能留下什么记录、各种结果有多大概率都完全一样，就把这些等待归为一类。</p>
+<p>给这一类赋一个有限时长 <i>d</i>。串接两段仍属同一类，但时长应当相加。于是</p>
+<div class="eq">d = d + d　⟹　d = 0</div>
+<p>这一步确实排除了依据这些内部差别定义的正时长。它没有给出“测得零秒”的结果。到这里，连承担测量的过程都已被假设拿走了。</p>
+<h3>如果只拿走一部分变化呢？</h3>
+<p>我们把光、镜子、记录和通信一件件放回来。先让两个宇宙回答同一束光。它们一个只剩有限的未来，一个还有无限的未来。什么样的仪器会给出同一份答案？再加上哪一种读数，答案会第一次分开？</p>
+<p class="cite">起点沿用 R33、R34、L27、L28。以下分别考察几何、随机信号和有限记忆，三种模型的假设各自列出。数学推导和反例以编号查阅《时间与变化 · 已证命题清单》第三版。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>同样多的辐射，两条不同的路</h2>
+<p class="lead">在一张起始照片上，两个宇宙的空间都平直，辐射密度一样，真空能密度也一样。把第二张照片拿出来，你才看出一边在膨胀，一边在收缩。</p>
+<p>只放辐射和正的宇宙常数。把起点选在两种密度相等的地方，尺度因子 <i>a</i> 从 1 开始，时间以 1/H<sub>Λ</sub> 为单位。沿着随宇宙一起运动的观察者，记固有时为 τ。为了计算光程，再定义 dη = dτ/a。两边的方程是</p>
+<div class="eq">da/dη = ±√(1 + a⁴)　　 a<sub>+</sub>(η) · a<sub>−</sub>(η) = 1</div>
+<p>第二个等式只要把膨胀解取倒数，代回负号方程就能验证。两边的 η 都在同一个有限区间内，终端 D 约为 0.927037。</p>
+<div class="viz"><p class="cap">01　从同一张照片出发　·　纵轴为尺度因子的自然对数</p><svg id="scaleChart" viewBox="0 0 620 176" role="img" aria-label="膨胀与收缩的对称轨迹"></svg><label>共形进度<input id="epoch" type="range" min="1" max="99" step="1" value="50"><output id="epochout"></output></label><p class="note" id="scaleChartinfo"></p></div>
+<h3>光能走的路有限，钟走的时长呢？</h3>
+<p>把 <i>a</i> 对 η 积分，膨胀支得到无限长的未来，收缩支只有约 <em>0.440687</em> 个时间单位。收缩末端有一个曲率不变量发散，不能随手把这条路接长。这个例子里的收缩终局与热寂不同。</p>
+<p class="cite">S22 · F1。两套初始膨胀率符号不同。<a href="https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-cosmology.pdf#page=2">宇宙学方程</a>与<a href="https://arxiv.org/abs/1502.06497">尺度因子对偶</a>有既有研究。这里追问两种几何在给定仪器下会留下哪些可分辨的记录。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>放一面镜子，让光自己回来</h2>
+<p>起点发出一束光，在共动距离 <i>b</i> 处反射。光在两边都于 η = 2<i>b</i> 回来。现在读表。设仪器每单位固有时走过的周期数是 F(r)，其中 r = a<sup>−4</sup> 是本地辐射密度与真空能密度之比。两边用完全相同的仪器律。</p>
+<div class="viz"><p class="cap">02　同一镜距　·　比较累计周期</p><svg id="echoChart" viewBox="0 0 620 157" role="img" aria-label="两种本地仪器在两条几何分支上读到的累计周期"></svg>
+<div class="controls"><button id="slow" aria-pressed="true">随密度变慢的钟</button><button id="fixed" aria-pressed="false">固有时恒速钟</button></div>
+<label>往返光程占 D<input id="echo" type="range" min="1" max="99" step="1" value="50"><output id="echoout"></output></label><p class="note" id="echoChartinfo"></p></div>
+<h3>什么条件下，换任何一面镜子也分不清？</h3>
+<p>相位对 η 的变化率是 aF(r)。由上一页的倒数关系，两边在每个 η 走得一样快，恰好要求</p>
+<div class="eq">F(1/r) = r<sup>−1/2</sup> F(r)</div>
+<p>只要这条等式成立，光的出发与返回相位就一样，收到的光频相对本地参考的比值也一样。网络内每一步都只据此操作，连根据过去读数临时改实验也没有用。反过来，如果所有能往返的镜距都读出相同相位，对回光时刻求导就得到上式。</p>
+<p>例如 F(r) = r<sup>3/4</sup>/(1+r)，两边以后都只再走约 0.211803 个周期。换成 F = 1，光程取 D 的一半，读数就变成 <strong>0.675949</strong> 和 <em>0.333096</em>。</p>
+<p class="cite">S23–S24 · F2–F5。理想测试信号、共动反射器、已知相同初态。其他绝对长度、密度和潮汐读数均未开放。慢钟是为检验逻辑而选的例子，真实仪器不必遵守它。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>不用第二只钟，另读三次场值</h2>
+<p class="lead">上一页规定了钟怎么走，却没规定宇宙里每一种东西都跟着它一起慢下来。现在加一个可以在原地测量的物理量。它在这一小块空间里起初为零，以相同的正速度起步。</p>
+<p>具体取一个自由经典标量场 φ，忽略它对宇宙的影响。假设仪器只给出 Gφ/F，G 是未知的正常数。两边有共同的校正系数 aF，事前就可算好。乘回去，读到的量 Y 与 aφ 成正比。</p>
+<div class="eq">Y″ + μa²Y = 0　　 μ = m² + 12ξ − 2</div>
+<p>这里按 η 求导，m 是以 H<sub>Λ</sub> 为单位的质量，ξ 表示场与曲率的耦合。若 μ 恰为零，Y 在两边都是同一条直线。再读多少次，这次制备也分不清。取 μ 非零，并把测量安排在足够早、尚未再次过零的窗口内。</p>
+<h3>把三个数代进去</h3>
+<p>在慢钟上预设三个相位，分别对应 η 等于 h、2h、3h。把校正读数记作 Y₁、Y₂、Y₃。前两数告诉我们曲线向哪一侧弯，第三个数用来检查它怎样偏离频率不变的参照曲线。</p>
+<div class="eq">C = 2Y₁ − Y₂　　Δ = Y₂² − Y₁² − Y₁Y₃</div>
+<div class="boxrow"><div><strong>C × Δ 为正</strong><p>选择膨胀支，剩余固有时无限。</p></div><div><em>C × Δ 为负</em><p>选择收缩支，剩余固有时有限。</p></div></div>
+<p>原理是找一条常系数曲线，让前两次的读数比相同。它的 Δ 恰为零。实际系数 μa² 单调上升或下降，会使第三次读数落到这条预测的两侧。C 的符号再消去 μ 正负的影响。</p>
+<p class="cite">S25 · G1–G2。<a href="https://imacm.uni-wuppertal.de/fileadmin/imacm/preprints/2018/imacm_18_12.pdf#page=5">场方程与重标度</a>是已有工具。条件为 (3h)² max |μa²| &lt; π²。探头、准备和无扰读取是新假设。此处只在两套已知解中作选择。</p>
+</section>
+<section class="sheet" id="p5">
+<h2>为什么头两次可能刚好一样？</h2>
+<p>假设总增益未知，且只知道 ½ ≤ |μ| ≤ 2。设 h = 0.01。挑两组不同的参数，把首次读数各自归一到 1。让第二次都等于 sin(0.02)/sin(0.01)。这两个数可以精确对齐。然后读第三次。</p>
+<div class="viz"><p class="cap">03　两个候选解释　·　图中放大相对常系数预测的偏差</p>
+<svg id="testChart" viewBox="0 0 620 160" role="img" aria-label="两条轨迹前两次重合，第三次分离"></svg>
+<label>已读次数<input id="samples" type="range" min="1" max="3" step="1" value="3"><output id="samplesout"></output></label><p class="note" id="testChartinfo"></p></div>
+<p>膨胀支的 μ 约为 0.967483，收缩支约为 1.033495。这种巧合不挑时刻。在 0 到 0.03 的早期窗口里，任取两个正时刻，都能分别调出两套解释。第一次以后再挑第二次也一样。抽签也不能保证对每组参数都答对。</p>
+<table><thead><tr><th>可用资料</th><th>最少几次</th><th>理由</th></tr></thead><tbody>
+<tr><td>两项已知</td><td>一次</td><td>相同初始幅度，两条曲线已向不同方向偏离。</td></tr>
+<tr><td>只知 μ</td><td>两次</td><td>取比消掉未知的总增益。</td></tr>
+<tr><td>两项未知</td><td>三次</td><td>用 C 和 Δ 的符号，不必拟合具体参数。</td></tr></tbody></table>
+<p>这个结论可以容忍一点误差。采样相位和校正系数准确时，各次幅度的相对误差即便达到一亿分之一，取上面的 h 仍保证判对。若 μ 允许无限接近零，任何固定有限组采样都没有统一的正容差。</p>
+<p class="cite">S26–S27 · G3–G4。限定同一次制备、单点、恒定正增益、仅按计划读取幅度。未给独立导数、全程监测或额外的探头。这是理论精度界，未验证现实可操作性。</p>
+</section>

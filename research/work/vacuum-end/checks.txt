@@ -1,0 +1,65 @@
+readers.py
+1.5   0.00261428226    0.500316704    1917436    0.1136019   6.08e-14
+2.0   0.000951096335    0.5001151235    14511087    0.03063198   6.11e-14
+2.5   0.000348467183    0.5000421668    108165069    0.01033293   6.08e-14
+3.0   0.000128002449    0.5000154874    801807301    0.003690633   6.07e-14
+3.5   4.70636037e-05    0.5000056941    5931593225    0.001343409   6.07e-14
+4.0   1.7310234e-05    0.5000020943    43847896424    0.0004923093   6.08e-14
+4.5   6.36760588e-06    0.5000007704    324046281212    0.0001808544   6.1e-14
+5.0   2.34244724e-06    0.5000002834    2394536734906    6.649805e-05   6.13e-14
+6.0   3.17011399e-07    0.5000000384    130741138485125    8.997179e-06   6.12e-14
+trace check with 8 windows 0.0009607071905832739 asymptotic constant 0.05159512413656091
+
+paircheck.py
+eigenvalues / h: [-2.5+0.j -2. +0.j -2. +0.j -1. +0.j -0.5+0.j]
+A/B/C maximum scaled errors (denominator max(1, abs(reference)))
+H from scale factor                  6.764e-16
+conformal clock                      8.424e-14
+H dot                                7.967e-16
+stationary invariant                 1.593e-15
+quantum conservation / A0            1.020e-14
+scalar density                       7.180e-14
+Friedmann                            4.851e-16
+Raychaudhuri                         1.394e-15
+both fields and radiation            3.212e-15
+independent ODE integration          1.804e-12
+point covariance relative            2.798e-14
+gradient relative                    5.529e-14
+covariant Hessian trace / W          2.567e-13
+canonical masses squared             2.331e-15
+fixed point                          0.000e+00
+homogeneous eigenvalues              0.000e+00
+
+audit.py
+Classical balance, endpoint examples and integral PASS; max constraint 4.406891518371481e-14
+Probe test at hT=3; v and P(sigma=0.001) 2.826518442623114e-06 0.6565481162826512
+alpha 1 tested quadratic ratio 0.0063159783349874985 sqrt diff 0.0049218890905062575 bound 129.18077017222595
+alpha 1.5 tested quadratic ratio 0.0018574283996492598 sqrt diff 0.0017397651838815277 bound 37.63477805000598
+alpha 3.0 tested quadratic ratio 9.176987081020984e-05 sqrt diff 8.477603825861309e-05 bound 1.66165910739739
+alpha 5.0 tested quadratic ratio 1.8766140984038497e-06 sqrt diff 1.5510287945529043e-06 bound 0.03025160693250975
+alpha 7.0 tested quadratic ratio 2.7685725445368983e-08 sqrt diff 2.840751381268494e-08 bound 0.0005540164693085902
+
+dates.py
+One-direction information bound in bits: 0.0001572049660248949
+Leading d(q)/q 0.05159501302211024
+B=4 eps=0.5 scaled covariance gap=0.658109968, scaled KL=0.108320245
+B=4 eps=0.2 scaled covariance gap=0.199612153, scaled KL=0.00996328584
+B=4 eps=0.01 scaled covariance gap=0.106374367, scaled KL=0.00282938024
+B=4 eps=0.0001 scaled covariance gap=0.103245274, scaled KL=0.00266536927
+B=5 eps=0.5 scaled covariance gap=0.656699349, scaled KL=0.107832615
+B=5 eps=0.2 scaled covariance gap=0.199524488, scaled KL=0.00995400889
+B=5 eps=0.01 scaled covariance gap=0.10635207, scaled KL=0.00282810796
+B=5 eps=0.0001 scaled covariance gap=0.103224275, scaled KL=0.0026642054
+B=6 eps=0.5 scaled covariance gap=0.656508829, scaled KL=0.107766848
+B=6 eps=0.2 scaled covariance gap=0.199512628, scaled KL=0.0099527542
+B=6 eps=0.01 scaled covariance gap=0.106349053, scaled KL=0.00282793581
+B=6 eps=0.0001 scaled covariance gap=0.103221434, scaled KL=0.00266404624
+B=8 eps=0.5 scaled covariance gap=0.656479563, scaled KL=0.107756747
+B=8 eps=0.2 scaled covariance gap=0.199510805, scaled KL=0.0099525615
+B=8 eps=0.01 scaled covariance gap=0.106348589, scaled KL=0.00282791036
+B=8 eps=0.0001 scaled covariance gap=0.103220997, scaled KL=0.00266403325
+
+build.py
+Print margins [91, 132, 133, 142, 94, 81, 118, 114, 114, 82, 69, 135, 60, 117, 69, 56, 138, 105, 117, 55, 88] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 19 expected 19
+A4 proof, PDF links and web interaction checks passed.

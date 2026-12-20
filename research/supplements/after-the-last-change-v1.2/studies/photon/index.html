@@ -1,0 +1,855 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最后一颗光子之后，宇宙还在变化吗？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+.sheet h1{font-size:34px;margin:3px 0 7px}.sheet h2{font-size:25px;margin:0 0 16px}
+.subtitle strong{font:600 18px/1.5 var(--sans);color:var(--accent)}
+.meta{font:13px/1.7 var(--sans);color:var(--secondary);border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:17px}
+main{font-size:16.7px;line-height:1.73}h3{margin:15px 0 6px;font-size:17.5px}
+.eq{font-size:19px;white-space:normal;margin:11px 0 14px;padding:10px 10px;line-height:1;font-style:normal}
+math{font-family:"Cambria Math",math} .eq math{min-width:max-content}
+.cl{padding:10px 14px;line-height:1.68}
+p{margin:0 0 10px}p sub,p sup{font-size:70%;line-height:0}
+table{font-size:14.2px;line-height:1.53;margin:12px 0 16px}th,td{padding:7px 8px}
+.n1 td:first-child{width:25%}.n1 td:nth-child(2){width:38%}
+.n1 main>p:last-child,.n12 main>p:last-child{font:13.7px/1.68 var(--sans);padding:11px 14px;background:#f2f6f6;color:var(--secondary);margin-top:14px}
+.n12 li{font-size:13.6px;line-height:1.48;padding:6px 0 6px 35px}.refno{font-size:14px}
+@media print{
+.n9 figure,.n3 #cone-figure{margin:10px 0}
+.n2 main{font-size:16.35px;line-height:1.68}.n2 table td,.n2 table th{padding:6px 8px}
+.n4 main,.n5 main,.n10 main{font-size:17.1px;line-height:1.82}
+.n6 main,.n7 main,.n8 main,.n11 main{font-size:16.9px;line-height:1.79}
+.n4 main{font-size:16.9px;line-height:1.80}
+.n6 main,.n10 main{font-size:16.6px;line-height:1.74}
+.n10 .eq{margin:9px 0 11px;padding:9px}
+.n12 li{font-size:13.8px;line-height:1.5;padding-block:7.5px}
+}
+@media screen{
+.sheet h1{font-size:clamp(26px,4.5vw,34px)}
+.sheet h2{font-size:clamp(21px,4vw,26px)}.eq{font-size:clamp(16px,3vw,20px);overflow:auto;padding:10px 8px}
+main{font-size:17px;line-height:1.89}.n12 li{font-size:14px;line-height:1.6;margin-bottom:6px}
+@media(max-width:600px){table{font-size:12.5px;line-height:1.53;overflow-wrap:anywhere}th,td{padding:7px 4px}.subtitle strong{font-size:16px}.n8 table,.n9 table{font-size:11.5px}.meta{font-size:12px}.sheet h3{font-size:17px}}
+}
+</style></head><body><nav class="bar screenonly" aria-label="目录"><a href="#n1">问题</a><a href="#n3">光子轨迹</a><a href="#n4">量子判别</a><a href="#n5">证明</a><a href="#n8">年代实验</a><a href="#n9">实测数据</a><a href="#n11">两种未来</a><a href="#n12">文献</a></nav><section class="sheet n1" id="n1"><header><b>AFTER THE LAST CHANGE</b><span>观测与变化　 /　 研究补篇三</span></header><main><h1>最后一颗光子之后，宇宙还在变化吗？</h1>
+<p class="subtitle"><strong>从一台接收器，到一位观察者所能做的全部背景光实验</strong></p>
+<p class="meta">《最后一次变化之后，时间还在流逝吗？》研究补篇三　·　2026 年 12 月 13 日</p>
+<p>假设从某天起，再也收不到一颗宇宙微波背景光子。过了一年，仪器的读数依旧是零。假如这时有人说「已经过去一年」，他凭什么知道？</p>
+<p>如果他手里有一只走了一年的钟，问题已经回答了一半。天空可以沉默，钟仍在走。真正困难的那一半，是把钟、记忆、能源和观察者也放回宇宙中，问它们有没有可能一同失去留下新记录的能力。</p>
+<h3>给猜想划出可以证明的范围</h3>
+<table>
+<thead>
+<tr>
+<th>要判断的事</th>
+<th>推导得到什么</th>
+<th>需要什么前提</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景光会到零温吗</td>
+<td>任一有限时刻仍有正的光谱温度</td>
+<td>初始正温，有限膨胀，无新源</td>
+</tr>
+<tr>
+<td>等得到最后一颗吗</td>
+<td>原有光子可在有限时间内全数离开能回信的区域</td>
+<td>有未来事件视界，自由点粒子</td>
+</tr>
+<tr>
+<td>换成波和量子场呢</td>
+<td>在任一有限时刻仍有差异，越晚开始越难辨认</td>
+<td>有未来事件视界，自由电磁场的热态与共形真空</td>
+</tr>
+<tr>
+<td>还能证明有变化吗</td>
+<td>只要另有可靠的钟，就有另一条证据</td>
+<td>所有可能的钟是否也会失效，仍待证明</td>
+</tr>
+</tbody>
+</table>
+<p class="cl"><strong>能证明的先后顺序取决于“失去观测”的含义。</strong> 若要求把辨认的成功率保持在预先规定的水平，例如 51%，下文的量子模型有一个有限的时间界限。若只要求成功率比抛硬币高一点点，无论多小都算，这个模型没有最后时刻。</p>
+<h3>阅读顺序</h3>
+<p>第 2 至 4 页给出粒子推导和量子问题。第 5 至 7 页给出场论证明，可先跳到第 8 页看数值。第 9 至 10 页用真实天文数据检查前提。第 11 页回到一只钟和两种可能的未来。</p>
+<p>本文的温度指原有背景辐射的光谱温度。恒星、气体和仪器可以各有自己的温度。文中的上下界是在特定模型中推导的，未经同行评审。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>01</b>　/　12</span></footer></section><section class="sheet n2" id="n2"><header><b>AFTER THE LAST CHANGE</b><span>入射计数　 /　 研究补篇三</span></header><main><h2><span class="num">01</span>一台仪器怎样会等到最后一颗光子？</h2>
+<p>取空间平直、均匀膨胀的宇宙，令尺度因子 a(t₀) = 1。原有光子自由传播，波长随 a 伸长，数密度按体积稀释，黑体谱仍保持黑体形状。<sup class="cite">[<a href="#ref1">1</a>]</sup></p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>T</mi><mi>&#x003B3;</mi></msub><mo>&#x0003D;</mo><msub><mi>T</mi><mn>0</mn></msub><mo>&#x0002F;</mo><mi>a</mi><mo>&#x0002C;</mo><mspace width="2em" /><mi>n</mi><mo>&#x0003D;</mo><msub><mi>n</mi><mn>0</mn></msub><mo>&#x0002F;</mo><msup><mi>a</mi><mn>3</mn></msup><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>R</mi><mi>A</mi></msub><mo>&#x0003D;</mo><mi>A</mi><mi>c</mi><mi>n</mi><mo>&#x0002F;</mo><mn>4</mn><mo>&#x0002E;</mo></mrow></math></div>
+<p>最后一项给出固定物理面积 A 的小平面接收各向同性粒子流的单面计数率。入射半球占一半，入射角余弦平均为一半。若初温为正，有限的膨胀只能把温度降到另一个正值。</p>
+<h3>比较两个不同的积分</h3>
+<p>令 x = t/t₀，设 a = xᵖ。一个积分数未来还会来多少颗，另一个积分量光还能走多远。后者决定有没有未来事件视界。<sup class="cite">[<a href="#ref2">2</a>]</sup></p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>𝔼</mi><msub><mi>N</mi><mi>A</mi></msub><mo>&#x0003D;</mo><msub><mi>R</mi><mi>A</mi></msub><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="false">&#x00029;</mo><msub><mi>t</mi><mn>0</mn></msub><msubsup><mo>&#x0222B;</mo><mn>1</mn><mo>&#x0221E;</mo></msubsup><msup><mi>x</mi><mrow><mo>&#x02212;</mo><mn>3</mn><mi>p</mi></mrow></msup><mi>d</mi><mi>x</mi><mo>&#x0002C;</mo><mspace width="2em" /><mi>U</mi><mo>&#x0003D;</mo><mi>c</mi><msub><mi>t</mi><mn>0</mn></msub><msubsup><mo>&#x0222B;</mo><mn>1</mn><mo>&#x0221E;</mo></msubsup><msup><mi>x</mi><mrow><mo>&#x02212;</mo><mi>p</mi></mrow></msup><mi>d</mi><mi>x</mi><mo>&#x0002E;</mo></mrow></math></div>
+<table>
+<thead>
+<tr>
+<th>膨胀指数</th>
+<th>固定面积的未来期望计数</th>
+<th>未来共动光程 U</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &lt; p ≤ 1/3</td>
+<td>发散</td>
+<td>无穷</td>
+</tr>
+<tr>
+<td>1/3 &lt; p ≤ 1</td>
+<td>有限</td>
+<td>无穷</td>
+</tr>
+<tr>
+<td>p &gt; 1</td>
+<td>有限</td>
+<td>有限</td>
+</tr>
+</tbody>
+</table>
+<p>当 p = 1/2，仪器期望总计数为 2R<sub>A</sub>(t₀)t₀。非负计数若有正概率为无穷，期望也必为无穷。故这里几乎必然只来有限颗。来过至少一颗就有最后一颗。反过来，单凭期望发散还不能断言每次必来无穷多颗。</p>
+<h3>能认出最后一颗吗？</h3>
+<p>取 p &gt; 1/3。已知会来 M 颗，按密度 (3p−1)x⁻³ᵖ 独立到达，数到 M 就知道了。</p>
+<p>换成平均到达率相同的泊松流。以累计强度为时间，它相当于在 M 处截断的单位速率泊松过程。第 k 颗在 x 到达时，剩余强度 μ = M x<sup>1−3p</sup>。给定此前及本次到达记录，下一段独立的指数等待量超过 μ 的概率为 exp(−μ) &lt; 1。这就是再无光子到达的概率。</p>
+<p class="cl"><strong>即使平均到达率相同，能否当场认出最后一颗也取决于计数规律。</strong> 这里用泊松流作反例，真实热光未必服从泊松分布。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>02</b>　/　12</span></footer></section><section class="sheet n3" id="n3"><header><b>AFTER THE LAST CHANGE</b><span>回信的范围　 /　 研究补篇三</span></header><main><h2><span class="num">02</span>如果把接收器铺满天空</h2>
+<p>固定一位共动观察者，位置记作原点。令 U 有限，把光从 t₀ 到 t 走过的共动距离记为 u。以后发出的信号至多还能走 R。一个事件能在有限未来把消息传回原点，当且仅当它在半径 R 的开球内。<sup class="cite">[<a href="#ref2">2</a>]</sup></p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msubsup><mo>&#x0222B;</mo><mrow><msub><mi>t</mi><mn>0</mn></msub></mrow><mrow><mi>t</mi></mrow></msubsup><mfrac><mrow><mi>c</mi><mspace width="0.167em" /><mi>d</mi><msup><mi>t</mi><mi>&#x02032;</mi></msup></mrow><mrow><mi>a</mi><mo stretchy="false">&#x00028;</mo><msup><mi>t</mi><mi>&#x02032;</mi></msup><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mo>&#x0002C;</mo><mspace width="2em" /><mi>R</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>U</mi><mo>&#x02212;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msubsup><mo>&#x0222B;</mo><mi>t</mi><mo>&#x0221E;</mo></msubsup><mfrac><mrow><mi>c</mi><mspace width="0.167em" /><mi>d</mi><msup><mi>t</mi><mi>&#x02032;</mi></msup></mrow><mrow><mi>a</mi><mo stretchy="false">&#x00028;</mo><msup><mi>t</mi><mi>&#x02032;</mi></msup><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<figure id="cone-figure" aria-label="有限共形未来中的五条光子轨迹">
+<style>
+#cone-figure{max-width:640px;width:100%;margin:14px auto;break-inside:avoid;font:14px/1.65 var(--sans,"Microsoft YaHei",sans-serif);color:#172f42;font-variant-numeric:tabular-nums}
+#cone-figure #cone-plate{width:100%;background:#f6f9f9}
+#cone-figure #cone-plot{display:block;width:100%;height:auto;margin:0}
+#cone-figure .cone-mobile{display:none}
+#cone-figure .cone-controls{padding:13px 15px 10px;border:1px solid #d4e1e1;background:white}
+#cone-figure .cone-line{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px}
+#cone-figure .cone-line output{font:700 20px/1.45 Georgia,serif;color:#09645e}
+#cone-figure #cone-u{display:block;width:100%;height:30px;margin:4px 0 6px;accent-color:#09645e;cursor:pointer}
+#cone-figure #cone-u:focus-visible{outline:2px solid #a8412c;outline-offset:2px}
+#cone-figure #cone-note{font-size:13px;color:#425d69;overflow-wrap:anywhere}
+@media screen and (max-width:560px){
+#cone-figure #cone-plate{overflow:hidden}
+#cone-figure #cone-plot{width:133%;max-width:none}
+#cone-figure #cone-legend{display:none}
+#cone-figure .cone-mobile{display:block;padding:3px 10px 10px;color:#425d69;font-size:13px}
+#cone-figure .cone-controls{padding:10px}
+}
+@media print{#cone-figure .screenonly{display:none!important}}
+</style>
+<div id="cone-plate">
+<svg id="cone-plot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 268" width="640" height="268" role="img" aria-labelledby="cone-title cone-desc" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+<title id="cone-title">五条自由光线逐一离开可回信区域</title>
+<desc id="cone-desc">横轴为共动位置 x，纵轴为已走的共形距离 u，总共形距离为 1。阴影三角形内部满足 |x| 小于 1 减 u。五个空心圆分别标出 u 等于 0.25、0.35、0.55、0.80 和 0.90 的离开事件。边界不属于可回信区域。</desc>
+<rect width="640" height="268" fill="#f6f9f9"/>
+<path d="M54 232L254 32L454 232Z" fill="#dcefeb"/>
+<g stroke="#c8d9db" stroke-width="1" fill="none">
+<path d="M34 32H454M34 132H454" stroke-dasharray="3 5"/>
+<path d="M154 232V132M354 232V132" stroke-dasharray="3 5"/>
+</g>
+<path d="M54 232L254 32L454 232" fill="none" stroke="#09645e" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M254 232V32" fill="none" stroke="#6e8f97" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="254" cy="32" r="4.2" fill="#fff" stroke="#09645e" stroke-width="2"/>
+<text x="254" y="18" fill="#09645e" font-size="14" font-weight="600" text-anchor="middle">未来极限　U = 1</text>
+<g fill="none" stroke="#486874" stroke-width="1.2">
+<path d="M34 15V232H470M29 22L34 15L39 22M463 227L470 232L463 237"/>
+<path d="M29 32H39M29 132H39M54 232V237M154 232V237M254 232V237M354 232V237M454 232V237"/>
+</g>
+<g font-size="15" fill="#425d69" text-anchor="middle">
+<text x="54" y="254">−1</text><text x="154" y="254">−0.5</text>
+<text x="254" y="254">0</text><text x="354" y="254">0.5</text><text x="454" y="254">1</text>
+<g text-anchor="end"><text x="23" y="237">0</text><text x="23" y="137">0.5</text><text x="23" y="37">1</text></g>
+<g font-family="Georgia,serif" font-style="italic" font-size="18" fill="#172f42">
+<text x="50" y="19">u</text><text x="466" y="221">x</text><text x="265" y="220">γ</text>
+</g>
+</g>
+<g fill="none" stroke="#234a60" stroke-width="2.2" stroke-linecap="round">
+<path d="M154 232L104 182M314 232L384 162M274 232L164 122M134 232L294 72M414 232L234 52"/>
+</g>
+<g fill="#234a60">
+<path d="M-5 -4L5 0L-5 4Z" transform="translate(129 207) rotate(-135)"/>
+<path d="M-5 -4L5 0L-5 4Z" transform="translate(347 199) rotate(-45)"/>
+<path d="M-5 -4L5 0L-5 4Z" transform="translate(231 189) rotate(-135)"/>
+<path d="M-5 -4L5 0L-5 4Z" transform="translate(243 123) rotate(-45)"/>
+<path d="M-5 -4L5 0L-5 4Z" transform="translate(300 118) rotate(-135)"/>
+</g>
+<g id="cone-slice" class="screenonly">
+<line id="cone-bar" x1="134" x2="374" y1="152" y2="152" stroke="#09645e" stroke-width="3"/>
+<g fill="#09645e" stroke="#fff" stroke-width="1.8">
+<circle id="cone-dot-0" cx="74" cy="152" r="5" visibility="hidden"/>
+<circle id="cone-dot-1" cx="394" cy="152" r="5" visibility="hidden"/>
+<circle id="cone-dot-2" cx="194" cy="152" r="5"/>
+<circle id="cone-dot-3" cx="214" cy="152" r="5"/>
+<circle id="cone-dot-4" cx="334" cy="152" r="5"/>
+</g>
+</g>
+<g fill="white" stroke="#a8412c" stroke-width="2.6">
+<circle cx="104" cy="182" r="4.5"/><circle cx="384" cy="162" r="4.5"/><circle cx="164" cy="122" r="4.5"/>
+<circle cx="294" cy="72" r="4.5"/><circle cx="234" cy="52" r="4.5"/>
+</g>
+<g fill="#9c3926" font-size="15" font-weight="600">
+<text x="94" y="181" text-anchor="end">0.25</text><text x="395" y="161">0.35</text>
+<text x="154" y="121" text-anchor="end">0.55</text><text x="305" y="71">0.80</text>
+<text x="223" y="51" text-anchor="end">0.90</text>
+</g>
+<g id="cone-legend" font-size="14" fill="#172f42">
+<path d="M482 24V246" stroke="#c1d0d2"/>
+<text x="499" y="39" font-weight="700" font-size="15">可回信区域</text>
+<rect x="499" y="52" width="22" height="13" fill="#dcefeb" stroke="#09645e" stroke-dasharray="3 2"/>
+<text x="529" y="64" fill="#09645e" font-family="Georgia,serif" font-style="italic" font-size="16">|x| &lt; 1 − u</text>
+<path d="M499 92H521" stroke="#234a60" stroke-width="2"/><path d="M521 92L513 88V96Z" fill="#234a60"/>
+<text x="529" y="97">自由光线</text>
+<circle cx="510" cy="121" r="4.5" fill="#fff" stroke="#a8412c" stroke-width="2.5"/>
+<text x="529" y="126">离开时的 u</text>
+<path d="M499 150H521" stroke="#6e8f97" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="529" y="155">观察者 γ</text>
+<path d="M499 174H624" stroke="#c1d0d2"/>
+<text x="499" y="200" fill="#425d69">最后一束离开</text>
+<text x="499" y="231" font-family="Georgia,serif" font-size="24" fill="#a8412c">u = 0.90</text>
+</g>
+</svg>
+<div class="cone-mobile screenonly">阴影内满足 |x| &lt; 1 − u。虚线中心是观察者 γ。红圈标出每束光离开的时刻，最后一束在 u = 0.90 离开。</div>
+</div>
+<div class="cone-controls screenonly">
+<div class="cone-line">
+<label for="cone-u">共形距离 u = <output id="cone-value" for="cone-u">0.40</output></label>
+<span>区域内还剩 <output id="cone-count" for="cone-u">3</output> 束</span>
+</div>
+<input id="cone-u" type="range" min="0" max="1" value="0.40" step="0.01" aria-describedby="cone-note">
+<div id="cone-note">拖动滑块查看绿色切片。光线抵达边界时就不再计入，交点重合时各束仍单独计数。</div>
+<noscript>当前切片固定在 u = 0.40。启用 JavaScript 可以调整切片。</noscript>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('cone-figure');
+  const get = name => root.querySelector('#cone-' + name);
+  const slider = get('u');
+  // Integer hundredths keep each open-boundary comparison exact.
+  const rays = [[-50,-1],[30,1],[10,-1],[-60,1],[80,-1]];
+  function draw() {
+    const u = Math.round(Number(slider.value) * 100);
+    const y = 232 - 2*u;
+    const bar = get('bar');
+    bar.setAttribute('x1',54 + 2*u);
+    bar.setAttribute('x2',454 - 2*u);
+    bar.setAttribute('y1',y);
+    bar.setAttribute('y2',y);
+    let count = 0;
+    rays.forEach(([x0,dir],i) => {
+      const x = x0 + dir*u;
+      const inside = Math.abs(x) < 100 - u;
+      const dot = get('dot-'+i);
+      dot.setAttribute('cx',254 + 2*x);
+      dot.setAttribute('cy',y);
+      dot.setAttribute('visibility',inside ? 'visible' : 'hidden');
+      if (inside) count++;
+    });
+    const value = (u/100).toFixed(2);
+    get('value').textContent = value;
+    get('count').textContent = count;
+    slider.setAttribute('aria-valuetext', 'u = ' + value + '，区域内还剩 ' + count + ' 束');
+    get('note').textContent = u === 100
+      ? 'u = 1 表示无限未来的极限。所有光线早在 u = 0.90 时就已离开。'
+      : count === 0
+      ? '最后一束在 u = 0.90 离开。此后的切片仍有宽度，区域内已经没有这五束光。'
+      : '拖动滑块查看绿色切片。光线抵达边界时就不再计入，交点重合时各束仍单独计数。';
+  }
+  slider.addEventListener('input',draw);
+  draw();
+})();
+</script>
+</figure>
+
+<h3>为什么总有一个有限的退出时刻</h3>
+<p>空间取无边界的三维欧氏空间。每个有界区域起初只有有限颗粒子，沿直线自由飞行。初始球外的光子，即便径直朝原点飞，距离仍至少是 U−u，无法进入开球。球内光子初始位置为 xᵢ，单位方向为 nᵢ。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mo stretchy="false">&#x0007C;</mo><msub><mi mathvariant="bold">x</mi><mi>i</mi></msub><mo>&#x0002B;</mo><mi>u</mi><msub><mi mathvariant="bold">n</mi><mi>i</mi></msub><mo stretchy="false">&#x0007C;</mo><mo>&#x02265;</mo><mi>u</mi><mo>&#x02212;</mo><mo stretchy="false">&#x0007C;</mo><msub><mi mathvariant="bold">x</mi><mi>i</mi></msub><mo stretchy="false">&#x0007C;</mo><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>u</mi><mi>i</mi></msub><mo>&#x0003D;</mo><mfrac><mrow><msup><mi>U</mi><mn>2</mn></msup><mo>&#x02212;</mo><mo stretchy="false">&#x0007C;</mo><msub><mi mathvariant="bold">x</mi><mi>i</mi></msub><msup><mo stretchy="false">&#x0007C;</mo><mn>2</mn></msup></mrow><mrow><mn>2</mn><mo stretchy="false">&#x00028;</mo><mi>U</mi><mo>&#x0002B;</mo><msub><mi mathvariant="bold">x</mi><mi>i</mi></msub><mo>&#x000B7;</mo><msub><mi mathvariant="bold">n</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mo>&#x02264;</mo><mfrac><mrow><mi>U</mi><mo>&#x0002B;</mo><mo stretchy="false">&#x0007C;</mo><msub><mi mathvariant="bold">x</mi><mi>i</mi></msub><mo stretchy="false">&#x0007C;</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x0003C;</mo><mi>U</mi><mo>&#x0002E;</mo></mrow></math></div>
+<p>令左端距离等于 U−u，平方消去 u²，就得到右边的退出值。有限个小于 U 的数，其最大值仍小于 U。因 u 连续趋近 U，它在有限宇宙时间内就能越过这个最大值。若起初球内为空，结论从一开始就成立。</p>
+<p class="cl"><strong>此后，任何还能回信的地方都遇不到这批原有光子。</strong> 这包括预先铺开的被动接收器。证明不含反射、储存再放出或其他光路改变。早先的记录可以晚到。换一位观察者，退出时刻也会改变。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>03</b>　/　12</span></footer></section><section class="sheet n4" id="n4"><header><b>AFTER THE LAST CHANGE</b><span>重新定义实验　 /　 研究补篇三</span></header><main><h2><span class="num">03</span>光的波长比观测区域还长时</h2>
+<p>点粒子证明很干净。恰好在它最让人好奇的地方，物理解释遇到了困难。</p>
+<p>令 L = aR 为可回信球的物理半径，ℓ = ℏc/(k<sub>B</sub>Tγ) 为热辐射的特征长度。定义 θ = L/ℓ。若把均匀黑体的平均光子数密度乘上球的体积，得到 <sup class="cite">[<a href="#ref1">1</a>, <a href="#ref3">3</a>]</sup></p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mover><mi>N</mi><mo accent="true">&#x02015;</mo></mover><mo>&#x0003D;</mo><mfrac><mrow><mn>4</mn><mi>&#x003C0;</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mrow><mn>3</mn></mrow></mfrac><mfrac><mrow><mn>2</mn><mi>&#x003B6;</mi><mo stretchy="false">&#x00028;</mo><mn>3</mn><mo stretchy="false">&#x00029;</mo></mrow><mrow><msup><mi>&#x003C0;</mi><mn>2</mn></msup><msup><mi>&#x02113;</mi><mn>3</mn></msup></mrow></mfrac><mo>&#x0003D;</mo><mfrac><mrow><mn>8</mn><mi>&#x003B6;</mi><mo stretchy="false">&#x00028;</mo><mn>3</mn><mo stretchy="false">&#x00029;</mo></mrow><mrow><mn>3</mn><mi>&#x003C0;</mi></mrow></mfrac><msup><mi>&#x003B8;</mi><mn>3</mn></msup><mo>&#x02243;</mo><mn>1.0203</mn><mspace width="0.167em" /><msup><mi>&#x003B8;</mi><mn>3</mn></msup><mo>&#x0002E;</mo></mrow></math></div>
+<p>平均数等于一时，θ 约为 0.993。此时连特征长度都和球的半径相当。把光看作一批可以在任意小区域逐颗点名的短波，已经缺少依据。这个数也不给出某天必然出现的最后一次探测。</p>
+<h3>换一个有明确输赢的实验</h3>
+<p>设甲乙两种情形等可能，时空、仪器和其他物质相同。甲有自由黑体辐射，乙只有同一电磁场的共形真空。忽略辐射对几何的反馈。真空也有涨落。</p>
+<p>从时刻 t 起，只用可回信区域内的局域场强观测。没有旧记录、与场相关的辅助系统或其他泄露答案的信号。失败也计入结果。对同一“是”结果，取两种情形下概率差的绝对值。D 是它在局域场强代数全部理想测量效应上的上确界，实际仪器无法超过它。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn><mo>&#x0002B;</mo><mi>D</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x0002C;</mo><mspace width="2em" /><mi>&#x003B8;</mi><mo>&#x0003D;</mo><mfrac><mrow><msub><mi>k</mi><mrow><mi mathvariant="normal">B</mi></mrow></msub><msub><mi>T</mi><mn>0</mn></msub><mi>R</mi></mrow><mrow><mi>&#x0210F;</mi><mi>c</mi></mrow></mfrac><mo>&#x0002C;</mo><mspace width="2em" /><mn>0</mn><mo>&#x0003C;</mo><mi>D</mi><mo>&#x02264;</mo><mo>min</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>279</mn><mspace width="0.167em" /><msup><mi>&#x003B8;</mi><mn>4</mn></msup><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>第一式只要把猜中甲和猜中乙的条件概率相加再除以二。第二式利用 aTγ = T₀。最后的不等式将在下三页证明。它允许把一整个实验过程合起来判断一次，不能凭空得到无穷份相互独立的宇宙。</p>
+<p>例如要使成功率至少为 51%，必须有 D ≥ 0.02。上界要求 θ 至少达到 (0.02/279) 的四次方根，约 0.092015。满足这个必要条件仍未必做得到。</p>
+<p class="cl"><strong>有限视界使 R 趋于零。</strong> 在这个模型内，无论指定多小的正优势，足够晚才开始的实验最终都达不到它。证明这一点无须假定某种望远镜的口径。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>04</b>　/　12</span></footer></section><section class="sheet n5" id="n5"><header><b>AFTER THE LAST CHANGE</b><span>局域初值　 /　 研究补篇三</span></header><main><h2><span class="num">04</span>上界第一步　把问题缩小到一只球</h2>
+<p>以下三页给出技术细节。取三维无限平直空间、时间坐标 u。度规是闵可夫斯基度规乘以 a²。四维无源麦克斯韦方程具有共形不变性。下文用共形场强计算，除以 a² 即得共动者正交标架中的场强。取 ℏ = c = k<sub>B</sub> = ε₀ = 1，θ = RT₀。<sup class="cite">[<a href="#ref4">4</a>, <a href="#ref5">5</a>]</sup></p>
+<h3>热态可以怎样写出来</h3>
+<p>对每个波数 k 和横偏振，热态的平均占据数是 1/(exp(k/T₀)−1)。自由热态是零均值高斯态。它的对称协方差比真空多出一份正的经典协方差。因此在真空上叠加零均值高斯随机的经典自由场，再取平均，就得到热态。<sup class="cite">[<a href="#ref6">6</a>, <a href="#ref7">7</a>]</sup></p>
+<p>用有界的场指数算符来核对这句话。取任一实线性场量 X，真空方差 V₀，热态增加的方差 Vₜ。其特征函数满足</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>&#x027E8;</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>s</mi><mi>X</mi></mrow></msup><msub><mi>&#x027E9;</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>&#x0003D;</mo><mi>exp</mi><mo stretchy="false">&#x00028;</mo><mo>&#x02212;</mo><msup><mi>s</mi><mn>2</mn></msup><msub><mi>V</mi><mn>0</mn></msub><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mi>exp</mi><mo stretchy="false">&#x00028;</mo><mo>&#x02212;</mo><msup><mi>s</mi><mn>2</mn></msup><msub><mi>V</mi><mi>t</mi></msub><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>各模式的真空方差权重乘上 1+2n̄ 就是热态的权重，n̄ 为平均占据数。右边第二因子对应经典高斯位移。场的对易关系在两种状态下相同，故这也确定了指数算符的乘积平均。无须假定无限空间的热态有一个全局密度矩阵。</p>
+<h3>只复制实验能够接触的部分</h3>
+<p>从 t 起还能回信的事件，其过去光锥在 t 切片上都落入球 B<sub>R</sub>。只要两份经典初值在此球相同，后续可测区域的自由场就相同。逐份取随机初值 F 为电场或磁场，二者均无散度。热增量在高频指数衰减，低频能量可积，可取光滑样本。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi mathvariant="bold">A</mi><mi>F</mi></msub><mo stretchy="false">&#x00028;</mo><mi mathvariant="bold">x</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mo>&#x02212;</mo><mi mathvariant="bold">x</mi><mo>&#x000D7;</mo><msubsup><mo>&#x0222B;</mo><mn>0</mn><mn>1</mn></msubsup><mi>s</mi><mi mathvariant="bold">F</mi><mo stretchy="false">&#x00028;</mo><mi>s</mi><mi mathvariant="bold">x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><mi>d</mi><mi>s</mi><mo>&#x0002C;</mo><mspace width="2em" /><mover><mrow><mi mathvariant="bold">F</mi></mrow><mo>&#x0007E;</mo></mover><mo>&#x0003D;</mo><mo>&#x02207;</mo><mo>&#x000D7;</mo><mo stretchy="false">&#x00028;</mo><mi>&#x003B7;</mi><msub><mi mathvariant="bold">A</mi><mi>F</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>由无散条件，对 −s x × F(sx) 取空间旋度，得到 s²F(sx) 对 s 的导数。对 s 从 0 积分到 1，便有 ∇ × A<sub>F</sub> = F。截断函数 η 在半径 R 内为一，在 R 至 2R 之间线性降到零，外部为零。按弱导数理解，延拓仍然无散度，球内不变，且只占有限体积。</p>
+<p class="cl"><strong>这里改变的是计算用的球外初值。</strong> 不需要在宇宙中筑墙，也不需要把球内外的量子态拆成彼此独立的两份。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>05</b>　/　12</span></footer></section><section class="sheet n6" id="n6"><header><b>AFTER THE LAST CHANGE</b><span>可区分度上界　 /　 研究补篇三</span></header><main><h2><span class="num">05</span>上界第二步　给所有测量同一个限制</h2>
+<p>令 ε = π²T₀⁴/15 为共形热能量密度，V = 32πR³/3 为半径 2R 球的体积。由均匀性与均方三角不等式，A<sub>F</sub> 的均方根至多为 F 的均方根乘 r/2。延拓多出的项为 ∇η × A<sub>F</sub>。因 r ≤ 2R 且梯度至多 1/R，延拓场的均方根至多加倍。故平均延拓能量满足 𝔼W ≤ 4Vε。</p>
+<h3>能量怎样限制相干态的平均光子数</h3>
+<p>对延拓后的电、磁场取酉归一化傅里叶变换。把两者模方之和的一半记作 w(k)。由帕塞瓦尔等式，它的积分为 W。自由相干态的平均光子数 N 由能谱除以单光子能量后积分得到。<sup class="cite">[<a href="#ref8">8</a>]</sup></p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>N</mi><mo>&#x0003D;</mo><mo>&#x0222B;</mo><mfrac><mrow><mi>w</mi><mo stretchy="false">&#x00028;</mo><mi mathvariant="bold">k</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mo stretchy="false">&#x0007C;</mo><mi mathvariant="bold">k</mi><mo stretchy="false">&#x0007C;</mo></mrow></mfrac><msup><mi>d</mi><mn>3</mn></msup><mi>k</mi><mo>&#x02264;</mo><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>3</mn><mi>&#x003C0;</mi></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow><mi>R</mi><mi>W</mi><mo>&#x0002E;</mo></mrow></math></div>
+<p>在 |k| ≥ 1/R 处，积分至多为 RW。其余部分由柯西不等式有 w ≤ VW/(2π)³。对半径 1/R 的球积分 1/|k| 得 2π/R²，代入即得上式。</p>
+<h3>正负位移配对，抵消一阶影响</h3>
+<p>延拓对初值是线性的。把同概率的 ±α 两个相干态等权混合成 σ，令 Π 为真空投影，Q = I−Π。迹距离取差的迹范数的一半，它界定任一测量的概率差。</p>
+<p>在 Π、Q 两块中，对角块贡献 1−exp(−N) ≤ N。非对角块中真空与单光子的交叉项抵消。其贡献 ‖QσΠ‖₁ 至多是相干态含两颗及以上光子的概率的平方根。相干态总光子数服从均值 N 的泊松分布，二阶阶乘矩为 N²，故这项至多 N/√2。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>D</mi><mo>&#x02264;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mn>1</mn><mo>&#x0002F;</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><mi>𝔼</mi><mi>N</mi><mo>&#x02264;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mn>1</mn><mo>&#x0002F;</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mn>8</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>3</mn><mi>&#x003C0;</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><mfrac><mrow><mn>128</mn><msup><mi>&#x003C0;</mi><mn>3</mn></msup></mrow><mrow><mn>45</mn></mrow></mfrac><mspace width="0.167em" /><msup><mi>&#x003B8;</mi><mn>4</mn></msup><mo>&#x0002E;</mo></mrow></math></div>
+<p>取平均用到了概率差的凸性。最后的系数约为 278.36，向上取 279。比较整个延拓场已经给了实验者更多信息，缩回可回信区域只会减小可区分度。</p>
+<h3>再增加仪器也不能突破这个上界</h3>
+<p>在局域场强的可观测量代数中，任一二选一结果都对应一个介于零和单位算符之间的效应。无关辅助系统、反馈和读出只会改变选取哪个效应。把一次实验切成很多次，最后再汇总判断，仍然只产生一次“是”或“否”。若把成功筛选的概率丢掉，只报告筛选通过的少数实验，问题就变了。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>06</b>　/　12</span></footer></section><section class="sheet n7" id="n7"><header><b>AFTER THE LAST CHANGE</b><span>可区分度下界　 /　 研究补篇三</span></header><main><h2><span class="num">06</span>下界　留下来的差异究竟有多小？</h2>
+<p>上界趋于零，仍容许它提前变成精确的零。要排除这件事，只需找出一个局域的二选一测量，使两种情形在每个有限时刻都给出不同概率。</p>
+<h3>在时空中选一小块测量电场</h3>
+<p>从起点向未来走 R/2 的共形距离，在原点附近取一小块时空。以 L′ = R/2 为单位，时间权重 g 的支撑在中心前后 1/4 内，空间权重 f 为半径 1/2 内的径向函数。二者实、光滑且积分为一。整块区域既能收到起点发出的指令，也能把结果传回。</p>
+<p>按这两个权重平均共形电场的一个分量，再除以它在真空中的标准差，得到 X。真空给出方差 1，热态给出 1+v。记 q = kL′，两权重的傅里叶变换在零点均为 1。设 W(q) = |ĝ(q) f̂(q)|²。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>J</mi><mo>&#x0003D;</mo><msubsup><mo>&#x0222B;</mo><mn>0</mn><mo>&#x0221E;</mo></msubsup><msup><mi>q</mi><mn>3</mn></msup><mi>W</mi><mo stretchy="false">&#x00028;</mo><mi>q</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><mi>d</mi><mi>q</mi><mo>&#x0002C;</mo><mspace width="2em" /><mi>v</mi><mo>&#x0003D;</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mi>J</mi></mrow></mfrac><msubsup><mo>&#x0222B;</mo><mn>0</mn><mo>&#x0221E;</mo></msubsup><mfrac><mrow><msup><mi>q</mi><mn>3</mn></msup><mi>W</mi><mo stretchy="false">&#x00028;</mo><mi>q</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>exp</mi><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>q</mi><mo>&#x0002F;</mo><mi>&#x003B8;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><mn>1</mn></mrow></mfrac><mspace width="0.167em" /><mi>d</mi><mi>q</mi><mo>&#x0002E;</mo></mrow></math></div>
+<p>三维模式数给出 q²，电场的真空模方再给出 q。横偏振的角因子在方差比中抵消。系数 2 来自第 5 页的热态协方差。分母的指数含有 2，是因为测量所用的尺度 L′ 取了 R 的一半。<sup class="cite">[<a href="#ref6">6</a>, <a href="#ref7">7</a>]</sup></p>
+<h3>一次只有两个结果的实验</h3>
+<p>取“是”的测量效应 M = (I+cos X)/2，它的谱在 0 与 1 之间。零均值高斯变量的余弦均值等于它的方差乘 −1/2 后取指数。故</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>D</mi><mo>&#x02265;</mo><mi>&#x00394;</mi><mi>P</mi><mo>&#x0003D;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>v</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><mo stretchy="false">&#x00029;</mo><mo>&#x0003E;</mo><mn>0</mn><mo>&#x0002C;</mo><mspace width="2em" /><msub><mo>lim</mo><mrow><mi>&#x003B8;</mi><mo>&#x02192;</mo><mn>0</mn></mrow></msub><mfrac><mrow><mi>&#x00394;</mi><mi>P</mi></mrow><mrow><msup><mi>&#x003B8;</mi><mn>4</mn></msup></mrow></mfrac><mo>&#x0003D;</mo><mfrac><mrow><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><msup><mi>&#x003C0;</mi><mn>4</mn></msup></mrow><mrow><mn>480</mn><mi>J</mi></mrow></mfrac><mo>&#x0003E;</mo><mn>0</mn><mo>&#x0002E;</mo></mrow></math></div>
+<p>令 q = θy/2。W 在零点为一且有界，y³/(exp y−1) 可积，其积分为 π⁴/15。由支配收敛，v/θ⁴ 趋于 π⁴/(120J)。再将指数展开到一阶就得到右式。J 有限且严格为正。上下界具有相同的四次方阶，系数相差可以很大。</p>
+<p class="cl"><strong>下界允许理想的局域有界测量。</strong> 它只保证数学上存在这样的效应，不保证给定的能源、材料和寿命足以造出相应仪器。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>07</b>　/　12</span></footer></section><section class="sheet n8" id="n8"><header><b>AFTER THE LAST CHANGE</b><span>辨认两个年代　 /　 研究补篇三</span></header><main><h2><span class="num">07</span>只给一片天空，能认出是哪个年代吗？</h2>
+<p>把上面的实验改一下。给两扇完全一样的实验室窗户，一扇开在未来某时，另一扇开在尺度因子又翻了一倍的时候。随机打开其中一扇，不给实验者日历或以前的测量结果。只看从这时起能测到的背景光，猜开的是哪一扇。</p>
+<h3>让空间几何在两扇窗前完全相同</h3>
+<p>为此取严格指数膨胀 a = exp(Ht)，H 为正常数。把时间往后移 Δ，同时把共动坐标乘 exp(−HΔ)，度规保持不变。共形真空的场强关联在这一等距映射下也相同，因而可以拿它作共同参照。两次开窗相隔 ln(2)/H，物理视界半径均为 c/H，温度和 θ 都减半。<sup class="cite">[<a href="#ref4">4</a>, <a href="#ref5">5</a>]</sup></p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>D</mi><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>&#x02264;</mo><mi>D</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003B8;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>D</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003B8;</mi><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mo>&#x02264;</mo><mn>279</mn><mspace width="0.167em" /><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><msup><mn>2</mn><mrow><mo>&#x02212;</mo><mn>4</mn></mrow></msup><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><msup><mi>&#x003B8;</mi><mn>4</mn></msup><mo>&#x0002E;</mo></mrow></math></div>
+<p>第一步是三角不等式。第 7 页的测量也能辨认年代，因为热方差严格随 θ 增大。它给出的差值是 ΔP(θ)−ΔP(θ/2)，首项恰好保留 15/16。因此两年代之间的最佳概率差仍按四次方的量级下降。</p>
+<p class="cl"><strong>举例取较早那扇窗的 θ = 0.05。</strong> 即便两次温度相差一倍，等先验下猜对年代的成功率至多约 50.093%。这个上限允许把往后一切能回传的背景光数据合并使用。它并没有说明温度变化也只有这么小。</p>
+<h3>数值复核　同一个测量在不同尺度的表现</h3>
+<table>
+<thead>
+<tr>
+<th>θ</th>
+<th>热态与真空的 ΔP</th>
+<th>ΔP / θ⁴</th>
+<th>D 的上界，取未进位系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.2</td>
+<td>2.88142 × 10⁻⁷</td>
+<td>0.000180089</td>
+<td>0.445373</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>1.80702 × 10⁻⁸</td>
+<td>0.000180702</td>
+<td>0.0278359</td>
+</tr>
+<tr>
+<td>0.05</td>
+<td>1.13035 × 10⁻⁹</td>
+<td>0.000180856</td>
+<td>0.00173974</td>
+</tr>
+<tr>
+<td>0.025</td>
+<td>7.06621 × 10⁻¹¹</td>
+<td>0.000180895</td>
+<td>0.000108734</td>
+</tr>
+</tbody>
+</table>
+<aside id="age-box" class="screenonly" aria-label="比较两次开窗实验">
+<h3>把实验推迟，还能分辨年代吗？</h3>
+<div class="age-row"><label for="theta">较早时刻的 θ</label><output id="tempRatio" for="theta">0.050</output></div>
+<input id="theta" min="0.005" max="0.300" value="0.05" step="0.001" type="range">
+<div class="age-row"><label for="age-scale">尺度因子增长倍数</label><output id="age-factor" for="age-scale">2.0</output></div>
+<input id="age-scale" min="1.1" max="5" value="2" step="0.1" type="range">
+<div class="age-stats"><div>较晚时刻的 θ <b id="theta2"></b></div><div>猜对年代的概率上界 <b id="age-bound"></b></div></div>
+<div id="age-message" aria-live="polite"></div>
+<button type="button" id="age-reset">恢复文中的例子</button>
+<style>
+#age-box{background:#eff6f6;border-block:1px solid var(--rule);font:14px/1.6 var(--sans);padding:18px;margin:15px auto 22px;font-variant-numeric:tabular-nums}
+#age-box h3{margin:0 0 12px}.age-row,.age-stats{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#age-box output{color:var(--accent);font-weight:700}#age-box input{accent-color:var(--accent);margin:0 0 6px;width:100%;height:26px}
+.age-stats{margin:10px 0 8px}.age-stats>div{flex:1 1 151px;padding:9px 14px;background:white}
+.age-stats b{display:block;font:600 22px/1.6 Georgia,serif;color:var(--accent)}
+#age-reset{background:none;color:var(--accent);border:1px solid var(--accent);border-radius:4px;font:600 14px var(--sans);padding:7px 12px;margin:10px 0 0;cursor:pointer}
+#age-reset:hover{background:var(--accent);color:white}</style>
+<script>
+(()=>{const byId=id=>document.getElementById(id), x=byId('theta'), f=byId('age-scale');
+function update(){
+ const a=+x.value,b=+f.value,r=a/b,d=279*(a**4+r**4),p=50+50*Math.min(1,d);
+ byId('tempRatio').textContent=a.toFixed(3);byId('age-factor').textContent=b.toFixed(1);
+ byId('theta2').textContent=r.toFixed(5);
+ byId('age-bound').textContent=(d>=1?'100':(Math.ceil(p*1e6)/1e6).toFixed(6))+'%';
+ byId('age-message').textContent=(d>=1?'此时公式只能给出平凡上界，无法判断成功率有多高。':p<51?'即使理想实验，也达不到 51% 的成功率。':'此上界还不能排除 51% 的成功率。')+' 此处取 279 作为保守系数，显示值向上取整。';
+}
+x.addEventListener('input',update);f.addEventListener('input',update);
+byId('age-reset').addEventListener('click',()=>{x.value=0.05;f.value=2;update()});update()})();
+</script></aside>
+
+<p>取光滑权重 B(r) = exp[−1/(1−r²)]，r ≥ 1 时置零。用它分别作半宽 0.2 的时间权重和半径 0.4 的空间权重，各自归一化。复算得 J ≈ 680.383，第三列趋近 0.000180908。脚本含三档积分精度和截尾检查。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>08</b>　/　12</span></footer></section><section class="sheet n9" id="n9"><header><b>AFTER THE LAST CHANGE</b><span>星系团测温　 /　 研究补篇三</span></header><main><h2><span class="num">08</span>星系团替我们保存了过去的温度吗？</h2>
+<p>今天看到的微波背景，曾经穿过很远的星系团。高温电子散射这束光，给它的频谱留下特别的扭曲。比较不同频带的信号，就能在一定模型下推断光穿过星系团时的背景温度。这个现象叫热孙亚耶夫–泽尔多维奇效应。<sup class="cite">[<a href="#ref9">9</a>]</sup></p>
+<p>红移 z 越大，看到的时期越早。标准预言为 T(z) = T₀(1+z)。把指数换成 1−β，让数据自己决定偏离多少。标准值是 β = 0。</p>
+<figure><div id="hz-chart">
+<style>
+#hz-chart{font:13px/1.5 var(--sans,sans-serif);color:var(--ink,#172f42);font-variant-numeric:tabular-nums;max-width:100%;break-inside:avoid}
+.hz-heading,.hz-key,.hz-row,.hz-readouts,.hz-actions{display:flex;align-items:center;flex-wrap:wrap;gap:5px 18px}
+.hz-heading{justify-content:space-between;margin-bottom:5px;gap:4px 12px}
+.hz-heading b{font-weight:600}
+.hz-key{font-size:12px;gap:4px 15px}
+.hz-key span,.hz-slider label{display:inline-flex;align-items:center;gap:6px}
+.hz-key span:before,.hz-slider label:before{content:"";width:20px;border-top:2px solid #09645e}
+.hz-key .hz-observed:before{width:7px;height:7px;background:#a8412c;border:0;border-radius:50%}
+.hz-frame{margin:0 15px 0 26px}
+.hz-graph{display:block;width:100%;height:226px;overflow:visible;font:12px var(--sans,sans-serif);fill:#516b79}
+.hz-grid{stroke:#dce6e8}
+.hz-axis{stroke:#81989e}
+.hz-point{stroke:#a8412c;stroke-width:1.35;fill:#a8412c;outline:none}
+.hz-point rect{stroke:none}
+.hz-dot{stroke:white;stroke-width:1.05}
+.hz-hit{fill:transparent;stroke:none}
+.hz-tools{padding:10px 13px 12px;background:#f1f6f6}
+.hz-slider{flex-wrap:nowrap;gap:14px}
+.hz-slider label{white-space:nowrap;font-weight:600}
+.hz-slider label:before{border-top:2px dashed #172f42}
+.hz-slider input{margin:0;min-width:0;width:100%;height:28px;accent-color:#172f42;cursor:pointer}
+.hz-slider output{min-width:5.4em;text-align:right;font-weight:600}
+.hz-readouts{justify-content:space-between;gap:3px 10px;margin:5px 0 9px}
+.hz-readouts b{font-weight:650;color:#09645e}
+.hz-actions{gap:6px}
+.hz-actions button{font:inherit;border:1px solid #abc4c3;border-radius:4px;background:white;color:#09645e;cursor:pointer;padding:5px 11px;min-height:34px}
+.hz-actions button[aria-pressed=true]{background:#09645e;border-color:#09645e;color:white}
+.hz-actions button:hover{border-color:#09645e}
+.hz-actions button:focus-visible,.hz-slider input:focus-visible{outline:2px solid #a8412c;outline-offset:2px}
+#hz-detail{color:#516b79;font-size:12px;margin:3px 0 8px}
+@media screen{
+.hz-point{cursor:crosshair}
+.hz-point:hover .hz-dot,.hz-point:focus .hz-dot,.hz-point.hz-focus .hz-dot{stroke:#172f42;stroke-width:2.2;fill:#fff}
+}
+@media screen and (max-width:540px){
+.hz-heading{display:block}
+.hz-key{gap:3px 12px;margin-top:4px;font-size:11.5px}
+.hz-tools{padding:8px 10px 10px}
+.hz-graph{font-size:11px}
+.hz-slider{gap:6px}
+.hz-actions button{padding:6px 8px}
+}
+@media print{#hz-chart .screenonly{display:none!important}}
+</style>
+<div class="hz-heading">
+  <b>微波背景温度 <i>T</i>（K）</b>
+  <div class="hz-key"><span>标准模型　<i>2.726 (1 + z)</i></span><span class="hz-observed">测量值 ± 1σ（统计）</span></div>
+</div>
+<div class="hz-frame">
+<svg xmlns="http://www.w3.org/2000/svg" class="hz-graph" height="226" width="100%" role="group" aria-labelledby="hz-title hz-desc">
+<title id="hz-title">星系团所在红移处的宇宙微波背景温度</title>
+<desc id="hz-desc">18 个红移分箱覆盖 813 个星系团。横轴为有效红移，纵轴单位为开尔文。实线是 β 等于零的预测，圆点和误差棒表示测温结果及其统计误差。</desc>
+<line class="hz-grid" x2="100%" y1="168" y2="168"/>
+<text x="-9" y="172" text-anchor="end">3</text>
+<line class="hz-grid" x2="100%" y1="128" y2="128"/>
+<text x="-9" y="132" text-anchor="end">4</text>
+<line class="hz-grid" x2="100%" y1="88" y2="88"/>
+<text x="-9" y="92" text-anchor="end">5</text>
+<line class="hz-grid" x2="100%" y1="48" y2="48"/>
+<text x="-9" y="52" text-anchor="end">6</text>
+<line class="hz-grid" x2="100%" y1="8" y2="8"/>
+<text x="-9" y="12" text-anchor="end">7</text>
+<line class="hz-axis" x1="0%" x2="0%" y1="188" y2="192"/>
+<text x="0%" y="206" text-anchor="middle">0.0</text>
+<line class="hz-axis" x1="20%" x2="20%" y1="188" y2="192"/>
+<text x="20%" y="206" text-anchor="middle">0.2</text>
+<line class="hz-axis" x1="40%" x2="40%" y1="188" y2="192"/>
+<text x="40%" y="206" text-anchor="middle">0.4</text>
+<line class="hz-axis" x1="60%" x2="60%" y1="188" y2="192"/>
+<text x="60%" y="206" text-anchor="middle">0.6</text>
+<line class="hz-axis" x1="80%" x2="80%" y1="188" y2="192"/>
+<text x="80%" y="206" text-anchor="middle">0.8</text>
+<line class="hz-axis" x1="100%" x2="100%" y1="188" y2="192"/>
+<text x="100%" y="206" text-anchor="middle">1.0</text>
+<line class="hz-axis" x2="100%" y1="188" y2="188"/>
+<line class="hz-axis" y1="8" y2="188"/>
+<text x="50%" y="224" text-anchor="middle" fill="#172f42">有效红移 z</text>
+<line x1="0" y1="178.96" x2="100%" y2="69.92" stroke="#09645e" stroke-width="2.2"/>
+<svg class="screenonly" x="0" y="0" width="100%" height="188" viewBox="0 0 1000 188" preserveAspectRatio="none">
+<path id="hz-model" fill="none" stroke="#172f42" stroke-width="2" stroke-dasharray="6 4" vector-effect="non-scaling-stroke"/>
+</svg>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.037，43 个星系团，2.888 ± 0.039 K（统计误差）">
+<line x1="3.7%" x2="3.7%" y1="170.92" y2="174.04"/>
+<rect x="3.7%" y="170.92" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="3.7%" y="174.04" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="3.7%" cy="172.48" r="3.35"/>
+<circle class="hz-hit screenonly" cx="3.7%" cy="172.48" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.072，125 个星系团，2.931 ± 0.017 K（统计误差）">
+<line x1="7.2%" x2="7.2%" y1="170.08" y2="171.44"/>
+<rect x="7.2%" y="170.08" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="7.2%" y="171.44" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="7.2%" cy="170.76" r="3.35"/>
+<circle class="hz-hit screenonly" cx="7.2%" cy="170.76" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.125，92 个星系团，3.059 ± 0.032 K（统计误差）">
+<line x1="12.5%" x2="12.5%" y1="164.36" y2="166.92"/>
+<rect x="12.5%" y="164.36" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="12.5%" y="166.92" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="12.5%" cy="165.64" r="3.35"/>
+<circle class="hz-hit screenonly" cx="12.5%" cy="165.64" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.171，104 个星系团，3.197 ± 0.030 K（统计误差）">
+<line x1="17.1%" x2="17.1%" y1="158.92" y2="161.32"/>
+<rect x="17.1%" y="158.92" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="17.1%" y="161.32" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="17.1%" cy="160.12" r="3.35"/>
+<circle class="hz-hit screenonly" cx="17.1%" cy="160.12" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.220，95 个星系团，3.288 ± 0.032 K（统计误差）">
+<line x1="22.0%" x2="22.0%" y1="155.2" y2="157.76"/>
+<rect x="22.0%" y="155.2" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="22.0%" y="157.76" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="22.0%" cy="156.48" r="3.35"/>
+<circle class="hz-hit screenonly" cx="22.0%" cy="156.48" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.273，87 个星系团，3.416 ± 0.038 K（统计误差）">
+<line x1="27.3%" x2="27.3%" y1="149.84" y2="152.88"/>
+<rect x="27.3%" y="149.84" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="27.3%" y="152.88" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="27.3%" cy="151.36" r="3.35"/>
+<circle class="hz-hit screenonly" cx="27.3%" cy="151.36" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.322，81 个星系团，3.562 ± 0.050 K（统计误差）">
+<line x1="32.2%" x2="32.2%" y1="143.52" y2="147.52"/>
+<rect x="32.2%" y="143.52" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="32.2%" y="147.52" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="32.2%" cy="145.52" r="3.35"/>
+<circle class="hz-hit screenonly" cx="32.2%" cy="145.52" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.377，50 个星系团，3.717 ± 0.063 K（统计误差）">
+<line x1="37.7%" x2="37.7%" y1="136.8" y2="141.84"/>
+<rect x="37.7%" y="136.8" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="37.7%" y="141.84" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="37.7%" cy="139.32" r="3.35"/>
+<circle class="hz-hit screenonly" cx="37.7%" cy="139.32" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.428，45 个星系团，3.971 ± 0.071 K（统计误差）">
+<line x1="42.8%" x2="42.8%" y1="126.32" y2="132.0"/>
+<rect x="42.8%" y="126.32" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="42.8%" y="132.0" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="42.8%" cy="129.16" r="3.35"/>
+<circle class="hz-hit screenonly" cx="42.8%" cy="129.16" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.471，26 个星系团，3.943 ± 0.112 K（统计误差）">
+<line x1="47.1%" x2="47.1%" y1="125.8" y2="134.76"/>
+<rect x="47.1%" y="125.8" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="47.1%" y="134.76" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="47.1%" cy="130.28" r="3.35"/>
+<circle class="hz-hit screenonly" cx="47.1%" cy="130.28" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.525，20 个星系团，4.380 ± 0.119 K（统计误差）">
+<line x1="52.5%" x2="52.5%" y1="108.04" y2="117.56"/>
+<rect x="52.5%" y="108.04" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="52.5%" y="117.56" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="52.5%" cy="112.8" r="3.35"/>
+<circle class="hz-hit screenonly" cx="52.5%" cy="112.8" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.565，18 个星系团，4.075 ± 0.156 K（统计误差）">
+<line x1="56.5%" x2="56.5%" y1="118.76" y2="131.24"/>
+<rect x="56.5%" y="118.76" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="56.5%" y="131.24" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="56.5%" cy="125.0" r="3.35"/>
+<circle class="hz-hit screenonly" cx="56.5%" cy="125.0" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.618，12 个星系团，4.404 ± 0.194 K（统计误差）">
+<line x1="61.8%" x2="61.8%" y1="104.08" y2="119.6"/>
+<rect x="61.8%" y="104.08" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="61.8%" y="119.6" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="61.8%" cy="111.84" r="3.35"/>
+<circle class="hz-hit screenonly" cx="61.8%" cy="111.84" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.676，6 个星系团，4.779 ± 0.278 K（统计误差）">
+<line x1="67.6%" x2="67.6%" y1="85.72" y2="107.96"/>
+<rect x="67.6%" y="85.72" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="67.6%" y="107.96" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="67.6%" cy="96.84" r="3.35"/>
+<circle class="hz-hit screenonly" cx="67.6%" cy="96.84" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.718，5 个星系团，4.933 ± 0.371 K（统计误差）">
+<line x1="71.8%" x2="71.8%" y1="75.84" y2="105.52"/>
+<rect x="71.8%" y="75.84" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="71.8%" y="105.52" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="71.8%" cy="90.68" r="3.35"/>
+<circle class="hz-hit screenonly" cx="71.8%" cy="90.68" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.777，2 个星系团，4.515 ± 0.621 K（统计误差）">
+<line x1="77.7%" x2="77.7%" y1="82.56" y2="132.24"/>
+<rect x="77.7%" y="82.56" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="77.7%" y="132.24" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="77.7%" cy="107.4" r="3.35"/>
+<circle class="hz-hit screenonly" cx="77.7%" cy="107.4" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.870，1 个星系团，5.356 ± 0.617 K（统计误差）">
+<line x1="87.0%" x2="87.0%" y1="49.08" y2="98.44"/>
+<rect x="87.0%" y="49.08" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="87.0%" y="98.44" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="87.0%" cy="73.76" r="3.35"/>
+<circle class="hz-hit screenonly" cx="87.0%" cy="73.76" r="8"/>
+</g>
+<g class="hz-point" tabindex="0" role="img" aria-label="z = 0.972，1 个星系团，5.813 ± 1.025 K（统计误差）">
+<line x1="97.2%" x2="97.2%" y1="14.48" y2="96.48"/>
+<rect x="97.2%" y="14.48" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<rect x="97.2%" y="96.48" width="7" height="1.25" transform="translate(-3.5 -.625)"/>
+<circle class="hz-dot" cx="97.2%" cy="55.48" r="3.35"/>
+<circle class="hz-hit screenonly" cx="97.2%" cy="55.48" r="8"/>
+</g>
+</svg>
+</div>
+<div class="screenonly" id="hz-interactive" hidden>
+  <div id="hz-detail">点选圆点可查看各组数据。拖动 β 可比较虚线与标准模型。</div>
+  <div class="hz-tools">
+    <div class="hz-row hz-slider">
+      <label for="hz-beta">调整 β</label>
+      <input id="hz-beta" type="range" min="-0.25" max="0.25" value="0" step="0.000001">
+      <output for="hz-beta" id="hz-value"></output>
+    </div>
+    <div class="hz-readouts" aria-live="polite">
+      <span>仅统计误差　χ² = <b id="hz-stat"></b></span>
+      <span>计入相关系统误差　χ² = <b id="hz-corr"></b></span>
+    </div>
+    <div class="hz-actions">
+      <button type="button" data-beta="0">标准模型 β = 0</button>
+      <button type="button" data-beta="0.010283">仅统计误差拟合</button>
+      <button type="button" data-beta="0.014489">计入相关系统误差拟合</button>
+    </div>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("hz-chart");
+  const get = name => root.querySelector("#hz-" + name);
+  const rows = [[43,0.037,2.888,0.039,0.011],[125,0.072,2.931,0.017,0.011],[92,0.125,3.059,0.032,0.012],[104,0.171,3.197,0.03,0.012],[95,0.22,3.288,0.032,0.013],[87,0.273,3.416,0.038,0.013],[81,0.322,3.562,0.05,0.014],[50,0.377,3.717,0.063,0.014],[45,0.428,3.971,0.071,0.015],[26,0.471,3.943,0.112,0.015],[20,0.525,4.38,0.119,0.016],[18,0.565,4.075,0.156,0.016],[12,0.618,4.404,0.194,0.016],[6,0.676,4.779,0.278,0.017],[5,0.718,4.933,0.371,0.017],[2,0.777,4.515,0.621,0.018],[1,0.87,5.356,0.617,0.019],[1,0.972,5.813,1.025,0.02]];
+  const slider = get("beta"), buttons = root.querySelectorAll(".hz-actions button");
+  function draw() {
+    const beta = Number(slider.value);
+    const model = z => 2.726 * (1 + z) ** (1 - beta);
+    let stat = 0, projection = 0, norm = 1;
+    for (const [, z, t, s, u] of rows) {
+      const residual = (t - model(z)) / s;
+      stat += residual ** 2;
+      projection += residual * u / s;
+      norm += (u / s) ** 2;
+    }
+    const path = [];
+    for (let i = 0; i <= 100; i++) {
+      const y = 8 + (7 - model(i / 100)) * 40;
+      path.push((i ? "L" : "M") + (10 * i) + " " + y.toFixed(4));
+    }
+    get("model").setAttribute("d", path.join(" "));
+    get("model").setAttribute("opacity", beta === 0 ? "0" : "1");
+    get("value").textContent = beta.toFixed(6);
+    get("stat").textContent = stat.toFixed(4);
+    get("corr").textContent = (stat - projection ** 2 / norm).toFixed(4);
+    for (const button of buttons)
+      button.setAttribute("aria-pressed", String(beta === Number(button.dataset.beta)));
+  }
+  slider.addEventListener("input", draw);
+  slider.addEventListener("keydown", event => {
+    if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(event.key)) return;
+    event.preventDefault();
+    const step = event.shiftKey ? 0.01 : 0.001;
+    slider.value = Number(slider.value) + (["ArrowLeft", "ArrowDown"].includes(event.key) ? -step : step);
+    draw();
+  });
+  for (const button of buttons) button.addEventListener("click", () => {
+    slider.value = button.dataset.beta;
+    draw();
+  });
+  let selected;
+  for (const point of root.querySelectorAll(".hz-point")) {
+    const inspect = () => {
+      if (selected) selected.classList.remove("hz-focus");
+      selected = point;
+      selected.classList.add("hz-focus");
+      get("detail").textContent = point.getAttribute("aria-label");
+    };
+    for (const event of ["focus", "pointerenter", "click"]) point.addEventListener(event, inspect);
+  }
+  draw();
+  get("interactive").hidden = false;
+})();
+</script>
+</div><figcaption>红点为 18 个非空分组，竖线只表示统计误差。绿线为 β = 0 的标准温度关系。数据取自 Hurier 等人的表 3 与表 4。</figcaption></figure>
+<h3>从公开表格复算一次</h3>
+<p>从 Hurier 等人的表 3 取加权有效红移，从表 4 取温度及分项误差。20 组中两组为空，留下 813 个星系团的 18 组测温结果。固定 T₀ = 2.726 K。每组已有误差，不能再按星系团数重复加权。<sup class="cite">[<a href="#ref9">9</a>]</sup></p>
+<table>
+<thead>
+<tr>
+<th>误差模型</th>
+<th>最佳 β</th>
+<th>Δχ² = 1 区间</th>
+<th>最小 χ² / 自由度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只计统计误差</td>
+<td>0.01028</td>
+<td>[−0.00670, 0.02735]</td>
+<td>15.147 / 17</td>
+</tr>
+<tr>
+<td>加上完全相关的带通误差</td>
+<td>0.01449</td>
+<td>[−0.00741, 0.03655]</td>
+<td>15.055 / 17</td>
+</tr>
+</tbody>
+</table>
+<p class="cl"><strong>两种拟合的区间都包含零。</strong> 第二种把 β 固定为零，χ² 只增加了约 0.44。数据支持过去这段时期的降温规律，但没有测到未来事件视界，更没有测到最后一颗光子。</p>
+<p>如果假设光谱一直保持黑体形状，就能从测温推算平均光子数密度。比如 z = 0.5 时，标准规律给出的数密度是今天的 1.5³ = 3.375 倍。这个数还多用了一项黑体假设。图中的点没有直接测量光子数。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>09</b>　/　12</span></footer></section><section class="sheet n10" id="n10"><header><b>AFTER THE LAST CHANGE</b><span>观测交叉检验　 /　 研究补篇三</span></header><main><h2><span class="num">09</span>从观测到结论，中间还差什么？</h2>
+<h3>这次复算可以怎样检查</h3>
+<p>把每组实测值减去模型值得到向量 r。令 σᵢ 是统计误差，sᵢ 是论文列出的带通系统误差。第一种拟合只保留对角统计项。第二种让所有组共享同一个标准正态偏移量，协方差和拟合目标分别为</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>C</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>&#x0003D;</mo><msubsup><mi>&#x003C3;</mi><mi>i</mi><mn>2</mn></msubsup><msub><mi>&#x003B4;</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>&#x0002B;</mo><msub><mi>s</mi><mi>i</mi></msub><msub><mi>s</mi><mi>j</mi></msub><mo>&#x0002C;</mo><mspace width="2em" /><msup><mi>&#x003C7;</mi><mn>2</mn></msup><mo>&#x0003D;</mo><msup><mi>r</mi><mrow><mi mathvariant="sans-serif">T</mi></mrow></msup><msup><mi>C</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mi>r</mi><mo>&#x0002E;</mo></mrow></math></div>
+<p>每次去掉一组重新拟合。第二种模型的最佳 β 在 0.00535 到 0.02662 间变动。两端分别来自剔除 z = 0.273 和 0.525。这个范围只度量单组的影响。论文的热散射分析报告 β = 0.009 ± 0.017。这里使用四舍五入后的组均值、固定今天的温度，并另做系统误差敏感性分析，未重做原始巡天图处理。<sup class="cite">[<a href="#ref9">9</a>]</sup></p>
+<h3>再让两种分子当温度计</h3>
+<table>
+<thead>
+<tr>
+<th>独立检验</th>
+<th>标准预测</th>
+<th>论文测量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>红移 0.88582 的分子吸收系统 <sup class="cite">[<a href="#ref10">10</a>]</sup></td>
+<td>5.141 K</td>
+<td>5.08 ± 0.10 K</td>
+</tr>
+<tr>
+<td>红移 6.34 的星系，水分子吸收 <sup class="cite">[<a href="#ref11">11</a>]</sup></td>
+<td>20.01 K</td>
+<td>16.4 至 30.2 K，1σ 范围</td>
+</tr>
+</tbody>
+</table>
+<p>这些数没有加入前页拟合。分子的能级布居还受碰撞、局部辐射场等影响。两种预测都落在观测区间内，远处那一点的精度较低。</p>
+<h3>有没有直接涉及时间的证据？</h3>
+<p>有。暗能量巡天用 1,504 颗 Ia 型超新星的光变曲线，检验同类事件的观测时长是否按 (1+z)ᵇ 拉伸。叠合光变曲线的拟合给出 b = 1.003 ± 0.005（统计）± 0.010（系统），与预期的 1 一致。<sup class="cite">[<a href="#ref12">12</a>]</sup></p>
+<p>把背景温度比与超新星的发射时长和观测时长之比相乘，可以交叉检验两组结果。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mfrac><mrow><msub><mi>T</mi><mi>&#x003B3;</mi></msub><mo stretchy="false">&#x00028;</mo><mi>z</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><msub><mi>T</mi><mn>0</mn></msub></mrow></mfrac><mfrac><mrow><mi>&#x00394;</mi><msub><mi>t</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">m</mi></mrow></msub></mrow><mrow><mi>&#x00394;</mi><msub><mi>t</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">s</mi></mrow></msub></mrow></mfrac><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>z</mi><msup><mo stretchy="false">&#x00029;</mo><mrow><mn>1</mn><mo>&#x02212;</mo><mi>&#x003B2;</mi><mo>&#x02212;</mo><mi>b</mi></mrow></msup><mo>&#x0002E;</mo></mrow></math></div>
+<p>标准预期是乘积恒为一。按红移匹配样本，控制超新星差异和波段选择，可检验乘积是否系统漂移。单凭乘积只能约束 β + b，无法分别确定两个指数。这里未重新拟合超新星。即使通过，检验也只涉及过去的历史。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>10</b>　/　12</span></footer></section><section class="sheet n11" id="n11"><header><b>AFTER THE LAST CHANGE</b><span>两种未来　 /　 研究补篇三</span></header><main><h2><span class="num">10</span>一只钟，和两种完全相同的过去</h2>
+<p>即使过去的每次观测都无比精确，能否据此唯一确定未来有没有事件视界？这里比较两种未来，固定面积接收器的期望计数在两者中都有限。把最近一次观测的时刻记为 t∗，当时的尺度因子为 a∗，膨胀率为 H∗ &gt; 0。保留相同过去，给未来 s = t−t∗ ≥ 0 接上两种曲线。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>a</mi><mn>1</mn></msub><mo stretchy="false">&#x00028;</mo><mi>s</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>a</mi><mo>&#x0002A;</mo></msub><msup><mi>e</mi><mrow><msub><mi>H</mi><mo>&#x0002A;</mo></msub><mi>s</mi></mrow></msup><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>a</mi><mn>2</mn></msub><mo stretchy="false">&#x00028;</mo><mi>s</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>a</mi><mo>&#x0002A;</mo></msub><msqrt><mrow><mn>1</mn><mo>&#x0002B;</mo><mn>2</mn><msub><mi>H</mi><mo>&#x0002A;</mo></msub><mi>s</mi></mrow></msqrt><mo>&#x0002E;</mo></mrow></math></div>
+<p>两条曲线在接点有相同的尺度和膨胀率。第一条未来共动光程有限，第二条的积分发散。若要求所有阶导数连续，可以先让两者继续沿共同曲线走一段，再用光滑权重将膨胀率过渡到各自的形式。有限过渡不改变尾积分的敛散。</p>
+<p>这是几何上的反例。两条未来允许不同的物质演化。若给定完整动力学定律和足以决定未来的初值，就要在那套理论中计算。单靠过去观测和当前膨胀率，没有唯一答案。</p>
+<p>两者都没有一条以光速前进的边缘。共动点相距 d 时，退行率为 Hd，只在 d = c/H 时等于光速。光的红移降温也无须热量先扩散到某个远处的冷源。<sup class="cite">[<a href="#ref1">1</a>, <a href="#ref2">2</a>]</sup></p>
+<h3>即使天空的证据消失，一只钟仍是反例</h3>
+<p>设一只隔离良好的理想钟有两个能级，能量差 ℏω。它从等幅叠加态出发，经过半个周期，两个分量的相对相位改变 π。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mfrac><mrow><mo stretchy="false">&#x0007C;</mo><mn>0</mn><mi>&#x027E9;</mi><mo>&#x0002B;</mo><mo stretchy="false">&#x0007C;</mo><mn>1</mn><mi>&#x027E9;</mi></mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mfrac><mspace width="1em" /><mi>&#x027F6;</mi><mspace width="1em" /><mfrac><mrow><mo stretchy="false">&#x0007C;</mo><mn>0</mn><mi>&#x027E9;</mi><mo>&#x02212;</mo><mo stretchy="false">&#x0007C;</mo><mn>1</mn><mi>&#x027E9;</mi></mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<p>两个态正交。只要能准备、读出并保存结果，观察者就能分辨这两个阶段。钟不需要天空再送来光子。它能否长期运行，还取决于可用资源。<sup class="cite">[<a href="#ref13">13</a>]</sup></p>
+<p>实验室的绝对零度也有独立的限制。例如有限维满秩联合初态经酉演化仍然满秩，目标不可能无条件落入真子空间。这个论证在静态空间照样成立。<sup class="cite">[<a href="#ref14">14</a>]</sup></p>
+<p class="cl"><strong>如果连最后一只钟也停了，谁还能说“又过了一年”？</strong> 若把流逝本身算作变化，就要说明两段“现在”之间差在哪里。若每一份可能的记录都一样，物理测量便无法裁决这两种说法。现有推导还没有证明宇宙会走到这一步。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>11</b>　/　12</span></footer></section><section class="sheet n12" id="n12"><header><b>AFTER THE LAST CHANGE</b><span>文献与方法　 /　 研究补篇三</span></header><main><h2><span class="num">11</span>资料、推导与复算</h2>
+<h3>宇宙学与量子场</h3>
+<ol>
+<li id="ref1"><span class="refno">[1]</span>David Tong. <a href="https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S2.html">Cosmology · The Hot Universe</a>. 黑体数密度、能量密度和辐射温标。</li>
+<li id="ref2"><span class="refno">[2]</span>T. M. Davis &amp; C. H. Lineweaver (2004). <a href="https://arxiv.org/abs/astro-ph/0310808">Expanding Confusion</a>. 退行率、光锥与未来事件视界。</li>
+<li id="ref3"><span class="refno">[3]</span>M. T. Busha et al. (2003). <a href="https://arxiv.org/pdf/astro-ph/0305211#page=7">Future Evolution of Structure in an Accelerating Universe</a>. 背景光波长与视界尺度的比较。</li>
+<li id="ref4"><span class="refno">[4]</span>E. Huguet &amp; J. Renaud (2013). <a href="https://arxiv.org/abs/1310.7333">Two-point function for the Maxwell field in flat Robertson-Walker spacetimes</a>. 共形真空和二点函数。</li>
+<li id="ref5"><span class="refno">[5]</span>C. J. Fewster &amp; B. Lang (2016). <a href="https://arxiv.org/abs/1403.7083">Dynamical locality of the free Maxwell field</a>. 自由场强、初值与局域性。本文只用拓扑平凡的区域。</li>
+<li id="ref6"><span class="refno">[6]</span>R. J. Glauber (2006). <a href="https://doi.org/10.1103/RevModPhys.78.1267">One hundred years of light quanta</a>. 热光的相干态表示，式（31）至（33）。</li>
+<li id="ref7"><span class="refno">[7]</span>A. Joye, M. Merkli &amp; D. Spehner (2020). <a href="https://arxiv.org/pdf/2001.10097#page=34">Adiabatic transitions in a two-level system coupled to a free Boson reservoir</a>. §6.1 的自由玻色热态特征泛函。</li>
+<li id="ref8"><span class="refno">[8]</span>I. Bialynicki-Birula &amp; Z. Bialynicka-Birula (2023). <a href="https://www.mdpi.com/2624-8174/5/3/55">The Zeldovich Number</a>. 自由电磁场的能谱和光子数。</li>
+</ol>
+<h3>观测与边界条件</h3>
+<ol start="9">
+<li id="ref9"><span class="refno">[9]</span>G. Hurier et al. (2014). <a href="https://arxiv.org/pdf/1311.4694#page=7">Measurement of the CMB temperature evolution from the Sunyaev-Zel’dovich effect</a>. A&amp;A 561, A143，表 3 和表 4，§§6–7。</li>
+<li id="ref10"><span class="refno">[10]</span>S. Muller et al. (2013). <a href="https://arxiv.org/abs/1212.5456">A precise and accurate determination of the cosmic microwave background temperature at z = 0.89</a>. 分子吸收系统测温。</li>
+<li id="ref11"><span class="refno">[11]</span>D. A. Riechers et al. (2022). <a href="https://www.nature.com/articles/s41586-021-04294-5">Microwave background temperature at a redshift of 6.34 from H₂O absorption</a>. Nature 602, 58–62。</li>
+<li id="ref12"><span class="refno">[12]</span>R. M. T. White et al. (2024). <a href="https://academic.oup.com/mnras/article/533/3/3365/7738388">Slow supernovae show cosmological time dilation</a>. MNRAS 533, 3365，叠合光变曲线的结果。</li>
+<li id="ref13"><span class="refno">[13]</span>R. Bousso (2005). <a href="https://arxiv.org/abs/hep-th/0412197">Cosmology and the S-matrix</a>. 不同膨胀史下，长期实验需要的资源与假设。</li>
+<li id="ref14"><span class="refno">[14]</span>F. Ticozzi &amp; L. Viola (2014). <a href="https://arxiv.org/abs/1403.8143">Quantum resources for purification and cooling</a>. 有限环境、纯化与制冷条件。</li>
+</ol>
+<p>本文为 AI 辅助的理论讨论稿。第 3 页退出时刻、第 5 至 8 页的界及数值是本文基于上述构件的推导。第 9 至 10 页区分了公开数据复算和原论文的结果。随附脚本仅用 Python 标准库，可离线运行。</p>
+</main><footer><span>最后一颗光子之后，宇宙还在变化吗？</span><span><b>12</b>　/　12</span></footer></section></body></html>

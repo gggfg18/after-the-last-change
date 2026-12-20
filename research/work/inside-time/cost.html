@@ -1,0 +1,59 @@
+<section class="sheet" id="p8">
+<h2>现在必亮，随后必灭的最低代价</h2>
+<p>回到第一页。设整个实验室有限维，H 固定，V = exp(−iHτ/ℏ)。给定一个参考温度 T &gt; 0，β = 1/(k<sub>B</sub>T)，γ = exp(−βH)/Z。这里的热态用于计量初始资源，无需把实验室接到外部热浴。定义两种无量纲成本</p>
+<div class="eq">D = D(ρ‖γ) = β[自由能(ρ)−自由能(γ)]<br>D<sub>max</sub> = ln min{c ∶ ρ ≤ cγ}</div>
+<p>若 p(0) = 1 且 p(jτ) = 0，j = 1,…,L−1，亮灯效应 F 让初态支撑落在本征值 1 的空间，后来每格则落在核里。令 P 为初态的支撑投影。把任意两格一起倒移到较早者为第 0 格，得 VʲPV<sup>−j</sup> 在 L 格内两两正交。</p>
+<div class="viz">
+<p class="cap">所需初始资源的最小值　/　固定 L，横轴 s = ℏ/(k<sub>B</sub>Tτ)</p>
+<svg id="clock" viewBox="0 0 616 186" role="img" aria-label="最小相对熵和最大相对熵随无量纲时间分辨率上升"></svg>
+<label for="level">格数 L<input type="range" min="2" max="100" step="1" id="level" value="10"><output id="nL"></output></label>
+<label for="rate">参数 s<input type="range" min=".05" max="3" step=".05" id="rate" value="1"><output id="sx"></output></label>
+<p class="note" id="costnote"></p>
+</div>
+<p><strong>定理三。</strong> 对 L ≥ 2，不论以后是否重复，令 m<sub>L</sub>(s) = sinh(πs)/[L sinh(πs/L)]，有精确下界</p>
+<div class="eq">D ≥ ln[Lm<sub>L</sub>(s)]　　 D<sub>max</sub> ≥ ln[Lm<sub>L</sub>(s)²]</div>
+<p>两条界可由同一个装置同时达到。s 越大，检查越密或参考温度越低。以比特标示的成本不会因此变成实际散出的热量。第 9 至 10 页是证明。</p>
+<p class="cite">相关背景　<a href="https://arxiv.org/abs/2111.00297">Margolus 关于若干正交时刻的能谱限制</a>。这里另对实际生成元的热权重做优化，不假定时刻 L 的状态返回起点。</p>
+</section>
+<section class="sheet" id="p9">
+<h2>证明的核心　不用假设钟会复位</h2>
+<p>从初态支撑内任取单位向量 a，测能量所对应的经典随机变量写作 E，均值为 Eₐ。令 X = (E−Eₐ)τ/ℏ。由第 8 页正交性，X 均值为零且 𝔼 exp(ikX) = 0，k = 1,…,L−1。把 X 换成 −X 条件不变。我们证明对 s &gt; 0 有</p>
+<div class="eq">𝔼 e<sup>sX</sup> ≥ m<sub>L</sub>(s) = m</div>
+<h3>构造始终压在下方的三角多项式</h3>
+<p>取 xⱼ = (2j−L+1)π/L，j = 0,…,L−1。节点上的 e<sup>sx</sup> 平均值正好为 m。令 g(x) = e<sup>sx</sup>−smx。找一个次数至多 L−1 的实三角多项式 Q，在全部节点和 g 的值、一阶导数一致。</p>
+<p>这个插值空间有 2L−1 维。取值与导数映射的核为零，因为非零三角多项式一周期内至多有 2L−2 个零点，按重数计。像空间恰好是“导数之和为零”的超平面，而 g 满足这个条件。因此 Q 存在且唯一，常数项为节点平均 m。</p>
+<div class="eq">z = πs/L　　 b = −π + ln(z/sinh z)/s</div>
+<p>选择区间 [b,b+2π]，有 g(b) = g(b+2π)。由 0 &lt; ln(sinh z/z) &lt; z，全部节点严格在区间内部。设 f = g−Q。节点已贡献 2L 个零点。若还多一个零点或重数，对 f 和 e<sup>−sx</sup>f′ 依次使用罗尔定理，得到</p>
+<div class="eq">f″−sf′ = s²m − Q″ + sQ′</div>
+<p>在内部至少有 2L−1 个零点，超过非零三角多项式的上限。所以全是二重根，f 不变号。区间上 f 的平均为 −sm(b+π) &gt; 0，故 f ≥ 0。再看 g(x+2π)−g(x) 严格递增且在 b 为零，可知这个区间恰好为每个圆周相位选了 g 最小的代表。由 Q 的周期性，不等式在实轴上都成立。</p>
+<p>取期望，线性项因为居中而消失，Q 的非常数项因为圆周矩为零而消失，故 𝔼 e<sup>sX</sup> ≥ m。取等必须只占用这些节点，且按离散傅里叶反演，每个节点的概率都为 1/L。</p>
+</section>
+<section class="sheet" id="p10">
+<h2>把钟、控制器和环境一起计价</h2>
+<p>把初态按非零本征值分解成 ρ = ∑ₐ pₐ |a⟩⟨a|。第 9 页的结论可对每个 a 使用，给出两边的指数矩下界。因为 L 个移位支撑正交，而且 V 与 H 对易，</p>
+<div class="eq">Z = Tr e<sup>−βH</sup> ≥ L Tr(P e<sup>−βH</sup>) ≥ Lm ∑ₐ e<sup>−βEₐ</sup> = Lm Z′</div>
+<p>令 qₐ = e<sup>−βEₐ</sup>/Z′。对普通相对熵重新整理，概率分布 p、q 的相对熵非负，得到</p>
+<div class="eq">D = ln(Z/Z′) + ∑ₐ pₐ ln(pₐ/qₐ) ≥ ln(Lm)</div>
+<p>再令 ρ ≤ cγ。对每个 a 有 pₐ|a⟩⟨a| ≤ cγ。乘上两侧的 γ<sup>−1/2</sup> 后取最大本征值，使用第 9 页正指数那一侧，有</p>
+<div class="eq">c ≥ Z pₐ ⟨a|e<sup>βH</sup>|a⟩ ≥ Zm pₐ e<sup>βEₐ</sup></div>
+<p>把 pₐ 的上界对 a 求和得 c ≥ Zm/Z′ ≥ Lm²。整个推导中并没有要求 L 格外的状态还是什么样子。</p>
+<h3>怎样达到两条下界？</h3>
+<p>只用 L 个能级，Eⱼ = 2πℏj/(Lτ)。把初态设成等幅同相的叠加 |0⟩<sub>时</sub>，亮灯效应取它的投影。每经过 τ，状态移到离散傅里叶基的下一个向量。相隔 1 到 L−1 格时，重叠是单位根之和，严格为零。到第 L 格自动回到原点。</p>
+<aside><p>每个能级只出现一次，全部支撑恰好铺满空间，第 9 页的节点平均和本页两条界同时取等。再张量一个处在对应热态、与钟不耦合的任意有限环境也不改变成本。这提供了一个完整的取等例子。</p></aside>
+<p class="note">这里“亮灯”指可判别的投影读数。若要有光子真的逃出实验室、写入不可逆日志，或保证两个检查点间一直不亮，必须把这些要求额外纳入模型。第 11 页说明连续时间的差别。</p>
+</section>
+<section class="sheet" id="p11">
+<h2>两次检查之间发生了什么？</h2>
+<p>对达到下界的 L 能级钟，令 u = t/τ。在每一个整数 u 上，格子准确移动一次。但只要 u 不受整数限制，亮灯概率就是一整条连续曲线。</p>
+<div class="eq">p(t) = |L<sup>−1</sup> ∑<sub>j=0</sub><sup>L−1</sup> e<sup>−2πiju/L</sup>|² = [sin(πu)/(L sin(πu/L))]²</div>
+<div class="viz">
+<p class="cap">L = 6　/　蓝线为连续概率，橙点为整格检查值</p>
+<svg id="pulse" viewBox="0 0 620 184" role="img" aria-label="六格钟在整格之间仍有小的非零亮灯概率"></svg>
+<label for="instant">时间 t/τ<input type="range" id="instant" min="0" max="6" step=".01" value="1.5"><output id="ipos"></output></label>
+<p class="note" id="probability"></p></div>
+<h3>可以让整段未来严丝合缝地全黑吗？</h3>
+<p>如果 H 有下界，完整系统按固定 H 酉演化，且用同一个有界正效应 F，答案是否定的。若 p(t) 在开区间上为零，朝初态每个占用向量作用的 √F U<sub>t</sub> 都为零。把能谱底部平移到零后，其任意矩阵元在复时间下半平面解析，边界连续。经零值区间反射延拓，解析唯一性给出它在所有时刻都为零。</p>
+<p>这个论证只排除一段开区间的精确零值。它不排除越来越接近零、离散时刻正好为零，也不排除实际一次随机实验存在最后一次点击。对于加了记录器的装置，必须对新的总 H 和效应重新检查。</p>
+<blockquote>有一件事从来没有发生过，和有一件事已经绝不可能再发生，之间差了整套动力学假设。</blockquote>
+<p class="cite">解析性结论见 <a href="https://arxiv.org/pdf/quant-ph/9809030#page=6">Hegerfeldt，定理 2</a>。有限维时，也可以直接对有限个复指数的和使用解析唯一性。</p>
+</section>

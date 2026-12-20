@@ -1,0 +1,62 @@
+capacity.py
+A2 greedy = brute packing = LP, 96 nonuniform instances, closed endpoints included.
+A3 at one bit and 90%: 2.9611693611620544 before floor
+G1/G3 mixed and geometric atoms, G4 enumeration, G5 trace tests in 64 random quantum readers.
+H5 binary opening optimization and H6 threshold verified, 2-bit ceiling in nats: 1.0986122886681098
+H7: 3 finite approximations, opening cost and 240 transition bounds verified.
+I4 truncated days 128 still reporting 0.01422839 truncated expectation 1.836578
+I4 truncated days 1024 still reporting 0.01313572 truncated expectation 14.034793
+I4 truncated days 65536 still reporting 0.00900455 truncated expectation 649.645651
+
+rolling.py
+B2  suffix lengths 1..9, D=1..23, every prefix
+B3  max spectral radius 1.6180339887, N=10 all correct 144/1024
+B4  n=1 functions=4, maximum L=1
+B4  n=2 functions=16, maximum L=1
+B4  n=3 functions=88, maximum L=5/4
+B4  n=4 functions=520, maximum L=5/4
+B4  n=5 functions=3112, maximum L=21/16
+B5-B6  finite horizon {3: Fraction(35, 54), 4: Fraction(155, 256)}, stationary penultimate 2/3
+B7  conditional distributions agree, parity retained with zero one-bit bias
+
+branches.py
+C1 mixed, histories, recovered: 25 0.19999999999999996
+C2 C3  deterministic mass, n, upper: 0.37 9 0.37492187499999996
+C4 C5  M, guess, coherent final weight: 4 0.4999999999999993 0.9999999999999996
+C4 C5  M, guess, coherent final weight: 6 0.7777777777777762 0.9999999999999991
+C4 C5  M, guess, coherent final weight: 16 0.9244554904673704 1.0
+C4 C5  M, guess, coherent final weight: 40 0.9703834841531087 0.9999999999999996
+C6  real union gap, complex crossing, guess: 0.0 0.49999999999999944 0.4999999999999993
+
+wall-time.py
+U=6 N=20 scaled finite differences [12.47382, 5.2227, 3.77727, 2.81231]
+U=7 N=33 scaled finite differences [13.22336, 6.29313, 4.82773, 3.86383]
+U=8 N=54 scaled finite differences [13.64422, 7.17188, 5.7268, 4.80608]
+U=9 N=90 scaled finite differences [13.99347, 7.93971, 6.52435, 5.65578]
+four bosons, multisets=395010 central band count=141819 largest gap=8.423832e-06
+t=977.4 one-shot success=0.935591 TV=6.44561e-05
+t=1326.5 one-shot success=0.979077 TV=5.8508e-05
+t=1745.3 one-shot success=0.999999 TV=8.82773e-07
+
+permutation.py
+E1 m=4 k=2 capacity=0.68705436 nats
+E1 m=5 k=3 capacity=1.02170570 nats
+E1 m=6 k=5 capacity=1.28393149 nats
+E1 m=6 k=6 capacity=1.30573270 nats
+E3 alpha=4.997720567, C=1.302630597 nats, 1.879298703 bits
+F2-F3 377 subgroup averages, H=138, actual mean TV=0.2335214
+F4 3000 shifts, both sides range [0.868396, 0.922301]
+F5 b=35 70.13940249%, 385 days 2.09622322%
+threshold alpha=0.3000000 q=101 TV=0.100389247, C_used=0.014864803
+threshold alpha=1.0000000 q=101 TV=0.316132635, C_used=0.151579586
+threshold alpha=4.9977206 q=101 TV=0.807835086, C_used=1.302222613
+
+registry.py
+Preserved all previous 658 records without change.
+References verified: 1347 files: 327
+711 entries, search, routes and display checks passed.
+
+build.py
+Print margins [153, 18, 68, 124, 109, 85, 67, 94] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 0 expected 0
+A4 proof, PDF links and web interaction checks passed.

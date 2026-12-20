@@ -1,0 +1,564 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>只看一眼，需要多少资源？</title><style>@page{size:A4;margin:0}
+:root{--ink:#172f42;--text:#20323c;--accent:#09645e;--red:#a8412c;--secondary:#516b79;--rule:#c1d0d2;--sans:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;--body:Georgia,"Noto Serif SC","Songti SC","SimSun",serif;--math:"Cambria Math",Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}body,h1,h2,h3,ul,ol,p,figure{margin:0;padding:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:var(--text);font-family:var(--body);line-break:strict}
+.sheet{width:210mm;height:296.92mm;position:relative;padding:22.7mm 18mm 18mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:18mm;right:18mm;font:500 12px var(--sans);letter-spacing:.65px;color:var(--secondary)}
+header{top:9mm;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+header b{display:flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:2px;font:700 11px var(--sans);letter-spacing:1.8px}
+header b:before{content:"";height:12px;width:16px;background:linear-gradient(90deg,var(--accent) 20%,transparent 20% 40%,var(--accent) 40% 60%,transparent 60% 80%,var(--red) 80%);display:block}
+footer{bottom:8.4mm;padding-top:10px;border-top:1px solid var(--rule);font-size:11.2px}
+footer b{font:700 13px var(--sans);color:var(--ink)}
+main{display:flow-root;font-weight:450;font-size:16.85px;line-height:1.79}
+p{margin:0 0 12px;text-align:justify}p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+h1,h2,h3{font-weight:700;color:var(--ink);line-height:1.4}
+h1{font-size:40px;letter-spacing:.4px;margin:6px 0 10px;line-height:1.36}
+h1 span{color:var(--accent)}
+h2{font-size:27px;letter-spacing:.1px;margin-bottom:22px}
+h3{font:700 18.2px/1.55 var(--sans);letter-spacing:.1px;color:var(--accent);margin:19px 0 8px}
+h2+h3{margin-top:0}
+.num{display:inline-block;font:400 25px Georgia;color:var(--red);border-right:1px solid var(--rule);margin-right:16px;padding-right:15px;vertical-align:1px}
+a{text-decoration:none;color:var(--accent)}
+.cite{font:600 10px/0 var(--sans);padding-left:2px;color:var(--accent);white-space:nowrap}
+.cite a{color:inherit}
+table{width:100%;border-collapse:collapse;font:400 14.7px/1.6 var(--sans);margin:16px 0 19px}
+th,td{padding:8px 10px;border-bottom:1px solid #d7e2e4;text-align:left}
+th{font-weight:600;color:white;background:#1b4356}
+tr:nth-child(even) td{background:#f1f6f6}td:first-child{font-weight:600;color:var(--accent)}
+.p1 td:first-child{width:35%}.p5 table{font-size:14px}
+.p0 .subtitle{font:500 20px/1.5 var(--sans);margin-bottom:4px;letter-spacing:.2px}
+.p0 .eng{font:16.8px/1.5 Georgia,serif;color:var(--secondary);margin-bottom:13px}
+.p0 .meta{font:500 13px/1.5 var(--sans);color:var(--red);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.p0 h2{font:700 18.5px/1.5 var(--sans);color:var(--accent);margin:20px 0 9px;letter-spacing:.6px}
+.p0 .keys{font:14.2px/1.6 var(--sans);padding:10px 14px;color:var(--secondary);background:#eef4f4}
+.eq,.m{font-family:var(--math);font-weight:400;color:var(--ink);font-style:italic;line-height:1.15;white-space:nowrap}
+.eq{position:relative;background:#f2f6f6;text-align:center;padding:12px 14px;margin:13px 0 16px;font-size:20.2px;line-height:1.4}
+.eq3{border-left:3px solid var(--accent);padding:15px 16px}
+.tag{position:absolute;top:50%;right:12px;transform:translateY(-50%);font:500 13px var(--sans);color:var(--secondary)}
+.m{font-size:1.075em;margin:0 1px}
+.eq sup,.m sup,.eq sub,.m sub{font-size:68%;line-height:0}.m .root{border-top:1px solid var(--ink)}.roman{font-style:normal}
+.script{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1}.script sup,.script sub{line-height:.94}
+.limits,.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.02;align-items:center;font-style:normal}
+.limits small{font-size:65%;padding-top:3px}.frac{font-size:.95em;padding:0 2px;line-height:1.27}
+.frac:not(.choose) span:first-child{border-bottom:1px solid var(--ink);padding:0 3px 1px}
+.choose{font-size:.79em}.big{font:36px/1 var(--math);vertical-align:middle}
+figure{margin:17px 0 16px}svg{display:block;margin:auto}
+figcaption{font:normal 12.8px/1.65 var(--sans);color:var(--secondary);margin:8px 0 0}
+figcaption b{color:var(--accent)}.p3 figure,.p5 figure,.p7 figure{border-block:1px solid #dbe7e6;padding:10px 8px}
+.cl{border-left:3px solid var(--accent);background:#eef6f5;padding:14px 16px;line-height:1.72}
+ol{list-style-type:none;font:400 15.7px/1.54 var(--sans)}
+li{position:relative;padding:9px 0 10px 36px;border-bottom:1px solid #dce6e8;overflow-wrap:break-word}
+li:last-child{border:none}li a{font-weight:600}
+.refno{font:normal 15px/1.5 Georgia;color:var(--red);position:absolute;left:0}
+.refnote,.p16 main>p{font:14.6px/1.7 var(--sans);color:var(--secondary)}
+.refnote{background:#eff5f6;padding:12px 16px;margin-top:17px}
+@media print{
+.screenonly{display:none!important}
+.p0 main{font-size:17.15px;line-height:1.86}
+.p1 main,.p3 main,.p5 main{font-size:16.1px;line-height:1.68}
+.p1 p,.p3 p,.p5 p{margin-bottom:9px}
+.p1 h3,.p3 h3,.p5 h3{margin:14px 0 6px}
+.p3 figure,.p5 figure{padding-block:6px;margin:11px 0}
+.p3 table,.p5 table{margin:10px 0 13px}
+.p3 td,.p3 th,.p5 td,.p5 th{padding:6px 10px}
+.p5 .eq{margin:8px 0;padding:8px}
+.p4 main,.p6 main{font-size:17.1px;line-height:1.85}
+.p9 main,.p10 main,.p11 main{font-size:17.45px;line-height:1.89}
+.p15 li,.p16 li{padding:12px 0 11px 36px}
+.p13 main,.p14 main{font-size:17.1px;line-height:1.83}
+.eq6{font-size:19.6px}
+}
+@media screen{
+.bar{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:8px;max-width:210mm;margin:0 auto;padding:16px 10px;background:#14384a;color:white;font:500 clamp(12px,2.4vw,15px)/1.7 var(--sans)}
+.bar a{color:#fff}.bar a:focus-visible{outline:2px solid white}
+.eq>span:first-child{display:inline-block;min-width:max-content}
+.eq{overflow-x:auto}
+body{background:#f0f4f5}.sheet{max-width:100%;height:auto;margin:18px auto;padding:26px clamp(20px,6vw,66px) 36px}
+header{position:static;margin-bottom:26px}footer{display:none}li:target{background:#fcefdc}
+a:hover{text-decoration:underline}main{font-size:17px;line-height:1.9}
+.eq{overflow:auto;font-size:clamp(14px,3vw,20px);padding-right:16px}.eq .tag{display:block;position:static;transform:none;margin-top:3px}
+.m{white-space:normal}.eng{text-align:left}.sheet h1{font-size:clamp(25px,5.4vw,40px)}
+p{overflow-wrap:anywhere}header b{font-size:10.3px}header span{font-size:11px}
+@media(max-width:650px){
+header span{display:none}.sheet h2{font-size:22px}.sheet h3{font-size:17px}.num{font-size:20px;padding-right:10px;margin-right:10px}
+table,.p5 table{font-size:12px}th,td{padding:8px 4px}figcaption{font-size:12px}
+.sheet{margin:10px auto}.p0 .subtitle{font-size:17px}.p0 .eng{font-size:15px;text-align:left}
+}}
+.sheet h1{font-size:34px;margin:3px 0 7px}.sheet h2{font-size:25px;margin:0 0 16px}
+.subtitle strong{font:600 18px/1.5 var(--sans);color:var(--accent)}
+.meta{font:13px/1.7 var(--sans);color:var(--secondary);border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:17px}
+main{font-size:16.7px;line-height:1.73}h3{margin:15px 0 6px;font-size:17.5px}
+.eq{font-size:19px;white-space:normal;margin:11px 0 14px;padding:10px 10px;line-height:1;font-style:normal}
+math{font-family:"Cambria Math",math} .eq math{min-width:max-content}
+.cl{padding:10px 14px;line-height:1.68}
+p{margin:0 0 10px}p sub,p sup{font-size:70%;line-height:0}
+table{font-size:14.2px;line-height:1.53;margin:12px 0 16px}th,td{padding:7px 8px}
+.n1 td:first-child{width:25%}.n1 td:nth-child(2){width:38%}
+.n1 main>p:last-child,.n12 main>p:last-child{font:13.7px/1.68 var(--sans);padding:11px 14px;background:#f2f6f6;color:var(--secondary);margin-top:14px}
+.n12 li{font-size:13.6px;line-height:1.48;padding:6px 0 6px 35px}.refno{font-size:14px}
+.sheet:last-of-type{break-after:auto}
+a{font-weight:600}math{font-family:"Cambria Math",math}
+.n1 td:first-child,.n1 td:nth-child(2){width:auto}
+.n1 main>p:last-child,.n10 main>p:last-child{font:13.2px/1.65 var(--sans);color:var(--secondary);padding:10px 13px;background:#f0f6f6;margin-top:12px;text-align:left}
+.n1 .eq,.n8 .eq:last-child{border-left:4px solid var(--accent);font-size:22px;padding-block:16px}
+@media print{
+main{font-size:16.5px;line-height:1.74}.eq{font-size:18.7px}
+.n1 main,.n8 main{font-size:16.2px;line-height:1.68}
+.n3 main,.n4 main,.n5 main,.n6 main,.n10 main{font-size:17px;line-height:1.81}
+.n5 main{font-size:17.35px;line-height:1.88}
+.n8 .eq{margin:9px 0;padding:8px 10px}
+}
+@media screen{
+.bar{justify-content:center;gap:5px 15px;font-size:13px}.sheet main{font-size:17px;line-height:1.85}.sheet h1{font-size:clamp(24px,5vw,35px)}.sheet h2{font-size:clamp(21px,4vw,26px)}
+.sheet .eq{font-size:clamp(16px,2.4vw,20px);overflow-x:auto}
+@media(max-width:620px){table{font-size:12px;overflow-wrap:anywhere}td,th{padding:7px 4px}.subtitle strong{font-size:16px}.meta{font-size:12px}.sheet h3{font-size:17px}}
+}
+.visual{margin:12px auto 14px;padding:9px 12px;background:#f3f7f6;break-inside:avoid}
+.visual svg{width:100%;font-family:var(--sans)}
+.n1 .visual{padding:8px 10px}.n1 h1{font-size:36px}
+.n13 main>p:last-child{font:13.5px/1.65 var(--sans);background:#f0f6f6;padding:10px 14px;color:var(--secondary)}
+table{font-size:14.1px}td,th{padding:6px 8px}
+@media screen{.bar{padding:12px;line-height:1.4}.visual{overflow:auto}.visual svg{min-width:470px}.n1 h1{font-size:clamp(25px,4.9vw,36px)}}
+@media print{
+.sheet main{font-size:16.65px;line-height:1.78}
+.n1 main,.n8 main,.n11 main,.n12 main{font-size:16.35px;line-height:1.72}
+.n7 main{font-size:16px;line-height:1.665}
+.n9 main{font-size:16.25px;line-height:1.71}
+.n4 main,.n6 main,.n11 main{font-size:17.1px;line-height:1.86}
+.n3 main,.n8 main,.n10 main,.n12 main{font-size:16.85px;line-height:1.81}
+.n10 main>p:last-child{font:inherit;background:none;padding:0;margin-top:0;color:var(--text);text-align:justify}
+}
+</style></head><body><nav class="screenonly bar" aria-label="目录"><a href="#page1">如何使用</a><a href="#page2">问题定义</a><a href="#page3">最优上限</a><a href="#page4">维数证明</a><a href="#page5">分辨率</a><a href="#page6">资源代价</a><a href="#page7">预算选型</a><a href="#page8">误差保证</a><a href="#page9">数字实现</a><a href="#page10">统计检验</a><a href="#page11">模拟电路</a><a href="#page12">测量回放</a><a href="#page13">研究边界</a></nav><section class="sheet n1" id="page1"><header><b>AFTER THE LAST CHANGE</b><span>如何使用　 /　 有限资源计时</span></header><main><h1>只看一眼，需要多少资源？</h1>
+<p class="subtitle"><strong>有限资源计时　·　从正确率极限到可运行的三态钟</strong></p>
+<p class="meta">《最后一次变化之后，时间还在流逝吗？》　·　2026 年 12 月 14 日　·　本地研究稿</p>
+<p>有人交给你一只已经启动的钟。它可能走了 0.1 秒，也可能走了 2 秒，两种机会各半。你看不到它怎样启动、跳转或停止，只能读一次末态。如果要在反复独立试验中平均猜对 91%，该怎么设计这只钟？</p>
+<p class="cl"><strong>在本文的可逆随机模型里，至少需要三个内部状态。</strong> 只要有充足的初始自由能，三个状态也足够。若把任务改成区分 1 秒和 1.1 秒，同样的目标至少需要 793 个状态。这两个数字来自同一个公式。</p>
+<div class="visual"><svg role="img" aria-label="二至四态的上确界及目标线，坐标从85%起" viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg"><title>二至四态的上确界及目标线，坐标从85%起</title><text x="7" y="20" fill="#172f42" font-size="15" font-weight="700" text-anchor="start">单次读数的正确率上确界</text><text x="630" y="20" fill="#506875" font-size="13" font-weight="500" text-anchor="end">0.1 秒和 2 秒</text><text x="9" y="63" fill="#172f42" font-size="15" font-weight="500" text-anchor="start">两态</text><line x1="99" y1="58" x2="564" y2="58" stroke="#c1d4d6" stroke-width="3" stroke-dasharray="none"/><line x1="99" y1="58" x2="271.7086287900001" y2="58" stroke="#ad4625" stroke-width="8" stroke-dasharray="none"/><text x="630" y="63" fill="#172f42" font-size="15" font-weight="650" text-anchor="end">90.57%</text><text x="9" y="97" fill="#172f42" font-size="15" font-weight="500" text-anchor="start">三态</text><line x1="99" y1="92" x2="564" y2="92" stroke="#c1d4d6" stroke-width="3" stroke-dasharray="none"/><line x1="99" y1="92" x2="480.71477720999985" y2="92" stroke="#09645e" stroke-width="8" stroke-dasharray="none"/><text x="630" y="97" fill="#172f42" font-size="15" font-weight="650" text-anchor="end">97.31%</text><text x="9" y="131" fill="#172f42" font-size="15" font-weight="500" text-anchor="start">四态</text><line x1="99" y1="126" x2="564" y2="126" stroke="#c1d4d6" stroke-width="3" stroke-dasharray="none"/><line x1="99" y1="126" x2="538.0775411499998" y2="126" stroke="#09645e" stroke-width="8" stroke-dasharray="none"/><text x="630" y="131" fill="#172f42" font-size="15" font-weight="650" text-anchor="end">99.16%</text><line x1="285" y1="33" x2="285" y2="141" stroke="#172f42" stroke-width="1.5" stroke-dasharray="4,3"/><text x="285" y="157" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">目标 91%</text><text x="99" y="157" fill="#506875" font-size="13" font-weight="500" text-anchor="middle">85%</text><text x="564" y="157" fill="#506875" font-size="13" font-weight="500" text-anchor="middle">100%</text></svg></div>
+<h3>先按任务选择证据</h3>
+<table>
+<thead>
+<tr>
+<th>要做的事</th>
+<th>已经得到的结果</th>
+<th>在哪里核对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选择状态数量</td>
+<td>任意两个正时长的正确率上确界</td>
+<td>第 2 至 4 页</td>
+</tr>
+<tr>
+<td>核算初始资源</td>
+<td>91% 目标的必要界和可行值</td>
+<td>第 5 至 7 页</td>
+</tr>
+<tr>
+<td>允许元件误差</td>
+<td>三态实例最坏正确率超过 92.83%</td>
+<td>第 8 页</td>
+</tr>
+<tr>
+<td>运行数字钟</td>
+<td>2048 次实时判断，1957 次正确</td>
+<td>第 9 至 10 页</td>
+</tr>
+<tr>
+<td>核对电压读数</td>
+<td>电路仿真与公开测量数据回放</td>
+<td>第 11 至 12 页</td>
+</tr>
+</tbody>
+</table>
+<p>数学模型、可执行程序和硬件测量各自回答不同问题。数字钟使用外部节拍。电容电压连续变化。两者都不能直接给出整机能耗的理论极限。</p>
+<p>本研究有生成式 AI 参与，未经外部同行评审和完整形式化验证。包含主机实跑、软件仿真及第三方测量数据回放。未实测自制电路。所有新结果仅保存在本地。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>01</b>　/　13</span></footer></section><section class="sheet n2" id="page2"><header><b>AFTER THE LAST CHANGE</b><span>问题定义　 /　 有限资源计时</span></header><main><h2><span class="num">02</span>怎样才算辨认了时间？</h2>
+<p>把两档等待时间记为 s 和 ℓ，0 &lt; s &lt; ℓ。钟有 n 个状态，沿时间齐次连续时间马尔可夫链跳转。行生成元 L 的非对角元是非负有限速率，对角元使每行和为零。存在处处为正的平衡分布 π，满足详细平衡 πᵢLᵢⱼ = πⱼLⱼᵢ。允许存在互不连通的部分。</p>
+<p>给钟准备初始分布 μ。两种等待时间下用同一台钟、同一初态分布和同一条读数规则。等待中不干预。令 P(t) = exp(tL)，那么 p(t) = μP(t) 就是末态概率。对每个读数选择概率较大的一档，最佳平均正确率为</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>A</mi><mo>&#x0003D;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>&#x0002B;</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><munder><mo>&#x02211;</mo><mi>j</mi></munder><mo stretchy="false">&#x0007C;</mo><msub><mi>p</mi><mi>j</mi></msub><mo stretchy="false">&#x00028;</mo><mi>s</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><msub><mi>p</mi><mi>j</mi></msub><mo stretchy="false">&#x00028;</mo><mi>&#x02113;</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x0007C;</mo><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn><mo>&#x0002B;</mo><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">V</mi></mrow><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00028;</mo><mi>s</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>p</mi><mo stretchy="false">&#x00028;</mo><mi>&#x02113;</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<h3>记录的价值取决于两个分布能分开多远</h3>
+<p>若两档产生的末态分布相同，猜对的概率最多是一半。若分布几乎没有重叠，就几乎总能答对。只有末态包含时间线索时，分类器才有办法利用它。把时间戳或采样次数交给分类器会改变任务。</p>
+<table>
+<thead>
+<tr>
+<th>量</th>
+<th>含义</th>
+<th>不能直接替代的量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>n</td>
+<td>内部动态状态的个数</td>
+<td>输出答案的个数</td>
+</tr>
+<tr>
+<td>B</td>
+<td>以热能为单位的额外初始自由能</td>
+<td>电源端输入的总能量</td>
+</tr>
+<tr>
+<td>K(t)</td>
+<td>截至 t 的平均真实跳转次数</td>
+<td>某一轮必定发生的跳数</td>
+</tr>
+<tr>
+<td>Λ</td>
+<td>每个状态总离开速率的最大值</td>
+<td>实际电路的时钟频率</td>
+</tr>
+</tbody>
+</table>
+<p>在恒温条件下，若 π 是给定能级的热平衡分布，则额外初始自由能等于 k<sub>B</sub>T 乘相对熵。本文用大写 B 表示已除以 k<sub>B</sub>T 的量，对应原猜想中的小写 b。对数取自然底，零概率项计零。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>B</mi><mo>&#x0003D;</mo><msub><mi>D</mi><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">L</mi></mrow></msub><mo stretchy="false">&#x00028;</mo><mi>&#x003BC;</mi><mi>&#x02016;</mi><mi>&#x003C0;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><munder><mo>&#x02211;</mo><mi>i</mi></munder><msub><mi>&#x003BC;</mi><mi>i</mi></msub><mi>ln</mi><mo stretchy="false">&#x00028;</mo><msub><mi>&#x003BC;</mi><mi>i</mi></msub><mo>&#x0002F;</mo><msub><mi>&#x003C0;</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p class="cl"><strong>零预算时会发生什么？</strong>　此时 μ = π，因此每个时刻的边缘分布都一样。钟内部仍可能跳动。只看一次末态就无法辨认时长。一路记录跳转过程可能有用，那需要另一套模型。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>02</b>　/　13</span></footer></section><section class="sheet n3" id="page3"><header><b>AFTER THE LAST CHANGE</b><span>最优上限　 /　 有限资源计时</span></header><main><h2><span class="num">03</span>怎样求任意状态数的上限？</h2>
+<p>令 m = n−1，n ≥ 2。先不规定统一的初始自由能和速率上限。考虑一只沿路径逐步前进的钟，从第一个状态出发，每步等待时间独立且服从同一个指数分布。到达最后一态才猜长。若每秒的前进速率为 r，在时刻 t 尚未走完的概率是</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>Q</mi><mi>m</mi></msub><mo stretchy="false">&#x00028;</mo><mi>r</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>r</mi><mi>t</mi></mrow></msup><munderover><mo>&#x02211;</mo><mrow><mi>j</mi><mo>&#x0003D;</mo><mn>0</mn></mrow><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></munderover><mfrac><mrow><mo stretchy="false">&#x00028;</mo><mi>r</mi><mi>t</mi><msup><mo stretchy="false">&#x00029;</mo><mi>j</mi></msup></mrow><mrow><mi>j</mi><mo>&#x00021;</mo></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<p>取 r 为下式的 r<sub>∗</sub>，两个时刻的差最大。即使允许每个状态向任意其他状态跳转，满足第 2 页条件的钟也不能超过下面的上确界。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>r</mi><mo>&#x0002A;</mo></msub><mo>&#x0003D;</mo><mfrac><mrow><mi>m</mi><mi>ln</mi><mo stretchy="false">&#x00028;</mo><mi>&#x02113;</mi><mo>&#x0002F;</mo><mi>s</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>&#x02113;</mi><mo>&#x02212;</mo><mi>s</mi></mrow></mfrac><mo>&#x0002C;</mo><mspace width="1em" /><msub><mi>V</mi><mi>m</mi></msub><mo>&#x0003D;</mo><msub><mi>Q</mi><mi>m</mi></msub><mo stretchy="false">&#x00028;</mo><mi>s</mi><msub><mi>r</mi><mo>&#x0002A;</mo></msub><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><msub><mi>Q</mi><mi>m</mi></msub><mo stretchy="false">&#x00028;</mo><mi>&#x02113;</mi><msub><mi>r</mi><mo>&#x0002A;</mo></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mspace width="1em" /><msubsup><mi>A</mi><mi>n</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">p</mi></mrow></msubsup><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn><mo>&#x0002B;</mo><msub><mi>V</mi><mi>m</mi></msub></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<div class="visual"><svg role="img" aria-label="横轴为对数刻度，每自然对数单位的 Gamma 概率密度，竖线为最优分割点" viewBox="0 0 640 160" xmlns="http://www.w3.org/2000/svg"><title>横轴为对数刻度，每自然对数单位的 Gamma 概率密度，竖线为最优分割点</title><text x="6" y="19" fill="#172f42" font-size="14" font-weight="650" text-anchor="start">三态对应的密度 · 横轴为 ln z</text><line x1="42" y1="132" x2="601" y2="132" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><line x1="121.05804143955824" y1="133" x2="121.05804143955824" y2="137" stroke="#506875" stroke-width="1" stroke-dasharray="none"/><text x="121.05804143955824" y="154" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">0.1</text><line x1="287.0580414395582" y1="133" x2="287.0580414395582" y2="137" stroke="#506875" stroke-width="1" stroke-dasharray="none"/><text x="287.0580414395582" y="154" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">1</text><line x1="453.0580414395582" y1="133" x2="453.0580414395582" y2="137" stroke="#506875" stroke-width="1" stroke-dasharray="none"/><text x="453.0580414395582" y="154" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">10</text><line x1="569.0870621593374" y1="133" x2="569.0870621593374" y2="137" stroke="#506875" stroke-width="1" stroke-dasharray="none"/><text x="569.0870621593374" y="154" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">50</text><polyline points="55.00,131.27 56.66,131.24 58.32,131.21 59.98,131.17 61.64,131.13 63.30,131.09 64.96,131.05 66.62,131.01 68.28,130.97 69.94,130.92 71.60,130.87 73.26,130.82 74.92,130.77 76.58,130.71 78.24,130.66 79.90,130.60 81.56,130.53 83.22,130.47 84.88,130.40 86.54,130.33 88.20,130.26 89.86,130.18 91.52,130.10 93.18,130.02 94.84,129.93 96.50,129.84 98.16,129.75 99.82,129.65 101.48,129.55 103.14,129.44 104.80,129.33 106.46,129.21 108.12,129.09 109.78,128.97 111.44,128.84 113.10,128.70 114.76,128.56 116.42,128.41 118.08,128.26 119.74,128.10 121.40,127.94 123.06,127.77 124.72,127.59 126.38,127.40 128.04,127.21 129.70,127.01 131.36,126.80 133.02,126.59 134.68,126.36 136.34,126.13 138.00,125.89 139.66,125.64 141.32,125.38 142.98,125.11 144.64,124.83 146.30,124.54 147.96,124.24 149.62,123.93 151.28,123.61 152.94,123.27 154.60,122.93 156.26,122.57 157.92,122.20 159.58,121.82 161.24,121.42 162.90,121.01 164.56,120.59 166.22,120.15 167.88,119.70 169.54,119.24 171.20,118.76 172.86,118.26 174.52,117.75 176.18,117.23 177.84,116.68 179.50,116.13 181.16,115.55 182.82,114.96 184.48,114.35 186.14,113.72 187.80,113.08 189.46,112.42 191.12,111.74 192.78,111.05 194.44,110.34 196.10,109.61 197.76,108.86 199.42,108.09 201.08,107.31 202.74,106.51 204.40,105.69 206.06,104.86 207.72,104.00 209.38,103.14 211.04,102.25 212.70,101.35 214.36,100.43 216.02,99.50 217.68,98.56 219.34,97.60 221.00,96.63 222.66,95.65 224.32,94.65 225.98,93.65 227.64,92.63 229.30,91.61 230.96,90.58 232.62,89.55 234.28,88.51 235.94,87.47 237.60,86.43 239.26,85.39 240.92,84.35 242.58,83.31 244.24,82.28 245.90,81.26 247.56,80.25 249.22,79.25 250.88,78.27 252.54,77.30 254.20,76.35 255.86,75.43 257.52,74.52 259.18,73.65 260.84,72.80 262.50,71.99 264.16,71.21 265.82,70.46 267.48,69.76 269.14,69.10 270.80,68.49 272.46,67.92 274.12,67.41 275.78,66.94 277.44,66.54 279.10,66.19 280.76,65.91 282.42,65.68 284.08,65.53 285.74,65.44 287.40,65.42 289.06,65.47 290.72,65.59 292.38,65.79 294.04,66.06 295.70,66.40 297.36,66.83 299.02,67.33 300.68,67.90 302.34,68.55 304.00,69.28 305.66,70.08 307.32,70.96 308.98,71.91 310.64,72.93 312.30,74.01 313.96,75.16 315.62,76.38 317.28,77.65 318.94,78.98 320.60,80.37 322.26,81.80 323.92,83.28 325.58,84.79 327.24,86.35 328.90,87.93 330.56,89.54 332.22,91.17 333.88,92.81 335.54,94.47 337.20,96.13 338.86,97.78 340.52,99.44 342.18,101.08 343.84,102.71 345.50,104.31 347.16,105.89 348.82,107.44 350.48,108.95 352.14,110.43 353.80,111.87 355.46,113.26 357.12,114.60 358.78,115.89 360.44,117.13 362.10,118.31 363.76,119.44 365.42,120.50 367.08,121.52 368.74,122.47 370.40,123.36 372.06,124.20 373.72,124.98 375.38,125.71 377.04,126.38 378.70,126.99 380.36,127.56 382.02,128.08 383.68,128.55 385.34,128.97 387.00,129.36 388.66,129.70 390.32,130.01 391.98,130.29 393.64,130.53 395.30,130.75 396.96,130.94 398.62,131.10 400.28,131.24 401.94,131.37 403.60,131.47 405.26,131.56 406.92,131.64 408.58,131.71 410.24,131.76 411.90,131.81 413.56,131.84 415.22,131.87 416.88,131.90 418.54,131.92 420.20,131.94 421.86,131.95 423.52,131.96 425.18,131.97 426.84,131.98 428.50,131.98 430.16,131.99 431.82,131.99 433.48,131.99 435.14,131.99 436.80,132.00 438.46,132.00 440.12,132.00 441.78,132.00 443.44,132.00 445.10,132.00 446.76,132.00 448.42,132.00 450.08,132.00 451.74,132.00 453.40,132.00 455.06,132.00 456.72,132.00 458.38,132.00 460.04,132.00 461.70,132.00 463.36,132.00 465.02,132.00 466.68,132.00 468.34,132.00 470.00,132.00 471.66,132.00 473.32,132.00 474.98,132.00 476.64,132.00 478.30,132.00 479.96,132.00 481.62,132.00 483.28,132.00 484.94,132.00 486.60,132.00 488.26,132.00 489.92,132.00 491.58,132.00 493.24,132.00 494.90,132.00 496.56,132.00 498.22,132.00 499.88,132.00 501.54,132.00 503.20,132.00 504.86,132.00 506.52,132.00 508.18,132.00 509.84,132.00 511.50,132.00 513.16,132.00 514.82,132.00 516.48,132.00 518.14,132.00 519.80,132.00 521.46,132.00 523.12,132.00 524.78,132.00 526.44,132.00 528.10,132.00 529.76,132.00 531.42,132.00 533.08,132.00 534.74,132.00 536.40,132.00 538.06,132.00 539.72,132.00 541.38,132.00 543.04,132.00 544.70,132.00 546.36,132.00 548.02,132.00 549.68,132.00 551.34,132.00 553.00,132.00 554.66,132.00 556.32,132.00 557.98,132.00 559.64,132.00 561.30,132.00 562.96,132.00 564.62,132.00 566.28,132.00 567.94,132.00 569.60,132.00 571.26,132.00 572.92,132.00 574.58,132.00 576.24,132.00 577.90,132.00 579.56,132.00 581.22,132.00 582.88,132.00 584.54,132.00 586.20,132.00" fill="none" stroke="#09645e" stroke-width="3.2"/><polyline points="55.00,132.00 56.66,132.00 58.32,132.00 59.98,132.00 61.64,132.00 63.30,132.00 64.96,132.00 66.62,132.00 68.28,132.00 69.94,132.00 71.60,132.00 73.26,132.00 74.92,132.00 76.58,132.00 78.24,132.00 79.90,132.00 81.56,132.00 83.22,132.00 84.88,132.00 86.54,132.00 88.20,132.00 89.86,131.99 91.52,131.99 93.18,131.99 94.84,131.99 96.50,131.99 98.16,131.99 99.82,131.99 101.48,131.99 103.14,131.99 104.80,131.99 106.46,131.99 108.12,131.99 109.78,131.99 111.44,131.99 113.10,131.99 114.76,131.99 116.42,131.99 118.08,131.99 119.74,131.99 121.40,131.99 123.06,131.99 124.72,131.99 126.38,131.99 128.04,131.99 129.70,131.98 131.36,131.98 133.02,131.98 134.68,131.98 136.34,131.98 138.00,131.98 139.66,131.98 141.32,131.98 142.98,131.98 144.64,131.98 146.30,131.98 147.96,131.97 149.62,131.97 151.28,131.97 152.94,131.97 154.60,131.97 156.26,131.97 157.92,131.97 159.58,131.96 161.24,131.96 162.90,131.96 164.56,131.96 166.22,131.96 167.88,131.96 169.54,131.95 171.20,131.95 172.86,131.95 174.52,131.95 176.18,131.94 177.84,131.94 179.50,131.94 181.16,131.94 182.82,131.93 184.48,131.93 186.14,131.93 187.80,131.92 189.46,131.92 191.12,131.92 192.78,131.91 194.44,131.91 196.10,131.90 197.76,131.90 199.42,131.90 201.08,131.89 202.74,131.89 204.40,131.88 206.06,131.87 207.72,131.87 209.38,131.86 211.04,131.86 212.70,131.85 214.36,131.84 216.02,131.83 217.68,131.83 219.34,131.82 221.00,131.81 222.66,131.80 224.32,131.79 225.98,131.78 227.64,131.77 229.30,131.76 230.96,131.75 232.62,131.74 234.28,131.73 235.94,131.72 237.60,131.70 239.26,131.69 240.92,131.68 242.58,131.66 244.24,131.65 245.90,131.63 247.56,131.61 249.22,131.59 250.88,131.58 252.54,131.56 254.20,131.54 255.86,131.51 257.52,131.49 259.18,131.47 260.84,131.45 262.50,131.42 264.16,131.39 265.82,131.37 267.48,131.34 269.14,131.31 270.80,131.28 272.46,131.24 274.12,131.21 275.78,131.17 277.44,131.14 279.10,131.10 280.76,131.06 282.42,131.02 284.08,130.97 285.74,130.93 287.40,130.88 289.06,130.83 290.72,130.77 292.38,130.72 294.04,130.66 295.70,130.60 297.36,130.54 299.02,130.48 300.68,130.41 302.34,130.34 304.00,130.27 305.66,130.19 307.32,130.11 308.98,130.03 310.64,129.94 312.30,129.85 313.96,129.76 315.62,129.66 317.28,129.56 318.94,129.45 320.60,129.34 322.26,129.23 323.92,129.11 325.58,128.98 327.24,128.85 328.90,128.72 330.56,128.58 332.22,128.43 333.88,128.28 335.54,128.12 337.20,127.95 338.86,127.78 340.52,127.61 342.18,127.42 343.84,127.23 345.50,127.03 347.16,126.82 348.82,126.61 350.48,126.38 352.14,126.15 353.80,125.91 355.46,125.66 357.12,125.40 358.78,125.14 360.44,124.86 362.10,124.57 363.76,124.27 365.42,123.96 367.08,123.64 368.74,123.31 370.40,122.96 372.06,122.61 373.72,122.24 375.38,121.86 377.04,121.46 378.70,121.06 380.36,120.63 382.02,120.20 383.68,119.75 385.34,119.29 387.00,118.81 388.66,118.31 390.32,117.81 391.98,117.28 393.64,116.74 395.30,116.18 396.96,115.61 398.62,115.02 400.28,114.41 401.94,113.79 403.60,113.15 405.26,112.49 406.92,111.82 408.58,111.12 410.24,110.41 411.90,109.68 413.56,108.94 415.22,108.17 416.88,107.39 418.54,106.59 420.20,105.78 421.86,104.94 423.52,104.09 425.18,103.23 426.84,102.34 428.50,101.44 430.16,100.53 431.82,99.60 433.48,98.66 435.14,97.70 436.80,96.73 438.46,95.75 440.12,94.75 441.78,93.75 443.44,92.74 445.10,91.72 446.76,90.69 448.42,89.66 450.08,88.62 451.74,87.58 453.40,86.54 455.06,85.49 456.72,84.46 458.38,83.42 460.04,82.39 461.70,81.37 463.36,80.36 465.02,79.36 466.68,78.37 468.34,77.40 470.00,76.45 471.66,75.52 473.32,74.62 474.98,73.74 476.64,72.89 478.30,72.07 479.96,71.29 481.62,70.54 483.28,69.83 484.94,69.17 486.60,68.55 488.26,67.98 489.92,67.46 491.58,66.99 493.24,66.58 494.90,66.23 496.56,65.93 498.22,65.70 499.88,65.54 501.54,65.44 503.20,65.42 504.86,65.46 506.52,65.57 508.18,65.76 509.84,66.03 511.50,66.36 513.16,66.78 514.82,67.27 516.48,67.84 518.14,68.48 519.80,69.20 521.46,70.00 523.12,70.87 524.78,71.81 526.44,72.82 528.10,73.90 529.76,75.04 531.42,76.25 533.08,77.52 534.74,78.84 536.40,80.22 538.06,81.65 539.72,83.12 541.38,84.64 543.04,86.19 544.70,87.77 546.36,89.37 548.02,91.00 549.68,92.64 551.34,94.30 553.00,95.95 554.66,97.61 556.32,99.27 557.98,100.91 559.64,102.54 561.30,104.15 562.96,105.73 564.62,107.28 566.28,108.80 567.94,110.28 569.60,111.72 571.26,113.12 572.92,114.46 574.58,115.76 576.24,117.00 577.90,118.19 579.56,119.32 581.22,120.40 582.88,121.41 584.54,122.37 586.20,123.27" fill="none" stroke="#ad4625" stroke-width="3.2"/><line x1="369.8554206586757" y1="33" x2="369.8554206586757" y2="132" stroke="#506875" stroke-width="1.5" stroke-dasharray="4,3"/><text x="369.8554206586757" y="26" fill="#506875" font-size="14" font-weight="500" text-anchor="middle">交点 r∗</text><text x="287.0580414395582" y="47" fill="#09645e" font-size="15" font-weight="650" text-anchor="middle">长档  2 秒</text><text x="503.0290207197791" y="47" fill="#ad4625" font-size="15" font-weight="650" text-anchor="middle">短档  0.1 秒</text><text x="635" y="153" fill="#506875" font-size="14" font-weight="500" text-anchor="end">z</text></svg></div>
+<h3>为什么要用严格小于？</h3>
+<p>上面的单向路径是极限构造。给每条边加上反向速率 δr<sub>∗</sub>，δ &gt; 0，就得到可逆的钟，平衡权重从左到右正比于 δ<sup>m</sup>、δ<sup>m−1</sup>、…、1。让 δ 趋近零便可以任意逼近上限。每个具体装置仍有正的反向概率。第 4 页说明为什么其他设计也不能取等。</p>
+<p class="cl"><strong>选型规则</strong>　从两态起，找第一个上确界严格大于目标准确率的状态数。恰好等于上确界时，这个状态数仍不够。目标为 50% 时一个状态已足够。目标为 100% 时没有有限解。</p>
+<p>对于 0.1 秒和 2 秒，三态上确界约 97.31338%，四态约 99.16379%。因此要求 98% 至少需要四态。若另加自由能上限，还要检查预算可行性。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>03</b>　/　13</span></footer></section><section class="sheet n4" id="page4"><header><b>AFTER THE LAST CHANGE</b><span>维数证明　 /　 有限资源计时</span></header><main><h2><span class="num">04</span>为什么更复杂的连接也无法越界？</h2>
+<p>证明的关键是把任意允许的钟，表示为从一个共同的随机变量取得读数。记 Z 的密度为下式。形状参数是 m，速率参数是 t。Z 的单位是每秒，t 是实际等待时间。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>f</mi><mi>t</mi></msub><mo stretchy="false">&#x00028;</mo><mi>z</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mfrac><mrow><msup><mi>t</mi><mi>m</mi></msup><msup><mi>z</mi><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>t</mi><mi>z</mi></mrow></msup></mrow><mrow><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo>&#x00021;</mo></mrow></mfrac><mo>&#x0002C;</mo><mspace width="2em" /><mi>z</mi><mo>&#x0003E;</mo><mn>0</mn><mo>&#x0002E;</mo></mrow></math></div>
+<p class="cl"><strong>表示式</strong>　对任意这样的 L，都有与 t 无关的随机矩阵 K(z)，使 P(t) 等于 K(z) 在密度 f<sub>t</sub> 下的平均。给定 z 后，按 μK(z) 抽一个末态即可重现原分布。这个等价只针对单次读数，不能据此还原真实轨迹。</p>
+<h3>证明要点</h3>
+<p>取非空状态子集 U，保留原对角元形成主子矩阵 L<sub>U</sub>，记 R<sub>U</sub> = (wI−L<sub>U</sub>)<sup>−1</sup>，w &gt; 0。对 i ≠ j，分离第 i 行与列，矩阵求逆公式给出</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>R</mi><mi>U</mi></msub><mo stretchy="false">&#x00028;</mo><mi>i</mi><mo>&#x0002C;</mo><mi>j</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>R</mi><mi>U</mi></msub><mo stretchy="false">&#x00028;</mo><mi>i</mi><mo>&#x0002C;</mo><mi>i</mi><mo stretchy="false">&#x00029;</mo><munder><mo>&#x02211;</mo><mrow><mi>k</mi><mo>&#x02208;</mo><mi>U</mi><mi>&#x029F5;</mi><mo stretchy="false">&#x0007B;</mo><mi>i</mi><mo stretchy="false">&#x0007D;</mo></mrow></munder><msub><mi>L</mi><mrow><mi>i</mi><mi>k</mi></mrow></msub><msub><mi>R</mi><mrow><mi>U</mi><mi>&#x029F5;</mi><mo stretchy="false">&#x0007B;</mo><mi>i</mi><mo stretchy="false">&#x0007D;</mo></mrow></msub><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo>&#x0002C;</mo><mi>j</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<p>每递归一次就去掉一个状态。详细平衡保证 −L 与实对称半正定矩阵对角相似，各主子矩阵也一样。因此每个对角因子是 1/(w+λ) 的非负组合，λ ≥ 0。</p>
+<p>展开后取逆拉普拉斯变换。每项为至多 n 个指数核的卷积。若有 k 个因子，将各段时长写成总时长 t 的比例，卷积即 t<sup>k−1</sup> 乘一组指数的非负混合。除以 t<sup>m</sup> 后余下的 t<sup>−(n−k)</sup> 也是正测度的拉普拉斯变换。每行各项相加得到 t<sup>−m</sup>。由变换唯一性，对应测度之和是 z<sup>m−1</sup> dz/(m−1)!，取各项相对于它的密度就得到 K(z)。</p>
+<p>任何固定随机读出都不会增加总变差。两条 Gamma 密度只在 r<sub>∗</sub> 交叉一次，积分得到第 3 页的 V<sub>m</sub>。另一方面，对角项 P(t)ᵢᵢ 的零特征值部分至少为 πᵢ，剩余谱权重非负。因此 μK(z) 在几乎所有 z 上至少共享质量 Σᵢ μᵢπᵢ &gt; 0。抽出这部分，总变差严格缩小。</p>
+<p>详证及另一种矩阵证明见复算包内 theory/gamma_review.md 和 theory/check_channel.md。此处不主张首创。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>04</b>　/　13</span></footer></section><section class="sheet n5" id="page5"><header><b>AFTER THE LAST CHANGE</b><span>分辨率　 /　 有限资源计时</span></header><main><h2><span class="num">05</span>时间越接近，资源涨得多快？</h2>
+<p>设 R = ℓ/s，要求正确率至少为 1−ε，0 &lt; ε &lt; 1/2。上一页的维数定理可以直接用于选型。表中只放宽初始自由能与速率上限，读数条件不变。相邻状态的上确界均由十进制向外舍入程序验证，下表为显示值。</p>
+<table>
+<thead>
+<tr>
+<th>短档</th>
+<th>长档</th>
+<th style="text-align:right">目标</th>
+<th style="text-align:right">最少状态数</th>
+<th style="text-align:right">少一态的上确界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1 秒</td>
+<td>2 秒</td>
+<td style="text-align:right">91%</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">90.57125%</td>
+</tr>
+<tr>
+<td>0.1 秒</td>
+<td>2 秒</td>
+<td style="text-align:right">99%</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">97.31338%</td>
+</tr>
+<tr>
+<td>1 秒</td>
+<td>2 秒</td>
+<td style="text-align:right">91%</td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">90.83149%</td>
+</tr>
+<tr>
+<td>1 秒</td>
+<td>1.1 秒</td>
+<td style="text-align:right">91%</td>
+<td style="text-align:right">793</td>
+<td style="text-align:right">90.98872%</td>
+</tr>
+<tr>
+<td>1 秒</td>
+<td>1.05 秒</td>
+<td style="text-align:right">91%</td>
+<td style="text-align:right">3,022</td>
+<td style="text-align:right">90.99685%</td>
+</tr>
+<tr>
+<td>1 秒</td>
+<td>1.01 秒</td>
+<td style="text-align:right">91%</td>
+<td style="text-align:right">72,626</td>
+<td style="text-align:right">90.99987%</td>
+</tr>
+</tbody>
+</table>
+<h3>可以预估下一个任务</h3>
+<p>令 x = ln R，Φ 为标准正态分布函数。固定目标 a，令 x 逼近零。第 3 页的两个泊松和之差也等于 m 个独立单位速率指数变量之和，落在两个阈值之间的概率。阈值分别为 m x/(exp x−1) 和 m x/(1−exp(−x))。</p>
+<p>若 mx² 趋于常数 c &gt; 0，阈值减去 m 再除以 √m 后分别趋于 −√c/2 和 √c/2。由中心极限定理，正确率上确界趋于 Φ(√c/2)。从两侧夹住所需状态数，即得</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mo>lim</mo><mrow><mi>R</mi><mo>&#x02193;</mo><mn>1</mn></mrow></msub><mo stretchy="false">&#x00028;</mo><msub><mi>n</mi><mrow><mo>min</mo></mrow></msub><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><msup><mi>ln</mi><mn>2</mn></msup><mi>R</mi><mo>&#x0003D;</mo><mn>4</mn><mo stretchy="false">[</mo><msup><mi>&#x003A6;</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy="false">&#x00028;</mo><mi>a</mi><mo stretchy="false">&#x00029;</mo><msup><mo stretchy="false">]</mo><mn>2</mn></msup><mo>&#x0002E;</mo></mrow></math></div>
+<p class="cl"><strong>含义</strong>　时间比接近 1、正确率固定时，把两档的相对间隔减半，所需状态数大约变成四倍。改用相同倍数放大两段时长，允许速率按反比调整时，状态数保持不变。</p>
+<h3>有时间误差时选哪两个端点？</h3>
+<p>要让装置对所有允许时刻都可靠，按最靠近的一对端点设计。等速路径的末态概率随时间单调，故最坏情形确实出现在这两个端点。反过来，若要用实测表现排除一种简单模型，比较时必须允许该模型选择最远的一对端点。复算见 theory/window.py 和 theory/scaling.md。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>05</b>　/　13</span></footer></section><section class="sheet n6" id="page6"><header><b>AFTER THE LAST CHANGE</b><span>资源代价　 /　 有限资源计时</span></header><main><h2><span class="num">06</span>只要增加状态，就能无限省钱吗？</h2>
+<p>即使不限状态数，仍能给出初始资源的正下界。令 v = 1−2ε。将两个末态分布都压缩成“猜长或猜短”，这两项概率至少相差 v。把所有相差 v 的二元分布之间最小的相对熵称作 D<sub>∗</sub>。由数据处理不等式，原来两个末态分布任一方向的相对熵都至少为 D<sub>∗</sub>。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>D</mi><mo>&#x0002A;</mo></msub><mo>&#x0003D;</mo><msub><mo>min</mo><mrow><mn>0</mn><mo>&#x02264;</mo><mi>q</mi><mo>&#x02264;</mo><mn>1</mn><mo>&#x02212;</mo><mi>v</mi></mrow></msub><msub><mi>D</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub><mo stretchy="false">&#x00028;</mo><mi>q</mi><mo>&#x0002B;</mo><mi>v</mi><mi>&#x02016;</mi><mi>q</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mspace width="2em" /><mi>&#x003B3;</mi><mo>&#x0003D;</mo><msup><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mfrac><mrow><mn>2</mn><mi>arcsin</mi><mi>v</mi></mrow><mrow><mi>ln</mi><mi>R</mi></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow><mn>2</mn></msup><mo>&#x0002E;</mo></mrow></math></div>
+<h3>最早读数之前已经用掉的资源</h3>
+<p>用 Π(t) 记各边的净概率流平方除以双向总流量，再从 0 积分到 t 的总和。没有流量的项按零计。它不超过期望跳数 K(t)。由详细平衡，相对熵减少量至少是 2Π(t)。</p>
+<p>将长档演化与按比例减速的短档演化放到同一时间轴比较，可得 D<sub>∗</sub> ≤ (R−1−ln R)Π(s)。另一方面，短档仍保有的相对熵至少为 D<sub>∗</sub>。加上已经消耗的部分，再用判长概率随时间变化的速率界，得到</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>B</mi><mo>&#x02265;</mo><mo>max</mo><mrow><mo stretchy="true" fence="true" form="prefix">&#x0007B;</mo><mn>2</mn><mi>&#x003B3;</mi><mo>&#x0002C;</mo><mspace width="1em" /><msub><mi>D</mi><mo>&#x0002A;</mo></msub><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mi>R</mi><mo>&#x02212;</mo><mn>1</mn><mo>&#x02212;</mo><mi>ln</mi><mi>R</mi></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow><mo stretchy="true" fence="true" form="postfix">&#x0007D;</mo></mrow><mo>&#x0002E;</mo></mrow></math></div>
+<h3>怎样知道下界给出的增长速度可以实现？</h3>
+<p>把 M 个独立的对称翻转位都置零，两个方向的速率均取 λ/2，λ = ln R/(ℓ−s)。只保存值为 1 的位数 k。直接实现这个计数过程只需 M+1 个动态状态。向上跳的速率是 (M−k)λ/2，向下是 kλ/2。令 d = exp(−λs)−exp(−λℓ)，取</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>M</mi><mo>&#x0003D;</mo><mrow><mo stretchy="true" fence="true" form="prefix">&#x02308;</mo><mn>8</mn><mi>ln</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002F;</mo><mi>&#x003B5;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><msup><mi>d</mi><mn>2</mn></msup><mo stretchy="true" fence="true" form="postfix">&#x02309;</mo></mrow><mo>&#x0002E;</mo></mrow></math></div>
+<p>用两档均值的中点作阈值，Hoeffding 不等式保证两档误判率都至多为 ε。这个构造的初始预算为 M ln 2，最大总离开率为 Mλ/2。</p>
+<p>当 R 接近 1、ε 趋近 0 时，初始预算、状态数、长档平均跳数和 sΛ 各自的最低量级均为 ln(1/ε)/ln²R。常数可以不同。详证见 theory/resource.md。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>06</b>　/　13</span></footer></section><section class="sheet n7" id="page7"><header><b>AFTER THE LAST CHANGE</b><span>预算选型　 /　 有限资源计时</span></header><main><h2><span class="num">07</span>为一笔具体预算选设备</h2>
+<p>回到 0.1 秒与 2 秒的任务。令 B<sub>min</sub> 表示允许任意有限状态时，达到平均 91% 所需初始预算的下确界。上页给出必要界。另一端由明确的三态方案给出，两个严格不等号都用有理数程序核验过。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mn>1.91186</mn><mo>&#x0003C;</mo><msub><mi>B</mi><mrow><mo>min</mo></mrow></msub><mo>&#x0003C;</mo><mn>3.006265</mn><mo>&#x0002E;</mo></mrow></math></div>
+<p class="cl"><strong>怎样使用这个区间？</strong>　预算只有 1.8，就能直接排除这项设计要求。预算是 3.1，可以采用下表的低成本实例。预算位于 2.5 时，现有这两个界仍无法给出肯定或否定的答案。</p>
+<h3>选择一条三态路径</h3>
+<p>均按甲、乙、丙排序，四个速率按甲→乙、乙→甲、乙→丙、丙→乙排列，单位为每秒。看到丙猜长，其余猜短。下表都是无误差的名义结果。</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>四个速率</th>
+<th style="text-align:right">初始预算 B</th>
+<th style="text-align:right">平均正确率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始例子</td>
+<td>3，3，7，0.25</td>
+<td style="text-align:right">3.40120</td>
+<td style="text-align:right">92.1532%</td>
+</tr>
+<tr>
+<td>低成本</td>
+<td>3.055，4.183，6.662，0.2516</td>
+<td style="text-align:right">3.00626</td>
+<td style="text-align:right">91.00025%</td>
+</tr>
+<tr>
+<td>留出容差</td>
+<td>3，0.5，4，0.1</td>
+<td style="text-align:right">5.50939</td>
+<td style="text-align:right">95.4473%</td>
+</tr>
+</tbody>
+</table>
+<p>第一行和第三行每次都从甲出发。第二行的初态为 (0.9927, 0.00723, 0.00007)，只适合用作名义可行性证明，几乎没有抗误差余量。三者均未计入制造、制备和读出损耗。代码见 cert/low_cost.py。</p>
+<h3>给定一份设备清单，能自动反推初态吗？</h3>
+<p>可以。固定设备及判别规则，记 hᵢ 为从状态 i 出发的成功概率。若平衡分布已达标，成本就是零。若目标超过最大的 hᵢ，这条规则不可行。目标恰为最大值时，把平衡分布限制在最大值集合并归一化。其他情况只需调一个正数 u，使下式的平均成绩刚好达标。</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>&#x003BC;</mi><mi>i</mi></msub><mo>&#x0003D;</mo><mfrac><mrow><msub><mi>&#x003C0;</mi><mi>i</mi></msub><msup><mi>e</mi><mrow><mi>u</mi><msub><mi>h</mi><mi>i</mi></msub></mrow></msup></mrow><mrow><msub><mo>&#x02211;</mo><mi>j</mi></msub><msub><mi>&#x003C0;</mi><mi>j</mi></msub><msup><mi>e</mi><mrow><mi>u</mi><msub><mi>h</mi><mi>j</mi></msub></mrow></msup></mrow></mfrac><mo>&#x0002E;</mo></mrow></math></div>
+<p>任意可行初态相对这个分布的相对熵非负，由此可证最优性。theory/design.py 遍历有限清单的确定性规则，支持多档时间、不同先验和带误差的读出。浮点输出供筛选。边界附近还需严格复核。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>07</b>　/　13</span></footer></section><section class="sheet n8" id="page8"><header><b>AFTER THE LAST CHANGE</b><span>误差保证　 /　 有限资源计时</span></header><main><h2><span class="num">08</span>让误差一起发生，三态还够吗？</h2>
+<p>选择第 7 页最后一台装置，平衡分布是 (1, 6, 240)/247。甲到丙必须先经过乙，这让短时间内到达丙的概率很小。到了丙以后，离开速率只有每秒 0.1，大多数长等待在丙结束。</p>
+<div class="visual"><svg role="img" aria-label="甲乙之间的正反速率为 3 和 0.5，乙丙之间为 4 和 0.1" viewBox="0 0 640 93" xmlns="http://www.w3.org/2000/svg"><title>甲乙之间的正反速率为 3 和 0.5，乙丙之间为 4 和 0.1</title><circle cx="62" cy="47" r="27" fill="#172f42"/><text x="62" y="54" fill="#fff" font-size="20" font-weight="600" text-anchor="middle">甲</text><line x1="101" y1="36" x2="281" y2="36" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="281" y1="36" x2="273" y2="32" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="281" y1="36" x2="273" y2="40" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><text x="191" y="28" fill="#09645e" font-size="15" font-weight="500" text-anchor="middle">3 / 秒</text><line x1="101" y1="58" x2="281" y2="58" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="101" y1="58" x2="109" y2="54" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="101" y1="58" x2="109" y2="62" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><text x="191" y="77" fill="#09645e" font-size="15" font-weight="500" text-anchor="middle">0.5 / 秒</text><circle cx="320" cy="47" r="27" fill="#172f42"/><text x="320" y="54" fill="#fff" font-size="20" font-weight="600" text-anchor="middle">乙</text><line x1="359" y1="36" x2="539" y2="36" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="539" y1="36" x2="531" y2="32" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="539" y1="36" x2="531" y2="40" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><text x="449" y="28" fill="#09645e" font-size="15" font-weight="500" text-anchor="middle">4 / 秒</text><line x1="359" y1="58" x2="539" y2="58" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="359" y1="58" x2="367" y2="54" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><line x1="359" y1="58" x2="367" y2="62" stroke="#09645e" stroke-width="2" stroke-dasharray="none"/><text x="449" y="77" fill="#09645e" font-size="15" font-weight="500" text-anchor="middle">0.1 / 秒</text><circle cx="578" cy="47" r="27" fill="#09645e"/><text x="578" y="54" fill="#fff" font-size="20" font-weight="600" text-anchor="middle">丙</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>误差来源</th>
+<th>同时允许的范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四个速率</td>
+<td>各自上下浮动 5%，一次实验内固定</td>
+</tr>
+<tr>
+<td>两档等待时间</td>
+<td>短 0.09 至 0.11 秒，长 1.99 至 2.01 秒</td>
+</tr>
+<tr>
+<td>初态制备</td>
+<td>偏离必从甲开始的总变差至多 1%</td>
+</tr>
+<tr>
+<td>末端判读</td>
+<td>两档各自发生判读翻转的概率至多 1%</td>
+</tr>
+</tbody>
+</table>
+<h3>覆盖整个误差范围</h3>
+<p>对最近邻链，可以让两条有序的路径在相遇后共同运动。加快向右的跳转并减慢向左的跳转，过程会更靠右。从最左态出发，处于丙的概率也随时间不减。求短档错误上界时取最快向右的速率与最长短档。求长档成功下界时反向取值。</p>
+<p>用泊松级数与有理数余项验证，甲出发时，短档落在丙的概率小于 0.060311，长档大于 0.947002。初态误差最坏只会把短档错误增加 0.01，长档从其他起点出发不会更差。再扣掉读出误差，</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>A</mi><mo>&#x0003E;</mo><mfrac><mrow><mn>1</mn><mo>&#x02212;</mo><mn>0.060311</mn><mo>&#x02212;</mo><mn>0.01</mn><mo>&#x0002B;</mo><mn>0.947002</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&#x02212;</mo><mn>0.01</mn><mo>&#x0003D;</mo><mn>0.9283455</mn><mo>&#x0002E;</mo></mrow></math></div>
+<p>在相同假设下，初始预算低于 5.707，等先验平均跳数小于 1.639。这个跳数是平均值，单轮没有固定上限。</p>
+<p class="cl"><strong>适用条件</strong>　正向与反向独立取值，但实际时间安排、装置参数和制备过程不能泄露标签。若出现额外连边、时间依赖速率或读出干扰，须重新核验。完整证明与脚本在 cert 目录。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>08</b>　/　13</span></footer></section><section class="sheet n9" id="page9"><header><b>AFTER THE LAST CHANGE</b><span>数字实现　 /　 有限资源计时</span></header><main><h2><span class="num">09</span>一字节的数字实现</h2>
+<p>将第 8 页的名义三态生成元按 0.01 秒计算一次转移矩阵。每步用一个独立均匀的 32 位随机字，在当前行的两个整数阈值处切分。这样执行时只需比较整数。表中每一行之和为 2³²，列出的数字是转向各态的随机字个数。</p>
+<table>
+<thead>
+<tr>
+<th>当前</th>
+<th style="text-align:right">到甲</th>
+<th style="text-align:right">到乙</th>
+<th style="text-align:right">到丙</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲</td>
+<td style="text-align:right">4,168,342,978</td>
+<td style="text-align:right">124,111,758</td>
+<td style="text-align:right">2,512,560</td>
+</tr>
+<tr>
+<td>乙</td>
+<td style="text-align:right">20,685,293</td>
+<td style="text-align:right">4,107,376,763</td>
+<td style="text-align:right">167,911,240</td>
+</tr>
+<tr>
+<td>丙</td>
+<td style="text-align:right">10,469</td>
+<td style="text-align:right">4,208,250</td>
+<td style="text-align:right">4,290,748,577</td>
+</tr>
+</tbody>
+</table>
+<p>为维持平衡权重 1 ∶ 6 ∶ 240，成对选取正反向计数。202 步内累计的总变差误差小于 0.000004767。以 100 Hz 驱动，考虑任意初相、频率误差不超过千分之一及第 8 页的时间窗，短档取 8 至 12 步，长档取 198 至 202 步。整数程序逐项核验 25 种组合，最低平均正确率高于 94.53718%。这里用名义转移矩阵，不能再直接叠加第 8 页的速率误差保证。</p>
+<h3>在主机上让它按实时时刻运行</h3>
+<p>C99 内核复位到甲，每个外部节拍更新一次。到选定时刻锁存，允许判别器读出一次，随后拒绝再次读出，直到下次复位。状态和锁存控制合计占一字节，阈值表占 24 字节。随机源、驱动程序及数据存储另外计算。</p>
+<table>
+<thead>
+<tr>
+<th>检查</th>
+<th>实际结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预定样本</td>
+<td>32 批，每批 64 只，独立等概率决定短长</td>
+</tr>
+<tr>
+<td>运行</td>
+<td>224,920 次状态更新，6,400 个批次节拍</td>
+</tr>
+<tr>
+<td>时限</td>
+<td>无一步跨过下一时限，批次步结束最大延迟 0.6832 毫秒</td>
+</tr>
+<tr>
+<td>末态核对</td>
+<td>2,048 条均与随机字和阈值重放结果一致</td>
+</tr>
+<tr>
+<td>判断</td>
+<td>1,957 / 2,048 正确，约 95.56%</td>
+</tr>
+</tbody>
+</table>
+<p class="cl"><strong>这项测试证明了什么？</strong>　它检验程序能否按指定节拍运行、能否只从末态完成判断。主机供给了节拍和随机数。没有测量独立芯片的功耗，也无法用它检验宇宙中是否存在绝对时间。</p>
+<p>程序及整数检验见 digital。实时时限、锁存记录、随机输入和预先固定的规则见 live。源码可重建，不随包分发编译出的动态库。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>09</b>　/　13</span></footer></section><section class="sheet n10" id="page10"><header><b>AFTER THE LAST CHANGE</b><span>统计检验　 /　 有限资源计时</span></header><main><h2><span class="num">10</span>黑箱里至少需要多少个状态？</h2>
+<p>假定有人声称一只钟满足第 2 页模型，只有两个内部状态。可以在看不到内部跳转的情况下检验这个说法。先统一制备方式，再独立掷公平硬币选择短长。最终的分类规则必须在验证前锁定。</p>
+<h3>先让待检验的模型占足优势</h3>
+<p>真实短档在 0.09 至 0.11 秒，长档在 1.99 至 2.01 秒。要排除两态模型，就取最容易分开的 0.09 和 2.01 秒。此时两态上确界约为 91.28982%。用 4,096 次独立判断，事先分别给两项单侧检验 2.5% 的误报额度。</p>
+<table>
+<thead>
+<tr>
+<th>要排除的说法</th>
+<th style="text-align:right">答对至少几次才通过</th>
+<th style="text-align:right">本次结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可由上述两态模型解释</td>
+<td style="text-align:right">3,775</td>
+<td style="text-align:right">3,913</td>
+</tr>
+<tr>
+<td>正确率至多 91%</td>
+<td style="text-align:right">3,764</td>
+<td style="text-align:right">3,913</td>
+</tr>
+</tbody>
+</table>
+<p>这一组与第 9 页的实时 C 程序分开采集。先采 64 对主机等待时间，再用独立随机流产生标签和跳转路径。每条路径只取所选时刻的状态。64 对等待时间均未出界，软件仿真判对 3,913 / 4,096，约 95.53%。这是对已知三态模型的试验流程核验。</p>
+<p class="cl"><strong>如何解释拒绝结果？</strong>　在约定条件下，数据与两态解释不相容。若存在隐藏的外部时钟、状态影响采样时间、依赖历史的跳转或标签泄漏，必须先排查这些因素。测试本身无法唯一确定黑箱的物理结构。</p>
+<h3>让数据自己学会哪个状态表示长</h3>
+<p>对这 4,096 条数据再做一次事后分析。用前 2,048 条配对记录学得“甲乙判短，丙判长”，在后 2,048 条验证中答对 1,952 条，正确率 95.3125%。若把长短含义对调，成绩只剩 4.6875%。</p>
+<p>验证集中恰有 998 个丙和 998 个长档。保持这两个计数不变，只重排配对，就能构造出正确率为 50% 或 100% 的记录。因此只有一堆没有时长标签的读数，仍然缺少校准证据。</p>
+<p>正式统计程序在 experiment。原始记录在 bench。事后分类分析在 learning。同一组数据没有被计作两次独立重复。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>10</b>　/　13</span></footer></section><section class="sheet n11" id="page11"><header><b>AFTER THE LAST CHANGE</b><span>模拟电路　 /　 有限资源计时</span></header><main><h2><span class="num">11</span>另一条实验路线，只读一次电压</h2>
+<p>给电容充电，断开充电支路，等规定的时间后只读一次电压。电容放电越久，末态电压越低。这个实验能检验一次末态读数是否足以分清两种时长，内部状态是连续电压，不能把它当作三态钟。</p>
+<div class="visual"><svg role="img" aria-label="含容差的两档电压区间" viewBox="0 0 640 125" xmlns="http://www.w3.org/2000/svg"><title>含容差的两档电压区间</title><text x="6" y="20" fill="#172f42" font-size="15" font-weight="650" text-anchor="start">名义末态电压</text><text x="630" y="20" fill="#506875" font-size="13" font-weight="500" text-anchor="end">带容差的读数范围用粗线表示</text><text x="6" y="56" fill="#172f42" font-size="15" font-weight="500" text-anchor="start">0.1 秒</text><line x1="120.25" y1="51" x2="608.5" y2="51" stroke="#c1d4d6" stroke-width="2" stroke-dasharray="none"/><line x1="440.635" y1="51" x2="594.24" y2="51" stroke="#09645e" stroke-width="9" stroke-dasharray="none"/><circle cx="519.2680499999999" cy="51" r="7" fill="#fff"/><circle cx="519.2680499999999" cy="51" r="5" fill="#09645e"/><text x="6" y="91" fill="#172f42" font-size="15" font-weight="500" text-anchor="start">2 秒</text><line x1="120.25" y1="86" x2="608.5" y2="86" stroke="#c1d4d6" stroke-width="2" stroke-dasharray="none"/><line x1="121.49" y1="86" x2="175.43" y2="86" stroke="#09645e" stroke-width="9" stroke-dasharray="none"/><circle cx="147.79194999999999" cy="86" r="7" fill="#fff"/><circle cx="147.79194999999999" cy="86" r="5" fill="#09645e"/><line x1="329.5" y1="31" x2="329.5" y2="101" stroke="#ad4625" stroke-width="1.7" stroke-dasharray="4,2"/><text x="329.5" y="118" fill="#ad4625" font-size="14" font-weight="500" text-anchor="middle">阈值 1.30 V</text><text x="128" y="118" fill="#506875" font-size="14" font-weight="500" text-anchor="middle">0 V</text><text x="593" y="118" fill="#506875" font-size="14" font-weight="500" text-anchor="middle">3 V</text></svg></div>
+<p>设计采用隔离低压 3.00 V，预充与复位各经 10 kΩ、持续 0.20 秒。等待期间电容 1 µF，放电电阻 680 kΩ，常接等效输入电阻 10 MΩ 的探头。名义时间常数约 0.6367 秒。将电压除以 1 V 后，名义衰减为</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>V</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mi mathvariant="normal">V</mi><mo>&#x02248;</mo><mn>2.95361</mn><mspace width="0.167em" /><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>t</mi><mo>&#x0002F;</mo><mn>0.636704</mn></mrow></msup><mspace width="2em" /><mo stretchy="false">&#x00028;</mo><mi>t</mi><mtext>&#x000A0;</mtext><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mtext>&#x000A0;</mtext><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">s</mi></mrow><mo stretchy="false">&#x00029;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<table>
+<thead>
+<tr>
+<th>读取时刻</th>
+<th style="text-align:right">ngspice 47 仿真</th>
+<th style="text-align:right">含容差的读数范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1 秒</td>
+<td style="text-align:right">2.52431 V</td>
+<td style="text-align:right">2.017 至 3.008 V</td>
+</tr>
+<tr>
+<td>2 秒</td>
+<td style="text-align:right">0.12769 V</td>
+<td style="text-align:right">−0.042 至 0.306 V</td>
+</tr>
+</tbody>
+</table>
+<p>读数至少 1.30 V 判短，其余判长。负下界来自允许的读出误差。按 rc/README.md 指定的元件、时间窗和测量条件，离阈值至少有 0.717 V 余量。独立电路仿真与解析结果一致。实物仍须校准漏电、复位残压、触点反跳、探头负载和介质吸收。</p>
+<h3>在哪里测能耗？</h3>
+<p>每轮 RC 支路名义电源输入约 11.51 µJ，已包含电容预存的约 4.36 µJ。若用两只额定 140 mW 的继电器，各吸合 0.20 秒，线圈就另需约 56 mJ。用这些器件时，线圈的估算值约为支路输入的 4,900 倍。</p>
+<p>接线、元件资料、分支能耗、校准和验收表在 rc。若任何一项能量缺测，程序保留未知。待实测完整后，再报告整机每轮能耗。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>11</b>　/　13</span></footer></section><section class="sheet n12" id="page12"><header><b>AFTER THE LAST CHANGE</b><span>测量回放　 /　 有限资源计时</span></header><main><h2><span class="num">12</span>真实放电记录能不能辨认时长？</h2>
+<p>采用 <a href="https://zenodo.org/records/19221698">Hanschek 等的超级电容测量数据，Zenodo v1.0</a>。这批数据来自六个品牌共 18 只标称 25 F 的器件。每只器件都以公开记录的峰值时刻为起点。取 0.1 秒和 2 秒处的实测行，不在两点之间插值。</p>
+<h3>校准与验证按器件分开</h3>
+<p>用每个品牌的第 1 只器件校准，另外两只分到短、长两档。主分析中每只验证器件只交出一个末端读数。额定电压是事先已知的器件参数。将读数除以额定电压，用校准组两档均值的中点约 0.932737 作阈值。低于阈值就判长。</p>
+<div class="visual"><svg role="img" aria-label="六品牌各两只验证电容的归一化电压读数" viewBox="0 0 640 166" xmlns="http://www.w3.org/2000/svg"><title>六品牌各两只验证电容的归一化电压读数</title><text x="5" y="17" fill="#172f42" font-size="15" font-weight="650" text-anchor="start">验证器件读数 / 额定电压</text><circle cx="433" cy="12" r="5" fill="#09645e"/><text x="448" y="17" fill="#09645e" font-size="13" font-weight="500" text-anchor="start">短档</text><circle cx="528" cy="12" r="5" fill="#ad4625"/><text x="543" y="17" fill="#ad4625" font-size="13" font-weight="500" text-anchor="start">长档</text><text x="5" y="43" fill="#172f42" font-size="13" font-weight="500" text-anchor="start">Eaton</text><line x1="126" y1="39" x2="607" y2="39" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><circle cx="563.3635000000004" cy="39" r="5" fill="#09645e"/><circle cx="222.10276666666664" cy="39" r="5" fill="#ad4625"/><text x="5" y="61" fill="#172f42" font-size="13" font-weight="500" text-anchor="start">Kyocera</text><line x1="126" y1="57" x2="607" y2="57" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><circle cx="229.23580000000038" cy="57" r="5" fill="#ad4625"/><circle cx="561.3080333333335" cy="57" r="5" fill="#09645e"/><text x="5" y="79" fill="#172f42" font-size="13" font-weight="500" text-anchor="start">Maxwell</text><line x1="126" y1="75" x2="607" y2="75" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><circle cx="547.6482666666668" cy="75" r="5" fill="#09645e"/><circle cx="208.68426666666693" cy="75" r="5" fill="#ad4625"/><text x="5" y="97" fill="#172f42" font-size="13" font-weight="500" text-anchor="start">Sech</text><line x1="126" y1="93" x2="607" y2="93" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><circle cx="210.98099999999985" cy="93" r="5" fill="#ad4625"/><circle cx="554.9019333333334" cy="93" r="5" fill="#09645e"/><text x="5" y="115" fill="#172f42" font-size="13" font-weight="500" text-anchor="start">Vishay</text><line x1="126" y1="111" x2="607" y2="111" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><circle cx="528.3062" cy="111" r="5" fill="#09645e"/><circle cx="175.5617999999999" cy="111" r="5" fill="#ad4625"/><text x="5" y="133" fill="#172f42" font-size="13" font-weight="500" text-anchor="start">Würth</text><line x1="126" y1="129" x2="607" y2="129" stroke="#c1d4d6" stroke-width="1" stroke-dasharray="none"/><circle cx="179.53799999999944" cy="129" r="5" fill="#ad4625"/><circle cx="526.8157777777773" cy="129" r="5" fill="#09645e"/><line x1="377.86381070000004" y1="26" x2="377.86381070000004" y2="141" stroke="#506875" stroke-width="1.5" stroke-dasharray="3,3"/><text x="377.86381070000004" y="158" fill="#172f42" font-size="14" font-weight="500" text-anchor="middle">阈值 0.932737</text><text x="130.0" y="158" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">0.88</text><text x="224.00000000000009" y="158" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">0.90</text><text x="505.99999999999983" y="158" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">0.96</text><text x="599.9999999999999" y="158" fill="#172f42" font-size="13" font-weight="500" text-anchor="middle">0.98</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>检查方式</th>
+<th style="text-align:right">结果</th>
+<th>可以怎样解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按额定电压归一化</td>
+<td style="text-align:right">12 / 12</td>
+<td>这一批留出器件均判对</td>
+</tr>
+<tr>
+<td>直接用伏特值</td>
+<td style="text-align:right">11 / 12</td>
+<td>共用阈值会受器件规格影响</td>
+</tr>
+<tr>
+<td>去掉标记冲突品牌后重新校准</td>
+<td style="text-align:right">10 / 10</td>
+<td>主要结果不依赖该品牌</td>
+</tr>
+</tbody>
+</table>
+<p>原记录中 Würth 的三个文件名与分类字段有冲突。保留主结果并另报排除结果。各次分析共享样本，不能把分子分母相加。数据来自同一测量项目，样本少，选择短长的顺序固定，不能由 12 次全对推出未来设备也是 100%。</p>
+<p class="cl"><strong>证据范围</strong>　这是公开恒流放电记录的回顾性检验。它没有验证第 11 页那块待搭建的电路，也没有测量第 8 页三态链的自由能代价。</p>
+<p>数据署名为 Andreas J. Hanschek、Simon Dusini、Gerald Tatschl、Andrada Horn、Petar Grbovic，2026，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 摘录与计算。完整来源、选点、摘要校验与重放见 field。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>12</b>　/　13</span></footer></section><section class="sheet n13" id="page13"><header><b>AFTER THE LAST CHANGE</b><span>研究边界　 /　 有限资源计时</span></header><main><h2><span class="num">13</span>这些结论怎样回到最初的问题？</h2>
+<p>一只钟既可能没有变化，也可能一直跳动却不留下可用的时长线索。前者涉及物理事实，后者涉及观察方式。我们现在能明确计算，在指定的观察方式下，何时记录足以区分两个时间假设。</p>
+<h3>可以落实的三条结论</h3>
+<p class="cl"><strong>选择结构。</strong> 给定时长和目标准确率，先用状态数上限排除不可能的设计。第 5 页的状态数公式要求速率和初始预算可以自由提高。若系统有外部振荡器、能看跳转轨迹、内部状态连续，需重新选模型。</p>
+<p class="cl"><strong>选择预算。</strong> 对固定的设备清单，能精确写出最优制备分布的形式。对任意有限状态数，已得资源量级与必要界。若只知道预算位于上下界之间，软件应保留未知。不能把某次搜索中最好的装置当成全局定理。</p>
+<p class="cl"><strong>选择证据。</strong> 一次存下的读数需要校准。互相矛盾的因果解释有时产生同一组记录。应先指出新测量在不同解释下会出现什么差别，再去增加数据量。</p>
+<h3>和之前的四态反例有什么关系？</h3>
+<p><a href="https://github.com/gggfg18/after-the-last-change/blob/4d66f93374e8f0cd70fc5ec84a89ae44a3dc2d50/CONJECTURE.md">原猜想</a>问的是最早能在哪笔预算上超过最好的两态钟。<a href="https://github.com/gggfg18/after-the-last-change/releases/tag/four-state-v1">四态反例</a>和<a href="https://github.com/gggfg18/after-the-last-change/releases/tag/rational-clock-v1">有理数补篇</a>给出四态能先于三态胜出的论证。这里问达到 91% 需要几个状态。两个优化目标不同，所得结论可以同时成立。四态是否已达到全局最低胜出预算仍待研究。</p>
+<h3>热寂与绝对零度</h3>
+<p>以上推导没有把宇宙视为一只有限可逆钟。即使局部系统平衡，个别事件仍可发生。要从宇宙演化推出计时失效，至少要给出可访问区域、可用自由能随时间的界、记录的保存与读出方式。若这些条件无法独立检验，现阶段只能给出条件结论。本文没有推出时间会终止、绝对零度必须覆盖宇宙或宇宙膨胀决定了冷却极限。</p>
+<p>相关研究　<a href="https://arxiv.org/abs/1906.07564">最小钟</a>　·　<a href="https://arxiv.org/abs/1902.04857">热弛豫相对熵界</a>　·　<a href="https://arxiv.org/abs/2203.11501">热力学与动力学不确定性关系</a>　·　<a href="https://arxiv.org/abs/2406.19450">持续观察时的计时界</a></p>
+<p>本地套件含计算器、完整数学推导、源代码和原始测试记录。先读 README.md，再按需要检查各分支。</p>
+</main><footer><span>有限资源计时　·　数学与实验手册　·　本地研究稿</span><span><b>13</b>　/　13</span></footer></section></body></html>

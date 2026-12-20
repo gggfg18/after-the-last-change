@@ -1,0 +1,77 @@
+
+## closed-grain/gravity_test.py   d20ab8e400ef6f45bfa752b996c060b2c90ae68c958d3d271dc06d36f6836a80
+eta, kappa, r_final, a0, v0, z0, R0 0.18 1 0.948720178 [1.028093708, 0.009919092, 0.5, 0.182911765]
+eta, kappa, r_final, a0, v0, z0, R0 0.55 3.5 0.876088057 [1.076215473, 0.047702464, 0.5, 0.580594303]
+eta, kappa, r_final, a0, v0, z0, R0 1 2 0.816496581 [1.126070959, 0.05429806, 0.5, 1.081337224]
+eta, kappa, r_final, a0, v0, z0, R0 1 2 0.816496581 [1.126070959, 0.05429806, 0.5, 1.081337224]
+delta t_cut a_cut z_cut 0.005 4.03136295 0.25 0.99999813
+delta t_cut a_cut z_cut 0 8.0 1.22466749 0.99988918
+delta t_cut a_cut z_cut -0.005 5.64816672 3.3 0.98471948
+sign, times, slopes, predicted slope -1 [2.83973, 4.86728, 6.86686, 8.86176, 10.85597] [0.88055, 0.86841, 0.86637, 0.86607] 0.86603
+sign, times, slopes, predicted slope 1 [2.78014, 4.80406, 6.80325, 8.79811, 10.79231] [0.87898, 0.86824, 0.86636, 0.86607] 0.86603
+
+## closed-grain/ordinal_test.py   3da599399e359a4d95d23f56b380f90e0261361db3d6894548e1fbabefee6eae
+CF65-72: rotated countdown, alternating dark states, exact stop windows, compact tail and projected escape bounds attained
+CF65: exact 0 through 10 successor counts verified against a binary tree with noncommuting effects
+CF72 nonlinear check: three points rule out any common linear termination effect
+
+## closed-grain/recurrence_test.py   0d9005b0607ff7f4b954cd78f84a7ee9e1290d957815ae6e3b9b317306497c0f
+CF05–06: delta=0.025 first-crossing prefixes=26 bad overlap=0.044490513 unmatched=0.003149898
+CF05–06: delta=0.050 first-crossing prefixes=28 bad overlap=0.003379546 unmatched=0.003149898
+CF05–06: delta=0.100 first-crossing prefixes=13 bad overlap=0.000516232 unmatched=0.003149898
+CF07–10: finite translated maxima and exact cyclic example checked.
+CF11: coherent spectral truncation, pure and mixed states checked.
+CF12: Kraus completeness and all two-piece count refinements verified.
+CF13–14: d=5 p=0.101522307 sum lower=0.00027912 sum trace=3.68357306
+CF13–14: d=12 p=0.101522307 sum lower=0.30175382 sum trace=10.02660113
+CF13–14: d=32 p=0.101522307 sum lower=0.54998668 sum trace=26.14130091
+
+## closed-grain/seed_test.py   b57b2c6898877cdcadf6fb74782a9c5b21252b971249b0e7800462b0327b2d2f
+CF59-60: generator, drift, absorbing states, hitting moments and finite-horizon bound checked.
+N=   128  endpoint CF error=0.01866425  joint CF error=0.05597979  max L2 bound=0.21711905
+N=  2048  endpoint CF error=0.00190736  joint CF error=0.00568160  max L2 bound=0.05332828
+N= 32768  endpoint CF error=0.00016480  joint CF error=0.00021087  max L2 bound=0.01327739
+N=131072  endpoint CF error=0.00004690  joint CF error=0.00008746  max L2 bound=0.00663845
+CF61-62: seeded time inversion max finite-CDF error=0.00664560  simultaneous DKW bound=0.03730639
+
+## closed-grain/unitary_test.py   2e8a6b60edba6301c73f6f99c6fead1560309c38a428644ee5a1a22412884646
+CF15-22: radial bounds, Cauchy Fourier law, joint cutoff=2.7565530
+CF23-27: four exact disturbance saturations, 36 Poisson integrals and interval bounds
+CF29-36: field coefficients, Einstein components, identical averages, common-noise defect and independent control checked.
+
+## causal-end/flow_test.py   c7a9f5f2f7e8f095f9234bc5439bec2fb6fa5fa303a3354b8e4de9ff200efc54
+CE23-30: total variation, flow defect and limit error on final order [[0.9999674, 1.6447254, 0.685663], [0.6313701, 0.1058807, 0.0473255], [0.0989112, 0.0104989, 0.0047598], [0.0104362, 0.0010535, 0.0004784], [0.000105, 1.05e-05, 4.8e-06]]
+CE31-32: exact affine identity, first eight weighted leaf arrivals, omitted left-tail bound 3.05e-16 and terminal sample max weight 5.56e-06
+
+## causal-end/geometry_test.py   6b4cee57853fc5c3aed190de65eb620056981199912f64e35e0f20ce30ab340a
+past Einstein, wave, KG, volume density and DEC pass; minimum sampled (rho-|p|)/rho = 0.666666
+A Einstein, wave, KG, volume density and DEC pass; minimum sampled (rho-|p|)/rho = 3.103658e-11
+B Einstein, wave, KG, volume density and DEC pass; minimum sampled (rho-|p|)/rho = 0.6666658
+Common flat departure, force ratios and opposite proper-time tails pass
+S3 frontier E[M] exact 1.87977967 sampled 1.88825000; P(greatest) exact 0.39447942 sampled 0.39066667
+beta 1.75 E[M0] A 30.06961630 B 1.27637236; moment and inverse checks pass
+beta 2.00 E[M0] A 1.87977967 B 1.87977967; moment and inverse checks pass
+beta 2.25 E[M0] A 1.11426038 B 10.23253170; moment and inverse checks pass
+
+## causal-end/graph_test.py   2cb1fe4726d97f6316c88a75a803414b6d9220fb297a09f42c667ea6b079bdb0
+Support: d steps, sharp shift, two Kraus operators and a dark block
+Transport: forward and backward path sums, budgets, source correction
+Lanes: exact heavy tails and phase predictions, one collector and two ring variants
+Sharp window: distances 0 through d-2 cost one vertex each, d-1 has divergent mean
+Width three: unweighted CP transport, exponential powers, failure of affine row normalisation
+
+## causal-end/silent_test.py   ec872beafcf4dd160539c18cf946f0478c520bf00226c16b9653c3473a60e8ef
+Silent quantum paths: depths 0..9, 61 positive sums, and persistent dark weight checked independently.
+Anchored bit paths: 4096 words and all forced suffix lengths 1..11 checked; no claim of equal finite conditional laws.
+Marked support graphs d=1: 1/7 satisfy the closed-class criterion; independent stationary/walk test agrees.
+Marked support graphs d=2: 181/961 satisfy the closed-class criterion; independent stationary/walk test agrees.
+Marked support graphs d=3: 276535/2048383 satisfy the closed-class criterion; independent stationary/walk test agrees.
+Only finite algebra and support checks; infinite-history claims require proofs.
+
+## causal-end/stop_test.py   592ffe7fc72dd46cf68ef22439d23cf6b071f7338ca712dc3262da400ba0ca0c
+alpha times proper duration to collapse 1.587404411767
+n=1 forward/backward IVP, constraint, dominant energy, conservation and reciprocal integral passed
+n=6 forward/backward IVP, constraint, dominant energy, conservation and reciprocal integral passed
+scaled cutoff 0.01, linear response time per log step 0.0730189248
+scaled cutoff 0.0001, linear response time per log step 0.0382764394
+scaled cutoff 1e-06, linear response time per log step 0.0221998245

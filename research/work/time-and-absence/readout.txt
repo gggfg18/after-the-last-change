@@ -1,0 +1,9 @@
+p = 1 | C = 0.45810729 | maximum sampled error 3.3306729952767715e-15
+  swap 0.25 recovery 1.5 max error 3.330670608568163e-15
+  swap 0.75 recovery 2.5 max error 3.330672796508259e-15
+  swap 1.125 recovery 3.25 max error 3.330672282356843e-15
+p = 2 | C = 1.01243264 | maximum sampled error 1.7208472983238426e-15
+  swap 0.25 recovery 1.5 max error 1.6653347727916349e-15
+  swap 0.75 recovery 2.5 max error 1.3877803525806768e-15
+  swap 1.125 recovery 3.25 max error 1.221245334965939e-15
+PASS: finite-grid partial traces, pulse, no pulse, recurrence. No infinite-time extrapolation.

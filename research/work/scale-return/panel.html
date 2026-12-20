@@ -1,0 +1,57 @@
+<aside id="compare">
+<style>
+#compare{max-width:850px;margin:18px auto;background:#103b41;color:#e1f2ee;padding:clamp(19px,5vw,48px);border-top:5px solid #cea163}
+#compare header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;color:#9ed7ca;letter-spacing:1px}
+#compare h1{color:#fffff3;font-family:inherit;font-size:clamp(24px,4vw,36px);margin-top:24px;border:none}
+#compare a{color:#f5d8a1}#compare svg{width:100%;display:block;margin:11px 0;border-radius:6px;background:#092f35}
+#compare .tune{display:grid;gap:18px;grid-template-columns:1fr 1fr}#compare output{color:#ffc77f;float:right;font-variant-numeric:tabular-nums}
+#compare input{width:100%;accent-color:#e7b67a;display:block;min-height:28px}
+#compare .stats{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin:18px 0}
+#compare .stats>div{border-top:1px solid #58867e;color:#b2d7d1;padding-top:9px;font-size:14px}
+#compare strong{font-weight:600;font-size:clamp(26px,5vw,38px);line-height:1.3;display:block;color:#f8d8a2;font-variant-numeric:tabular-nums}
+#compare small{display:block;color:#b2d7d1;font-size:14px}#compare nav{display:flex;flex-wrap:wrap;gap:0 1.4em;margin-top:16px;font-size:14px}
+@media(max-width:520px){#compare .tune{grid-template-columns:1fr;gap:4px}#compare .stats{gap:9px}#compare .stats>div{font-size:13px}}
+@media print{#compare{display:none}}
+</style>
+<header><span>最后一次变化之后　 /　 第 47 版补篇</span><span>SC13–14　·　SC27–32</span></header>
+<h1>原地已经静止，证据去了哪儿？</h1>
+<p>假设你知道照片拍在两个日期中的一个，机会各半。第一天是静止开始后 0.50 个时间单位。拖动滑块，试试能不能从远处找出一条线索。</p>
+<div class="tune">
+<label>两日间隔 Δ <output id="vGap" for="gap"></output><input id="gap" type="range" min="1" max="150" step="1" value="50"></label>
+<label>观察半径 c <output id="vRadius" for="radius"></output><input id="radius" type="range" min="0" max="250" step="1" value="50"></label>
+</div>
+<svg viewBox="0 0 580 214" role="img" aria-label="两个日期上，带走输入的粒子的位置概率密度。浅色范围表示可见区域。">
+<rect id="seen" x="26" y="8" width="0" height="172" fill="#2a5359"/>
+<g stroke="#4c7779"><path d="M26 83 H554 M26 174 H554"/></g>
+<path id="distA" fill="#72d7b6" fill-opacity=".86"/><path id="distB" fill="#e8b578" fill-opacity=".9"/>
+<g font-size="17" fill="#d3e9e4"><text x="34" y="33">较早</text><text x="34" y="126">较晚</text><text x="26" y="201" text-anchor="start">原点</text><text x="237" y="201" text-anchor="middle">1</text><text x="448" y="201" text-anchor="middle">2</text><text x="553" y="201" text-anchor="end">2.5</text></g>
+<path id="limit" stroke="#fff9ce" stroke-width="2" stroke-dasharray="4,3"/>
+</svg>
+<small>两条曲线表示带走原信号的粒子可能出现在哪里。竖线左边是看得见的范围。横轴为向右距离除以 N，图外仍可能有粒子。</small>
+<div class="stats" aria-live="polite"><div>区内只问一次位置<strong id="one"></strong></div><div>整条线的最优判断<strong id="all"></strong></div></div>
+<p id="meaning"></p>
+<small>左边只问粒子是否落在半径和第二个日期中较小的数以内。这是一个可达到的猜对率。右边允许查看所有轨道的全部资料。均为这套无环模型在尺度极限中的结果，初始分位没有另存。数值由方程计算，未代入现实宇宙的秒数。</small>
+<nav><a href="#SC01">从头读证明</a><a href="#SC31">最佳成功率</a><a href="Kept-Past-v47.html">前篇图解</a><a href="Proof-Register-v47a.html">累计清单</a></nav>
+<script>
+(()=>{
+const data=__MODEL__,by=id=>document.getElementById(id),fmt=x=>(50*(1+x)).toFixed(2)+'%'
+function surface(id,base,shift){
+ let p='M26 '+base
+ for(let j=0;j<=500;j++){
+  let z=data.z[Math.max(0,j-shift)],f=z?z*(1-z*z)*(1-2*Math.log(z))**2:0
+  p+=' L'+(26+528*j/500).toFixed(2)+' '+(base-16*f).toFixed(2)
+ }
+ by(id).setAttribute('d',p+' Z')
+}
+function render(){
+ let g=Number(by('gap').value),r=Number(by('radius').value)
+ by('vGap').textContent=(g/100).toFixed(2);by('vRadius').textContent=(r/100).toFixed(2)
+ surface('distA',83,100);surface('distB',174,100+2*g)
+ by('seen').setAttribute('width',528*r/250);by('limit').setAttribute('d','M'+(26+528*r/250)+' 8v172')
+ by('one').textContent=fmt(data.z[2*Math.max(0,Math.min(r-50,g))]);by('all').textContent=fmt(data.best[g])
+ by('meaning').textContent=r<=50?'两个日期里，所有粒子都已离开这片区域。就算再仔细检查里面的一切，猜对率也只有一半。':'如果看见粒子落在较晚那天还不可能出现的范围，就能确定是较早的那天。若没看见，就猜较晚的那天。右侧还能比较更远的位置和其他轨道。'
+}
+by('gap').oninput=by('radius').oninput=render;render()
+})()
+</script>
+</aside>

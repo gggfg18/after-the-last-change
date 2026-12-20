@@ -1,0 +1,37 @@
+family_test.py
+B1-B2, B9: PASS 36 signed mother runs incl. both endpoints
+B9: PASS 5 collapse quadratures below cosine bound
+B3, B6-B7: PASS tilted lapse, flat correction and moving negative part
+
+anisotropy_test.py
+D: PASS Koszul Ricci, momentum, spatial curvature derivative
+D: PASS 32 signed half-orbits, 361 points each, tail inequalities
+D: max |constraint|/Lambda = 7.86e-12, max |log(a_i/geometric mean)| = 0.0018
+
+momentum_test.py
+E1-E7: 128 tilted edges, both momentum signs, rescaling and rank bounds passed
+E8-E9: 128 windows x 2048 pulses, largest sampled H/delta = 0.32112664
+
+reflection_test.py
+G4–G7, G9  OK  exact rational reflection and conjugacy through order 12
+
+across_test.py
+F: 64 complements, spatial Dpi and mixed curvature
+H: pulse sums and retiming at 4 finite scales
+I: moving minima and uniform comparison, 12 scales
+J: 384 transition samples, 225000 inverse comparison steps, 99 composition bounds
+
+registry.py
+Preserved all previous 2240 records without change.
+References verified: 3269 files: 537
+All categories passed.
+All chapter links passed.
+Rendered chapters 328 math 54971
+2325 entries, search, routes and display checks passed.
+
+build.py
+Print margins [82, 118, 123, 118, 115, 64, 135, 52] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Across-Pasts-v34-Proofs 35 pages

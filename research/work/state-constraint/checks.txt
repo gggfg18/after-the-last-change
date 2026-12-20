@@ -1,0 +1,38 @@
+constraint_test.py
+gamma = 0 d(0,100) = 100.0000000 same static probability 1/6
+gamma = 1 d(0,100) = 5.2983424 same static probability 1/6
+gamma = 2 d(0,100) = 1.5607967 same static probability 1/6
+Pendulum, weighted radial operator, sectional curvature, local recovery and endpoint integrals verified.
+Finite network: three fluxes agree to 1e-11; a fourth differs by more than 1e-5.
+Neighbouring entries, finite tail False adapted chart False left/right 1.0000
+Neighbouring entries, finite tail False adapted chart True left/right 1.0000
+Neighbouring entries, finite tail True adapted chart False left/right 2.9883
+Neighbouring entries, finite tail True adapted chart True left/right 2.9883
+Local stretch retains a 0.08 shift with a flat reading error <= 0.08 exp(-1/delta^2).
+
+rank_test.py
+Open chain ratio 4.732050808; 145 labelled trees: dimension 2, positive site curvature.
+Square dimension 3; equal-energy blocks checked through n=12; qutrit order first differs at n=3.
+Torus: three distinct common points, order 0<2<1 versus 2<0<1 (exact).
+Simulated tolerance gates: quartic rank 15; all three squared gaps recovered.
+
+modular_test.py
+Direction: both common signs and zero pass. Mixed signs and K=rho fail.
+Anchored grid: 17 ratios, nullity 1 before normalization, f(x)=x.
+Single spectrum: matched mass >0.999999, TV <0.000045, |delta H|=276.
+weights=(1, 1, 1) r=0, generator zero, no visible wait.
+weights=(1, 2) r=1, dim(D)=[2], first=1, contrast=0.5, no readout -> blind.
+weights=(1, 2, 4) r=3, dim(D)=[2, 4, 6], first=3, contrast=0.0098396501, no readout -> blind.
+weights=(1, 1, 2, 2) r=4, dim(D)=[2, 4, 6, 8], first=4, contrast=0.00390625, no readout -> blind.
+weights=(1, 2, 2, 4) r=5, dim(D)=[2, 4, 6, 8, 10], first=5, contrast=0.00012860082, no readout -> blind.
+weights=(1, 2, 3, 4) r=6, dim(D)=[2, 4, 6, 8, 10, 12], first=6, contrast=1.1390625e-05, no readout -> blind.
+Choi, trace, equilibrium and doubled-space checks passed.
+
+build.py
+Section heights [872, 762, 677, 750, 775, 688, 762, 675, 873, 848, 818, 758, 754, 746, 721, 786, 742, 721, 687, 681, 790, 703, 753, 817, 779, 787, 835, 710, 760, 743, 784, 899]
+Pages 32
+Verified proof pages, register entries, formula layout, anchors.
+
+guide.py
+Print gaps [150, 50, 133, 121, 189] overflow [0, 0, 0, 0, 0]
+Guide routes, charts, viewport and five print pages verified

@@ -1,0 +1,11 @@
+@media print{
+ .sheet article p{line-height:1.65;margin:6px 0 9px}
+ #s3 td,#s6 td,#s3 th,#s6 th{padding:7px 10px}
+ #s4 svg{max-height:164px}
+ #s6 article p{line-height:1.6;margin-block:5px 8px}
+ #s6 article h3{margin-top:9px}
+ #s2 article p,#s5 article p{line-height:1.76}
+ #s6 blockquote{margin-block:10px;padding-block:10px;font-size:19px}
+ #s3 article h3{margin-top:11px}
+}
+@media screen and (max-width:500px){#s3 td,#s3 th{font-size:12px;padding-inline:3px;overflow-wrap:anywhere}}

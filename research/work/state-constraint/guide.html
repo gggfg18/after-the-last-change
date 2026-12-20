@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>静止以后，还有“下一刻”吗？ · 第 44 版</title><style>/*STYLE*/</style>
+<body><main>
+<article>
+<header><span>最后一次变化之后　/　第四十四版</span><b>01　问题</b></header>
+<div class="tag">先拿掉时钟，再拿掉预先画好的时间轴</div>
+<h1>静止以后，<br>还有“下一刻”吗？</h1>
+<p class="lead">假设整个宇宙只剩一张照片。有人说，这张照片只出现过一次。另一个人说，它又出现了一万次。照片本身，能让我们分出谁说得对吗？</p>
+<p>先别急着比较两张照片。说出“又出现”这三个字的时候，我们就已经给宇宙加上了某种先后，甚至给了它计数的能力。</p>
+<figure>
+<svg viewBox="0 0 570 165" role="img" aria-label="一次出现与四次相同出现，忘记出现次数与先后后都指向同一张状态表">
+<defs><g id="photo"><rect x="-27" y="-25" width="54" height="50" fill="#fffefa" stroke="#16635e" stroke-width="1.8" rx="4"/><circle cx="-8" cy="-7" r="6" fill="#ba5624"/><path d="M-21 15 L-4 0 4 7 11 -3 21 15Z" fill="#307976"/></g></defs>
+<use href="#photo" x="111" y="37"/><use href="#photo" x="111" y="126"/><use href="#photo" x="179" y="126"/><use href="#photo" x="247" y="126"/><use href="#photo" x="315" y="126"/>
+<g font-size="18" fill="#22494b"><text x="10" y="43">一次</text><text x="10" y="132">四次</text><text x="243" y="28">去掉次数与顺序</text><text x="510" y="142" text-anchor="middle">同一状态</text></g>
+<path d="M146 41 H350 Q389 41 413 74 M350 126 Q389 126 413 88 M410 81 H464 l-10 -7 m10 7 l-10 7" fill="none" stroke="#b65123" stroke-width="2.5"/>
+<use href="#photo" x="510" y="81"/></svg>
+<figcaption>图中的一排照片仅用来演示，抹去出现次数会丢失什么。它没有假设宇宙真的重复过四次。</figcaption>
+</figure>
+<div class="call"><b>答案取决于还剩哪一种区别。</b> 如果过去、距离、先后和所有可能后果都不能区分两次出现，给它们编号就没有增加可指认的物理内容。仅凭这一点，也无法证明时空在此结束。</div>
+<p>接下来给这张照片补回信息。每补一项，就检查一次它究竟能告诉我们什么。</p>
+<footer><a href="State-Constraint-v44-Proofs.html#NC02">NC02　证明从哪里开始</a><span>本地研究稿　·　01 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　同一份状态资料</span><b>02　路径长度</b></header>
+<h2 class="title">连长度有没有上限，都能算出相反答案</h2>
+<p>想象拿到一本完整的图册。每页有个配置编号 <i>q</i>。图册给出所有允许的量子态、每种配置的概率、每页上能问的静态问题。两套方程给出的图册一模一样。</p>
+<p>接着看一项新资料，稍微偏离允许态时，方程对这次偏离有多敏感。用同一套公式把这种敏感度换算成沿图册走的长度，结果分开了。</p>
+<figure><label>沿正支算到配置 Q <input type="range" min="0" max="12" step=".1" value="6" id="q"><output id="qval" for="q">6.0</output></label>
+<div class="legend"><span>甲　Q</span><span class="rust">乙　arctan Q</span></div>
+<div class="plot" id="length"></div>
+<div class="read" aria-live="polite"><span id="l1"></span><span id="l2"></span></div>
+<figcaption>横轴是配置编号，纵轴是按同一规则提取的长度。甲可以无限增大，乙永远小于 π/2。虚线标出了这个上限。单位没有换算成秒。</figcaption></figure>
+<h2>是不是有人把乙的后半截删了？</h2>
+<p>没有。两套方程都定义在整个实轴上，各自的自伴实现都唯一。真正不同的是图册外面的规则。在这个模型里，那部分规则可以改变路径长度，同时保持整本图册原样。</p>
+<div class="call"><b>这里排除的是一种反推。</b> 只凭所有允许态和共同静态读数，推不出唯一的长度。两套完整方程不同，没有让同一完整过去无故分叉。</div>
+<footer><a href="State-Constraint-v44-Proofs.html#NC13">NC13–28　推导与反演</a><span>本地研究稿　·　02 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　同一组端点资料</span><b>03　能否延续</b></header>
+<h2 class="title">走到北极，路就断了吗？</h2>
+<p>拿一只球，从赤道沿经线往北走。纬度到 90° 就没法再增大了。可你完全能穿过北极，沿另一边的经线走下去。第二个模型把各纬度的横向尺寸都缩成原来的八成，沿经线量出的距离却保持不变。</p>
+<figure><label>从赤道起的纬度 <input type="range" min="0" max="89" step="1" value="78" id="latitude"><output id="angle" for="latitude"></output></label>
+<div class="plot" id="poles"></div>
+<div class="read" aria-live="polite"><span id="ka"></span><span class="rust" id="kb"></span></div>
+<figcaption>画的是高维模型的子午剖面。圆点指同一纬度，横线表示横向半径。下方读数是两个互相垂直的横向方向组成的截面曲率，取单位半径。</figcaption></figure>
+<p>左边能平滑地补上北极。右边越靠近极点，横向弯曲越剧烈，曲率发散。若要求延拓后度规仍有连续二阶导数，右边就补不上这个点。</p>
+<p>两边连描述径向变化的方程都相同。再单独给它们加上时间维度，还能让两条径向自由落体路径经过相同的有限固有时才到达端点。结局依旧不同。</p>
+<div class="call"><b>走了多久，和还能不能走，是两道题。</b> 这个例子改了横向几何。若连完整空间拓扑和场方程都给定，就要回到各自的延拓定理判断。</div>
+<footer><a href="State-Constraint-v44-Proofs.html#NC22">NC22、NC29–31　端点检验</a><span>本地研究稿　·　03 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　回到猜想</span><b>04　静止起点</b></header>
+<h2 class="title">“刚刚停下”，本身就是一个区别</h2>
+<p class="lead">假如停下后真有一长段静止，那么静止的起点和静止中间的一点，至少在一件事上不同。</p>
+<figure>
+<svg viewBox="0 0 570 130" role="img" aria-label="入点前有变化，后来的点有一小段完全相同的过去"><path d="M10 34 C70 147 105 -6 171 60 C187 76 212 79 270 79 L552 79" stroke="#16635e" stroke-width="3.5" fill="none"/>
+<path d="M171 60 C187 76 212 79 270 79 M356 79 H454" stroke="#ba5624" stroke-width="4" fill="none" stroke-dasharray="5 5"/>
+<g stroke="#a04723" stroke-width="1.4"><path d="M270 43V106M454 43V106"/></g><g fill="#b44e20"><circle cx="270" cy="79" r="6"/><circle cx="454" cy="79" r="6"/></g>
+<g font-size="18" fill="#194947" text-anchor="middle"><text x="270" y="28">静止起点</text><text x="454" y="28">静止中间</text><text x="119" y="120">此前还在变</text><text x="383" y="125">此前已有一段静止</text></g></svg>
+<figcaption>示意图预先保留了过去与未来的方向。平滑停下可以有静止起点，仍然找不到最后一个还在变化的瞬间。</figcaption></figure>
+<dl><dt>如果过去也算物理关系</dt><dd>起点往前看，任意近处都还有变化。中间那一点往前看，至少有一小段完全静止。即使没有谁记住了它们，两处也不具有相同的过去。</dd>
+<dt>如果只剩相同读数</dt><dd>有一套模型能让所有指定读数永远归零，同时里面的摆和振子继续运动。必须先说明哪些关系算在内，再谈所有变化是否消失。</dd>
+<dt>如果连这些区别的可能都消失了</dt><dd>在只承认上述关系的解释下，“又过了一秒”就没有额外物理内容。把这种解释提升为时间本身不存在，仍需一条关于什么算作真实的独立原则。</dd></dl>
+<div class="call"><b>再往前一步</b>　如果只比较两个都已经静止很久的位置，附近别的可能历史还会留下区别吗？</div>
+<footer><a href="State-Constraint-v44-Proofs.html#NC54">第 44 版推导</a><a href="Proof-Register-v44.html#NC07">已证清单</a><a href="Orbit-Order-v43.html">上版导读</a><span>04 / 05</span></footer></article>
+<article>
+<header><span>最后一次变化之后　/　比实际历史多给一点</span><b>05　邻近的可能</b></header>
+<h2 class="title">附近还有别的停法，答案就会变</h2>
+<p>只看下图最下面那条线，整段读数都相同。现在让方程也告诉我们，其他可能历史会在哪里进入相同的静止状态。每个圆点是其中一次进入。上面的线代表不同的可能历史组。</p>
+<figure><label>显示至第几组 <input id="n" type="range" min="8" max="80" value="24" step="1"><output id="group" for="n"></output></label>
+<div class="legend"><button id="linear" aria-pressed="true">均匀分布</button><button id="bounded" aria-pressed="false">向左集中</button></div>
+<div id="compare"></div><div class="plot" id="histories"></div>
+<div class="read" aria-live="polite"><span id="left"></span><span id="right"></span></div>
+<figcaption>只画配置坐标 0 至 2，纵向间距为便于阅读已放大。合计从第 1 组数到所选组。均匀分布时两段计数比趋于 1 比 1，向左集中时趋于 3 比 1。两种图中实际历史完全相同。中点若有入点，则计在右段。</figcaption></figure>
+<p>这里没有让任何一只钟走动。只数其他历史的静止起点，就能比较两段的长短。推导还验证了，平滑地重画坐标不会改变这个极限比值。继续向右，第一种分布给无限的总长，第二种给有限的总长。</p>
+<p><b>这把尺子很脆弱。</b> 把差别藏到越来越靠近实际历史的地方，就能让两幅图在任何给定分辨率下几乎重合，总长却仍然一个有限、一个无限。</p>
+<div class="call"><b>回到你的强前提</b>　若连邻近的停法也不再留下区别，仅凭这些关系就定不出稳定的正段长。即使知道两点相隔多远，也还要解释，是什么要求世界一定再发生一件事。</div>
+<footer><a href="State-Constraint-v44-Proofs.html#NC55">NC55–64　证明与反例</a><a href="Proof-Register-v44.html#NC63">稳定性证明</a><span>05 / 05</span></footer></article>
+</main><script>/*SCRIPT*/</script></body></html>

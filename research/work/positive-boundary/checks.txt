@@ -1,0 +1,7 @@
+Nariai Ric=g, C^2=16/3, tidal eigenvalues (-1,0,0).
+boost 0.0, maximum chordal deviation 1.985048
+boost 0.8, maximum chordal deviation 1.929065
+boost 2.0, maximum chordal deviation 1.480226
+boost 4.0, maximum chordal deviation 0.294641
+boost 8.0, maximum chordal deviation 0.005456
+Boundary weights and inverse maps checked. No global rigidity claim from samples.

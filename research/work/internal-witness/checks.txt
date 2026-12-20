@@ -1,0 +1,77 @@
+law_test.py
+B2/B5: 180 dilation and flip checks, 9 finite channels, minimum common certificate 0.147292
+B3/B4: 35937 grid cases of absorption and persistence
+B6: 32 steps, spin rotation and dephasing bounds
+B7: 150 random operator inequalities and all 6 sharp rates 0.091751709536
+max |delta|/(1+max|reference|): compression=9e-16 gram=2.4e-15 optimal=0 orthogonal=1.11e-16 phase=1.1e-16 product=5.34e-16 rotation=1.68e-16 sequential=4.31e-16 sharp=1.02e-16 swap=9.87e-17 unital=3.33e-16 unitary=1.15e-16
+
+energy_test.py
+C1-C3: 19 padded shifts, 190 channel compositions; outer-edge homomorphism defect 1.0
+C5: a=0.5, half-line log integral 4.38960808, Poisson upper 4.38960808
+C5: a=1, half-line log integral 3.65891625, Poisson upper 3.65891625
+C5: a=2.5, half-line log integral 3.05081697, Poisson upper 3.05081697
+C4-C6: 120 normalized continuum tails, all strictly positive
+C7: stretched exponential, norm^2 0.297190389, m(1024) 2.96047e-24, bound 7.29022e-23
+C8: 3 strictly compressed spectral probes, 15 covariance checks, 120 sampled products
+C8: finite-rank proxy on range only, norm < 1e-10 at n=2048
+max |delta|/(1+max|reference|): coherent-flip=1.45e-16 compact-probe=7.79e-17 compression-eigenvalue=1.2e-16 covariance=4.62e-13 cut-normalization=6.02e-13 cut-probe=8.77e-14 defect-cocycle=0 dual=4.14e-17 dual-full=2.58e-17 finite-range=2.19e-16 first-moment=3.7e-17 full-line=7.63e-17 ideal-weight=1.85e-16 kraus=0 laplace=2.49e-14 modulus=4.78e-14 normalization=1.11e-16 orthogonal=7.4e-17 parseval=1.71e-16 positive-frequency=1.58e-13 quotient=0 restriction=0 section-adjoint=0 section-norm=0 section-product=8.34e-17 semigroup=0 symmetric=0 tail=8.07e-17 tail-ratio=2.22e-16 trace=3.17e-18 unital=0 vacuum=0
+
+instrument_test.py
+seed 405017
+D4-D5: 20 caps in one ball, 4 shells, coincident multiplicity 13, real span 40 -> 120, min/max 0.0203
+F1-F5: 33 phases, two-state readout versus all phases, 8-dimensional reset channel and unequal spectra
+G3-G4,G7: equal weight 0.000243961898, 5 budget-preserving settings, 245 one-particle transfers
+I2-I3: 225 random inputs, 2533 projection probes, max double-commutator ratio 1.000000
+I4: 3 orbit radii, 8 tolerances, 1560 weak-read checks
+absolute max 5.04e-10, excluding finite differences 3.56e-15
+Samples only. No numerical verdict on the infinite-dimensional algebra or Baire genericity.
+
+copy_test.py
+H2-H4,H7: 18 states, 93 offsets, 15 compatible history projectors, 3 laws
+H5,H6: full tensor product dimension 125 N 2 positive local terms, both source symbols
+H5,H6: full tensor product dimension 625 N 3 positive local terms, both source symbols
+H6,H7: 8 chains, 520 times, 80 window boundaries
+absolute max 9.1e-15
+Finite tests only. No branch sampled or time control supplied to the model.
+
+phase_test.py
+Certified with integer endpoints. N=4096 K=2048 d=20
+Alias < 1e-30, sum n^2|c| tail < 4e-14, sum n^3|c| tail < 8e-11
+D(0,pi) in (4.285e-6,4.292e-6). Success in (.5000021425,.500002146)
+All phase pairs D < 8.909e-6. Distance to product < 8.952e-6
+First-mode signal in (6e-8,6.1e-8). These are accessible-statistic bounds.
+Finite checks passed: 195 shifted kernels, 17 number blocks, 9 angles, product likelihoods and a conditional phase statistic.
+
+rare_test.py
+Certified with integer endpoints. N=4096 K=2048 d=20
+Alias < 1e-30, sum n^2|c| tail < 4e-14, sum n^3|c| tail < 8e-11
+D(0,pi) in (4.285e-6,4.292e-6). Success in (.5000021425,.500002146)
+All phase pairs D < 8.909e-6. Distance to product < 8.952e-6
+First-mode signal in (6e-8,6.1e-8). These are accessible-statistic bounds.
+1-z in [0.000000491435718178, 0.000000491435718348]
+10 deg, cap certificate r=1233635755, log10 p in [-907811903.3397, -907811903.2128]
+  loose certificate r=7318175782, log10 p in [-5385323095.5872, -5385323094.8348]
+  ln(100)/(-ln Q) in [1233635755.3909, 1233635755.8144]
+1 deg, cap certificate r=123053861491, log10 p in [-90553277584.3321, -90553277571.6829]
+  loose certificate r=857261704682, log10 p in [-630844543766.4450, -630844543678.3242]
+  ln(100)/(-ln Q) in [123053861449.3743, 123053861491.6092]
+8 complete small-shell POVMs, 96 density tests and 72 cap integrals passed.
+All large-r counts are sufficient for 99 percent conditional coverage, not minimum counts or unconditional success guarantees.
+
+restart_test.py
+J2: 4096 directed graphs, 16384 sector cases; unreachable, 0, 1, 2, 3 permitted jumps: [3072, 4096, 6144, 2688, 384]
+
+registry.py
+Preserved all previous 2694 records without change.
+References verified: 3705 files: 599
+All categories passed.
+All chapter links passed.
+Rendered chapters 390 math 60382
+2761 entries, search, routes and display checks passed.
+
+build.py
+Print margins [36, 118, 58, 95, 126, 137, 64, 54] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 3 expected 3
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Inner-Witness-v40-Proofs 30 pages

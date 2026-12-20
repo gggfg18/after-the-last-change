@@ -1,0 +1,56 @@
+causal_test.py
+B: 18 lifted arcs, 5501 times each, flat pole versus immediate restart
+B: max error in length, parameter integral and boost 1.02e-13
+
+material_test.py
+C6-7: 18 label evolutions, 918 samples, mode/flux error 1.323e-12
+C2-5, C8: 144 points, first-order residual 1.269e-09, extra source 0.082420
+C7: anisotropic first harmonics and 2112 point recoveries including a mode zero
+
+symp_test.py
+D2-6: two tilted joins, 41 weights, 3 exponents, 5 moving cutoffs
+D7: 8 signed backgrounds, seven exact initial tangents, ranks 2 and 6,
+    16 half-orbits x 21 slices, max absolute pairing drift below 1e-8
+
+order_test.py
+E4: 48 rational height pairs, reversed limits (0.613795, 0.754086), (0.675376, 0.564350)
+E3: 90 paired data, 153 rational interpolation sites, slope and order verified
+
+curvature_record_test.py
+G: 60 full loops, two orientations and stretched stages, 30 receiver solutions
+J: rational roots 0, 7/8, 1; U=0, 1029/1024, 1; U''=14, -7/4, 2
+J: 54 branches in two ODE representations, 481 slices each;
+   paired curvature order at the first common phi=p/20: Q=7/8 > 1 > 0
+
+memory_test.py
+H potential: 16387 samples, bound 0.048750
+H homogeneous normalized Hessian: 468 checks, max error 4.268e-09, min eigenvalue 0.837114
+H readout: 72 joins, both flux signs, max spread 4.993e-14
+H tail: max bound for remaining unsigned primitive at s=8 1.012e-07
+H positive epsilon: 288 nonzero residuals for attempted writes
+
+marker_test.py
+L: 108 half-trajectories, 24300 samples, 120 mode crossings
+L: max normalized errors: constraint 3.101e-12, energy 2.071e-12, stress 2.220e-16, Einstein 3.879e-13
+L: 61152 spatial reconstructions, max error 5.551e-16
+
+event_test.py
+F: 12 fibres, 6 windows, distribution masses agree
+I: 32 scales, power inclusions and strict exponential example
+J: discrete adjoint cancellation at 9 grid/kinetic settings
+K: 3 joins checked on 20001 nodes
+
+registry.py
+Preserved all previous 2325 records without change.
+References verified: 3355 files: 549
+All categories passed.
+All chapter links passed.
+Rendered chapters 340 math 56027
+2411 entries, search, routes and display checks passed.
+
+build.py
+Print margins [77, 209, 194, 148, 118, 148, 194, 153] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 1 expected 1
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+One-Event-v35-Proofs 36 pages

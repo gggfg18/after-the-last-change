@@ -1,0 +1,22 @@
+berger_test.py
+Koszul: Ric=(-4,-4,8), R=0, |Ric|^2=96, K(0)=0.
+Initial jets: H/t^3 -> -32, (V/V0-1)/t^4 -> -8.
+Rational polynomial identities: evolution and constraints vanish.
+Independent diagonal ADM: 121 samples on -0.30 <= u <= 0.30.
+Max absolute state error < 2e-11. Max Hamiltonian residual < 5e-11.
+Time reflection verified. Momentum constraint zero by homogeneity and frame.
+Richardson extrapolation at t=0.04, 0.02, 0.01: -32.00000, -8.00000.
+
+order_test.py
+GO05: 72 exact disorder trials, 599 nested windows and repeated levels tested.
+GO25: Cayley-Hamilton cancellation on 2401 nonsymmetric/symmetric samples.
+GO32, GO41-42: moving cone layers, 30 reciprocal length ratios, Kasner pullbacks.
+
+build.py
+Section heights [779, 679, 731, 721, 724, 838, 707, 787, 775, 748, 694, 687, 760, 731, 717, 710, 813, 777, 686, 770, 835, 746]
+Pages 22
+Verified proof pages, register entries, formula layout, anchors.
+
+guide.py
+Print gaps [149, 51, 26, 239] overflow [0, 0, 0, 0]
+Guide routes, charts, viewport and four print pages verified

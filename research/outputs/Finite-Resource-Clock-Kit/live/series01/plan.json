@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-14T03:13:33.667248+00:00",
+  "n": 2048,
+  "batch": 64,
+  "source": "live_cpu_digital",
+  "timing": "100 Hz host deadlines. Independent fair labels, reset A, latch immediately after tick 10 or 200. No replacement. Count all.",
+  "criterion": "Each tick completed by next deadline and each latch within 10 ms of target. One-sided exact binomial at 0.025 against 0.91. No physical CTMC or power inference.",
+  "sampling": "No early stopping. Inputs precomputed independent OS random words; all consumed words replayable. Only C means long.",
+  "sources": {
+    "online.py": "7d27fada3f198aaf466e3999f3fc93925f8f50ea2ae21093824f790e9d220f4a",
+    "bridge.c": "c2fe1214f4e946f95b68313f69ab04ed540e04dd6a443adec8b21c05176bc9f2",
+    "clock3.c": "16cb262b9dd55e3cdc2153733afbe65870989c186c233a30b3c8b986c1824005",
+    "clock3.h": "40b371e92fcb08d6902855b101442bbd76d85b7f0d1d2242c89da5f8864e352a",
+    "thresholds.h": "f46db50d17cf25b70af5ba3c4665fa7ff104c71e993528fc654aa8ba781ec1f6"
+  }
+}

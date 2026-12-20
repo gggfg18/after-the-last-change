@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>宇宙会有最后一次变化吗？ · 条件证明与反例</title><style>@@CSS@@</style></head><body>
+<nav aria-label="目录"><a href="#p1">问题</a><a href="#p2">曲率证明</a><a href="#p3">定量界</a><a href="#p4">不均匀宇宙</a><a href="#p5">反演证明</a><a href="#p6">两种规律</a><a href="#p7">反例检验</a><a href="#p8">时间与变化</a></nav>
+<section class="sheet" id="p1">
+<h1>宇宙会有最后一次变化吗？</h1>
+<p class="lead">假设有一部拍下整个宇宙的电影。放到某一帧，画面就再也没变。即使你能把整部电影看完，你能确定从那一帧开始，宇宙已经不可能再变了吗？</p>
+<blockquote>在本文研究的膨胀宇宙中，无论把起点推到多晚，都能找到下一次变化。有些模型甚至能给出保证发生多大相对变化的时间上限。</blockquote>
+<h3>先约定“可能”的含义</h3>
+<p>固定一套物理规律和一个完整状态。只要从这里出发有一段符合规律、状态会改变的未来，变化就仍有可能。不能从外面塞进一只钟，也不能偷偷改动初态。坐标换名不算物理变化。所谓完整，始终相对于模型保留的自由度而言。</p>
+<p>称一个状态为<strong>只能静止的状态</strong>，如果它至少有一种合法的未来延续，而且每一种延续都恒定。这样，时空到了边界、再也无法延拓，就不会被误说成宇宙停在那里。</p>
+<table><thead><tr><th>命题</th><th>证明需要什么</th></tr></thead><tbody>
+<tr><td>还会变</td><td>对任意有限时刻，都能在实际解上找到更晚的物理差别。第 2–4 页给出曲率和密度的证明。</td></tr>
+<tr><td>还能变</td><td>只需存在一种合法的变化。即使实际解此后恒定，仍可追问有无其他解。第 5–7 页给出判断方法。</td></tr>
+<tr><td>还读得出</td><td>必须指定探测器、资源、精度与记录。一个严格非零的差值，本身无法保证有装置可以读出它。</td></tr>
+</tbody></table>
+<h3>研究的边界</h3>
+<p>这里检验一个能够被反例推翻的命题。<strong>一个曾经变化的宇宙，能否在有限时间内进入只能静止的状态？</strong>用不同的物质规律补全爱因斯坦方程，答案可以不同。第 8 页再单独讨论时间是否存在。</p>
+<p class="cite">本文以经典宇宙学的方程和有出处的稳定性定理为起点。曲率界、反演论证和两套压力律的比较在文中逐步推导。后两套压力律是用来检验逻辑的数学构造，未宣称具有物理实在性或学术首创性。</p>
+</section>
+<section class="sheet" id="p2">
+<h2>找一个换了坐标也会变的量</h2>
+<p class="lead"><strong>定理一</strong>　在下述均匀膨胀模型中，共动固有时可以延续到任意大。沿每一条指向未来的类时或光状曲线，都有同一个由曲率构成的标量严格递减。</p>
+<h3>第一步　证明未来有足够的时间</h3>
+<p>取四维 FLRW 时空，度规号差为 −+++，光速取 1，κ = 8πG。空间曲率参数 k ≤ 0，宇宙学常数 Λ &gt; 0。物质为分别守恒、共同运动的无压尘埃和辐射，密度 m、r 非负且初始不全为零。令 a 为尺度因子，t 为共动固有时，H = ȧ/a，H<sub>Λ</sub> = √(Λ/3)，初始 H<sub>0</sub> &gt; 0。</p>
+<div class="eq">H² = H<sub>Λ</sub>² + κ(m + r)/3 − k/a²<br>m = m<sub>0</sub>(a<sub>0</sub>/a)³，　r = r<sub>0</sub>(a<sub>0</sub>/a)⁴</div>
+<p>H 不可能经过零。随着 a 增大，右侧各非常数项均不增，故 H<sub>Λ</sub> ≤ H ≤ H<sub>0</sub>。积分得到 exp(H<sub>Λ</sub>Δt) ≤ a/a<sub>0</sub> ≤ exp(H<sub>0</sub>Δt)。任一有限未来区间内，a 有界且远离零。取正平方根后，ȧ = aH(a) 的右端光滑，故解能继续，正的密度也不会提前归零。</p>
+<h3>第二步　从几何本身读出变化</h3>
+<p>设 ρ = m + r，p = r/3，四速度 u 满足 u·u = −1。从爱因斯坦方程 G<sub>μν</sub> + Λg<sub>μν</sub> = κT<sub>μν</sub> 中减去迹的四分之一乘度规，Λ 项抵消，得到无迹里奇张量</p>
+<div class="eq">S<sub>μν</sub> = R<sub>μν</sub> − Rg<sub>μν</sub>/4 = κ(ρ + p)(u<sub>μ</sub>u<sub>ν</sub> + g<sub>μν</sub>/4).</div>
+<p>末项括号与自身缩并为 1 − 1/2 + 4/16 = 3/4。取非负平方根，并代入两种密度的演化律。</p>
+<div class="eq">X = √[(4/3) S<sub>μν</sub>S<sup>μν</sup>] = κ(m + 4r/3)<br><strong>dX/dt = −κH(3m + 16r/3) &lt; 0.</strong></div>
+<p>均匀性给出 ∇X·∇X = −(dX/dt)² &lt; 0。未来因果曲线上 t 严格增加，X 就严格减小。因此没有一段开放区域能具有处处类时的时间平移对称性，因为这种对称性必须保持 X。</p>
+<p class="cite">若只有 Λ，X 恒为零，此证明不适用。方程见 <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-bbang-cosmology.pdf#page=2">PDG 式 22.8–22.10</a>。张量约定参见 <a href="https://arxiv.org/pdf/1309.3502#page=2">Hadžić 与 Speck 式 1.1 及其后</a>，本文恢复 κ。</p>
+</section>
+<section class="sheet" id="p3">
+<h2>再过多久，能保证它至少减半？</h2>
+<p>分别把尘埃和辐射对 X 的贡献记作 M = κm、B = 4κr/3。相对衰减率是 3H 和 4H 的加权平均。对任意 t ≥ t<sub>0</sub> 和有限 Δ &gt; 0，积分可得</p>
+<div class="eq">3H ≤ −d ln X / dt = H(3M + 4B)/(M + B) ≤ 4H<br>0 &lt; e<sup>−4H₀Δ</sup> ≤ X(t + Δ) / X(t) ≤ e<sup>−3H<sub>Λ</sub>Δ</sup> &lt; 1.</div>
+<p>取 <strong>Δ = ln 2 / (3H<sub>Λ</sub>)</strong>。每经过这样一段共动固有时，X 至多剩下一半，同时严格大于零。归纳可得 0 &lt; X(t + nΔ) ≤ 2<sup>−n</sup>X(t)，对任意有限的正整数 n 都成立。这就排除了最后一次变化。</p>
+<div class="viz">
+<div class="cap">重复比较　 /　 曲线表示保证的上界</div>
+<svg id="decay" viewBox="0 0 600 174" role="img" aria-label="曲率比值上界随比较次数下降的对数图"></svg>
+<label for="rounds">比较次数 n <input type="range" min="0" max="100" value="40" id="rounds"><output id="n"></output></label>
+<p class="note" id="half"></p>
+</div>
+<p>一台具有固定绝对分辨阈值 δ &gt; 0 的理想仪器，终有一天连 X 本身都小于 δ。此后任意两个读数的真实差值也小于 δ。这个结论只针对给定的绝对阈值，无法排除所有其他测量方法。</p>
+<h3>换掉物质，哪些步骤还有效？</h3>
+<p>仍取 k ≤ 0 和正 Λ。允许有限种独立守恒的共动流体。设各自 p<sub>i</sub>(0) = 0，压强对密度连续可微，且 0 ≤ dp<sub>i</sub>/dρ<sub>i</sub> ≤ w。令 q<sub>i</sub> = ρ<sub>i</sub> + p<sub>i</sub>。守恒律给出</p>
+<div class="eq">dq<sub>i</sub>/dt = −3H(1 + dp<sub>i</sub>/dρ<sub>i</sub>) q<sub>i</sub>，　X = κ Σ<sub>i</sub> q<sub>i</sub>.</div>
+<p>密度非增，且 ρ<sub>i</sub> ≤ q<sub>i</sub> ≤ (1+w)ρ<sub>i</sub>。只要至少一种初始密度为正，同样的延拓和积分适用。上式指数界中的 4 改成 3(1+w)，减半所需的时间上限不变。</p>
+</section>
+<section class="sheet" id="p4">
+<h2>宇宙里有疏有密，证明还有效吗？</h2>
+<p class="lead">空间各处的密度不一样时，某个地方可以暂时变得更密。要排除整个宇宙永久静止，只需找到任意晚期仍然存在的差别。</p>
+<h3>推论一　允许小幅非均匀起伏</h3>
+<p>采用 <a href="https://arxiv.org/pdf/1309.3502#page=70">Hadžić 与 Speck 的定理 8.5</a>。空间为三维环面 T³，Λ &gt; 0，只有无压尘埃。取正背景重标密度 C，初值满足该定理的约束、正则性和充分小的扰动条件。他们证明了解对所有未来时间存在、未来测地完备，并给出一致的范数估计。</p>
+<p>用 Ω(t) 表示背景尺度因子的对数。由<a href="https://arxiv.org/pdf/1309.3502#page=25">原文式 4.4d、4.6、4.7</a>，总范数控制 e<sup>3Ω</sup>ρ − C 的 H<sup>N−1</sup> 范数。N ≥ 4。在三维环面上，索伯列夫嵌入给出逐点上界。将初始扰动再取得足够小，便有</p>
+<div class="eq">C/2 ≤ e<sup>3Ω(t)</sup>ρ(t,x) ≤ 3C/2.</div>
+<p>尘埃的爱因斯坦方程取迹给出 R − 4Λ = κρ。由<a href="https://arxiv.org/pdf/1309.3502#page=18">背景方程 3.9b</a>，dΩ/dt ≥ H<sub>Λ</sub>。比较任意两处 x、y，得到本文推论</p>
+<div class="eq">0 &lt; [R(t + Δ,y) − 4Λ] / [R(t,x) − 4Λ] ≤ 3e<sup>−3H<sub>Λ</sub>Δ</sup>.</div>
+<p>Δ = ln 6 / (3H<sub>Λ</sub>) 时，后来切片上最高的密度至多是先前切片上最低密度的一半。这里用的是论文选定的时间坐标。没有要求局部密度每一秒都下降，也没有把真实星系和黑洞算作小扰动。</p>
+<h3>推论二　不限制起伏大小，另加体积条件</h3>
+<p>设光滑物质流 J = ρu 满足 ∇·J = 0，ρ 处处为正，u 为未来单位类时向量。取紧致无边界的空间柯西切片，未来单位法向为 n。散度定理和 −u·n ≥ 1 给出</p>
+<div class="eq">常量 M = ∫<sub>Σ</sub> ρ(−u·n) dV ≥ V(Σ) min<sub>Σ</sub> ρ.</div>
+<p>若任意晚都能找到体积任意大的切片，则可让新的最小密度低于任何先前切片的正最小值。因而物质分布不可能从某时起在切片间仅相差空间坐标变换。这里把体积无界作为独立前提。</p>
+</section>
+<section class="sheet" id="p5">
+<h2>如果已经停下来，还能不能再动？</h2>
+<p>撤掉持续膨胀的假设，允许同一初态有多个未来。一个变化中的宇宙，能否抵达一个只剩静止的状态？</p>
+<h3>定理二　把来路倒过来</h3>
+<p>设规律自治，合法的未来由给定的完整状态决定。存在反演操作 Θ，满足 Θ² = I。任一合法历史 z(t) 都能按 y(s) = Θz(T−s) 反向演化。若终点 b = z(T) 在反演下不变，且此前有过变化，那么从 b 出发就仍有变化的可能。</p>
+<aside><p><strong>证明</strong>　取 t<sub>1</sub> &lt; T 使 z(t<sub>1</sub>) ≠ b。倒放这段历史，起点 y(0) = Θb = b。由于 Θ 可逆，终点 y(T−t<sub>1</sub>) = Θz(t<sub>1</sub>) ≠ b。这给出了从完全相同的状态出发、确实改变了状态的合法延续。证毕。</p></aside>
+<p>若有全局边界条件，须检查倒放的解仍被允许。若 Θ 改变终点的隐藏变量，也不能由反演推出原状态还有其他未来。</p>
+<h3>用宇宙学方程逐项检查</h3>
+<p>对任意空间曲率 k 和常数 Λ，设压强为密度的单值函数 p(ρ)。在 a &gt; 0 的规则点，取完整的齐次变量 z = (a,H,ρ)。保留弗里德曼约束，另写演化方程</p>
+<div class="eq">ȧ = aH，　dH/dt = k/a² − κ(ρ + p)/2<br>dρ/dt = −3H(ρ + p).</div>
+<p>Θ(a,H,ρ) = (a,−H,ρ)。第一、三式右端反号，第二式右端不变，约束只含 H²。反演保持所有方程。能静止的状态必有 H = 0，故 Θb = b。允许全部经典局部解时，定理二适用。若需要和来路拼接，自治一阶方程在拼接点给出同一个一阶导数。</p>
+<h3>更强条件　连实际停下也不行</h3>
+<p>若 p 局部 Lipschitz，压强差局部受常数倍的密度差控制，则解在两个时间方向都局部唯一。一个解若接上常值解，向过去也必须与它重合，直至共同定义区间的起点。单独 H = 0 可以只是转折点，还要检查 dH/dt。</p>
+<p class="cite">参见 <a href="https://www.math.lsu.edu/~wolenski/Teschl/Teschl.pdf#page=44">Teschl 定理 2.2</a>。这里直接使用加速度方程，在 H = 0 处没有除以 H。</p>
+</section>
+<section class="sheet" id="p6">
+<h2>同一部宇宙电影，两种不同的未来</h2>
+<p>下面构造两套齐次有效方程。它们允许<strong>完全相同的一条历史</strong>，从膨胀到静止，再一直停下去。我们将证明，在其中一套方程里，静止可以结束。在另一套里，静止无法结束。</p>
+<h3>第一步　把停止设在 s = 0</h3>
+<p>取 k = +1，Λ &gt; 0，长度单位 A = 1/√Λ。用 s = t/A、b = a/A、h = AH、ε = κA²ρ、P = κA²p。撇号表示对 s 求导。约束和演化方程为</p>
+<div class="eq">ε = 3(h² + b<sup>−2</sup>) − 1，　b′ = hb<br>h′ = b<sup>−2</sup> − (ε + P)/2，　ε′ = −3h(ε + P).</div>
+<p>指定依赖膨胀率的有效压力 P = (2 − ε)/3 − 2h² + 2g(h)。代入约束即得 <strong>h′ = −g(h)</strong>。对约束求导就给出守恒方程，在 h = 0 也成立。定义 g(0) = 0。</p>
+<table><thead><tr><th>规律</th><th>压力中的函数</th><th>当 h &lt; 0，正在收缩</th></tr></thead><tbody>
+<tr><td>甲　对称</td><td>g(h) = 3 |h|<sup>2/3</sup></td><td>h′ &lt; 0，收缩加快。</td></tr>
+<tr><td>乙　单向</td><td>g(h) = 3 sgn(h) |h|<sup>2/3</sup></td><td>h′ &gt; 0，收缩减慢。</td></tr>
+</tbody></table>
+<h3>第二步　给出共同的精确解</h3>
+<p>从 s = −1/2 开始，令 u = max(−s,0)。沿整条历史 h ≥ 0，两套压力完全相同。</p>
+<div class="eq">b = exp(−u⁴/4)，　h = u³，　h′ = −3u²<br>ε = 3u⁶ + 3 exp(u⁴/2) − 1<br>P = 1 − exp(u⁴/2) − 3u⁶ + 6u².</div>
+<p>在 s = 0 两侧，b 的前三阶导数都连续，h 和 h′ 均趋向零。从此 b = 1、h = 0、ε = 2、P = 0。度规和物质都变成静态。两条规律生成的这一整部电影，直到无限远的未来都可以逐帧相同。</p>
+<p class="cite">这两种压力律是为本问题反向构造的例子。模型规定 b、h 和受约束的 ε 已给出全部状态，没有加入粒子、量子场或非均匀扰动。压强依赖 h，超出了上一页的 p(ρ) 假设。</p>
+</section>
+<section class="sheet" id="p7">
+<h2>怎样证明“再也不可能”？</h2>
+<p><strong>甲允许再动。</strong> 在 s = 0 后可以任意等待 d ≥ 0，保持 b = 1、h = 0。随后取 h = −(s−d)³，b = exp[−(s−d)⁴/4]，满足 h′ = −3|h|<sup>2/3</sup>。这给出至少一段合法的收缩未来。永久不动也始终合法。</p>
+<p><strong>乙只能静止。</strong> 对任意一个满足乙的解，无论假想它朝哪个方向离开零点，都有</p>
+<div class="eq">d(h²)/ds = 2hh′ = −6|h|<sup>5/3</sup> ≤ 0.</div>
+<p>从 h² = 0 出发，一个始终非负又不能上升的量只能恒为零。故 b′ = 0，约束使 ε 恒定，P 也恒定。这样一次排除了<strong>所有</strong>离开静态的未来。证明没有预设解的唯一性。</p>
+<div class="viz">
+<div class="cap">同一条来路　 /　 观察 h 的允许延续</div>
+<svg id="paths" viewBox="0 0 600 180" role="img" aria-label="改变压强规律并比较静止和收缩两种延续"></svg>
+<div class="controls" id="choice"><button type="button" aria-pressed="true">甲 · 可以再动</button><button type="button" aria-pressed="false">乙 · 只能静止</button></div>
+<label for="delay">静止时长 d <input type="range" id="delay" min="0" max=".25" step=".01" value=".06"><output id="d"></output></label>
+<p class="note" id="legend"></p>
+</div>
+<h3>压力是人为构造的，它违反了什么？</h3>
+<p>在给出的共同历史上，0 ≤ u ≤ 1/2。流体满足 ε + P = 2 exp(u⁴/2) + 6u² &gt; 0，且 ε − P = 6u⁶ + 4 exp(u⁴/2) − 2 − 6u² ≥ 1/2。因此满足<a href="https://arxiv.org/pdf/gr-qc/9705070#page=4">主能量条件</a> ε ≥ |P|。即便要求这一条件，乙依旧是一个齐次模型中的反例。</p>
+<p>两种规律在零点都不满足局部 Lipschitz 条件，乙还破坏了时间反演对称。若 g 在正半轴连续且为正，停下所需时间是 ∫<sub>0</sub><sup>h₀</sup> dh/g(h)。当 g(h) = 3h<sup>α</sup> 且 α &gt; 0 时，恰在 α &lt; 1 时积分有限。<strong>能抵达零点</strong>取决于这个积分，<strong>能否离开零点</strong>还取决于另一侧的规律。</p>
+<p class="cite">上述能量条件限制了密度与压强的大小关系。它并不保证物质理论的扰动以因果方式传播。这里没有构造完整微观理论，结论限于给定的齐次变量和方程。</p>
+</section>
+<section class="sheet" id="p8">
+<h2>这些证明给时间留下了什么？</h2>
+<h3>一　静止的时空到底可不可以写出来？</h3>
+<p>可以。取 k = +1、Λ &gt; 0，通常的无压尘埃 p = 0。令 a = 1/√Λ、H = 0、ρ = 2Λ/κ。逐项代入第 5 页的方程，所有导数为零，约束也满足。齐次初值的唯一性保证这组精确数据只能保持静止。改变初态引入扰动，是另一个问题。</p>
+<div class="eq">g = −dt² + Λ<sup>−1</sup> dΩ₃²，　Δτ = t₂ − t₁ &gt; 0.</div>
+<p>dΩ₃² 是单位三维球面的度规。沿固定空间位置的世界线，指定两点之间仍有正的固有时长度。几何时间和齐次状态不变可以同时成立。</p>
+<p class="cite">参阅 <a href="https://arxiv.org/pdf/gr-qc/0211082#page=3">Ellis 与 Maartens 对爱因斯坦静态宇宙的讨论</a>及<a href="https://plato.stanford.edu/entries/time/">《斯坦福哲学百科》Time</a>。</p>
+<h3>二　最后一次变化本身，能不能当作时间原点？</h3>
+<p>对第 6 页的共同历史，可以。用物质流膨胀标量 θ = 3H 定义膨胀区的未来边界 Σ<sub>*</sub>，即 s = 0。取静止区内一点 q。从这张面到 q 的任一未来类时曲线都满足</p>
+<div class="eq">dτ = A√[ds² − dΩ₃²] ≤ A ds，　D(Σ<sub>*</sub>, q) = sup ∫ dτ = A s(q).</div>
+<p>沿固定空间位置的曲线恰好取等号。<strong>静止之后，距膨胀结束有多久，仍是坐标无关的几何关系。</strong>若能只靠瞬时状态读出时长，同一个 F(1,0,2) 就要同时等于两个不同的正数，矛盾。若把与过去的关系也算作变化，这个例子本身就没有消灭那种变化。</p>
+<h3>三　还有哪些前提？</h3>
+<p>量子情形也有条件结论。若完整密度算符依照时间无关哈密顿量生成的<a href="https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/b5106a499ae03e36b5a2e002355668f9_MIT22_02S12_lec_ch6.pdf">幺正演化群</a>从某刻起恒为 σ，则 U(s)σU(s)† = σ 对 s ≥ 0 成立，取逆即得负 s 也成立。过去已是定态。真实宇宙是否具备这种全局演化需要另证。</p>
+<p><a href="https://arxiv.org/abs/2503.14738">DESI 的观测</a>能约束膨胀史。将 Λ 和守恒流体外推至无限未来仍需假设，另有<a href="https://arxiv.org/abs/astro-ph/0302506">未来时间有限的模型</a>。热寂也没有自动给出所有自由度从此恒定的证明。</p>
+<blockquote>“宇宙已经静止了多久”可以有几何答案。谁能读出它，以及“现在”是否仍在推进，仍要分别回答。</blockquote>
+</section>
+<script>@@JS@@</script></body></html>

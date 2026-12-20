@@ -1,0 +1,65 @@
+lattice_stop.py
+17 finite-chain nested commutators bounded.
+5 quantitative B5 schedules. Maximum required N: 4
+B6 finite product of 64 factors. Frequency-tail bound 1.623e-14; 20 late dates.
+B9 central occupation 0.43913733, variation in first row 0.08627040 (finite numerical proxy).
+175 two-state block matrix-exponential checks passed.
+
+outgoing.py
+Massless shell: energy 0.24697523410333502 signal ratio 7.848733065075413e-05
+Radial convolution and first derivative residual 2.38986204437186e-09
+m 0.0009765625 D10 lower and D9 upper divided by m^2 t, regimes mt small, 1, large [(np.float64(0.0011956874805344785), np.float64(0.158629847811587)), (np.float64(0.0007610089119243359), np.float64(0.19307141077224346)), (np.float64(0.00034053669245582435), np.float64(0.18264800508185888))]
+m 0.000244140625 D10 lower and D9 upper divided by m^2 t, regimes mt small, 1, large [(np.float64(0.001252060087103813), np.float64(0.14487039794116857)), (np.float64(0.0007610088814292847), np.float64(0.19330472805370985)), (np.float64(0.0003108644310103591), np.float64(0.16627068364092043))]
+m 6.103515625e-05 D10 lower and D9 upper divided by m^2 t, regimes mt small, 1, large [(np.float64(0.001255819918933428), np.float64(0.14110604772898327)), (np.float64(0.0007610088795233442), np.float64(0.193363101258293)), (np.float64(0.0003089468414809006), np.float64(0.16155035804376755))]
+m 1.52587890625e-05 D10 lower and D9 upper divided by m^2 t, regimes mt small, 1, large [(np.float64(0.0012560558941800905), np.float64(0.14014830870716413)), (np.float64(0.0007610088794042227), np.float64(0.1933776973040943)), (np.float64(0.0003088267374971671), np.float64(0.16029370593743164))]
+
+window_patch.py
+E11-E12: 37 spherical kernels and antipodal signs passed.
+E14: 25 direct pair-stress calculations for the n=2 shell passed.
+E13-E15: finite PSD state, unit trace, prescribed energy and pair coefficients passed.
+Relative profile error at Fourier cutoff 256: 3.176e-05.
+
+global_phase.py
+F2: n=3,4,5 phase factors and two-site exception passed.
+F3-F4: all 8 eigenvectors entangled on sites 2-3. 4 coincident gaps; 60 Gibbs checks.
+F8: sequential 1-2-site phase recovery passed for 12 time pairs.
+F5-F6: frequency bound on 1216 nonzero energy-pair operators; 48 three-date tests.
+F7-F8: sharp curve, average and separating readout; small-h ratio 1.0000005
+Two-body three-level counterexample passed.
+F9: all four single-translate block dimensions passed.
+F9: 15 ordered five-gate words, including auxiliary interference, passed.
+
+marginal.py
+140 random pairs; 164 trace-distance saturations; 75 second and third moments.
+
+coupled.py
+100 exact window samples; normalized energy error 7.554517715828432e-14 ; 8 one-sided Fourier checks
+
+geometry.py
+Thermal inverse parameter 2.2482677256019
+20 contracting solutions passed
+8 epochs including both sides of the cutoff. Smallest expansion rate tested 1.29731e-94
+
+relations.py
+80 parity and joint checks, 120 kernel checks, maximum residual 2.220446049250313e-16
+Thermal patch. 120 vs 12000 frequency shells, maximum slider difference 1.9552203581740812e-06
+0 1.0000
+0.1 -0.2268
+0.25 -0.0285
+0.5 -0.0226
+1 1.0000
+
+registry.py
+Preserved all previous 1767 records without change.
+References verified: 2787 files: 482
+All categories passed.
+All chapter links passed.
+Rendered chapters 273 math 48401
+1843 entries, search, routes and display checks passed.
+
+build.py
+Print margins [164, 196, 167, 199, 158, 167, 190, 213] [38, 38, 38, 38, 38, 38, 38, 38]
+Links 2 expected 2
+A4 proof, PDF links and web interaction checks passed.
+Proof layout, minimum scale, overflows: [1, 0]
+Quantum-Rest-v28-Proofs 37 pages

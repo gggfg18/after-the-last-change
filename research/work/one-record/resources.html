@@ -1,0 +1,54 @@
+<section class="sheet" id="p9">
+<h2>有限资源能把一位记录留多久？</h2>
+<p>取样间隔 τ。先只要求起点精确空白，并在 τ,2τ,…,nτ 任意抽查一次都以至少 1−ε 的概率读对。令 s 为初态中一步演化 U(τ) 的不同本征相位数。假设只有离散相位。能级相差 2πℏ/τ 的整数倍，在这些取样点算同一个相位。</p>
+<h3>下界　足够晚就会复现</h3>
+<p>去掉共同相位，余下 s−1 个圆周坐标。每个圆周等分 Q 份，Q 足够大使 cos(2π/Q) &gt; √ε。若 n+1 &gt; Q<sup>s−1</sup>，则有两次的相位向量落在同一小格。取它们的正时间差 jτ，所有相对相位都小于 2π/Q，于是 |A(jτ)| &gt; √ε，与第 2 页矛盾。</p>
+<div class="eq">s ≥ 1 + ln(n+1)/ln Q.</div>
+<p>若只有有限个相位无法覆盖整个态，取承载至少 1−η 权重的 s 个相位，把判据换成 (1−η)cos(2π/Q)−η &gt; √ε。这给出相同的复现障碍，适用于可数纯点谱。一次回到接近初态，足以破坏永久保证。</p>
+<h3>上界　有限时段的代价</h3>
+<p>独立均匀抽 s 个圆周相位，初态等权。对每个整数 j ≥ 1，回归振幅是均值为零的单位复数的平均。对实部、虚部分别用 Hoeffding 界再取并集。只要 4n exp(−sε/4) &lt; 1，就存在一组固定相位在所有 n 个点同时通过。由第 2 页嵌入，固定 0 &lt; ε &lt; 1 时所需 s 恰为 Θ(log n)。</p>
+<p>若要覆盖整个连续区间 [τ,T]，在 [0,W] 独立均匀抽角频率，令 W = 4/(τ√ε)。平均振幅的模至多 2/(Wτ) = √ε/2。抽样后的振幅是 W-Lipschitz。取覆盖半径 √ε/(4W) 的网格，网格点数 M ≤ 2+4WT/√ε。令 4M exp(−sε/64) &lt; 1，各点偏差可同时压到 √ε/4。网格间再加 √ε/4 即可。主阶仍为 Θ(log(T/τ))。</p>
+<p class="cite">这个对数结论只计不同相位或能级的数量，固定误差且没有额外指定更小带宽。类似的随机相位方法可参阅 <a href="https://arxiv.org/abs/0805.1686">Ambainis 与 Nahimovs</a>。若要求两个方向都有长平台，下面一页给出更强限制。</p>
+</section>
+<section class="sheet" id="p10">
+<h2>为什么多要求一段过去，代价大不一样？</h2>
+<p>仍取等间隔读点，写成 σ<sub>j</sub> = U<sup>j</sup> σ₀ U<sup>−j</sup>。固定一个效应 Z，0 ≤ Z ≤ I。令 p<sub>j</sub> = Tr(Zσ<sub>j</sub>)。取连续 L = 2n 个读点，在 j = 0,…,n−1 时 p<sub>j</sub> ≤ ε，在 j = n,…,2n−1 时 p<sub>j</sub> ≥ 1−ε。要求 ε &lt; 1/2。</p>
+<h3>零误差时，连两张空白快照都必须在整体上不同</h3>
+<p>对任意间隔 k = 1,…,L−1，可选一对相差 k 的点跨越边界。取早端 i = max(0,n−k)，则 i &lt; n ≤ i+k &lt; L。精确二元判别使两态支撑正交。幺正性把这项正交性移到每一对相距 k 的点上。故 L 个整体态的支撑两两正交。即使记忆格上只显示过两个符号，完整系统也至少需要 L 个方向。</p>
+<h3>有误差时，用它作一连串假想的二分判断</h3>
+<p>令 m = ⌊log₂(n+1)⌋，将均匀整数 J ∈ {0,…,2ᵐ−1} 编在 σ<sub>J</sub> 中。已知前几位时，下一个比特等价于判断 J 是否大于某个分界 b，b 取当前区间较低一半的最大整数。把 Z 平移，使 σ<sub>J</sub> 上的成功指标为 p<sub>n−1+J−b</sub>。所有下标都落在规定的两段内。更具体地，效应可取 U<sup>−(n−1−b)</sup>Z U<sup>n−1−b</sup>。</p>
+<p>每一位在已知前缀时都能以错误率 ≤ ε 读取。对二元判断用 Fano 不等式，再用互信息的链式法则，得到 J 与系统的互信息至少 m[1−h₂(ε)] 比特。纯化初态后，全部编码矢量只占据至多 s 个相位投影方向，所以互信息至多 log₂s。这里 h₂ 是二元熵。</p>
+<div class="eq"><strong>s ≥ 2<sup>⌊log₂(n+1)⌋ [1−h₂(ε)]</sup>.</strong></div>
+<p>该下界允许不同的假想读头，不能据此声称同一份状态可被逐位反复读取。第 12 页有一个用 2n 个相位精确覆盖全部指定时刻的方案。对非零误差，这两界之间还有距离。</p>
+<aside><p>数值例　早、晚各 1,023 个点，ε = 1%。即使只存一位，所需不同相位数也至少为 585。精确版则至少需要 2,046 个。</p></aside>
+<p class="cite">信息论依据　<a href="https://arxiv.org/pdf/quant-ph/9904093#page=2">Nayak 定理 2.3 的序列编码思想</a>。相位投影方向的计数针对同一次自治演化的轨道。</p>
+</section>
+<section class="sheet" id="p11">
+<h2>把比较时间的那只钟也装进去</h2>
+<p>以下换一个问题。整体由内部钟 C 和其余系统 R 组成。取有限维 H = H<sub>C</sub> + H<sub>R</sub>，均为非负，并且 [ρ,H] = 0。其余系统可以包含来源、写入器与读者。钟有 L 个读数，效应 E<sub>j</sub> 之和为 I，它们由间隔 Δ 的钟演化依次平移。</p>
+<div class="eq">E<sub>j</sub> = U<sub>C</sub><sup>j</sup> E₀ U<sub>C</sub><sup>−j</sup>，　U<sub>C,R</sub> = exp(−iH<sub>C,R</sub> Δ/ℏ).</div>
+<p>整体定态性给出所有钟读数等概率。条件态 σ<sub>j</sub> = L Tr<sub>C</sub>[(E<sub>j</sub> ⊗ I) ρ] 满足 σ<sub>j</sub> = U<sub>R</sub><sup>j</sup>σ₀ U<sub>R</sub><sup>−j</sup>。第 10 页的逻辑适用于这些内部比较，无需把整体置于一个正在转动的外部钟旁。</p>
+<h3>定理　对精确的前后两段，整体能量也有最低值</h3>
+<p>设前半段准确空白、后半段准确写好，L 为偶数。把能量零点设在各子系统基态。按总能量分块。每个有权重的能量块独立给出所有 L 个等概率钟读数；错误率是非负数，所以每个块也必须分别零误差。固定一个总能量为 E 的块，R 的能量只能在 [0,E]。</p>
+<p>由第 10 页的正交性，从该块的 σ₀ 支撑中取单位向量 v。则 ⟨v,U<sub>R</sub><sup>j</sup> v⟩ = 0，j = 1,…,L−1。这些是能量相位分布的前 L−1 个傅里叶矩。令 θ = EΔ/ℏ。若 θ ≥ 2π 结论已成立，否则把相位弧居中到 [−θ/2,θ/2]，原有的零矩不变。</p>
+<div class="eq">P(x) = Σ<sub>k=0</sub><sup>L−2</sup> (−1)ᵏ sin[(k+1)π/L] e<sup>ikx</sup>.</div>
+<p>用相位分布积分。零矩使 |P|² 只保留系数平方和，cos x · |P|² 只保留相邻系数乘积之和。正弦递推与两端为零的边界给出后者除以前者为 −cos(π/L)。又因支持弧上 cos x ≥ cos(θ/2)，所以 cos(θ/2) ≤ −cos(π/L)。</p>
+<div class="eq"><strong>EΔ ≥ 2πℏ(1−1/L).</strong></div>
+<p class="cite">每个有权重的块都服从该界，平均能量也服从。条件态背景见 <a href="https://arxiv.org/abs/1504.04215">Giovannetti 等《Quantum Time》</a>与<a href="https://arxiv.org/abs/2308.10967">有限钟的测量讨论</a>。这不是一条普适的单比特耗散定律。</p>
+</section>
+<section class="sheet" id="p12">
+<h2>一个达到下界的内部写入器</h2>
+<p>取 L = 2n ≥ 4。有一个 L 格内部钟 C。R 里有一个 L 格程序位置、来源位 b、记忆格 M 和读者格 D。M、D 都有空白和两个确定值。第 n 格由 b 控制，在 M 内交换空白与 b。第 n+1 格让 D 只从 M 照此复制，控制格不变。若控制格空白则不操作。循环结束时逆序撤销。</p>
+<div class="viz">
+<svg id="history" viewBox="0 0 610 158" role="img" aria-label="内部钟的各格分别对应空白、第一次写入、第二格读取和下一圈回退"></svg>
+<div class="controls" id="bit"><button type="button" aria-pressed="false">来源 0</button><button type="button" aria-pressed="true">来源 1</button></div>
+<label for="pos">钟显示的格数 <input id="pos" min="0" max="12" type="range" step="1" value="7"><output id="slot"></output></label>
+<p class="note" id="clocktext"></p>
+</div>
+<p>令 W<sub>j</sub> 表示从两格空白到第 j 步的累计门，W₀ = I。一步 U<sub>R</sub> 把位置 j 移到 j+1（模 L），并作用 W<sub>j+1</sub>W<sub>j</sub>†。故 U<sub>R</sub><sup>L</sup> = I。记实际的 L 个正交程序态为 |r<sub>j</sub>⟩。设 ω = 2π/(LΔ)。</p>
+<div class="eq">|e<sub>k</sub>⟩ = L<sup>−1/2</sup> Σ<sub>j</sub> e<sup>2πikj/L</sup>|r<sub>j</sub>⟩，　H<sub>R</sub>|e<sub>k</sub>⟩ = kℏω |e<sub>k</sub>⟩.</div>
+<p>对 U<sub>R</sub> 全部本征空间按同样规则取谱对数，故不需要外部逐步开关。钟也有 kℏω 能级，读数向量为 |c<sub>j</sub>⟩ = L<sup>−1/2</sup>Σ<sub>ℓ</sub> exp(−2πiℓj/L)|ℓ⟩。取整体态</p>
+<div class="eq">|Ψ<sub>b</sub>⟩ = L<sup>−1/2</sup> Σ<sub>k=0</sub><sup>L−1</sup> |L−1−k⟩<sub>C</sub> ⊗ |e<sub>k</sub>⟩.</div>
+<p>总能量固定为 (L−1)ℏω，正好达到第 11 页下界。投影到 c<sub>j</sub> 后，余下 r<sub>j</sub>，只差无关相位。第 n 格之后，读者可以不看来源位。若只允许与总能量对易的联合效应，将“钟为 j 且格内为 b”的效应按总能量投影分块求和，在此定态上统计不变。</p>
+<p class="cite">读者在 n+1 格才收到记录。图中的最后一格等同下一圈起点。精确性只在指定的钟读数成立。谱对数可能产生多体耦合；条件概率没有证明某个客观的“现在”逐格移动。</p>
+</section>

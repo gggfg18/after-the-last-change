@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>最后一次变化之后 • 研究进度审查</title>
+<style>
+:root{--ink:#172939;--cyan:#00665e;--muted:#485d6b;--faint:#d5dcd9;--rust:#944220}
+*{box-sizing:border-box}body{margin:0;background:#f9f9f5;color:var(--ink);font:16.5px/1.84 'Microsoft YaHei UI','Microsoft YaHei',sans-serif}
+main{width:min(848px,100%);margin:auto;padding:40px 36px 66px}
+header{display:flex;justify-content:space-between;gap:10px;border-top:5px solid var(--cyan);padding:14px 0 8px;font-size:13px;color:var(--cyan);font-weight:bold;letter-spacing:.06em}
+h1,h2{font-family:'Songti SC','SimSun',serif;font-weight:700;line-height:1.38;letter-spacing:.01em}h1{font-size:clamp(28px,5vw,42px);margin:22px 0 16px}h2{font-size:25px;margin:0 0 14px}h3{font-size:18px;margin:21px 0 4px}p{margin:6px 0 13px}section{padding:26px 0 17px;border-top:1px solid #aab8b5}strong,h3{color:var(--cyan)}.lead{font-size:19px;line-height:1.78}
+aside{background:#e8f1eb;border-left:4px solid var(--cyan);padding:15px 20px;margin:16px 0}.small,footer{font-size:14px;color:var(--muted)}a{color:var(--cyan);text-decoration:underline;text-underline-offset:.21em}.id{font:bold 14px/1.8 Consolas,monospace;white-space:nowrap;margin:0 .08em}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin:21px 0;font-size:15px}
+.row{display:grid;grid-template-columns:140px 1fr;gap:7px;border-top:1px solid var(--faint);padding:11px 0}.row b{color:var(--rust)}.row>div p{margin:0}
+.eq{font:600 18px/1.6 Cambria,Georgia,serif;padding:10px;text-align:center;overflow-wrap:anywhere;color:var(--cyan);background:#edf1f1;margin:12px 0}
+details{padding:13px 0;border-top:1px solid var(--faint)}summary{font-weight:600;color:var(--cyan);cursor:pointer}pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+input,select{font:inherit;font-size:15px;color:var(--ink);padding:9px;max-width:100%;border:1px solid #aab8b5;border-radius:4px;background:white}
+.controls{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}input{flex:1;min-width:175px}
+#items{font-size:15px}#items div{padding:12px 0;border-bottom:1px solid var(--faint);overflow-wrap:anywhere}#items small{color:var(--cyan);display:block;font-weight:bold}#items a{font-size:13px}
+footer{border-top:2px solid var(--ink);padding-top:14px}
+@media(max-width:610px){main{padding:20px 17px 38px}.row{grid-template-columns:1fr}body{font-size:16px}nav{gap:11px}h2{font-size:22px}.lead{font-size:17px}header{letter-spacing:0;font-size:12px}.eq{font-size:16px}}
+@media print{body{font-size:10.8pt;background:white;line-height:1.65}main{padding:0;width:auto}.row,aside,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}a{text-decoration:none}details,nav{display:none}section{padding:16px 0 8px}h1{font-size:25pt}h2{font-size:17pt}}
+</style>
+<main>
+<header><span>最后一次变化之后　/　研究审查</span><span>v1–v19　·　2026.12.16</span></header>
+<h1>钟停了，能说时间停了吗？</h1>
+<p class="lead"><strong>不能。主线有进展，也有反复绕回原点的地方。</strong> 我们已有办法判断一些系统能否突然停住，也知道哪些记录不足以判定它停了。至于时间本身是否需要变化，最早的两个对照模型至今都没有被排除。</p>
+<p class="small">审查覆盖 20 份清单快照（含第八版补论）和第 1–302 轮日志。按编号逐项核对历版条目，抽查关键证明、反例和算术证书。1,176 条记录含定义、引理、例子和文献应用。没有对全部推导逐行复证，也没有做原创性鉴定。</p>
+<nav><a href="#main">主线结论</a><a href="#again">重复与转题</a><a href="#clock">四态钟复核</a><a href="#fix">清单勘误</a><a href="#trail">原始记录</a></nav>
+<section id="main">
+<h2>留下这四个判断，就能说清主线</h2>
+<h3>一　发生了最后一次，不代表再也不可能发生</h3>
+<p>先亮一次灯。以后第 n 轮独立地以 2<sup>−n</sup> 的概率再亮。未来第 n 轮之后还会亮的概率至多为 2<sup>−n</sup>，趋于零，所以几乎每条历史都有最后一闪。可是在任何有限一轮，看到此前的全部历史，下一轮仍有正概率亮。@R01 直接推翻了从事实上的末次到可能性消失的推理。这个例子预先给了轮次，只用来检验逻辑。</p>
+<h3>二　有些世界根本走不到“最后一次变化”</h3>
+<p>设完整状态按固定规律 S 演化，先走 h 再走 T 等于走 T+h，并且走 T 这一步不会把不同状态合成同一个。假如从 T 起完整状态永久不变，对任何 h ≥ 0 都有</p>
+<div class="eq">S<sub>T</sub>(S<sub>h</sub>x) = S<sub>T+h</sub>x = S<sub>T</sub>x　⟹　S<sub>h</sub>x = x.</div>
+<p>@R02 的结论很直接。它从一开始就没变过。前提是整个状态在有限时刻后恒定，且演化可以继续。只看局部、无限趋近或时空本身到头都不适用。撤掉单射性，令 x(t) = max(1 − t/2, 0)²，便有 x′ = −√x，先变化，到 t = 2 恰好停住。这个例子仍用 t 描述静止以后的阶段。</p>
+<h3>三　同一套系统，允许做什么会改变答案</h3>
+<p>@P08 的平衡比特在每个时刻都以一半概率为 1。但两次读数间隔 u，前后不同的概率是 (1−e<sup>−2λu</sup>)/2，随 u 增大。只看一次认不出日期，两次的关系却能反映间隔。@E42 与 @E78 在同一量子场例子里做了更严格的对照。只准回来后做实验，足够长的几段等待完全等效。把第一次读数放到等待前并保存，回来再读，就能区分它们。</p>
+<p>@U02 与 @E73 把这件事推到了定理层面。对固定、谱有下界的封闭量子演化，若始终可在未知等待前后做规定的局域操作，含已知等待、可控反射和相干辅助，s 与 s+d 完全等效，便意味着 d 与零已等效。若所有够长的等待都能彼此替换，所有等待从一开始就能删去。<strong>缺口在于宇宙是否还提供这些操作。</strong></p>
+<aside><strong>用同一只基态比特作对照</strong><br>两个能级为 0、Δ，基态自由演化的密度矩阵恒定。允许在间隔两端测量 X，首次测量得到等概率的两个叠加态，平均能量增加 Δ/2。经时长 u，激发分量多出相位 −Δu/ℏ，复测给相反答案的概率为 sin²(Δu/2ℏ)。实验确实能分辨等待，也确实改变了系统。这是对 @L23 和 @U01 的交叉检查，不能当成零温物体自行产生读数的证据。</aside>
+<h3>四　内部读不出非零时长，几何依然可以给出时距</h3>
+<p>@Z01 要求长度只取决于一段过程对所有允许实验的效果，且可以相加。若任何等待都等效于省略，唯一的空操作满足 d = d + d，有限实数 d 只能为零。若连可比较的两端都没有，则没有区间可以赋值。两种情形都没有测得“宇宙走了零秒”。</p>
+<p>@R11 则保留时空度规和一个固定的过去事件 p。若 p 能因果抵达 q，q 能沿类时路径抵达 r，相关时距有限，拼接路径就得到 d(p,r) ≥ d(p,q) + d(q,r) &gt; d(p,q)。即使局部物质读数相同，两点相对过去的几何时距也能不同。若把这种关系差别也叫变化，就要先说明保留了哪些几何事实。这个计算已经给定 q、r，并未证明它们必然存在。</p>
+</section>
+<section id="again">
+<h2>几次重返旧题，增量究竟有多大</h2>
+<div class="row"><b>同一结论</b><div>@C01 → @L27 → @Z07。把两种等可能候选推广到 k 种，若完整记录同分布，猜中率依旧只有 1/k。单点和整条静止时间轴的对照在 L27 已给出。Z07 撤去一些背景结构，仍然没有从内部公理中判定时轴是否存在。两者都只满足所给操作公理，不能声称它们是同一套爱因斯坦方程的两个解。</div></div>
+<div class="row"><b>方法有增量</b><div>@R34 → @Y02 → @Z01 至 @Z06。先给实数时长，后来只给可以拼接的过程和等效关系，还能检验哪些长度被迫为零、哪些比例唯一。这里去掉了预设的时间参数，值得保留。第 135 轮已明确列出这项进步。</div></div>
+<div class="row"><b>旧结论的特例</b><div>@R02 → @E02。矩阵指数可逆，故无法先变后恒定。就“能否突然停住”而言，早期的单射证明已足够。E02 关于余下部分如何衰减和振荡的谱分析另有价值。</div></div>
+<div class="row"><b>对既有结论的反查</b><div>@R34 和 @E77 已排除周期模型上的非零累计长度。设转盘只保留相位，不留圈数、不在途中插入读数。转两次半圈等效于不转，可加性迫使半圈的长度为零。半圈却把红色翻到蓝色。<strong>连“可加长度全为零，所以没有变化”这个逆推都不成立。</strong> 此例仅复用原结论。</div></div>
+<div class="row"><b>确有技术进展</b><div>@Z11 给出无最小信号保证时，有限样本无法统一确认严格零的两态反例。@H34 与 @H41 区分给每个有限期限另造一台和一台机器永远可用。@I49 中一位记忆每收到一个公平随机输入便更新奇偶性。它会忘掉固定的早期内容，仍可继续变化。这些结果分别排除了三种错误推论。</div></div>
+<div class="row"><b>偏离主问题</b><div>v9 之后增加 157 轮、616 条记录，其中 v16–19 占 77 轮、227 条。它们包含上述有用的对照，也发展了独立的记忆、能量与读出问题。v19 末两轮分别优化三维机器优势和构造无穷分块的开放通道。两者都未改变主问题的答案。这些数字量化研究规模，不代表重复率。</div></div>
+<p class="small">另看了正在撰写的封闭系统草稿。撤掉外来消息、考察两份独立可读的记录，有助于追查信息来源。数学上的写入期限和 Hilbert 矩阵估计应分开审查。进行中的推导不计入本报告的已核查结果。</p>
+</section>
+<section id="clock">
+<h2>确实推翻了一个猜想</h2>
+<p>在详细平衡的有限状态钟中，等概率区分 0.1 秒和 2 秒，只读一次末态。用 b<sub>n</sub> 表示至多 n 态的钟严格胜过最佳两态钟所需初态自由能预算的下确界。原猜想 b<sub>∞</sub> = b<sub>3</sub>。@K01、@K02 给出的反例和三态上界合并后得到</p>
+<div class="eq">b<sub>∞</sub> ≤ b<sub>4</sub> ≤ 0.280744686708 &lt; 0.280776 &lt; b<sub>3</sub> .</div>
+<p>本次重跑三组程序。补篇有理数四态钟在指定预算下的正确率比两态上界至少多 1.2094 × 10<sup>−12</sup>，第一只钟在另一预算下的增益约 1.0788 × 10<sup>−12</sup>。它们是严格不等式层面的胜出，不能宣传成实用精度的大幅改善。四态是否全局最优仍未知。</p>
+<p class="small">数值证书验证具体钟和标量不等式。覆盖所有三态钟仍依赖<a href="../work/release-four/update/counterexample/proof.zh-CN.md" target="_blank">原稿第 2–7 节</a>的解析归约。此次对照了推导和程序，未做形式化验证。<a href="../work/release-rational/update/rational-clock/supplement.zh-CN.md" target="_blank">查看补篇</a></p>
+<details><summary>查看本次算术复跑输出</summary><pre><!--RUN--></pre></details>
+</section>
+<section id="fix"><h2>两处摘要勘误，一处阅读提示</h2>
+<p><strong>@F40　加回几乎必停条件。</strong> 若要求必报，先由 @F39 验证 Pr(1 ≤ N &lt; ∞) = 1。再检验是否存在同一个已读前缀既可能终止又可能继续。永远只响同一声的机器没有任何终止前缀，能通过后一项，却永远没有最后一声。<a href="../work/inside-order/events.md" target="_blank">正文 D4</a>写有该前提。算法判定另要求精确代数数输入。</p>
+<p><strong>@E02　“非零”应指生成元。</strong> 改为“若有限维时齐量子半群的生成元 L ≠ 0，整族通道不可能从某个有限时刻起恒定”。恒等通道是非零映射，却从一开始恒定。<a href="../work/noisy-gap/one-clock.md" target="_blank">正文 A2</a>证明的正是生成元的条件。</p>
+<p><strong>@I51　注意指数衰减的自变量。</strong> 先固定第 i 道题，考察任意晚再问它还剩多少优势。再研究这一永久优势随题号 i 增大怎样衰减。不能转述成“每件记忆都会随时间指数消失”。定义见 @I47。</p>
+</section>
+<section><h2>主线在哪里停下</h2>
+<p>“零度等于时间暂停”仍然只能当引子。@C04 的零温传遍连通网络需要严格传热假设。@L23 讨论给定基态的演化。@C07 在指定膨胀模型里给出持续变化的曲率量。它们都没有建立从达到零温、热寂或膨胀到所有可能变化消失的推导。</p>
+<aside><strong>后续只在能改变以下判断时重开主线。</strong> 给定同一套物理定律、边界条件和过去，能否推出未来一定存在可继续的类时路径，或一定不可延拓？如果仅讨论内部变化，要从同一动力学说明读者、动力、记录能否继续产生任何区别。禁止所有检验再推出检验无效，只能算假设的后果。把相同记录直接认作相同时刻，还需要另一条独立原则。</aside>
+<p>按连续两轮无主线进展的标准，这里应收束。保留时钟和记忆研究为独立分支。主问题仍然开放，尤其没有从“读不出几秒”证明“连下一秒都不存在”。</p>
+</section>
+<section id="trail"><h2>对照原始记录</h2>
+<p class="small">历史清单及原文保持原样。点击文中编号可打开<a href="Proof-Register-v19.html" target="_blank">原始清单</a>，两处修订以本页说明为准。正文及下面两组数据已内嵌，链接到原文需要保留原目录。<a href="../work/progress-audit/audit.py">复核脚本</a></p>
+<details id="timeline"><summary>按轮次或版本查看 302 条日志</summary>
+<div class="controls"><select id="ver" aria-label="选择版本"><option value="">全部快照</option><!--VERS--></select><input type="search" id="query" aria-label="按轮次或文字检索" placeholder="例如 135、Z01、相位"></div>
+<div class="small" id="total" role="status"></div><div id="items"></div></details>
+</section>
+<footer>本地审查稿　·　清单快照截至 v19　·　2026 年 12 月 16 日</footer>
+</main>
+<script>
+const rows=<!--LOG-->, el=id=>document.getElementById(id);
+function show(){
+ const q=el('query').value.trim().toLowerCase(), version=el('ver').value;
+ const selected=rows.filter(([n,v,s])=>(!version||v===version)&&(/^\d+$/.test(q)?n===Number(q):s.toLowerCase().includes(q)));
+ el('total').textContent='找到 '+selected.length+' 轮';
+ const list=el('items');list.replaceChildren();
+ for(const [n,v,s,f] of selected){
+ const div=document.createElement('div'),title=document.createElement('small'), a=document.createElement('a');
+ title.textContent='第 '+n+' 轮　·　v'+v+'　';a.href='../work/'+f+'/research-log.md';a.target='_blank';a.textContent='原日志';
+ title.append(a);div.append(title, document.createTextNode(s.replace(/^\d+\s*(?:\||·)\s*/,'')));list.append(div)
+ }
+}
+el('query').oninput=show;el('ver').onchange=show;el('timeline').ontoggle=()=>{if(el('timeline').open)show()};
+</script></html>

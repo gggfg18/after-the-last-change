@@ -1,0 +1,100 @@
+arrival.py
+A8 rational inequalities passed. B / 1e325 7.497317637096891 7.505095004356797
+A10: lower Riemann sum > 2.10958088434
+A11: rational bounds on the simultaneous test passed.
+A2-A3: 300 directed survival cases, 5 equality checks passed.
+A4-A7: 75 end-to-end first-report and validity checks passed.
+
+faster.py
+D3 limit: failure upper 0.0489384175947241 first-report scaled margin > 0.9902855491438297
+100 steps: Palm, deadline, first conditional 0.9500030969824839 0.9509200685768494 0.9502563101854021
+D4: 18 full forward/conditional backward law comparisons passed.
+
+latch.py
+B7 exact ratios: 2127.62 < T_min/L <= 2128, first by T > 0.9500063812458647
+B7 exact, reliability margin > 8.219565682635601e-13 and e^(-mu L)> 0.9500000896681773
+B11 rigorous Fourier bounds, C0 <= 0.38937058571425776 C2 >= 0.545464560393651 10% success < 0.07799206
+B14 possible optimal probability x 1e22 enclosed: 779442309225645905732 779442309225645905736
+B1-B4: 400 arbitrary reversible joint chains/deadlines and two-state equality verified
+B5-B8: 54 two-component receivers, first report tests: 1350
+B9-B10: 80 multi-state age tests and 10% interval checks passed.
+B11: log error identity verified on 80 chains, Fourier integral to 40 = 0.07794423092256463
+
+meaning.py
+C1-C2: 12 two-geometry arrival and label probabilities agree.
+C4: critical and off-critical scales, product likelihood identities checked.
+C5-C6: 3000 period checks. Leading term at J=10^6 = 7.436040075578869e-09
+C7 first-color optimality for all 32 five-symbol words passed at J = 200.0
+C6 y=200, best of first two 5.8419883e-05, five symbols 5.8419883e-05, asymptotic 5.8420031e-05
+C7 first-color optimality for all 32 five-symbol words passed at J = 100.0
+C6 y=100, best of first two 0.00012451625, five symbols 0.00012451625, asymptotic 0.00012451751
+C6 y=80.25, best of first two 9.7586879e-07, five symbols 9.7586879e-07, asymptotic 9.7590989e-07
+C6 y=80, best of first two 0.00015915972, five symbols 0.00015915972, asymptotic 0.00015916224
+C6 y=40.25, best of first two 4.2078403e-06, five symbols 4.2078403e-06, asymptotic 4.208545e-06
+C6 y=40, best of first two 0.00034359569, five symbols 0.00034359569, asymptotic 0.00034361743
+C6 y=20.25, best of first two 1.8296995e-05, five symbols 1.8296995e-05, asymptotic 1.8309089e-05
+C6 y=20, best of first two 0.00075177416, five symbols 0.00075177416, asymptotic 0.00075196396
+C6 y=10.25, best of first two 8.010452e-05, five symbols 8.010452e-05, asymptotic 8.0309907e-05
+C6 y=10, best of first two 0.0016749707, five symbols 0.0016749707, asymptotic 0.0016766454
+
+reference.py
+E2 c rho mean limit 1 0.5 0.007191960353450118 0.007191883355826368
+E2 c rho mean limit 4 0.5 0.29121359150949433 0.29121293321402086
+E2 c rho mean limit 0.5 0.12 0.09360227962773333 0.09360185697101712
+E2 c rho mean limit 3 0.25 0.4393470987277062 0.43934643408123625
+E3: 240 ordered tick-rank distributions and integration bounds pass.
+E6: 30 one-bit phase gates checked at both ends of each dyadic band.
+
+cosmos.py
+F1-F3: conformal span, contraction proper duration, phase, no signals: 0.927037338650686 0.4406867935097715 0.2118032711984948 0.8091238598773042
+993 per-branch time samples; same reference phases, different proper times.
+0.20 eta=0.185407 a+=1.307795 a-=0.764646 tau+=0.212336 tau-=0.162863 common phase=0.088623
+0.50 eta=0.463519 a+=2.147459 a-=0.465667 tau+=0.675949 tau-=0.333096 common phase=0.179125
+0.80 eta=0.741630 a+=5.392889 a-=0.185429 tau+=1.591116 tau-=0.423498 common phase=0.209680
+0.95 eta=0.880685 a+=21.574094 a-=0.046352 tau+=2.977381 tau-=0.439613 common phase=0.211770
+0.99 eta=0.917767 a+=107.870520 a-=0.009270 tau+=4.586818 tau-=0.440644 common phase=0.211803
+
+field-test.py
+G4 rational estimates OK
+G1 1 chi [0.00499933 0.00999467 0.01498202]
+G3 fitted mu 0.96748278363, normalized samples 1.000000000000 1.999900000833 2.999594755653
+mu=1 1 C 1.0335837444773455e-06 Delta 5.434193957993237e-10
+G1 -1 chi [0.00499933 0.00999467 0.01498202]
+G3 fitted mu 1.03349521826, normalized samples 1.000000000000 1.999900000833 2.999605133053
+mu=1 -1 C 9.675666439966368e-07 Delta -4.953640774484069e-10
+G1-G4 OK. The proof of uniform tolerances does not depend on the sample grid.
+
+two-samples.py
+H1, d=0.03 0.5155612317628997 0.5300011150841442
+H2–H4 constants passed
+
+noise.py
+d, sign, matched coefficient, extremum/d, critical tolerance for sign, scaled tolerance
+0.03 1 0.5442895053431127 0.6667139978870418 2.46075916102173e-07 0.009113922818599001
+0.03 -1 0.5442895054184795 0.6667075377967338 2.46069068555182e-07 0.009113669205747483
+0.02 1 0.5291027650671895 0.6666877404173811 7.186167227554646e-08 0.008982709034443306
+0.02 -1 0.5291027650713183 0.6666845577593545 7.186079602589303e-08 0.008982599503236627
+0.01 1 0.5143444226088595 0.6666846754452408 8.854673896441478e-09 0.008854673896441477
+0.01 -1 0.5143444226486795 0.6666713987894417 8.854647392103885e-09 0.008854647392103884
+0.005 1 0.507121352262933 0.6666732973159099 1.0989769906027234e-09 0.008791815924821785
+0.005 -1 0.5071213520752869 0.6665790104179721 1.098976218014443e-09 0.008791809744115543
+I1-I3 numerical checks passed
+
+three-check.py
+I4 rational checks passed. J(T) lower and J(d) upper after scaling: 0.0020037321216 0.00156
+d, T/d, sign + peak/d, delta_-, delta_+, j(T)/(C D d^5)
+0.03 0.6667080358785097 0.6667142188747046 2.4606906853439344e-07 2.4607591610274954e-07 0.0021925550001335014
+0.02 0.6666850682906077 0.6666877776360374 7.186079608064987e-08 7.186167227246689e-08 0.002193795834397847
+0.01 0.6666712712305237 0.6666719390470347 8.854647260140084e-09 8.85467387036383e-09 0.0021945397421862032
+0.005 0.6666678183584495 0.6666679841357656 1.0989761313469608e-09 1.0989769511843447e-09 0.0021947256800472965
+I4 Riccati examples passed
+
+build.py
+Print margins [127, 90, 108, 134, 89, 129, 123, 117, 177, 142, 160, 134, 178, 102, 114, 152, 140, 77] [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38]
+Links 5 expected 5
+A4 proof, PDF links and web interaction checks passed.
+
+registry.py
+Preserved all previous 164 records without change.
+References verified: 372 files: 139
+194 entries, search, routes and display checks passed.

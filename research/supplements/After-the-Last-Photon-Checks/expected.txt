@@ -1,0 +1,33 @@
+First five exit times: [0.25, 0.35, 0.55, 0.8, 0.9]
+Exit checks passed: 10005
+N coefficient and theta at mean one: 1.0203375894164541 0.9933112888288085
+Necessary theta for 51% vs vacuum (rounded bound): 0.09201453761958506
+Standard temperatures at z=0.88582 and 6.34: [5.14074532, 20.00884]
+Two dates: theta=0.05, a ratio=2; max success 50.0926367188%
+Statistical weights only
+  beta = 0.010283, delta chi2 = 1 interval [-0.006698, 0.027350]
+  chi2_min = 15.146976 (17 dof), chi2(0) = 15.512962 (18 dof)
+  leave-one-bin-out min beta = 0.001408 (omit z = 0.273)
+  leave-one-bin-out max beta = 0.019467 (omit z = 0.525)
+Statistical + fully correlated bandpass
+  beta = 0.014489, delta chi2 = 1 interval [-0.007414, 0.036553]
+  chi2_min = 15.054996 (17 dof), chi2(0) = 15.491504 (18 dof)
+  leave-one-bin-out min beta = 0.005346 (omit z = 0.273)
+  leave-one-bin-out max beta = 0.026623 (omit z = 0.525)
+Table fit checks passed.
+n, q_max, n_q, z_max, n_z, J, limit, relative Planck error
+128 128 256 32 256 680.383511325 0.000180907775001 7.03e-11
+256 256 1024 40 640 680.383410557 0.000180907801794 4.5e-14
+512 512 4096 48 1536 680.383409057 0.000180907802193 2.22e-16
+Max relative change, medium to fine: 2.21e-09
+Absolute omitted tails, J and scaled thermal integral: 2.66e-05 1.68e-16
+theta      v                 delta_p           delta_p/theta^4   upper*theta^4
+0.4        2.9996947786e-05  4.5484830223e-06  1.7767511806e-04  7.1259677424e+00
+0.2        1.9002632299e-06  2.8814184073e-07  1.8008865045e-04  4.4537298390e-01
+0.1        1.1917110392e-07  1.8070231532e-08  1.8070231532e-04  2.7835811494e-02
+0.05       7.4545443017e-09  1.1303524162e-09  1.8085638659e-04  1.7397382184e-03
+0.025      4.6600835081e-10  7.0662088104e-11  1.8089494555e-04  1.0873363865e-04
+0.0125     2.9127074411e-11  4.4166159145e-12  1.8090458786e-04  6.7958524154e-06
+Upper coefficient: 278.358114936
+Quadratic correction, numerical and analytic: 0.1137139128 0.1137159374
+Checks passed. Use six significant digits for the numerical table.

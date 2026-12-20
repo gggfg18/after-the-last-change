@@ -1,0 +1,17 @@
+{
+  "batch_size": 64,
+  "batches": 64,
+  "data_kind": "emulated",
+  "invalid": "Any out-of-window latency (even unselected) invalidates confirmatory use. Preserve all rows.",
+  "program_sha256": "6ca60690975c76410d560a04b3428bfe64747f8bf388ba0237bddbfd2e692875",
+  "protocol_sha256": "80a7f520c9df83c253b619f5d29443cfdd72a5a8a6551c24e6073087aae3b070",
+  "rates_AB_BA_BC_CB": [
+    3,
+    0.5,
+    4,
+    0.1
+  ],
+  "rng": "Independent MT streams per trial, from separate random masters for labels and paths",
+  "schedule": "Collect 64 pairs of actual latencies first. No selection or replacement. Each trial receives one fair label and one path. Read once at selected latency.",
+  "start_state": "A"
+}
