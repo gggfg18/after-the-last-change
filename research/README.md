@@ -1,34 +1,34 @@
-# 最后一次变化之后 · 研究第 51 版
+# 最后一次变化之后 · 第 52 版与单切片补篇
 
-**当宇宙连形成新区别的可能性都失去后，时间还剩下什么物理意义？**
+如果宇宙从此再也不能改变，还有什么能区分两个时刻？
 
-本次汇编收录截至第 865 轮的研究稿、推导、反例、复算程序和三次复审。研究第 51 版与原预印本 v1.1 分别计数。原始文章、猜想、反例和有理数补篇保持原样。稿件有 AI 协助，未经同行评审。
+本版在一套特设的经典引力与反应流体方程中研究这个问题。给足初始资料，方程会要求一个永久静止的未来。两处物质状态完全相同的时空点，仍能靠它们同整个时空的因果关系来区分。沿指定路径的间隔由几何给出。静止的物质没有因此记下一秒。**如果连这些几何和因果关系也拿掉，本文没有证明时间是否仍然存在。**
 
-[下载完整离线合集](https://github.com/gggfg18/after-the-last-change/releases/download/research-v51/After-the-Last-Change-Research-v51.zip) · [查命题编号](INDEX.md) · [第 51 版 PDF](outputs/Causal-End-v51.pdf) · [复审 PDF](outputs/Last-Change-Audit-v51.pdf)
+[第 52 版 PDF，25 页](outputs/Causal-Fluid-v52.pdf) · [单切片补篇 PDF，15 页](outputs/One-Slice.pdf) · [查询 3,618 条记录](INDEX.md) · [完整离线合集](https://github.com/gggfg18/after-the-last-change/releases/download/research-v52/After-the-Last-Change-Research-v52.zip)
 
-## 从哪读起
+## 一张快照够不够
 
-| 关心的问题 | 建议阅读 |
+[四种情况对照表](work/spatial-slice/guide.md)适合先读。这里的快照给出整张空间的内在几何和约定的物质资料。空间几何如何变化，另行说明。
+
+| 想问什么 | 从哪里读 |
 | --- | --- |
-| 宇宙一直没有再动，能证明它不能再动吗？ | [复审的双向扰动推论](restart.md) · [CE67–80 原推导](work/causal-end/part5.md) |
-| 连变化都消失了，几何时间还可以延续吗？ | [旧稿的两种最大未来](work/finite-lab/two-futures.md) · [第 51 版全文](work/causal-end/current.md) |
-| 无穷多个步骤能否只包含有限的后续变化？ | [CF63–72 的计数条件](work/closed-grain/current.md) · [CE33–40 删除无声步骤的反例](work/causal-end/part3.md) |
-| 不同地方未必有共同的最后一件事，如何判定终止？ | [因果网和末点](work/causal-end/part1.md) · [共同过去条件](work/causal-end/part2.md) |
-| 同一张观测事件网能否隐藏完全不同的几何未来？ | [CE41–66 取样规律与误判率](work/causal-end/part4.md) |
-| 量子轨迹能否先变化、后收敛？ | [第 50 版](work/closed-grain/current.md) · [第 50 版 PDF](outputs/Closed-Grain-v50.pdf) |
-| 有限速度的相变能否有最后一次局部跳变？ | [第 49 版](work/before-freeze/current.md) |
-| 绝对零度、膨胀和热寂 | [局部零温](outputs/Absolute-Zero-Local-or-Global.md) · [膨胀和冷却](outputs/Expansion-Cooling-and-Light.md) · [热寂](outputs/Heat-Death-and-Time.md) |
-| 早期预印本和时钟实验 | [v1.2 修订稿](supplements/after-the-last-change-v1.2/paper.zh-CN.md) · [有限资源计时实验套件](outputs/Finite-Resource-Clock-Kit/README.md) |
+| 只给停止以前的一段历史，能选出未来的两个点吗？ | [FD43–50](work/causal-fluid/part5.md) 用覆盖全空间的严格时序、反应量和每粒子比容，配合指定的方程恢复几何。[第 52 版全文](work/causal-fluid/current.md)列出正则性和模型假设。 |
+| 换成单张空间切片，哪些资料足够？ | [SS01–04](work/spatial-slice/one.md) 保留每处体积的瞬时变化率为零，物质只需满足文中的总量界。 |
+| 连每处物质状态和流体速度都知道了，为什么仍有歧义？ | [SS05–10](work/spatial-slice/two.md) 在非均匀性充分小的情形构造了静止、密度增大和密度减小三种未来。三份引力初值不同。 |
+| 再多知道一件事够吗？ | [SS11–12](work/spatial-slice/three.md) 在逐点物质资料与参考状态一致时，只需再知总体积沿单位法向的瞬时变化率为零。 |
+| 若把逐点物质资料也换成总量呢？ | [SS13–16](work/spatial-slice/four.md) 给出总粒子数和总熵相同、总体积沿单位法向瞬时不变，却仍然发生反应的解。 |
 
-## 读结论时请保留三个限定
+## 哪一步还没有证明
 
-1. 在给定齐次方程中，所有允许的未来都静止与无限共动固有时可以并存。模型保留几何和材料线，且未从微观理论推出所用的压力规律。
-2. 同一物质规律允许不同解，与两种物质规律给出相同的实际历史，涉及不同的比较。第 51 版分别给出了例子。
-3. 这些条件结论没有证明现实宇宙会彻底静止、绝对零度会使时间暂停，或不可读取的时长必定不存在。后续关键问题是局域因果性、适定性与非齐次扰动。
+余下的问题是，若用静态红移因子给总体积变化率加权，得到零，再加上指定的物质总量下界，是否就能迫使这个模型永久静止？
 
-## 复核与存档
+[第 875 轮](work/spatial-slice/limit.md)的有限试算不能覆盖全部情形。[第 876 轮的记录](https://github.com/gggfg18/after-the-last-change/blob/research-v52/research/work/spatial-slice/research-log.md?plain=1#L171)给出了局部为负的例子，仍不能确定整个空间的积分符号。研究依照[事先约定的规则](outputs/Last-Change-Stop-Rule.md)暂停。最后一个有编号的结果是 SS16。补篇 PDF 到第 875 轮为止，最后一轮保存在[完整日志](work/spatial-slice/research-log.md)末尾。
 
-[首轮复审](outputs/Last-Change-Audit.html) · [第 28 版复审](outputs/Last-Change-Audit-v28.pdf) · [RV01–03](work/review-v28/current.md) · [第 51 版复审](outputs/Last-Change-Audit-v51.pdf) · [10 个脚本的复跑记录](work/review-v50/rerun.txt) · [公开副本说明](PUBLIC-COPY.md)
+以上结果限于文中模型，不能据此断言现实宇宙会彻底静止、绝对零度使时间暂停或时间存在客观流逝。研究稿有 AI 协助，未经同行评审。研究版号与原预印本 v1.1 分别计数。
 
-仓库展示源码、实验材料、重点 PDF 和最新清单。完整离线合集还保留历次排版稿和交互页面。解压后请先打开 outputs/Causal-End-v51.html，再用 outputs/Proof-Register-v51.html 查阅历史。各版原有的本地稿标记说明当时状态。完整复算请在解压副本中进行，环境与命令见 [第 51 版研究记录](work/causal-end/research-log.md)。历史打包程序会写出文件，建议保留一份原始副本。
+## 查阅与复核
 
+- 下载完整合集并解压，打开 **outputs/One-Slice.html** 阅读补篇，或打开 **outputs/Causal-Fluid-v52.html** 阅读主文。**outputs/Proof-Register-Slice.html** 可检索全套记录。跨篇跳转依赖原目录结构。
+- [主文验证记录](work/causal-fluid/research-log.md)列有重建环境与三份核算程序。[补篇试算](work/spatial-slice/variation.py)使用 NumPy 和 SciPy。[早期试算](work/spatial-slice/trial.py)只检验了替代目标。两者均不构成未决情形的证明。
+- [第 51 版阅读导引](https://github.com/gggfg18/after-the-last-change/blob/research-v51/research/README.md) · [静止与重启](restart.md) · [第 51 版复审](outputs/Last-Change-Audit-v51.pdf) · [第 28 版复审](outputs/Last-Change-Audit-v28.pdf) · [首轮复审](outputs/Last-Change-Audit.html) · [公开副本说明](PUBLIC-COPY.md)
+- [绝对零度](outputs/Absolute-Zero-Local-or-Global.md) · [宇宙膨胀与冷却](outputs/Expansion-Cooling-and-Light.md) · [热寂](outputs/Heat-Death-and-Time.md) · [早期修订稿](supplements/after-the-last-change-v1.2/paper.zh-CN.md)

@@ -1,8 +1,13 @@
 # 最后一次变化之后，时间还在流逝吗？
 
-> **研究更新 · 第 51 版**　[研究导读](research/README.md) · [3,552 条记录索引](research/INDEX.md) · [复审报告](research/outputs/Last-Change-Audit-v51.pdf) · [完整下载](https://github.com/gggfg18/after-the-last-change/releases/tag/research-v51)
+> **研究更新 · 第 52 版与单切片补篇**　[阅读导引](research/README.md) · [第 52 版 PDF](research/outputs/Causal-Fluid-v52.pdf) · [补篇 PDF](research/outputs/One-Slice.pdf) · [完整下载](https://github.com/gggfg18/after-the-last-change/releases/tag/research-v52)
 >
-> 宇宙从此一直没有再动，能否说明它永远不可能再动？[最新推导](research/work/causal-end/part5.md)和[复审补充推论](research/restart.md)比较了同一规律下的不同未来，以及同一实际历史背后的不同规律。结果限于所列模型，尚未解决时间存在是否必须以变化为条件。以下保留原预印本和先前公开的补篇。
+> 一张宇宙快照能证明它从此静止吗？在文中的模型里，即使知道空间形状、每处的物质状态和流体速度，仍可能漏掉空间本身的变化率。[补篇](research/work/spatial-slice/guide.md)给出三种不同的未来，以及足以判定静止的附加条件。[第 875、876 轮](research/work/spatial-slice/research-log.md)留下一个未决情形。研究暂停于第 876 轮。
+
+
+> **研究更新 · 第 51 版**　[研究导读](https://github.com/gggfg18/after-the-last-change/blob/research-v51/research/README.md) · [3,552 条记录索引](https://github.com/gggfg18/after-the-last-change/blob/research-v51/research/INDEX.md) · [复审报告](research/outputs/Last-Change-Audit-v51.pdf) · [完整下载](https://github.com/gggfg18/after-the-last-change/releases/tag/research-v51)
+>
+> 宇宙从此一直没有再动，能否说明它永远不可能再动？[第 51 版推导](research/work/causal-end/part5.md)和[复审补充推论](research/restart.md)比较了同一规律下的不同未来，以及同一实际历史背后的不同规律。结果限于所列模型，尚未解决时间存在是否必须以变化为条件。以下保留原预印本和先前公开的补篇。
 
 
 **无变化区间的时长、记录与可辨识性**　·　研究预印本 v1.1　·　2026-12-13

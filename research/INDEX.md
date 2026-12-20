@@ -1,11 +1,16 @@
 # 按命题编号查阅
 
-[回到研究导读](README.md) · [原始清单 JSON](outputs/Proof-Register-v51.json)
+[研究导读](README.md) · [合并清单 JSON](work/spatial-slice/register.json) · [第 52 版原清单](outputs/Proof-Register-v52.json) · [第 51 版原清单](outputs/Proof-Register-v51.json)
 
-3,552 条记录按来源汇总，包含定义、反例、引理与阶段结论。按原始编号查阅时，先在下表找到编号段，再在对应来源中搜索。早期来源采用章节编号，可按清单中的链接定位。部分来源是章节索引，完整版式和站内跳转见离线合集。
+共 3,618 条记录，分布在 65 份来源中，含定义、引理、反例、检验和阶段总结。可按编号段打开来源，再在正文中查找编号。部分早期来源是章节索引。第 875 轮的[变分检验](work/spatial-slice/limit.md)和第 876 轮的[能量比较](work/spatial-slice/research-log.md)没有解决余下的情形，未增加编号。
 
 | 编号 | 主题 | 记录数 | 来源 |
 | --- | --- | ---: | --- |
+| SS01 – SS04 | 单切片与物理时间 | 4 | [查阅](work/spatial-slice/one.md) |
+| SS05 – SS10 | 单切片与物理时间 | 6 | [查阅](work/spatial-slice/two.md) |
+| SS11 – SS12 | 单切片与物理时间 | 2 | [查阅](work/spatial-slice/three.md) |
+| SS13 – SS16 | 单切片与物理时间 | 4 | [查阅](work/spatial-slice/four.md) |
+| FD01 – FD50 | 静止后的选点 | 50 | [查阅](work/causal-fluid/current.md) |
 | CE01 – CE80 | 因果网与重启 | 80 | [查阅](work/causal-end/current.md) |
 | CF01 – CF74 | 封闭演化 | 74 | [查阅](work/closed-grain/current.md) |
 | BF01 – BF60 | 冻结与先后 | 60 | [查阅](work/before-freeze/current.md) |

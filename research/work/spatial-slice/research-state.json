@@ -1,0 +1,95 @@
+{
+  "version": "v52 + 研究续记",
+  "date": "2026-12-20",
+  "last_round": 876,
+  "consecutive_no_progress": 2,
+  "forced_stop": true,
+  "history_log": "work/spatial-slice/research-log.md",
+  "register": "work/spatial-slice/register.json",
+  "last_results": [
+    {
+      "round": 866,
+      "refs": "FD01–12",
+      "misses": 0
+    },
+    {
+      "round": 867,
+      "refs": "FD13–20",
+      "misses": 0
+    },
+    {
+      "round": 868,
+      "refs": "FD21–30",
+      "misses": 0
+    },
+    {
+      "round": 869,
+      "refs": "FD31–42",
+      "misses": 1
+    },
+    {
+      "round": 870,
+      "refs": "FD43–50",
+      "misses": 0,
+      "reason": "以受限的活动期资料决定最大未来，撤去未来图和外加后点。"
+    },
+    {
+      "round": 871,
+      "refs": "SS01–04",
+      "misses": 0,
+      "reason": "不必提供有时间厚度的活动史、局部物态或完整外曲率，在指定切片几何、逐点零迹及一个总量界下即可锁定唯一静止未来及两个后点。达到标准 3。仍用一条一阶速率条件，不能反推首次停止日。"
+    },
+    {
+      "round": 872,
+      "refs": "SS05–10",
+      "misses": 0,
+      "reason": "同样的非均匀空间几何和每一点的完整物质状态仍可永静、立刻增密或立刻减密。仅有空间与物质快照无法判定已失去变化的可能。满足标准 5。未改变相同完整引力初值下的唯一性。"
+    },
+    {
+      "round": 873,
+      "refs": "SS11–12",
+      "misses": 0,
+      "reason": "固定完整物质和内在几何时，不用给任何局部的几何变化率，只需一个全局零值判断，甚至无需各处统一的法向推进权。满足标准 3。此处比 SS01 多给了逐点物质值。"
+    },
+    {
+      "round": 874,
+      "refs": "SS13–16",
+      "misses": 0,
+      "reason": "总体积法向变化率为零及粒子总数和总熵精确相同，仍不能判定已经停止。对一切与 N 不成比例的正权也成立。满足标准 5。加权等于 N 的情形待查。"
+    },
+    {
+      "round": 875,
+      "refs": "limit.md",
+      "misses": 1,
+      "reason": "没有改变主判断。没有证明红移加权零值足够，也没有找到满足它的精确反例。按事前判据计一次无进展。"
+    },
+    {
+      "round": 876,
+      "refs": "research-log.md §876",
+      "misses": 2,
+      "reason": "仍未判定给定非均匀参考内在度规、红移加权总体积零变化率和总量下界是否足以迫使永久静止。按事前判据第二次无进展。"
+    }
+  ],
+  "closed": [
+    "R34/RT10/AP85/NC05",
+    "AC91–93/NC54–56",
+    "QO66",
+    "假想读者、设备、存储、副本与不改变判断的精度问题",
+    "仅换模型与符号的同结论推演"
+  ],
+  "before_next": "查旧证、历史研究日志和终止路线，先登记最接近命题、尚存相反答案、新依据、成功可排除项。不得无条件开题。",
+  "count_rule": "只由合格实质成果清零。一次失败仅允许一次不同依据的独立检验。连续两次立即停止自主研究，报告成果、瓶颈、失败路线与恢复所需条件。",
+  "resume_rule": "停止后仅查新增独立证据、文献、能绕开瓶颈的方法或用户指定新检验。恢复、改题、换版和自动化不重置失败数。",
+  "previous_snapshot": "work/causal-fluid/research-state.json",
+  "open_round": null,
+  "public_register": "outputs/Proof-Register-Slice.html",
+  "current_proofs": [
+    "work/spatial-slice/one.md",
+    "work/spatial-slice/two.md",
+    "work/spatial-slice/three.md",
+    "work/spatial-slice/four.md"
+  ],
+  "stop_reason": "875 的变分及 876 的完整能量比较均不能裁决红移加权的全局判据。",
+  "resume_requires": "只查可绕开局部反号的独立全局估计、满足两项整体条件的同模型非静止反例或直接相关新证据/文献，或用户明确指定的检验。时间、续跑指令、文件整理均不构成新条件。恢复前后保留 2，取得实质成果才清零。",
+  "authorized_while_stopped": "仅查恢复条件，不扩写、不推导、不编号、不重复汇报。"
+}

@@ -1,0 +1,4 @@
+build.py
+Section heights [755, 727, 668, 689, 712, 670, 765, 665, 606, 704, 727, 677, 660, 705, 675, 678, 730, 689, 705, 714, 662, 732, 694, 702, 708]
+Pages 25
+Verified proof pages, register entries, formula layout, anchors.

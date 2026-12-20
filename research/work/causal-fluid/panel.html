@@ -1,0 +1,92 @@
+<aside id="island">
+<style>
+#island{max-width:850px;margin:18px auto;color:#e2eee8;background:#123c40;font-family:'Microsoft YaHei',sans-serif;line-height:1.75;border-top:5px solid #edbd7d}
+#island>div{padding:clamp(20px,5vw,42px)}
+#island header{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px;letter-spacing:1px;color:#9dd3c4;margin-bottom:22px}
+#island h1{color:#fff9ee;font-family:inherit;line-height:1.32;border:none;margin:0;font-size:clamp(25px,4vw,36px)}
+#island .story{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#0c3035;padding:15px 12px;border-radius:4px;margin:20px 0 10px}
+#island figure{margin:0;min-width:0;text-align:center;font-size:14px}
+#island figure svg{width:100%;height:auto;max-height:154px}
+#island figcaption{color:#eefbf5}
+#island .line{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:20px}
+#island h2{margin:0;font-family:inherit;color:inherit;font-size:20px;border-color:#eeb978}
+#island output{font-size:17px;color:#eeb978}
+#island input{accent-color:#f2c17b;width:100%;min-height:28px;margin:0}
+#island .result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#island .result span{border-bottom:1px solid #548380;padding:0 0 10px;font-size:15px}
+#island strong{font-size:clamp(26px,4.1vw,37px);line-height:1.25;display:block;font-variant-numeric:tabular-nums;color:#83ddc5}
+#island .result span+span strong{color:#ffc685}
+#island .chart{display:block;width:100%;height:auto;margin-bottom:12px}
+#island small{display:block;font-size:14px;color:#badcd5}
+#island a{color:#ffda9d;font-size:14px}
+#island nav{margin-top:18px;display:flex;gap:0 1.3em;flex-wrap:wrap}
+@media(max-width:500px){#island figure{font-size:12px}#island .story{gap:6px;padding:13px 5px}#island .result span{font-size:13px}#island small{font-size:13px}}
+#island #choice{display:flex;gap:7px;margin:0 0 22px}
+#choice button{padding:8px 15px;background:transparent;color:#cde7e2;border:1px solid #64928a;font:inherit;font-size:14px;cursor:pointer;border-radius:4px}
+#choice [aria-pressed=true]{background:#e0eee6;color:#143d40;border-color:#e0eee6}
+#island .key{display:flex;align-items:center;gap:7px;color:#cee3dc;font-size:14px;margin:5px 0}
+#island i{display:inline-block;height:3px;width:21px;background:#83ddc5}
+#island i+i{background:#ffc685;margin-left:8px}
+@media(max-width:500px){#island .key{font-size:12px}#choice button{padding:7px 11px}#island .chart text,#island #logaxis{font-size:19px}#island #universe .result span{font-size:12px}}
+@media print{#island{display:none}}
+#island #choice{flex-wrap:wrap}#island .result{margin:11px 0}#island .result strong{padding-top:5px}#island .chart text{font-family:'Microsoft YaHei',sans-serif}#island .bottom{border-top:1px solid #548380;padding-top:14px;margin-top:16px}#island a:hover{color:white} #island .center{padding:4px 0 6px}#island .line{margin-top:15px}#island .line h2{font-size:18px}
+
+
+#island .chart text{fill:#c4e2da}#island .chart{margin:8px 0}
+#island header{margin-bottom:14px}#island #choice{margin:12px 0}
+#island button:hover{border-color:#fbd6a3}#island #choice{margin:21px 0 14px}#island #map{display:block;background:#0b3035;width:100%;max-height:390px;margin:15px 0}#map text{font:16px 'Microsoft YaHei',sans-serif;fill:#d8e9e5}#map .hi{fill:#fac989;font-weight:bold}#map .mut{fill:#9fd7c9;font-size:14px}#island .storyline{font-size:16px;line-height:1.75;margin:10px 0 0}#island .navlinks{border-top:1px solid #487376;padding-top:12px}#island summary{cursor:pointer}#island .badge{color:#ffca87}#island .bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;margin:8px 0}#island .bar label{font-size:14px}
+@media(max-width:510px){#choice button{padding:7px 10px}#island #map{width:calc(100% + 32px);margin-left:-16px}#map text{font-size:20px}#map .mut{font-size:17px}}
+</style>
+<div>
+<header><span>最后一次变化之后　 /　 52</span><span>条件证明　·　本地研究稿</span></header>
+<h1>只给一段过去，<br>能指出静止后的两个点吗？</h1>
+<p class="storyline">在这套经典宇宙模型里，可以。物质再也不能改变，时空仍有可以区分的点。试着删掉一些资料，看看哪一步会失效。</p>
+<div id="choice" role="group" aria-label="保留的资料"><button aria-pressed="true">只给活动过去</button><button aria-pressed="false">整段静止区</button><button aria-pressed="false">有限个样本</button></div>
+<svg id="map" role="img" aria-label="时空示意图。横向为日期，竖向为轴和赤道之间的光学距离。实心圆是几何选点，不代表物质变化。" viewBox="0 0 620 264"></svg>
+<div aria-live="polite"><h2 id="status"></h2><p class="storyline" id="why"></p></div>
+<div class="bar"><label for="shift" id="slideLabel">给定过去的宽度</label><input id="shift" type="range" min="1" max="9" value="5"><output id="note"></output></div>
+<small id="caption"></small>
+<nav class="navlinks"><a href="#FD43">从过去推出未来</a><a href="#FD10">如何选点</a><a href="#FD20">何谓事件</a><a href="#FD28">旧模型的缺口</a><a href="#FD42">微扰反例</a><a href="Proof-Register-v52.html">已证清单 ↗</a></nav>
+</div>
+<script>
+(()=>{
+let mode=0
+const el=id=>document.getElementById(id), svg=el('map'), btns=[...document.querySelectorAll('#choice button')], bar=el('shift')
+const label=(x,y,t,cls='',an='middle')=>'<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+an+'">'+t+'</text>'
+const segment=(a,b,c,d,col,dis=false)=>'<path d="M'+a+' '+b+' L'+c+' '+d+'" stroke="'+col+'" stroke-width="2" '+(dis?'stroke-dasharray="6 6"':'')+'/>'
+const dot=(x,y,f)=>'<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+f+'" stroke="#0b3035" stroke-width="1.4"/>'
+const green='#83ddc5', amber='#ffc685'
+function paint(){
+ const u=+bar.value
+ btns.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)))
+ let m=segment(44,79,586,79,'#436a6e')+segment(44,189,586,189,'#436a6e')+label(40,245,'日期向右  →','mut','start')+label(582,245,mode===2?'样本间的位置关系相同':'只展示一条径向剖面','mut','end')
+ if(mode===0){
+ let a=120-u*8
+ m+='<rect x="'+a+'" y="49" width="'+u*8+'" height="170" rx="2" fill="#286c66"/>'+label(84,33,'给定的过去','mut')+segment(190,47,190,216,green,true)+label(190,33,'停下','mut')+label(408,33,'物质保持静止','mut')
+ m+=segment(190,79,300,189,amber)+segment(300,189,410,79,amber)+segment(410,79,520,189,amber)+dot(190,79,green)+dot(410,79,green)+dot(300,189,amber)+dot(520,189,amber)+label(300,215,'点 P₁','hi')+label(520,215,'点 P₂','hi')+label(577,69,'赤道','mut','end')+label(577,212,'轴','mut','end')+label(410,167,'间隔 2D','hi')
+ el('status').textContent='不提供未来，方程也能选出两点'
+ el('why').textContent='绿色窄带覆盖整个空间。已知带内哪些点能以类时路径相连，以及反应量和每粒子比容。固定文中的物质与引力方程后，这些资料排除了另一份不同的几何未来。'
+ el('caption').textContent='窄带可任意短，但不能缩成一张切片。虚线右侧用光学距离作图，斜线表示许可的零路径。图中没有实际发光。D 是轴与赤道间的最短光程。2D 是坐标间隔，换算为轴上固有时见 FD12。'
+ el('slideLabel').textContent='给定过去的宽度'; el('note').textContent=u<4?'短':u<7?'中':'长'
+ }else if(mode===1){
+ let a=54+u*15
+ m+='<rect x="35" y="53" width="'+(a-35)+'" height="159" fill="#1b4347"/>'+segment(a,45,a,211,green,true)+label(a,32,'开区下端','mut')+segment(a,79,a+110,189,amber,true)+dot(a+110,189,amber)+label(a+166,171,'特征点','hi')+label(547,66,'赤道','mut')+label(547,175,'轴','mut')+label(a+55,212,'D','hi')+label(420,34,'保留整段未来','mut')
+ el('status').textContent='特征点跟着下端一起移动'
+ el('why').textContent='不给停止面，在完整开静止区仍能找到一个唯一的轴点。把开头剪掉一截，选出的点也会移到更晚。单看这段资料，无法证明下端就是物质停止的地方。'
+ el('caption').textContent='虚线表示不包含在资料里的边界。识别方法用到向边界逼近的无穷序列，见 FD13–14。'
+ el('slideLabel').textContent='剪去前段';el('note').textContent=(u*15/110).toFixed(2)+' D'
+ }else{
+ for(let q of [[83,79,188,133],[188,133,309,189],[83,79,309,189]]) m+=segment(...q,'#638d8b',true)+segment(q[0]+u*27,q[1],q[2]+u*27,q[3],amber)
+ for(let [x,y] of [[83,79],[188,133],[309,189]])m+=dot(x,y,'#638d8b')+dot(x+u*27,y,amber)
+ m+=label(121,36,'原来的一组','mut')+label(469,36,'平移后的一组','hi')
+ el('status').textContent='相同的内部关系，可能相隔任意久'
+ el('why').textContent='在同一段静态未来中把所有样本一起往后移。各点的物质值、彼此的先后以及它们夹住的时空区域都照旧。样本本身无法告诉你离停止日过了多久。'
+ el('caption').textContent='这里没有给样本附加朝向过去的外部日期或边界标记。两组点可保留相对长度，缺少的是绝对起点。'
+ el('slideLabel').textContent='一起后移';el('note').textContent=(u*27/110).toFixed(2)+' D'
+ }
+ svg.innerHTML=m
+}
+btns.forEach((b,i)=>b.addEventListener('click',()=>{mode=i;paint()}))
+bar.addEventListener('input',paint);paint()
+})()
+</script></aside>

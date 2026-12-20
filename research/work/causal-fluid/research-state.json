@@ -1,0 +1,47 @@
+{
+  "version": "v52",
+  "date": "2026-12-20",
+  "last_round": 870,
+  "consecutive_no_progress": 0,
+  "forced_stop": false,
+  "history_log": "work/causal-fluid/research-log.md",
+  "register": "outputs/Proof-Register-v52.json",
+  "last_results": [
+    {
+      "round": 866,
+      "refs": "FD01–12",
+      "misses": 0
+    },
+    {
+      "round": 867,
+      "refs": "FD13–20",
+      "misses": 0
+    },
+    {
+      "round": 868,
+      "refs": "FD21–30",
+      "misses": 0
+    },
+    {
+      "round": 869,
+      "refs": "FD31–42",
+      "misses": 1
+    },
+    {
+      "round": 870,
+      "refs": "FD43–50",
+      "misses": 0,
+      "reason": "以受限的活动期资料决定最大未来，撤去未来图和外加后点。"
+    }
+  ],
+  "closed": [
+    "R34/RT10/AP85/NC05",
+    "AC91–93/NC54–56",
+    "QO66",
+    "假想读者、设备、存储、副本与不改变判断的精度问题",
+    "仅换模型与符号的同结论推演"
+  ],
+  "before_next": "查旧证、历史研究日志和终止路线，先登记最接近命题、尚存相反答案、新依据、成功可排除项。不得无条件开题。",
+  "count_rule": "只由合格实质成果清零。一次失败仅允许一次不同依据的独立检验。连续两次立即停止自主研究，报告成果、瓶颈、失败路线与恢复所需条件。",
+  "resume_rule": "停止后仅查新增独立证据、文献、能绕开瓶颈的方法或用户指定新检验。恢复、改题、换版和自动化不重置失败数。"
+}
